@@ -17,7 +17,7 @@ const edit = (id: string) => url(`/admin/#/collections/monsters/entries/${id}`);
   <div class="scroll">
     <table class="tracker cards">
       <thead>
-        <tr><th>Tuxemon</th><th>64px</th><th>Type</th><th>Stage</th>
+        <tr><th>Tuxemon</th><th>64px</th><th>Element</th><th>Stage</th>
           {CORE_SPRITES.map((c) => <th>{c.label}</th>)}<th>Blurb</th><th>Call</th></tr>
       </thead>
       <tbody>
@@ -27,7 +27,7 @@ const edit = (id: string) => url(`/admin/#/collections/monsters/entries/${id}`);
             <tr>
               <td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
               <td>{thumb(m) ? <img class="px" src={thumb(m)} alt="" width="48" height="48" loading="lazy" /> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>
-              <td>{m.data.types.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              <td>{m.data.sub_elements.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
               <td>{m.data.stages.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
               {CORE_SPRITES.map((s) => {
                 const p = sprite(m, s.role);

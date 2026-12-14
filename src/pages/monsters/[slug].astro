@@ -232,7 +232,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
     <section class="extra">
       <h2>Techniques</h2>
       <table class="cards" data-title-col="1">
-        <thead><tr><th>Level</th><th>Technique</th><th>Type</th><th>Category</th><th>Power</th><th>Accuracy</th></tr></thead>
+        <thead><tr><th>Level</th><th>Technique</th><th>Element</th><th>Category</th><th>Power</th><th>Accuracy</th></tr></thead>
         <tbody>
           {[...d.techniques].sort((a, b) => (a.on_evolution ? -1 : a.level ?? 0) - (b.on_evolution ? -1 : b.level ?? 0)).map((t) => {
             const tid = slugify(t.technique);
@@ -241,7 +241,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
               <tr>
                 <td>{t.on_evolution ? 'On evolution' : t.level ?? '—'}</td>
                 <td>{x ? <a href={techniqueUrl(tid)}>{x.data.title}</a> : <span class="missing" title="No page yet">{t.technique}</span>}</td>
-                <td>{x ? [...x.data.type_1, ...x.data.type_2].join(' / ') : ''}</td>
+                <td>{x ? x.data.sub_elements.join(', ') : ''}</td>
                 <td>{x?.data.category.join(', ')}</td>
                 <td>{x?.data.power ?? ''}</td>
                 <td>{pct(x?.data.accuracy)}</td>

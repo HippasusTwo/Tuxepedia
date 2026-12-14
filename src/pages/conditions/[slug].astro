@@ -66,14 +66,14 @@ const rows: [string, string | number | null | undefined][] = [
   <h2>Techniques that cause it ({causes.length})</h2>
   {causes.length === 0 ? <p class="muted">None recorded yet.</p> : (
     <table class="cards" data-title-col="1">
-      <thead><tr><th></th><th>Technique</th><th>Given to</th><th>Types</th></tr></thead>
+      <thead><tr><th></th><th>Technique</th><th>Given to</th><th>Element</th></tr></thead>
       <tbody>
         {causes.map(({ technique: t, to }) => { const a = animation(t); return (
           <tr>
             <td>{a && <img class="px" src={a} alt="" width="32" height="32" loading="lazy" />}</td>
             <td><a href={techniqueUrl(t.id)}>{t.data.title}</a></td>
             <td>{to === 'user' ? 'User' : 'Target'}</td>
-            <td>{[...t.data.type_1, ...t.data.type_2].join(' / ')}</td>
+            <td>{t.data.sub_elements.join(', ')}</td>
           </tr>); })}
       </tbody>
     </table>

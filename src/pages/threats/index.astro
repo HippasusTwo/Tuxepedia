@@ -5,7 +5,7 @@ import { sprite, allMonsters, isThreat, thumb, monsterUrl } from '../../lib/wiki
 const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.localeCompare(b.data.title));
 ---
 <SimpleList title="Threats" intro="Monsters marked “Complete Threat”."
-  columns={['#', 'Threat', 'Art', 'Sprite', 'Types', 'Body shape']}
+  columns={['#', 'Threat', 'Art', 'Sprite', 'Element', 'Body shape']}
   rows={ms.map((m) => ({
     q: m.data.title,
     cells: [
@@ -13,7 +13,7 @@ const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.lo
       { text: m.data.title, href: monsterUrl(m.id) },
       { img: sprite(m, 'art-main') },
       { img: thumb(m) },
-      { text: m.data.types.join(', ') },
+      { text: m.data.sub_elements.join(', ') },
       { text: m.data.body_shape.join(', ') },
     ],
   }))} />

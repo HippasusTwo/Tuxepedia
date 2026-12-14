@@ -65,12 +65,12 @@ const front = (m: Monster) => sprite(m, 'front-sprite-64px');
   <p>There are {todo.length} incomplete {d.title}-element monsters.</p>
   {todo.length > 0 && (
     <table class="cards">
-      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Type</th><th>Species</th><th>Blurb</th></tr></thead>
+      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{todo.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
           <td>{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
           <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
-          <td>{m.data.types.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
+          <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
       ))}</tbody>
     </table>
   )}

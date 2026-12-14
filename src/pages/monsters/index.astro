@@ -6,7 +6,7 @@ import SectionGuide from '../../components/SectionGuide.astro';
 import { allMonsters, sprite, url, setOf, FACETS, type Facet } from '../../lib/wiki';
 
 const ms = await allMonsters();
-const filters = (['types', 'sub_elements', 'stages', 'terrains', 'completed'] as Facet[]).map((f) => ({
+const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[]).map((f) => ({
   key: f,
   label: FACETS[f],
   values: [...new Set(ms.flatMap((m) => m.data[f]))].sort(),
@@ -36,7 +36,6 @@ const filters = (['types', 'sub_elements', 'stages', 'terrains', 'completed'] as
       {ms.map((m) => (
         <tr
           data-q={`${m.data.title} ${m.data.species ?? ''} ${m.data.alternative_names.join(' ')}`.toLowerCase()}
-          data-types={m.data.types.join('|')}
           data-sub_elements={m.data.sub_elements.join('|')}
           data-stages={m.data.stages.join('|')}
           data-terrains={m.data.terrains.join('|')}

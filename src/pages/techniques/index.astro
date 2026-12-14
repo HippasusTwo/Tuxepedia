@@ -9,7 +9,6 @@ const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
 const users = learnedBy(ms);
 const opts = (f: (t: (typeof ts)[number]) => string[]) => [...new Set(ts.flatMap(f))].sort();
 const filters = [
-  { key: 'types', label: 'Type', values: opts((t) => [...t.data.type_1, ...t.data.type_2]) },
   { key: 'elements', label: 'Element', values: opts((t) => t.data.sub_elements) },
   { key: 'category', label: 'Category', values: opts((t) => t.data.category) },
   { key: 'family', label: 'Family', values: opts((t) => t.data.family) },
@@ -29,7 +28,7 @@ const filters = [
   </form>
   <div class="scroll">
     <table id="list" class="cards" data-title-col="2">
-      <thead><tr><th>#</th><th>Animation</th><th>Technique</th><th>Type</th><th>Element</th><th>Category</th><th>Tags</th>
+      <thead><tr><th>#</th><th>Animation</th><th>Technique</th><th>Element</th><th>Category</th><th>Tags</th>
         <th>Acc.</th><th>Potency</th><th>Power</th><th>Recharge</th><th>Healing</th><th>Effects</th><th>Target</th><th>Monsters</th></tr></thead>
       <tbody>
         {ts.map((t) => {
@@ -38,7 +37,6 @@ const filters = [
           return (
             <tr
               data-q={`${d.title} ${d.tags.join(' ')} ${d.effects.join(' ')}`.toLowerCase()}
-              data-types={[...d.type_1, ...d.type_2].join('|')}
               data-elements={d.sub_elements.join('|')}
               data-category={d.category.join('|')}
               data-family={d.family.join('|')}
@@ -46,7 +44,6 @@ const filters = [
               <td class="muted">{d.txmn_id ?? ''}</td>
               <td>{anim && <img class="px" src={anim} alt="" width="40" height="40" loading="lazy" />}</td>
               <td><a href={techniqueUrl(t.id)}>{d.title}</a></td>
-              <td>{[...d.type_1, ...d.type_2].join(' / ')}</td>
               <td>{d.sub_elements.join(', ')}</td>
               <td>{d.category.join(', ')}</td>
               <td>{d.tags.join(', ')}</td>

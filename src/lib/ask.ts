@@ -125,8 +125,8 @@ function showTechniques(ctx: AskContext, a: Record<string, string>) {
   if (format === 'count') return String(ts.length);
   if (format === 'table') {
     const callCol = list(a.columns).includes('call');
-    return table(['Technique', 'Types', 'Power', 'Accuracy', ...(callCol ? ['Call'] : [])], ts.map((t: Technique) => [
-      link(techniqueUrl(t.id), t.data.title), esc([...t.data.type_1, ...t.data.type_2].join(', ')),
+    return table(['Technique', 'Element', 'Power', 'Accuracy', ...(callCol ? ['Call'] : [])], ts.map((t: Technique) => [
+      link(techniqueUrl(t.id), t.data.title), esc(t.data.sub_elements.join(', ')),
       esc(t.data.power ?? ''), esc(pct(t.data.accuracy)), ...(callCol ? [audio(pick(t, 'call'))] : []),
     ]));
   }
@@ -233,7 +233,7 @@ function monsterMaths(ctx: AskContext) {
   const block = (title: string, rows: [string, number][]) =>
     `<div><h3>${esc(title)}</h3>${table([title, 'Monsters', 'Share'], rows.map(([k, n]) => [esc(k), String(n), `${Math.round((n / done.length) * 100)}%`]))}</div>`;
   return `<p>Counts are of the ${done.length} completed tuxemon.</p><div class="ask-cols">`
-    + block('Type', tally((m) => m.data.types)) + block('Element', tally((m) => m.data.sub_elements))
+    + block('Element', tally((m) => m.data.sub_elements))
     + block('Body shape', tally((m) => m.data.body_shape)) + block('Stage', tally((m) => m.data.stages))
     + '</div>';
 }
