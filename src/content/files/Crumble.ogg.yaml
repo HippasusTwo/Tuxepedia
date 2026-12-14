@@ -6,8 +6,6 @@ illustrates:
 - grinding
 - petrify
 - pit
-roles:
-- call-main
 kind: Call
 status: main
 credits:

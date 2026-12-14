@@ -1,8 +1,6 @@
 file: /files/Crabin.png
 illustrates:
 - crabin
-roles:
-- art-main
 kind: Art
 status: main
 credits:

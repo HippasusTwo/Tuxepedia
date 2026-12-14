@@ -1,8 +1,6 @@
 file: /files/Noxdeus-menu02.png
 illustrates:
 - noxdeus
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

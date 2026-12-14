@@ -2,8 +2,6 @@ file: /files/Bee.gif
 illustrates:
 - breem
 - tumblebee
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

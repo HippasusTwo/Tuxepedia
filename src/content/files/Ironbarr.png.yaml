@@ -1,8 +1,6 @@
 file: /files/Ironbarr.png
 illustrates:
 - ironbarr
-roles:
-- art-main
 kind: Art
 status: main
 credits:

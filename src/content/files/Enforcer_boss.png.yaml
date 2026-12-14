@@ -1,8 +1,6 @@
 file: /files/Enforcer boss.png
 illustrates:
 - enforcer_boss
-roles:
-- art-main
 kind: Art
 status: main
 credits:

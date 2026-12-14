@@ -2,8 +2,6 @@ file: /files/Celldivision.gif
 illustrates:
 - combat_clone
 - damage_division
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

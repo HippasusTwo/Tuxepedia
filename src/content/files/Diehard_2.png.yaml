@@ -1,8 +1,6 @@
 file: /files/Diehard 2.png
 illustrates:
 - diehard
-roles:
-- main-sprite-16px
 kind: Main Sprite
 size: 16px
 status: main

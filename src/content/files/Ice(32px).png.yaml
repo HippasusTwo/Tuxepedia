@@ -1,6 +1,4 @@
 file: /files/Ice(32px).png
-roles:
-- main-sprite-32px
 kind: Main Sprite
 size: 32px
 status: main

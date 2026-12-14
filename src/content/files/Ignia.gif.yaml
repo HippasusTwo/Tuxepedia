@@ -1,8 +1,6 @@
 file: /files/Ignia.gif
 illustrates:
 - fire_nymph
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

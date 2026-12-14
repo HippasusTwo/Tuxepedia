@@ -1,8 +1,6 @@
 file: /files/Creepydoll violet.png
 illustrates:
 - creepy_doll
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

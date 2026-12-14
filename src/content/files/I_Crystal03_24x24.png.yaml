@@ -1,8 +1,6 @@
 file: /files/I Crystal03 24x24.png
 illustrates:
 - raise_hp
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Abesnaki-front-back.png
 illustrates:
 - abesnaki
-roles:
-- gallery
 kind: Front Sprite
 other_kinds:
 - Back Sprite

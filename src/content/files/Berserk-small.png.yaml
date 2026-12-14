@@ -1,8 +1,6 @@
 file: /files/Berserk-small.png
 illustrates:
 - enraged
-roles:
-- main-sprite-9px
 kind: Main Sprite
 size: 9px
 status: main

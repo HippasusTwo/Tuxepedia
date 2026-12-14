@@ -76,8 +76,6 @@ const monsters = defineCollection({
     })).default([]),
     // language code -> field -> text; whatever has been contributed.
     translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
-    sprites: z.record(z.string(), z.string()).default({}),
-    gallery: list,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -121,8 +119,6 @@ const techniques = defineCollection({
     sources: list,
     source_explanation: z.string().nullish(),
     translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
-    sprites: z.record(z.string(), z.string()).default({}),
-    gallery: list,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -187,8 +183,6 @@ const conditions = defineCollection({
     armour_multiplier: z.number().nullish(),
     dodge_multiplier: z.number().nullish(),
     translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
-    sprites: z.record(z.string(), z.string()).default({}),
-    gallery: list,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -241,8 +235,6 @@ const items = defineCollection({
     sources: list,
     source_explanation: z.string().nullish(),
     translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
-    sprites: z.record(z.string(), z.string()).default({}),
-    gallery: list,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -261,8 +253,6 @@ const items = defineCollection({
 const common = {
   title: z.string(),
   translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
-  sprites: z.record(z.string(), z.string()).default({}),
-  gallery: list,
   contributors: list,
   anonymous_edits: z.number().nullish(),
   wiki_title: z.string().nullish(),
@@ -332,7 +322,6 @@ const files = defineCollection({
   schema: z.object({
     file: z.string(),
     illustrates: list,                 // pages this file depicts (any content type)
-    roles: list,                       // slots it fills on those pages, worked out from kind/size/status
     role: z.string().nullish(),        // (older exports: a single slot)
     kind: z.string().nullish(),        // Front Sprite, Back Sprite, Art, Call, Technique Animation, …
     other_kinds: list,                 // further kinds it's tagged with (e.g. Art that is also a Front Sprite)

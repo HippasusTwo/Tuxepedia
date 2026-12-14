@@ -1,8 +1,6 @@
 file: /files/Alchemist green.png
 illustrates:
 - alchemist
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

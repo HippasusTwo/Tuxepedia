@@ -1,8 +1,6 @@
 file: /files/Explosion small.gif
 illustrates:
 - shrapnel
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

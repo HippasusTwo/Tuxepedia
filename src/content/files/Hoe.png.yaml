@@ -1,8 +1,6 @@
 file: /files/Hoe.png
 illustrates:
 - hoe
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

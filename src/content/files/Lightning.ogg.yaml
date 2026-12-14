@@ -1,6 +1,4 @@
 file: /files/Lightning.ogg
-roles:
-- call-main
 kind: Call
 status: main
 credits:

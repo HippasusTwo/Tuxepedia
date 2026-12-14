@@ -1,8 +1,6 @@
 file: /files/Cowpignon overland 32px.gif
 illustrates:
 - cowpignon
-roles:
-- overland-sprite-32px
 kind: Overland Sprite
 size: 32px
 status: main

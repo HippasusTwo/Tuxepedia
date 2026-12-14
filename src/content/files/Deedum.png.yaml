@@ -1,8 +1,6 @@
 file: /files/Deedum.png
 illustrates:
 - deedum
-roles:
-- art-main
 kind: Art
 status: main
 credits:

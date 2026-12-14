@@ -1,8 +1,6 @@
 file: /files/Agnite1.png
 illustrates:
 - agnite
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

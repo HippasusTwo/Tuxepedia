@@ -1,8 +1,6 @@
 file: /files/Monk alt4.png
 illustrates:
 - monk
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

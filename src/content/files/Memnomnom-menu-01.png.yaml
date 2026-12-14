@@ -1,8 +1,6 @@
 file: /files/Memnomnom-menu-01.png
 illustrates:
 - memnomnom
-roles:
-- menu-sprite-1-24px
 kind: Menu Sprite 1
 size: 24px
 status: main

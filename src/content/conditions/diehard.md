@@ -8,9 +8,6 @@ replacement_conditions:
 - After used to set HP to 1
 - remove
 text_when_gained: NAME will keep fighting.
-sprites:
-  main-sprite-16px: /files/Diehard 2.png
-  main-sprite-9px: /files/Diehard-small.png
 contributors:
 - Sanglorian
 wiki_title: Diehard

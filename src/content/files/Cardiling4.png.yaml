@@ -1,8 +1,6 @@
 file: /files/Cardiling4.png
 illustrates:
 - cardiwing
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

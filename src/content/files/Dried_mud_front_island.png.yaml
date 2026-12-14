@@ -1,8 +1,6 @@
 file: /files/Dried mud front island.png
 illustrates:
 - mud
-roles:
-- front-island-96px
 kind: Front Island
 size: 96px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Boost 1.png
 illustrates:
 - boost_dodge
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

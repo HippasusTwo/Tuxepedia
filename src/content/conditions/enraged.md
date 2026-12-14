@@ -7,11 +7,6 @@ response_to_negative_condition: Replace
 text_when_gained: NAME is enraged.
 melee_multiplier: 2
 ranged_multiplier: 0.5
-sprites:
-  main-sprite-16px: /files/Berserk2.png
-  main-sprite-9px: /files/Berserk-small.png
-gallery:
-- /files/Berserk.png
 contributors:
 - Sanglorian
 wiki_title: Enraged

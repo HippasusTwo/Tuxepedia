@@ -1,8 +1,6 @@
 file: /files/Magician grey.gif
 illustrates:
 - magician
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

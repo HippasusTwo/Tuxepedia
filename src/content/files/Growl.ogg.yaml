@@ -8,8 +8,6 @@ illustrates:
 - hibernate
 - stampede
 - strangulation
-roles:
-- call-main
 kind: Call
 status: main
 credits:

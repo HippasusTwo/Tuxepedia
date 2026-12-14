@@ -4,8 +4,6 @@ illustrates:
 - dragarbor
 - fruitera
 - legko
-roles:
-- gallery
 kind: Tilesheet
 other_kinds:
 - Other Sprite

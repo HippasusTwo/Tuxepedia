@@ -1,8 +1,6 @@
 file: /files/Florist alt1 brown.png
 illustrates:
 - florist
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Boxali front 80.png
 illustrates:
 - boxali
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

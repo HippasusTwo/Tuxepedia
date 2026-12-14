@@ -1,9 +1,6 @@
 file: /files/15 1.png
 illustrates:
 - mooty
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

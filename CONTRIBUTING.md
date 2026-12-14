@@ -6,8 +6,8 @@ You need a GitHub account. There are three ways to make changes.
 
 The site's **Edit** link opens a form-based editor, similar to the wiki's "Edit with form".
 
-1. Ask a maintainer to add you to the editors team.
-2. Create a fine-grained personal access token at
+1. Ask a maintainer for write access to the repository.
+2. Create a personal access token at
    <https://github.com/settings/personal-access-tokens/new>:
    - Repository access: only this repository
    - Permissions → Contents: **Read and write**
@@ -16,8 +16,11 @@ The site's **Edit** link opens a form-based editor, similar to the wiki's "Edit 
 Saving commits straight to the repository; the site rebuilds within a few minutes.
 If maintainers turn on review mode, saves become pull requests instead.
 
-When you upload a sprite or artwork, also add an entry under **Files** with the credit
-and licence (CC BY-SA compatible, or a fair use note). The build checks for this.
+Images are added under **Files**, not on the page. Upload the file there and fill in
+what it illustrates, its kind (Front Sprite, Art…), size and status: **main** puts it in
+its slot on the page, **alternative** puts it under Variations. Add the credit and licence
+(CC BY-SA compatible, or a fair use note) too; the build checks for this. If two main
+files compete for one slot, the page and the Needs fixing list say so.
 
 ## 2. Edit on GitHub
 

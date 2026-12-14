@@ -1,8 +1,6 @@
 file: /files/4 1 64x64.png
 illustrates:
 - speetle
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Cervix front.png
 illustrates:
 - corvix
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

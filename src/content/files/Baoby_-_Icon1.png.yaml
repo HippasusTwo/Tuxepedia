@@ -1,8 +1,6 @@
 file: /files/Baoby - Icon1.png
 illustrates:
 - baoby
-roles:
-- menu-sprite-1-32px
 kind: Menu Sprite 1
 size: 32px
 status: main

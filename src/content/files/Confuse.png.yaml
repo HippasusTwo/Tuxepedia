@@ -1,6 +1,4 @@
 file: /files/Confuse.png
-roles:
-- main-sprite-16px
 kind: Main Sprite
 size: 16px
 status: main

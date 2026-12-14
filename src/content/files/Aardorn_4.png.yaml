@@ -1,8 +1,6 @@
 file: /files/Aardorn 4.png
 illustrates:
 - aardorn
-roles:
-- gallery
 kind: Back Sprite
 size: 80px
 status: alternative

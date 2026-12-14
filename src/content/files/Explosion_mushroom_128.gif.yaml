@@ -2,8 +2,6 @@ file: /files/Explosion mushroom 128.gif
 illustrates:
 - mind_explosion
 - panjandrum
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 license: CC0-1.0

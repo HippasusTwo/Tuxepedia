@@ -1,8 +1,6 @@
 file: /files/Bamboon-menu02.png
 illustrates:
 - bamboon
-roles:
-- menu-sprite-2-24px
 kind: Menu Sprite 2
 size: 24px
 status: main

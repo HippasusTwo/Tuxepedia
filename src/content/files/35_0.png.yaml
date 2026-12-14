@@ -1,9 +1,6 @@
 file: /files/35 0.png
 illustrates:
 - glomon
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

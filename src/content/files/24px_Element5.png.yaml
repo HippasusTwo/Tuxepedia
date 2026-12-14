@@ -1,8 +1,6 @@
 file: /files/24px Element5.png
 illustrates:
 - metal
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

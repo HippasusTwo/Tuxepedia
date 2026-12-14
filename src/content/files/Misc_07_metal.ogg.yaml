@@ -7,8 +7,6 @@ illustrates:
 - happito
 - stomic
 - virware
-roles:
-- call-main
 kind: Call
 status: main
 credits:

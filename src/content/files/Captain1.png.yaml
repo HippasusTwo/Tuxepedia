@@ -1,8 +1,6 @@
 file: /files/Captain1.png
 illustrates:
 - knight_lord
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

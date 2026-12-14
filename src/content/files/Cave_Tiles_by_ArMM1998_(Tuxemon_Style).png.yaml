@@ -1,6 +1,4 @@
 file: /files/Cave Tiles by ArMM1998 (Tuxemon Style).png
-roles:
-- tilesheet-16px
 kind: Tilesheet
 size: 16px
 status: main

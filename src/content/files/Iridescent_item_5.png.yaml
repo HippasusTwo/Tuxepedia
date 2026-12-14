@@ -1,8 +1,6 @@
 file: /files/Iridescent item 5.png
 illustrates:
 - map_app
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

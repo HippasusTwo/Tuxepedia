@@ -6,9 +6,6 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 response_to_technique_use: '{target} gets muddled and does not use {name}!'
 text_when_gained: NAME is confused.
-sprites:
-  main-sprite-16px: /files/Confused.png
-  main-sprite-9px: /files/Confused-small.png
 contributors:
 - Sanglorian
 wiki_title: Confused

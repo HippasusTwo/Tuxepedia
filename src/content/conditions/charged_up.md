@@ -11,9 +11,6 @@ melee_multiplier: 2
 ranged_multiplier: 2
 armour_multiplier: 2
 dodge_multiplier: 2
-sprites:
-  main-sprite-16px: /files/Glowing-large.png
-  main-sprite-9px: /files/Chargedup-small.png
 contributors:
 - Sanglorian
 wiki_title: Charged Up

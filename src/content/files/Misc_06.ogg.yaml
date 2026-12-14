@@ -2,8 +2,6 @@ file: /files/Misc 06.ogg
 illustrates:
 - anoleaf
 - gectile
-roles:
-- call-main
 kind: Call
 status: main
 credits:

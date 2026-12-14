@@ -1,8 +1,6 @@
 file: /files/Explosion sun 32.gif
 illustrates:
 - sunburst
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 license: CC0-1.0

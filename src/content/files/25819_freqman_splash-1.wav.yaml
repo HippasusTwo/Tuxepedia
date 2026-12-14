@@ -9,8 +9,6 @@ illustrates:
 - nudimind
 - rhinocarpe
 - weedsea
-roles:
-- call-main
 kind: Call
 status: main
 license: CC-BY-3.0

@@ -1,8 +1,6 @@
 file: /files/Harpy dark 80px..png
 illustrates:
 - harpy
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

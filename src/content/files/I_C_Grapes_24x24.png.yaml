@@ -1,8 +1,6 @@
 file: /files/I C Grapes 24x24.png
 illustrates:
 - antidote_grapes
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

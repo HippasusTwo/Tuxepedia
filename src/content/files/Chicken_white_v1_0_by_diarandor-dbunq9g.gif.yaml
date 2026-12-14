@@ -2,8 +2,6 @@ file: /files/Chicken white v1 0 by diarandor-dbunq9g.gif
 illustrates:
 - birdling
 - hatchling
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

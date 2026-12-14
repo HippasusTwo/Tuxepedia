@@ -1,8 +1,6 @@
 file: /files/I Scroll02.png
 illustrates:
 - friendship_scroll
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

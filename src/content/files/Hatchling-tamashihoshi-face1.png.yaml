@@ -1,8 +1,6 @@
 file: /files/Hatchling-tamashihoshi-face1.png
 illustrates:
 - hatchling
-roles:
-- face-sprite-1-24px
 kind: Face Sprite 1
 size: 24px
 status: main

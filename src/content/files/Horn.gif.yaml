@@ -4,8 +4,6 @@ illustrates:
 - horn
 - lock_horns
 - tooth_for_tooth
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

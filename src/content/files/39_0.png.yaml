@@ -1,9 +1,6 @@
 file: /files/39 0.png
 illustrates:
 - flear
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -1,8 +1,6 @@
 file: /files/Legko1.png
 illustrates:
 - legko
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

@@ -4,8 +4,6 @@ illustrates:
 - heavy_metal
 - nursery_song
 - siren
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

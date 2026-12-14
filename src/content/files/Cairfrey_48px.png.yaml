@@ -1,8 +1,6 @@
 file: /files/Cairfrey 48px.png
 illustrates:
 - cairfrey
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

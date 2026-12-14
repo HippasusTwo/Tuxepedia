@@ -1,8 +1,6 @@
 file: /files/Ddm2115-78a1a6fb-8ae6-4dd3-abe9-fe60342b22b6.png
 illustrates:
 - snock
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

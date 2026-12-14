@@ -1,8 +1,6 @@
 file: /files/Anoleaf face 2.png
 illustrates:
 - anoleaf
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

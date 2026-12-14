@@ -2,8 +2,6 @@ file: /files/Misc 07.ogg
 illustrates:
 - potturney
 - velocitile
-roles:
-- call-main
 kind: Call
 status: main
 credits:

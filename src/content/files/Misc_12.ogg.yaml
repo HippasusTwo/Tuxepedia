@@ -1,8 +1,6 @@
 file: /files/Misc 12.ogg
 illustrates:
 - grintot
-roles:
-- call-main
 kind: Call
 status: main
 credits:

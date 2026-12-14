@@ -1,8 +1,6 @@
 file: /files/Firefighter alt2.png
 illustrates:
 - firefighter
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

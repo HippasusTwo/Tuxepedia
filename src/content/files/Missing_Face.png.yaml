@@ -8,9 +8,6 @@ illustrates:
 - shade
 - xeon
 - xeon_2
-roles:
-- face-sprite-1-24px
-- face-sprite-2-24px
 kind: Face Sprite 1
 other_kinds:
 - Face Sprite 2

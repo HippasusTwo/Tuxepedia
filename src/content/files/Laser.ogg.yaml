@@ -1,8 +1,6 @@
 file: /files/Laser.ogg
 illustrates:
 - beam
-roles:
-- call-main
 kind: Call
 status: main
 credits:

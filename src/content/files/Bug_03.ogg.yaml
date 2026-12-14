@@ -5,8 +5,6 @@ illustrates:
 - marvantis
 - sclairus
 - stonifly
-roles:
-- call-main
 kind: Call
 status: main
 credits:

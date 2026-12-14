@@ -1,9 +1,6 @@
 file: /files/34 0.png
 illustrates:
 - suitowl
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

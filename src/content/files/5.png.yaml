@@ -2,8 +2,6 @@ file: /files/5.png
 illustrates:
 - grass
 - wood
-roles:
-- main-sprite-12px
 kind: Main Sprite
 size: 12px
 status: main

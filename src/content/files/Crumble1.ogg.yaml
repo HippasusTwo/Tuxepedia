@@ -5,8 +5,6 @@ illustrates:
 - rocky_barrage
 - stone_rot
 - stonehenge
-roles:
-- call-main
 kind: Call
 status: main
 credits:

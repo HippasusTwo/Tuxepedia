@@ -1,8 +1,6 @@
 file: /files/Ice-cube.png
 illustrates:
 - frost
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

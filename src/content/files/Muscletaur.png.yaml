@@ -1,8 +1,6 @@
 file: /files/Muscletaur.png
 illustrates:
 - muscletaur
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Human 06.ogg
 illustrates:
 - sampsack
-roles:
-- call-main
 kind: Call
 status: main
 credits:

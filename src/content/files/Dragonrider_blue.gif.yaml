@@ -1,8 +1,6 @@
 file: /files/Dragonrider blue.gif
 illustrates:
 - dragonrider
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

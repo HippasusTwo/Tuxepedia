@@ -1,8 +1,6 @@
 file: /files/Manosting face 2.png
 illustrates:
 - manosting
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

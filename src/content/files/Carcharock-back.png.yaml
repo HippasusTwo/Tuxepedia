@@ -1,8 +1,6 @@
 file: /files/Carcharock-back.png
 illustrates:
 - carcharock
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

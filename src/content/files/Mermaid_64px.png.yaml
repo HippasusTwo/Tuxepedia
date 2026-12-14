@@ -1,8 +1,6 @@
 file: /files/Mermaid 64px.png
 illustrates:
 - mermaid
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

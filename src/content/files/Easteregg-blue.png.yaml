@@ -1,8 +1,6 @@
 file: /files/Easteregg-blue.png
 illustrates:
 - move_module
-roles:
-- gallery
 kind: Main Sprite
 size: 24px
 status: alternative

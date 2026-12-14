@@ -1,8 +1,6 @@
 file: /files/Eat 03.ogg
 illustrates:
 - fluttaflap
-roles:
-- call-main
 kind: Call
 status: main
 credits:

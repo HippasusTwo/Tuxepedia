@@ -1,9 +1,6 @@
 file: /files/0 0.png
 illustrates:
 - ancient_egg
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

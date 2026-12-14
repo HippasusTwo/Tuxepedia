@@ -1,8 +1,6 @@
 file: /files/Aardorn 6.png
 illustrates:
 - aardart
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

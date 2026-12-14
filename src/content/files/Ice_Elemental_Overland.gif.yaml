@@ -1,8 +1,6 @@
 file: /files/Ice Elemental Overland.gif
 illustrates:
 - foofle
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

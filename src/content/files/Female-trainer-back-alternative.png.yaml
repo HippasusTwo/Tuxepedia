@@ -1,8 +1,6 @@
 file: /files/Female-trainer-back-alternative.png
 illustrates:
 - heroine
-roles:
-- gallery
 kind: Back Sprite
 size: 128px
 status: alternative

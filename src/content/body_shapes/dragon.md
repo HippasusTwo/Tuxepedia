@@ -6,9 +6,6 @@ melee_multiplier: 6
 ranged_multiplier: 6
 armour_multiplier: 7
 dodge_multiplier: 5
-sprites:
-  other-sprite-16px: /files/Lizard.gif
-  overland-sprite-16px: /files/Lizard.gif
 contributors:
 - Sanglorian
 wiki_title: Dragon

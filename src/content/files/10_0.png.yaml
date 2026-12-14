@@ -1,9 +1,6 @@
 file: /files/10 0.png
 illustrates:
 - duggot
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -1,8 +1,6 @@
 file: /files/Dragarbor 56px.png
 illustrates:
 - dragarbor
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

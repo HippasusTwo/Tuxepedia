@@ -2,8 +2,6 @@ file: /files/Flamey2.ogg
 illustrates:
 - breathe_fire
 - fire_ball
-roles:
-- call-main
 kind: Call
 status: main
 credits:

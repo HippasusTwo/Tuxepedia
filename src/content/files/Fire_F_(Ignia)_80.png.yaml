@@ -1,8 +1,6 @@
 file: /files/Fire F (Ignia) 80.png
 illustrates:
 - fire_nymph
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

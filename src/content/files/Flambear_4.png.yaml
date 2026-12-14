@@ -1,8 +1,6 @@
 file: /files/Flambear 4.png
 illustrates:
 - flambear
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

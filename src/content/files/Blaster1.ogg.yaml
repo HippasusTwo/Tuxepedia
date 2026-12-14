@@ -3,8 +3,6 @@ illustrates:
 - divinity_beam
 - energy_beam
 - laser_beam
-roles:
-- call-main
 kind: Call
 status: main
 credits:

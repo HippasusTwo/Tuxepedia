@@ -1,8 +1,6 @@
 file: /files/Big blue back island.png
 illustrates:
 - big_blue
-roles:
-- back-island-96px
 kind: Back Island
 size: 96px
 status: main

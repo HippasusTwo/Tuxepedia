@@ -1,8 +1,6 @@
 file: /files/Bomb.png
 illustrates:
 - bomb
-roles:
-- gallery
 kind: Main Sprite
 size: 16px
 status: alternative

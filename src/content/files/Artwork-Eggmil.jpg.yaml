@@ -1,8 +1,6 @@
 file: /files/Artwork-Eggmil.jpg
 illustrates:
 - eggmile
-roles:
-- art-main
 kind: Art
 status: main
 credits:

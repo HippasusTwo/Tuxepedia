@@ -1,9 +1,6 @@
 file: /files/13 2.png
 illustrates:
 - owlock
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

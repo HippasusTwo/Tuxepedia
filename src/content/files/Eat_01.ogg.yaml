@@ -1,8 +1,6 @@
 file: /files/Eat 01.ogg
 illustrates:
 - zunna
-roles:
-- call-main
 kind: Call
 status: main
 credits:

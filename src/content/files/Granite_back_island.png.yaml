@@ -1,8 +1,6 @@
 file: /files/Granite back island.png
 illustrates:
 - granite
-roles:
-- back-island-96px
 kind: Back Island
 size: 96px
 status: main

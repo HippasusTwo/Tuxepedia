@@ -1,8 +1,6 @@
 file: /files/Delichick blue2 - back.png
 illustrates:
 - herotint
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

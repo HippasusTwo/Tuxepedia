@@ -1,9 +1,6 @@
 file: /files/45 2.png
 illustrates:
 - ferrior
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

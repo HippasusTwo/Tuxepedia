@@ -1,8 +1,6 @@
 file: /files/Constorch-menu02.png
 illustrates:
 - constorch
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

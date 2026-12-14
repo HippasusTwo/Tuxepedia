@@ -1,8 +1,6 @@
 file: /files/Item5.png
 illustrates:
 - spyder_pass
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

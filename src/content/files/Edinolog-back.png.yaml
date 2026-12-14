@@ -1,8 +1,6 @@
 file: /files/Edinolog-back.png
 illustrates:
 - edinolog
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

@@ -33,8 +33,9 @@ const href = (p?: string | null) => (p ? pages.get(p) ?? url(p) : undefined);
         </li>
       ))}
     </ul>
-    <p class="how">To fix: tag the file that isn't the main one as "Alternative" on the wiki and re-export,
-      or <a href={edit}>edit this page</a>, put the right file in the slot, and delete the entry.</p>
+    <p class="how">To fix a slot clash: open the file that shouldn't fill the slot under
+      <a href={url('/admin/#/collections/files')}>Files</a> and set its status to "alternative", or correct its kind or size.
+      For anything else, <a href={edit}>edit this page</a> and delete the entry once it's sorted.</p>
   </aside>
 )}
 <style>

@@ -1,8 +1,6 @@
 file: /files/Aardorn 48px.png
 illustrates:
 - aardorn
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

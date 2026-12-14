@@ -15,8 +15,6 @@ illustrates:
 - pythonova
 - snarlon
 - tobishimi
-roles:
-- call-main
 kind: Call
 status: main
 credits:

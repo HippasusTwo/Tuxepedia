@@ -1,8 +1,6 @@
 file: /files/Miner Front.png
 illustrates:
 - miner
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

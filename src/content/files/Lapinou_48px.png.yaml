@@ -1,8 +1,6 @@
 file: /files/Lapinou 48px.png
 illustrates:
 - lapinou
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

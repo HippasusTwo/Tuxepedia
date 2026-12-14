@@ -3,8 +3,6 @@ illustrates:
 - sand_spray
 - sleeping_powder
 - stampede
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 96px
 status: main

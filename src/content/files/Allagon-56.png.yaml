@@ -1,8 +1,6 @@
 file: /files/Allagon-56.png
 illustrates:
 - allagon
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

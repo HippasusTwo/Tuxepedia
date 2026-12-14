@@ -1,8 +1,6 @@
 file: /files/Elostorm-back-Hipp.png
 illustrates:
 - elostorm
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

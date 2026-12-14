@@ -1,8 +1,6 @@
 file: /files/Ddm211k-b5d054bc-919c-4624-868c-369f98e3f034.png
 illustrates:
 - pythock
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

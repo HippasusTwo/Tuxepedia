@@ -2,8 +2,6 @@ file: /files/Gloop orange.gif
 illustrates:
 - blossom
 - lantern
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

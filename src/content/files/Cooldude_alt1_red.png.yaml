@@ -1,8 +1,6 @@
 file: /files/Cooldude alt1 red.png
 illustrates:
 - cool_dude
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

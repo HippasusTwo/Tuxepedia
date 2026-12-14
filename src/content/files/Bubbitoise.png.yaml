@@ -1,8 +1,6 @@
 file: /files/Bubbitoise.png
 illustrates:
 - bubbitoise
-roles:
-- art-main
 kind: Art
 status: main
 credits:

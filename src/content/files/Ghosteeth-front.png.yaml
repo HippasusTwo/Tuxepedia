@@ -1,8 +1,6 @@
 file: /files/Ghosteeth-front.png
 illustrates:
 - ghosteeth
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

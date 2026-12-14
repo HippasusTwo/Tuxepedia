@@ -1,8 +1,6 @@
 file: /files/Item4.png
 illustrates:
 - escape_key
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

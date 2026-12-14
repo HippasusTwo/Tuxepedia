@@ -1,8 +1,6 @@
 file: /files/Myrmison.png
 illustrates:
 - myrmison
-roles:
-- art-main
 kind: Art
 status: main
 credits:

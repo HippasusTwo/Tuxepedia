@@ -1,8 +1,6 @@
 file: /files/L3gk0-back.png
 illustrates:
 - l3gk0
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

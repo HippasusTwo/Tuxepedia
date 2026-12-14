@@ -1,8 +1,6 @@
 file: /files/Agnigon 56px.png
 illustrates:
 - agnigon
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

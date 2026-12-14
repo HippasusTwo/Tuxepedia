@@ -1,9 +1,6 @@
 file: /files/24 1.png
 illustrates:
 - quanthus
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

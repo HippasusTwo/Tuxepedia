@@ -26,8 +26,6 @@ illustrates:
 - viper
 - water_blast
 - water_bullet
-roles:
-- call-main
 kind: Call
 status: main
 credits:

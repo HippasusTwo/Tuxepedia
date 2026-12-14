@@ -1,6 +1,4 @@
 file: /files/Bulls.ogg
-roles:
-- call-main
 kind: Call
 status: main
 credits:

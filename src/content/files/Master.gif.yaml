@@ -1,8 +1,6 @@
 file: /files/Master.gif
 illustrates:
 - master
-roles:
-- gallery
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

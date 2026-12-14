@@ -1,8 +1,6 @@
 file: /files/Focused-small.png
 illustrates:
 - focused
-roles:
-- main-sprite-9px
 kind: Main Sprite
 size: 9px
 status: main

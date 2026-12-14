@@ -1,8 +1,6 @@
 file: /files/Boost 5.png
 illustrates:
 - boost_speed
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

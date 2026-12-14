@@ -1,9 +1,6 @@
 file: /files/Ninja overland.gif
 illustrates:
 - ninja
-roles:
-- overland-sprite-16px
-- other-sprite-16px
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

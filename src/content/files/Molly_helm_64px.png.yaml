@@ -1,8 +1,6 @@
 file: /files/Molly helm 64px.png
 illustrates:
 - knight
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Merlicun menu 2.png
 illustrates:
 - merlicun
-roles:
-- menu-sprite-2-32px
 kind: Menu Sprite 2
 size: 32px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Elowind Back.png
 illustrates:
 - elowind
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

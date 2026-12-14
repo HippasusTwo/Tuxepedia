@@ -1,9 +1,6 @@
 file: /files/37 0.png
 illustrates:
 - ruffoon
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

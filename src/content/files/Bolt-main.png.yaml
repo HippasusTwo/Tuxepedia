@@ -1,8 +1,6 @@
 file: /files/Bolt-main.png
 illustrates:
 - botbot
-roles:
-- art-main
 kind: Art
 status: main
 credits:

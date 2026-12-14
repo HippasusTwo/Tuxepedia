@@ -1,8 +1,6 @@
 file: /files/1 0 back 128.png
 illustrates:
 - fordin
-roles:
-- gallery
 kind: Back Sprite
 size: 128px
 status: alternative

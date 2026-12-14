@@ -1,8 +1,6 @@
 file: /files/Dracune4.png
 illustrates:
 - dracune
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

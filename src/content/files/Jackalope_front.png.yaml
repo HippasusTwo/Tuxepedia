@@ -1,8 +1,6 @@
 file: /files/Jackalope front.png
 illustrates:
 - pineconey
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

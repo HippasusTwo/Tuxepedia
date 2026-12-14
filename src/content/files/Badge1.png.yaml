@@ -1,6 +1,4 @@
 file: /files/Badge1.png
-roles:
-- main-sprite-18px
 kind: Main Sprite
 size: 18px
 status: main

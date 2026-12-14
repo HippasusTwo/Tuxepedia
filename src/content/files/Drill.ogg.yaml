@@ -1,8 +1,6 @@
 file: /files/Drill.ogg
 illustrates:
 - steel_jaws
-roles:
-- call-main
 kind: Call
 status: main
 credits:

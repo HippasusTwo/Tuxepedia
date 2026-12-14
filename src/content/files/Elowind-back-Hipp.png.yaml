@@ -1,8 +1,6 @@
 file: /files/Elowind-back-Hipp.png
 illustrates:
 - elowind
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

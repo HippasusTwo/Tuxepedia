@@ -2,8 +2,6 @@ file: /files/Beam.gif
 illustrates:
 - beam
 - water_blast
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 credits:

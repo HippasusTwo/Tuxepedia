@@ -1,8 +1,6 @@
 file: /files/Leather front island.png
 illustrates:
 - leather
-roles:
-- front-island-96px
 kind: Front Island
 size: 96px
 status: main

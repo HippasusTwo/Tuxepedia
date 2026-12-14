@@ -6,9 +6,6 @@ melee_multiplier: 6
 ranged_multiplier: 6
 armour_multiplier: 6
 dodge_multiplier: 6
-sprites:
-  other-sprite-16px: /files/Fish.gif
-  overland-sprite-16px: /files/Fish.gif
 contributors:
 - Sanglorian
 wiki_title: Piscine

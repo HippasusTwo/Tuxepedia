@@ -1,9 +1,6 @@
 file: /files/100 1.png
 illustrates:
 - choros
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

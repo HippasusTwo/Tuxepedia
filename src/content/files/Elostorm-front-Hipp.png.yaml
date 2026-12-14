@@ -1,8 +1,6 @@
 file: /files/Elostorm-front-Hipp.png
 illustrates:
 - elostorm
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

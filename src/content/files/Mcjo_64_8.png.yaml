@@ -1,8 +1,6 @@
 file: /files/Mcjo 64 8.png
 illustrates:
 - rooksand
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

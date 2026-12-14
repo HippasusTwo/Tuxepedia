@@ -11,9 +11,6 @@ translations:
     name: Chupavidas
     text_when_gained: '{user} está absorbiendo la vida de {target}.'
     end_of_round_text: ¡{user} perdió salud por chupavidas!
-sprites:
-  main-sprite-12px: /files/Dark-type.png
-  main-sprite-9px: /files/Lifeleech-small.png
 contributors:
 - Sanglorian
 wiki_title: Lifeleech

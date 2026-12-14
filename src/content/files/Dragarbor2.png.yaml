@@ -1,8 +1,6 @@
 file: /files/Dragarbor2.png
 illustrates:
 - dragarbor
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

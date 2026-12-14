@@ -1,8 +1,6 @@
 file: /files/Alien 80px.png
 illustrates:
 - alien
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

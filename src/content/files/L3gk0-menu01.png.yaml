@@ -1,8 +1,6 @@
 file: /files/L3gk0-menu01.png
 illustrates:
 - l3gk0
-roles:
-- face-sprite-1-24px
 kind: Face Sprite 1
 size: 24px
 status: main

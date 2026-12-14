@@ -1,8 +1,6 @@
 file: /files/6 by levaine-dcim10v.png
 illustrates:
 - turnipper
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

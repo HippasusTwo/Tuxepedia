@@ -1,8 +1,6 @@
 file: /files/Crinioth ermeback.png
 illustrates:
 - criniotherme
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

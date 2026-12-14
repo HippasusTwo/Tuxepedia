@@ -1,8 +1,6 @@
 file: /files/Harpy light 80px.png
 illustrates:
 - harpy
-roles:
-- gallery
 kind: Front Sprite
 size: 80px
 status: alternative

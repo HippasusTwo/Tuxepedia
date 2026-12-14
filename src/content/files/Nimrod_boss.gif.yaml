@@ -1,8 +1,6 @@
 file: /files/Nimrod boss.gif
 illustrates:
 - cool_dude
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

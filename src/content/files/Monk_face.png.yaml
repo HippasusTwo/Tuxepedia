@@ -1,8 +1,6 @@
 file: /files/Monk face.png
 illustrates:
 - monk
-roles:
-- gallery
 kind: Other Sprite
 size: 38px
 status: alternative

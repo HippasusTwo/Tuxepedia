@@ -1,8 +1,6 @@
 file: /files/Bambula2.png
 illustrates:
 - bambula
-roles:
-- art-main
 kind: Art
 status: main
 credits:

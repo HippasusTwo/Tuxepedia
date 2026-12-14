@@ -1,8 +1,6 @@
 file: /files/Conileaf back old.png
 illustrates:
 - conileaf
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

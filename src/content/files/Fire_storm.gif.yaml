@@ -1,8 +1,6 @@
 file: /files/Fire storm.gif
 illustrates:
 - firestorm
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

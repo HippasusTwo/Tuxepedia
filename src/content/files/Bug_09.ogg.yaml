@@ -2,8 +2,6 @@ file: /files/Bug 09.ogg
 illustrates:
 - dune_pincher
 - runesquito
-roles:
-- call-main
 kind: Call
 status: main
 credits:

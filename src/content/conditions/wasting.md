@@ -6,8 +6,6 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME is afflicted by a wasting condition.
 end_of_round_text: NAME is wasting away.
-sprites:
-  main-sprite-9px: /files/Poison-icon.png
 contributors:
 - Jaskrendix
 - Sanglorian

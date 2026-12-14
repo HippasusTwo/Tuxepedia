@@ -1,8 +1,6 @@
 file: /files/Helena 64px.png
 illustrates:
 - knight
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

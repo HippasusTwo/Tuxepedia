@@ -1,8 +1,6 @@
 file: /files/Baobaraffe - icon2.png
 illustrates:
 - baobaraffe
-roles:
-- menu-sprite-2-32px
 kind: Menu Sprite 2
 size: 32px
 status: main

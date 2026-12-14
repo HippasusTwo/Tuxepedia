@@ -1,8 +1,6 @@
 file: /files/Bomb24px.png
 illustrates:
 - minibomb
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

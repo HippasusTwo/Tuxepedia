@@ -2,8 +2,6 @@ file: /files/Metal Delete.gif
 illustrates:
 - data_swap
 - deletion_request
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

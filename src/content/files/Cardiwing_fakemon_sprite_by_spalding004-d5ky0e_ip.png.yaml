@@ -1,8 +1,6 @@
 file: /files/Cardiwing fakemon sprite by spalding004-d5ky0e ip.png
 illustrates:
 - cardiwing
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

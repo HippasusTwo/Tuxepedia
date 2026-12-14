@@ -1,8 +1,6 @@
 file: /files/Flameshield.png
 illustrates:
 - elemental_shield
-roles:
-- main-sprite-9px
 kind: Main Sprite
 size: 9px
 status: main

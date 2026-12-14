@@ -1,8 +1,6 @@
 file: /files/Frostuce-back.png
 illustrates:
 - frostuce
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

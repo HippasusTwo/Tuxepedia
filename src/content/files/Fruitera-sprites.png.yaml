@@ -1,8 +1,6 @@
 file: /files/Fruitera-sprites.png
 illustrates:
 - fruitera
-roles:
-- gallery
 kind: Other Sprite
 size: 64px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Cateye 48px.png
 illustrates:
 - cateye
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

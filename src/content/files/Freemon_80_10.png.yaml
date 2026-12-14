@@ -1,8 +1,6 @@
 file: /files/Freemon 80 10.png
 illustrates:
 - anu
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

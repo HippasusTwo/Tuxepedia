@@ -2,8 +2,6 @@ file: /files/Constantburn.gif
 illustrates:
 - berserk
 - kindling_flame
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

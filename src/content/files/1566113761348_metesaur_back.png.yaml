@@ -1,8 +1,6 @@
 file: /files/1566113761348 metesaur back.png
 illustrates:
 - metesaur
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

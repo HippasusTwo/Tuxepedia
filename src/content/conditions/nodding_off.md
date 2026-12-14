@@ -6,9 +6,6 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME is nodding off to sleep.
 end_of_round_text: NAME is asleep.
-sprites:
-  main-sprite-16px: /files/Sleep1.png
-  main-sprite-9px: /files/Dozingoff-small.png
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -1,8 +1,6 @@
 file: /files/Ignibus-bus-Hipp.png
 illustrates:
 - ignibus
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

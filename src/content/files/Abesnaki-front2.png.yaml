@@ -1,8 +1,6 @@
 file: /files/Abesnaki-front2.png
 illustrates:
 - abesnaki
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

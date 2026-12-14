@@ -1,8 +1,6 @@
 file: /files/Frost-12px.png
 illustrates:
 - frost
-roles:
-- gallery
 kind: Main Sprite
 size: 12px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Agnite3.png
 illustrates:
 - agnigon
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

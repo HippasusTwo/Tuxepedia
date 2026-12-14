@@ -1,8 +1,6 @@
 file: /files/Aardant.png
 illustrates:
 - aardant
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

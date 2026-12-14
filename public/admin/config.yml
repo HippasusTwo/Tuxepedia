@@ -5,6 +5,7 @@ backend:
   name: github
   repo: Sanglorian/Tuxepedia   # change if the repository moves
   branch: master
+  auth_methods: [token]   # no "Sign In with GitHub": that needs a login server this site doesn't have
   # Uncomment to make every save a pull request:
   # publish_mode: editorial_workflow
 
@@ -166,35 +167,6 @@ collections:
           - { name: fr, label: French, widget: object, required: false, fields: *lang }
           - { name: pt, label: Portuguese, widget: object, required: false, fields: *lang }
 
-      # --- Sprites and art (new: the wiki form had no upload fields) ---
-      - name: sprites
-        label: Sprites and art
-        widget: object
-        required: false
-        collapsed: true
-        hint: After uploading, add the credit and licence for the file under "Files".
-        fields:
-          - { name: art-main, label: Main art, widget: image, required: false }
-          - { name: front-sprite-64px, label: Front sprite (64px), widget: image, required: false }
-          - { name: back-sprite-64px, label: Back sprite (64px), widget: image, required: false }
-          - { name: front-sprite-48px, label: Front sprite (48px), widget: image, required: false }
-          - { name: back-sprite-48px, label: Back sprite (48px), widget: image, required: false }
-          - { name: front-sprite-56px, label: Front sprite (56px), widget: image, required: false }
-          - { name: back-sprite-56px, label: Back sprite (56px), widget: image, required: false }
-          - { name: front-sprite-80px, label: Front sprite (80px), widget: image, required: false }
-          - { name: back-sprite-80px, label: Back sprite (80px), widget: image, required: false }
-          - { name: face-sprite-1-24px, label: Face sprite 1 (24px), widget: image, required: false }
-          - { name: face-sprite-2-24px, label: Face sprite 2 (24px), widget: image, required: false }
-          - { name: menu-sprite-1-32px, label: Menu sprite 1 (32px), widget: image, required: false }
-          - { name: menu-sprite-2-32px, label: Menu sprite 2 (32px), widget: image, required: false }
-          - { name: overland-sprite-32px, label: Overland sprite (32px), widget: image, required: false }
-          - { name: fusion-blank-64px, label: Fusion blank (64px), widget: image, required: false }
-          - { name: call-main, label: Main call (sound), widget: file, required: false }
-      - name: gallery
-        label: Alternative art
-        widget: list
-        required: false
-        field: { name: image, label: Image, widget: image }
 
       # --- Attribution carried over from the wiki; don't edit ---
       - name: needs_fixing
@@ -291,16 +263,6 @@ collections:
             fields:
               - { name: name, label: Name, widget: string, required: false }
               - { name: blurb, label: Blurb, widget: text, required: false }
-      - name: sprites
-        label: Animation and sound
-        widget: object
-        required: false
-        collapsed: true
-        hint: After uploading, add the credit and licence for the file under "Files".
-        fields:
-          - { name: technique-animation-main, label: Main animation, widget: image, required: false }
-          - { name: call-main, label: Main call (sound), widget: file, required: false }
-      - { name: gallery, label: Alternative animations, widget: list, required: false, field: { name: image, label: Image, widget: image } }
       - name: needs_fixing
         label: Needs fixing
         hint: Problems found during migration. Delete an entry once it's sorted.
@@ -366,16 +328,6 @@ collections:
             fields:
               - { name: name, label: Name, widget: string, required: false }
               - { name: description, label: Description, widget: text, required: false }
-      - name: sprites
-        label: Sprite and art
-        widget: object
-        required: false
-        collapsed: true
-        hint: After uploading, add the credit and licence for the file under "Files".
-        fields:
-          - { name: main-sprite-main, label: Main sprite, widget: image, required: false }
-          - { name: art-main, label: Main art, widget: image, required: false }
-      - { name: gallery, label: Other art and alternative sprites, widget: list, required: false, field: { name: image, label: Image, widget: image } }
       - name: needs_fixing
         label: Needs fixing
         hint: Problems found during migration. Delete an entry once it's sorted.
@@ -439,15 +391,6 @@ collections:
               - { name: name, label: Name, widget: string, required: false }
               - { name: text_when_gained, label: Text when gained, widget: string, required: false }
               - { name: end_of_round_text, label: End of round text, widget: string, required: false }
-      - name: sprites
-        label: Icons
-        widget: object
-        required: false
-        collapsed: true
-        hint: After uploading, add the credit and licence for the file under "Files".
-        fields:
-          - { name: icon-16px, label: Icon (16px), widget: image, required: false }
-          - { name: icon-9px, label: Icon (9px), widget: image, required: false }
       - name: needs_fixing
         label: Needs fixing
         hint: Problems found during migration. Delete an entry once it's sorted.
@@ -519,54 +462,6 @@ collections:
       label: Main details
       widget: markdown
       required: false
-    - name: sprites
-      label: Art and sprites
-      widget: object
-      required: false
-      collapsed: true
-      hint: After uploading, add the credit and licence for the file under "Files".
-      fields:
-      - name: art-main
-        label: Main art
-        widget: image
-        required: false
-      - name: front-sprite-64px
-        label: Front sprite (64px)
-        widget: image
-        required: false
-      - name: back-sprite-64px
-        label: Back sprite (64px)
-        widget: image
-        required: false
-      - name: front-sprite-48px
-        label: Front sprite (48px)
-        widget: image
-        required: false
-      - name: front-sprite-56px
-        label: Front sprite (56px)
-        widget: image
-        required: false
-      - name: front-sprite-80px
-        label: Front sprite (80px)
-        widget: image
-        required: false
-      - name: overland-sprite-16px
-        label: Overland sprite (16px)
-        widget: image
-        required: false
-      - name: face-sprite-main
-        label: Face sprite
-        widget: image
-        required: false
-    - name: gallery
-      label: Other art and alternative sprites
-      widget: list
-      required: false
-      field: &id003
-        name: image
-        label: Image
-        widget: image
-        required: false
     - name: needs_fixing
       label: Needs fixing
       hint: Problems found during migration. Delete an entry once it's sorted.
@@ -629,22 +524,6 @@ collections:
       label: Main details
       widget: markdown
       required: false
-    - name: sprites
-      label: Art
-      widget: object
-      required: false
-      collapsed: true
-      hint: After uploading, add the credit and licence for the file under "Files".
-      fields:
-      - name: art-main
-        label: Main art
-        widget: image
-        required: false
-    - name: gallery
-      label: Other art and alternative sprites
-      widget: list
-      required: false
-      field: *id003
     - name: needs_fixing
       label: Needs fixing
       hint: Problems found during migration. Delete an entry once it's sorted.
@@ -732,34 +611,6 @@ collections:
       label: Main details
       widget: markdown
       required: false
-    - name: sprites
-      label: Icons
-      widget: object
-      required: false
-      collapsed: true
-      hint: After uploading, add the credit and licence for the file under "Files".
-      fields:
-      - name: main-sprite-12px
-        label: Icon (12px)
-        widget: image
-        required: false
-      - name: main-sprite-24px
-        label: Icon (24px)
-        widget: image
-        required: false
-      - name: main-sprite-32px
-        label: Icon (32px)
-        widget: image
-        required: false
-      - name: main-sprite-64px
-        label: Icon (64px)
-        widget: image
-        required: false
-    - name: gallery
-      label: Other art and alternative sprites
-      widget: list
-      required: false
-      field: *id003
     - name: needs_fixing
       label: Needs fixing
       hint: Problems found during migration. Delete an entry once it's sorted.
@@ -824,22 +675,6 @@ collections:
       label: Main details
       widget: markdown
       required: false
-    - name: sprites
-      label: Overland sprite
-      widget: object
-      required: false
-      collapsed: true
-      hint: After uploading, add the credit and licence for the file under "Files".
-      fields:
-      - name: overland-sprite-16px
-        label: Overland sprite (16px)
-        widget: image
-        required: false
-    - name: gallery
-      label: Other art and alternative sprites
-      widget: list
-      required: false
-      field: *id003
     - name: needs_fixing
       label: Needs fixing
       hint: Problems found during migration. Delete an entry once it's sorted.
@@ -930,26 +765,6 @@ collections:
       label: Main details
       widget: markdown
       required: false
-    - name: sprites
-      label: Islands
-      widget: object
-      required: false
-      collapsed: true
-      hint: After uploading, add the credit and licence for the file under "Files".
-      fields:
-      - name: front-island-96px
-        label: Front island (96px)
-        widget: image
-        required: false
-      - name: back-island-96px
-        label: Back island (96px)
-        widget: image
-        required: false
-    - name: gallery
-      label: Other art and alternative sprites
-      widget: list
-      required: false
-      field: *id003
     - name: needs_fixing
       label: Needs fixing
       hint: Problems found during migration. Delete an entry once it's sorted.
@@ -1132,9 +947,6 @@ collections:
     - name: uploaded
       label: Uploaded
       widget: datetime
-      required: false
-    - name: roles
-      widget: hidden
       required: false
     - name: mime
       widget: hidden

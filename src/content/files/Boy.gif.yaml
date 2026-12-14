@@ -1,8 +1,6 @@
 file: /files/Boy.gif
 illustrates:
 - postboy
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

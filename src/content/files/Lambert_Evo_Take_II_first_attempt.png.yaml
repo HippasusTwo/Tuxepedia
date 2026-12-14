@@ -1,8 +1,6 @@
 file: /files/Lambert Evo Take II first attempt.png
 illustrates:
 - legko
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

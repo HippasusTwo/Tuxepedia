@@ -2,8 +2,6 @@ file: /files/Flower.gif
 illustrates:
 - flower_armor
 - flower_bloom
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

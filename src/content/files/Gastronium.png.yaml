@@ -1,8 +1,6 @@
 file: /files/Gastronium.png
 illustrates:
 - gastronium
-roles:
-- art-main
 kind: Art
 status: main
 credits:

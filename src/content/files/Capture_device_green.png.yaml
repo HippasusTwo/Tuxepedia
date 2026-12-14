@@ -1,8 +1,6 @@
 file: /files/Capture device green.png
 illustrates:
 - wood_tuxeball
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

@@ -4,8 +4,6 @@ illustrates:
 - healing_herb
 - leaf_barrage
 - leaf_stab
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

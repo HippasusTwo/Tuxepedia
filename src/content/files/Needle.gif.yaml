@@ -5,8 +5,6 @@ illustrates:
 - spiky_strike
 - sting
 - thorn_burst
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Bug 12.ogg
 illustrates:
 - vamporm
-roles:
-- call-main
 kind: Call
 status: main
 credits:

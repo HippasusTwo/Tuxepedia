@@ -6,8 +6,6 @@ illustrates:
 - tadcool
 - uglip
 - weedlantis
-roles:
-- call-main
 kind: Call
 status: main
 license: CC-BY-SA-3.0

@@ -1,8 +1,6 @@
 file: /files/Bigfin-back-2.png
 illustrates:
 - bigfin
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

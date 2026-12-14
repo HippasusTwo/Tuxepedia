@@ -1,8 +1,6 @@
 file: /files/Drashimi menu 2.png
 illustrates:
 - drashimi
-roles:
-- menu-sprite-2-32px
 kind: Menu Sprite 2
 size: 32px
 status: main

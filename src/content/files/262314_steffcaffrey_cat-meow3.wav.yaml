@@ -6,8 +6,6 @@ illustrates:
 - pantherafira
 - propellercat
 - rockitten
-roles:
-- call-main
 kind: Call
 status: main
 license: CC0-1.0

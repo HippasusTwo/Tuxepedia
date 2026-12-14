@@ -1,8 +1,6 @@
 file: /files/Chest.png
 illustrates:
 - bank_app
-roles:
-- art-main
 kind: Art
 status: main
 credits:

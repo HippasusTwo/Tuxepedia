@@ -6,9 +6,6 @@ melee_multiplier: 4
 ranged_multiplier: 8
 armour_multiplier: 8
 dodge_multiplier: 4
-sprites:
-  other-sprite-16px: /files/Slime.gif
-  overland-sprite-16px: /files/Slime.gif
 contributors:
 - Jaskrendix
 - Sanglorian

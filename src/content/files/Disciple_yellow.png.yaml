@@ -1,8 +1,6 @@
 file: /files/Disciple yellow.png
 illustrates:
 - disciple
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

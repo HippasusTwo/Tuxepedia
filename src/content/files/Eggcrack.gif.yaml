@@ -3,8 +3,6 @@ illustrates:
 - diet
 - egg_smash
 - pouch
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

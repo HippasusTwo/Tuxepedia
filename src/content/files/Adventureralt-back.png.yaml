@@ -1,8 +1,6 @@
 file: /files/Adventureralt-back.png
 illustrates:
 - adventurer
-roles:
-- gallery
 kind: Back Sprite
 size: 128px
 status: alternative

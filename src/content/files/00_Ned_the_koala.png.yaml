@@ -1,8 +1,6 @@
 file: /files/00 Ned the koala.png
 illustrates:
 - ned
-roles:
-- art-main
 kind: Art
 status: main
 license: CC-BY-SA-3.0

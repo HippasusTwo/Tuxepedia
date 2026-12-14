@@ -1,8 +1,6 @@
 file: /files/Juju professorgreen.png
 illustrates:
 - juju
-roles:
-- art-main
 kind: Art
 size: 32px
 status: main

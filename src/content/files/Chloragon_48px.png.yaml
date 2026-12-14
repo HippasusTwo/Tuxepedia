@@ -1,8 +1,6 @@
 file: /files/Chloragon 48px.png
 illustrates:
 - chloragon
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

@@ -1,9 +1,6 @@
 file: /files/3-1.png
 illustrates:
 - ninjasmine
-roles:
-- art-main
-- front-sprite-96px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -1,8 +1,6 @@
 file: /files/Monk green.gif
 illustrates:
 - monk
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

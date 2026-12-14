@@ -5,8 +5,6 @@ positive_or_negative: Positive
 response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME puts up a flame shield.
-sprites:
-  main-sprite-9px: /files/Flameshield.png
 contributors:
 - Jaskrendix
 - Sanglorian

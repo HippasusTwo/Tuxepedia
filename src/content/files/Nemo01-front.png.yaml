@@ -1,8 +1,6 @@
 file: /files/Nemo01-front.png
 illustrates:
 - pyraminx
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

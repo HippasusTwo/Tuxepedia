@@ -1,8 +1,6 @@
 file: /files/Male-trainer blue1.png
 illustrates:
 - adventurer
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

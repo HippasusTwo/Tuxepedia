@@ -1,8 +1,6 @@
 file: /files/Djinnbo.png
 illustrates:
 - djinnbo
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

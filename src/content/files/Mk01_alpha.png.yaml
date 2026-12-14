@@ -1,8 +1,6 @@
 file: /files/Mk01 alpha.png
 illustrates:
 - mk01_alpha
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

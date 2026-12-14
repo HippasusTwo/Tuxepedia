@@ -1,8 +1,6 @@
 file: /files/Grintrock 48px.png
 illustrates:
 - grintrock
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

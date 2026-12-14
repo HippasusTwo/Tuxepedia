@@ -1,8 +1,6 @@
 file: /files/Ghost Trainer.png
 illustrates:
 - ghost
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Item6.png
 illustrates:
 - nu_phone
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

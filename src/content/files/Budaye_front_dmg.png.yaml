@@ -1,8 +1,6 @@
 file: /files/Budaye front dmg.png
 illustrates:
 - budaye
-roles:
-- gallery
 kind: Front Sprite
 size: 56px
 status: alternative

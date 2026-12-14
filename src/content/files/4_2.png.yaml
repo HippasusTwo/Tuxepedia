@@ -1,9 +1,6 @@
 file: /files/4 2.png
 illustrates:
 - spacules
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

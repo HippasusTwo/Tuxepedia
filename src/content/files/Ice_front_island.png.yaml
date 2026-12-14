@@ -1,8 +1,6 @@
 file: /files/Ice front island.png
 illustrates:
 - ice
-roles:
-- front-island-96px
 kind: Front Island
 size: 96px
 status: main

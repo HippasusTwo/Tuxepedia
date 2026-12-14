@@ -1,8 +1,6 @@
 file: /files/Flambear 3.png
 illustrates:
 - flambear
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

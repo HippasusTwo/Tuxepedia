@@ -1,8 +1,6 @@
 file: /files/Cardinale 56px.png
 illustrates:
 - cardinale
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Magmaturtle overland.png
 illustrates:
 - ignibus
-roles:
-- overland-sprite-32px
 kind: Overland Sprite
 size: 32px
 status: main

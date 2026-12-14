@@ -1,8 +1,6 @@
 file: /files/Coleorus 56px.png
 illustrates:
 - coleorus
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Cardiling 48px.png
 illustrates:
 - cardiling
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

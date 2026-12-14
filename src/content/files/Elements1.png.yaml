@@ -1,6 +1,4 @@
 file: /files/Elements1.png
-roles:
-- main-sprite-64px
 kind: Main Sprite
 size: 64px
 status: main

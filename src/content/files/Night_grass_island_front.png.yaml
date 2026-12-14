@@ -1,9 +1,6 @@
 file: /files/Night grass island front.png
 illustrates:
 - night_grass
-roles:
-- front-island-96px
-- back-island-96px
 kind: Front Island
 other_kinds:
 - Back Island

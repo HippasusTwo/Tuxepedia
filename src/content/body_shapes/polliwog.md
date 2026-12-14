@@ -6,8 +6,6 @@ melee_multiplier: 4
 ranged_multiplier: 8
 armour_multiplier: 4
 dodge_multiplier: 8
-sprites:
-  overland-sprite-16px: /files/Frog.gif
 contributors:
 - Sanglorian
 wiki_title: Polliwog

@@ -2,8 +2,6 @@ file: /files/Bite zombie.gif
 illustrates:
 - crushing_bite
 - grinding
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

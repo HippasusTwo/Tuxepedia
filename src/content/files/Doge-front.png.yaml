@@ -1,8 +1,6 @@
 file: /files/Doge-front.png
 illustrates:
 - doge
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

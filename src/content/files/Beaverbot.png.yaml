@@ -1,8 +1,6 @@
 file: /files/Beaverbot.png
 illustrates:
 - b_ver1
-roles:
-- art-main
 kind: Art
 status: main
 credits:

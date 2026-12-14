@@ -2,8 +2,6 @@ file: /files/Bug 05.ogg
 illustrates:
 - marvillar
 - spighter
-roles:
-- call-main
 kind: Call
 status: main
 credits:

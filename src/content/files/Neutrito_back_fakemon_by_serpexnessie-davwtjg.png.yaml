@@ -1,8 +1,6 @@
 file: /files/Neutrito back fakemon by serpexnessie-davwtjg.png
 illustrates:
 - neutrito
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

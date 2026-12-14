@@ -1,8 +1,6 @@
 file: /files/Legoplaste 64.png
 illustrates:
 - legoplaste
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

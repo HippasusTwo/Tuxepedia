@@ -1,8 +1,6 @@
 file: /files/Monster 05.ogg
 illustrates:
 - komodraw
-roles:
-- call-main
 kind: Call
 status: main
 credits:

@@ -3,8 +3,6 @@ illustrates:
 - life_surge
 - refresh
 - sudden_glow
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 credits:

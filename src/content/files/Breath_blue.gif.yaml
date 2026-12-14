@@ -1,8 +1,6 @@
 file: /files/Breath blue.gif
 illustrates:
 - external_power
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 160px
 status: main

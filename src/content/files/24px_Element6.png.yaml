@@ -1,8 +1,6 @@
 file: /files/24px Element6.png
 illustrates:
 - earth
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

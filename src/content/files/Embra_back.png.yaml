@@ -1,8 +1,6 @@
 file: /files/Embra back.png
 illustrates:
 - embra
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

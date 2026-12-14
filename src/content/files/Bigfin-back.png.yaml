@@ -1,8 +1,6 @@
 file: /files/Bigfin-back.png
 illustrates:
 - bigfin
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

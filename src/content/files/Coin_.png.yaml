@@ -1,8 +1,6 @@
 file: /files/Coin .png
 illustrates:
 - good_penny
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

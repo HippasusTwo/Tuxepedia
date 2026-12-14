@@ -6,8 +6,6 @@ illustrates:
 - k9
 - komoduel
 - mrmoswitch
-roles:
-- call-main
 kind: Call
 status: main
 credits:

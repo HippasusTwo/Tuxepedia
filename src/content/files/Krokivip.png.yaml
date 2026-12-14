@@ -1,9 +1,6 @@
 file: /files/Krokivip.png
 illustrates:
 - krokivip
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -3,9 +3,6 @@ illustrates:
 - enforcer_agent
 - enforcer_boss
 - enforcer_rookie
-roles:
-- overland-sprite-16px
-- other-sprite-16px
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

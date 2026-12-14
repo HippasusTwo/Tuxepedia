@@ -7,8 +7,6 @@ illustrates:
 - ruffalo
 - shammer
 - wolffsky
-roles:
-- call-main
 kind: Call
 status: main
 credits:

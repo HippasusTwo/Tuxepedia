@@ -2,8 +2,6 @@ file: /files/Bite.gif
 illustrates:
 - clamp_on
 - steel_jaws
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 credits:

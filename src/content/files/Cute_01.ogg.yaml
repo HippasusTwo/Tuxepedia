@@ -4,8 +4,6 @@ illustrates:
 - hatchling
 - medipup
 - skwib
-roles:
-- call-main
 kind: Call
 status: main
 credits:

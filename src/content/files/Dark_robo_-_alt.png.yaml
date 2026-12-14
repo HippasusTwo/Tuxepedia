@@ -1,8 +1,6 @@
 file: /files/Dark robo - alt.png
 illustrates:
 - dark_robo
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

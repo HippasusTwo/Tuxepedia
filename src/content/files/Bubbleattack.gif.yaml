@@ -1,8 +1,6 @@
 file: /files/Bubbleattack.gif
 illustrates:
 - bubbles
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

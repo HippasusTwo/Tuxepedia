@@ -8,8 +8,6 @@ illustrates:
 - pyrokinesis
 - tinder
 - torch
-roles:
-- call-main
 kind: Call
 status: main
 credits:

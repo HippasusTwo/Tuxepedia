@@ -10,8 +10,6 @@ illustrates:
 - shrab
 - solight
 - uf0
-roles:
-- call-main
 kind: Call
 status: main
 license: CC-BY-SA-3.0

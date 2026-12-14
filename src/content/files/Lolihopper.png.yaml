@@ -1,8 +1,6 @@
 file: /files/Lolihopper.png
 illustrates:
 - lolihopper
-roles:
-- art-main
 kind: Art
 status: main
 credits:

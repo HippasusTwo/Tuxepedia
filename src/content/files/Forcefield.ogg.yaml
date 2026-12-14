@@ -14,8 +14,6 @@ illustrates:
 - wall_of_steel
 - wallow
 - walls
-roles:
-- call-main
 kind: Call
 status: main
 credits:

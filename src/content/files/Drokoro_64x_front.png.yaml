@@ -1,8 +1,6 @@
 file: /files/Drokoro 64x front.png
 illustrates:
 - drokoro
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

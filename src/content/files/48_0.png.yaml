@@ -1,9 +1,6 @@
 file: /files/48 0.png
 illustrates:
 - kumihol
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

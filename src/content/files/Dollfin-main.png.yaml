@@ -1,8 +1,6 @@
 file: /files/Dollfin-main.png
 illustrates:
 - dollfin
-roles:
-- art-main
 kind: Art
 status: main
 credits:

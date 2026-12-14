@@ -2,8 +2,6 @@ file: /files/Beachcomber fiery.gif
 illustrates:
 - beachcomber
 - yellow_belt
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

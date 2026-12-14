@@ -1,8 +1,6 @@
 file: /files/Nudiflot 48px.png
 illustrates:
 - nudiflot_male
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

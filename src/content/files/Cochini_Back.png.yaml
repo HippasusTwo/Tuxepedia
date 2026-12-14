@@ -1,8 +1,6 @@
 file: /files/Cochini Back.png
 illustrates:
 - cochini
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

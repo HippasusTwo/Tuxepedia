@@ -1,8 +1,6 @@
 file: /files/Houndice-back.png
 illustrates:
 - houndice
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

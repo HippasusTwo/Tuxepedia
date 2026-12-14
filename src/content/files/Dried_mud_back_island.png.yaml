@@ -1,8 +1,6 @@
 file: /files/Dried mud back island.png
 illustrates:
 - mud
-roles:
-- back-island-96px
 kind: Back Island
 size: 96px
 status: main

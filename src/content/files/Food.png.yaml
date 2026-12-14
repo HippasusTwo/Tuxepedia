@@ -1,6 +1,4 @@
 file: /files/Food.png
-roles:
-- gallery
 kind: Main Sprite
 size: 16px
 status: alternative

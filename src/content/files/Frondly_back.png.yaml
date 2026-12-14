@@ -1,8 +1,6 @@
 file: /files/Frondly back.png
 illustrates:
 - frondly
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

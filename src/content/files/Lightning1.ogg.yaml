@@ -5,8 +5,6 @@ illustrates:
 - surge
 - thunderball
 - thunderclap
-roles:
-- call-main
 kind: Call
 status: main
 credits:

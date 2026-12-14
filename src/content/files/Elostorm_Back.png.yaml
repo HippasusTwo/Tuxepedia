@@ -1,8 +1,6 @@
 file: /files/Elostorm Back.png
 illustrates:
 - elostorm
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

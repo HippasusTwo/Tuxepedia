@@ -1,8 +1,6 @@
 file: /files/Blonde prot front.png
 illustrates:
 - professor
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Kid in cape.gif
 illustrates:
 - child_actor
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

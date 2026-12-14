@@ -4,8 +4,6 @@ illustrates:
 - icicle_spear
 - proboscis
 - tonguespear
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

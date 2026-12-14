@@ -1,8 +1,6 @@
 file: /files/Metal b.png
 illustrates:
 - metal_booster
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

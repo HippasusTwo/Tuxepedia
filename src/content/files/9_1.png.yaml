@@ -1,9 +1,6 @@
 file: /files/9 1.png
 illustrates:
 - shrab
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -3,8 +3,6 @@ illustrates:
 - boxorox
 - galnec
 - rooksand
-roles:
-- call-main
 kind: Call
 status: main
 license: CC-BY-SA-3.0

@@ -1,8 +1,6 @@
 file: /files/Duntree face2.png
 illustrates:
 - duntree
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Captain2.png
 illustrates:
 - knight_lord
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

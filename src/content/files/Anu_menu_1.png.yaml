@@ -1,8 +1,6 @@
 file: /files/Anu menu 1.png
 illustrates:
 - anu
-roles:
-- menu-sprite-1-32px
 kind: Menu Sprite 1
 size: 32px
 status: main

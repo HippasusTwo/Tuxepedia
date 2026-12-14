@@ -9,8 +9,6 @@ illustrates:
 - raptoucan
 - sprightly
 - toucanary
-roles:
-- call-main
 kind: Call
 status: main
 license: CC-BY-SA-3.0

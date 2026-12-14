@@ -1,8 +1,6 @@
 file: /files/Med pair.png
 illustrates:
 - med_pair
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

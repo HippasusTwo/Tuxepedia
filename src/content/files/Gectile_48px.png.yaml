@@ -1,8 +1,6 @@
 file: /files/Gectile 48px.png
 illustrates:
 - gectile
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

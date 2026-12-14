@@ -1,8 +1,6 @@
 file: /files/Capture device violet.png
 illustrates:
 - metal_tuxeball
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

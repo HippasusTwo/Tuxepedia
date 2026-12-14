@@ -1,8 +1,6 @@
 file: /files/Cute 03.ogg
 illustrates:
 - shybulb
-roles:
-- call-main
 kind: Call
 status: main
 credits:

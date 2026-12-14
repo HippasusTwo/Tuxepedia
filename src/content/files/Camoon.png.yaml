@@ -1,9 +1,6 @@
 file: /files/Camoon.png
 illustrates:
 - camoon
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

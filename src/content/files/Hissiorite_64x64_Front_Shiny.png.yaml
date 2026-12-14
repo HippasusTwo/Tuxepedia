@@ -1,8 +1,6 @@
 file: /files/Hissiorite 64x64 Front Shiny.png
 illustrates:
 - hissiorite
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

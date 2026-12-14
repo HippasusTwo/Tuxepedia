@@ -1,9 +1,6 @@
 file: /files/Magmortis face.png
 illustrates:
 - magmortis
-roles:
-- art-main
-- front-sprite-112px
 kind: Art
 other_kinds:
 - Front Sprite

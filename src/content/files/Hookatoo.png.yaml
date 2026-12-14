@@ -1,8 +1,6 @@
 file: /files/Hookatoo.png
 illustrates:
 - hookatoo
-roles:
-- art-main
 kind: Art
 status: main
 credits:

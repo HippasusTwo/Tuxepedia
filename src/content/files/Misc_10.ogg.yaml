@@ -3,8 +3,6 @@ illustrates:
 - ouroboutlet
 - pythwire
 - sockeserp
-roles:
-- call-main
 kind: Call
 status: main
 credits:

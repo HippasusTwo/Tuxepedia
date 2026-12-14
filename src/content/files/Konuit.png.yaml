@@ -1,9 +1,6 @@
 file: /files/Konuit.png
 illustrates:
 - konuit
-roles:
-- art-main
-- front-sprite-80px
 kind: Art
 other_kinds:
 - Front Sprite

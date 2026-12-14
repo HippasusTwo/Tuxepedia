@@ -1,9 +1,6 @@
 file: /files/46 0.png
 illustrates:
 - cnail
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

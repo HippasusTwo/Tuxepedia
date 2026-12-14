@@ -1,8 +1,6 @@
 file: /files/Face 7.png
 illustrates:
 - ninja
-roles:
-- face-sprite-38px
 kind: Face Sprite
 size: 38px
 status: main

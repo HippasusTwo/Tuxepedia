@@ -1,8 +1,6 @@
 file: /files/Nemo03-menu-02.png
 illustrates:
 - cateye
-roles:
-- menu-sprite-2-24px
 kind: Menu Sprite 2
 size: 24px
 status: main

@@ -1,9 +1,6 @@
 file: /files/47 1.png
 illustrates:
 - macat
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

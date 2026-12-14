@@ -1,8 +1,6 @@
 file: /files/Dune-pincher-back.png
 illustrates:
 - dune_pincher
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

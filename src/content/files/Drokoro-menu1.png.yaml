@@ -1,8 +1,6 @@
 file: /files/Drokoro-menu1.png
 illustrates:
 - drokoro
-roles:
-- menu-sprite-1-24px
 kind: Menu Sprite 1
 size: 24px
 status: main

@@ -2,8 +2,6 @@ file: /files/Flamethrower.ogg
 illustrates:
 - lava
 - magma
-roles:
-- call-main
 kind: Call
 status: main
 credits:

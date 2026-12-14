@@ -1,8 +1,6 @@
 file: /files/Bombatoad.png
 illustrates:
 - bombatoad
-roles:
-- art-main
 kind: Art
 status: main
 license: CC-BY-SA-3.0

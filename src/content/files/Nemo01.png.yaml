@@ -1,8 +1,6 @@
 file: /files/Nemo01.png
 illustrates:
 - pyraminx
-roles:
-- art-main
 kind: Art
 status: main
 credits:

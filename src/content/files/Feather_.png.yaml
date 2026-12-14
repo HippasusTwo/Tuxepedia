@@ -2,8 +2,6 @@ file: /files/Feather .png
 illustrates:
 - feather
 - sky
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

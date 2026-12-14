@@ -1,8 +1,6 @@
 file: /files/Hoarseshoo-menu02.png
 illustrates:
 - hoarseshoo
-roles:
-- face-sprite-2-24px
 kind: Face Sprite 2
 size: 24px
 status: main

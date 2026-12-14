@@ -1,6 +1,4 @@
 file: /files/Flameball blue.gif
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

@@ -2,8 +2,6 @@ file: /files/Appearance.gif
 illustrates:
 - inner_power
 - power_theft
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

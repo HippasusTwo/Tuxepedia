@@ -1,8 +1,6 @@
 file: /files/Face 21.png
 illustrates:
 - enforcer_boss
-roles:
-- gallery
 kind: Face Sprite
 size: 38px
 status: alternative

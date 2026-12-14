@@ -1,8 +1,6 @@
 file: /files/Ghost 2.gif
 illustrates:
 - ghost
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Moon shining 80px.png
 illustrates:
 - shining_moon
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

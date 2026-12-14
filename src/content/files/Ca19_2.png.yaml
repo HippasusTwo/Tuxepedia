@@ -1,9 +1,6 @@
 file: /files/Ca19 2.png
 illustrates:
 - candike
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

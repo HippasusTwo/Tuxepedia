@@ -1,9 +1,6 @@
 file: /files/Grass front island.png
 illustrates:
 - grass
-roles:
-- front-island-96px
-- back-island-96px
 kind: Front Island
 other_kinds:
 - Back Island

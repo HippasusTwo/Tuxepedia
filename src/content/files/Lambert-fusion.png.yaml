@@ -1,8 +1,6 @@
 file: /files/Lambert-fusion.png
 illustrates:
 - lambert
-roles:
-- fusion-blank-64px
 kind: Fusion Blank
 size: 64px
 status: main

@@ -1,6 +1,4 @@
 file: /files/Flower7.png
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

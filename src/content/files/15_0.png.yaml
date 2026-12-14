@@ -1,9 +1,6 @@
 file: /files/15 0.png
 illustrates:
 - flummby
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

@@ -5,8 +5,6 @@ illustrates:
 - buzz
 - magnetic_body
 - static_field
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 96px
 status: main

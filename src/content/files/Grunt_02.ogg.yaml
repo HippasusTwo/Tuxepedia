@@ -7,8 +7,6 @@ illustrates:
 - raccscal
 - regalance
 - tumblequill
-roles:
-- call-main
 kind: Call
 status: main
 credits:

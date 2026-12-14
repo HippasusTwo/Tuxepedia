@@ -1,8 +1,6 @@
 file: /files/Magmaturtle 48px.png
 illustrates:
 - ignibus
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

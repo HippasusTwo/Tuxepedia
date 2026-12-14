@@ -1,8 +1,6 @@
 file: /files/Monster 06.ogg
 illustrates:
 - dragarbor
-roles:
-- call-main
 kind: Call
 status: main
 credits:

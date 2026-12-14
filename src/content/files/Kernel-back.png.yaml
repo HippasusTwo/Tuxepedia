@@ -1,8 +1,6 @@
 file: /files/Kernel-back.png
 illustrates:
 - kernel
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

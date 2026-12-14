@@ -1,8 +1,6 @@
 file: /files/Cocrune 80.png
 illustrates:
 - cocrune
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

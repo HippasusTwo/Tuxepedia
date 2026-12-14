@@ -1,8 +1,6 @@
 file: /files/3 1 64x64.png
 illustrates:
 - weastoat
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

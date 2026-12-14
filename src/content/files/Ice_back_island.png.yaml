@@ -1,8 +1,6 @@
 file: /files/Ice back island.png
 illustrates:
 - ice
-roles:
-- back-island-96px
 kind: Back Island
 size: 96px
 status: main

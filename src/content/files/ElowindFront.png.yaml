@@ -1,8 +1,6 @@
 file: /files/ElowindFront.png
 illustrates:
 - elowind
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

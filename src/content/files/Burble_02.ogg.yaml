@@ -10,8 +10,6 @@ illustrates:
 - rinocereed
 - shnark
 - squink
-roles:
-- call-main
 kind: Call
 status: main
 credits:

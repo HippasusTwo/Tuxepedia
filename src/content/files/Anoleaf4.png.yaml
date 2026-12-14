@@ -1,8 +1,6 @@
 file: /files/Anoleaf4.png
 illustrates:
 - anoleaf
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Constorch.png
 illustrates:
 - constorch
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

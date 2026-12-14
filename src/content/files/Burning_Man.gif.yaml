@@ -2,9 +2,6 @@ file: /files/Burning Man.gif
 illustrates:
 - tikoal
 - tikorch
-roles:
-- overland-sprite-16px
-- other-sprite-16px
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

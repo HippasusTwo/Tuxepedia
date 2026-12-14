@@ -1,8 +1,6 @@
 file: /files/Metesaur.png
 illustrates:
 - metesaur
-roles:
-- art-main
 kind: Art
 status: main
 credits:

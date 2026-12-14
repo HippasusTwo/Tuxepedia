@@ -1,8 +1,6 @@
 file: /files/Front2.png
 illustrates:
 - goth_alt
-roles:
-- front-sprite-80px
 kind: Front Sprite
 size: 80px
 status: main

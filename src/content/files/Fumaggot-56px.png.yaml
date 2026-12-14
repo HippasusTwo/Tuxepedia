@@ -1,9 +1,6 @@
 file: /files/Fumaggot-56px.png
 illustrates:
 - fumaggot
-roles:
-- art-main
-- front-sprite-56px
 kind: Art
 other_kinds:
 - Front Sprite

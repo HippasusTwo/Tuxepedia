@@ -1,8 +1,6 @@
 file: /files/Bonose-back.png
 illustrates:
 - bonose
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

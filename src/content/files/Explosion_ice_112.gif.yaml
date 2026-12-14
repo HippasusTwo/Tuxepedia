@@ -2,8 +2,6 @@ file: /files/Explosion ice 112.gif
 illustrates:
 - biting_winds
 - snowstorm
-roles:
-- technique-animation-main
 kind: Technique Animation
 status: main
 credits:

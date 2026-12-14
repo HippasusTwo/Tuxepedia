@@ -1,8 +1,6 @@
 file: /files/Delichick blue1 - back.png
 illustrates:
 - delichick
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

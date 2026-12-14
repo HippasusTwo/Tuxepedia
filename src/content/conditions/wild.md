@@ -6,8 +6,6 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME has gone wild.
 end_of_round_text: NAME is still wild.
-sprites:
-  main-sprite-9px: /files/Tamashihoshi confusion.png
 contributors:
 - Jaskrendix
 - Sanglorian

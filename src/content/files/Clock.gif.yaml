@@ -2,8 +2,6 @@ file: /files/Clock.gif
 illustrates:
 - clock
 - sands_of_time
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

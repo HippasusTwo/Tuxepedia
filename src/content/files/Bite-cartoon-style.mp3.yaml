@@ -7,8 +7,6 @@ illustrates:
 - sharpfin
 - trapsnap
 - wrougon
-roles:
-- call-main
 kind: Call
 status: main
 credits:

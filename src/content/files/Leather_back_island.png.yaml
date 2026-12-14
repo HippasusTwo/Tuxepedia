@@ -1,8 +1,6 @@
 file: /files/Leather back island.png
 illustrates:
 - leather
-roles:
-- back-island-96px
 kind: Back Island
 size: 96px
 status: main

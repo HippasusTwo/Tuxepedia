@@ -34,8 +34,6 @@ illustrates:
 - ubuntu
 - wiggle
 - woodsmash
-roles:
-- call-main
 kind: Call
 status: main
 credits:

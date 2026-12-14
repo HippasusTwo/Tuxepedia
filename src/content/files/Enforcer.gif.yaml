@@ -3,8 +3,6 @@ illustrates:
 - enforcer_agent
 - enforcer_boss
 - enforcer_rookie
-roles:
-- gallery
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

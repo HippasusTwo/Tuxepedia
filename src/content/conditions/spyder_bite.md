@@ -5,9 +5,6 @@ positive_or_negative: N/A
 replacement_conditions:
 - Is separate to other conditions - not replaced or replaced by them.
 text_when_gained: NAME begins to sniffle.
-sprites:
-  main-sprite-16px: /files/Spyder bite.png
-  main-sprite-9px: /files/Spyderbite-small.png
 contributors:
 - Sanglorian
 wiki_title: Spyder Bite

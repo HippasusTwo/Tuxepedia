@@ -4,8 +4,6 @@ illustrates:
 - toxiris
 - tsushimi
 - wendigger
-roles:
-- call-main
 kind: Call
 status: main
 credits:

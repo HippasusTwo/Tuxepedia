@@ -1,8 +1,6 @@
 file: /files/Jemuaar 56px.png
 illustrates:
 - jemuar
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

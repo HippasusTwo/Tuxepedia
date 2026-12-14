@@ -1,8 +1,6 @@
 file: /files/Miner64 green.png
 illustrates:
 - miner
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

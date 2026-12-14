@@ -1,8 +1,6 @@
 file: /files/Die 04.ogg
 illustrates:
 - cowpignon
-roles:
-- call-main
 kind: Call
 status: main
 credits:

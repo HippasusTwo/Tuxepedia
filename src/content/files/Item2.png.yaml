@@ -1,8 +1,6 @@
 file: /files/Item2.png
 illustrates:
 - technical_manual
-roles:
-- gallery
 kind: Main Sprite
 size: 24px
 status: alternative

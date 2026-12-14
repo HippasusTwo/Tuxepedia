@@ -1,8 +1,6 @@
 file: /files/7.png
 illustrates:
 - charging
-roles:
-- main-sprite-16px
 kind: Main Sprite
 size: 16px
 status: main

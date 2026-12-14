@@ -1,8 +1,6 @@
 file: /files/37707 female front.png
 illustrates:
 - 37707_female
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

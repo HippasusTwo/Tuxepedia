@@ -1,8 +1,6 @@
 file: /files/Beartrap.gif
 illustrates:
 - electric_multibite
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

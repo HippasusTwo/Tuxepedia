@@ -2,8 +2,6 @@ file: /files/Monster 17.ogg
 illustrates:
 - foofle
 - noctula
-roles:
-- call-main
 kind: Call
 status: main
 credits:

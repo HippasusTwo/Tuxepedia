@@ -1,8 +1,6 @@
 file: /files/Magician alt1 lapi.png
 illustrates:
 - magician
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

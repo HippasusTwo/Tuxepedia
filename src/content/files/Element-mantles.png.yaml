@@ -1,8 +1,6 @@
 file: /files/Element-mantles.png
 illustrates:
 - element_mantle
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

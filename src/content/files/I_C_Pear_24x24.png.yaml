@@ -1,8 +1,6 @@
 file: /files/I C Pear 24x24.png
 illustrates:
 - cure_festering
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Face 24.png
 illustrates:
 - ninja
-roles:
-- gallery
 kind: Face Sprite
 size: 38px
 status: alternative

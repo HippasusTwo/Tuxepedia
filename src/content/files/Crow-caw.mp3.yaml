@@ -2,8 +2,6 @@ file: /files/Crow-caw.mp3
 illustrates:
 - asudopt
 - carfey
-roles:
-- call-main
 kind: Call
 status: main
 credits:

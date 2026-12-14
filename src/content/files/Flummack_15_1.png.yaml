@@ -1,9 +1,6 @@
 file: /files/Flummack 15 1.png
 illustrates:
 - flummack
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

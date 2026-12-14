@@ -1,8 +1,6 @@
 file: /files/Icebomb24px.png
 illustrates:
 - ice_bomb
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

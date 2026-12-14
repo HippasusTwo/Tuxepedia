@@ -1,8 +1,6 @@
 file: /files/Aerodin.png
 illustrates:
 - aerodin
-roles:
-- front-sprite-128px
 kind: Front Sprite
 size: 128px
 status: main

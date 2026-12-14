@@ -1,8 +1,6 @@
 file: /files/Admin-key.png
 illustrates:
 - earthmover_key
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

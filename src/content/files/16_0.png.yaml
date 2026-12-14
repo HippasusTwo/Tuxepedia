@@ -1,9 +1,6 @@
 file: /files/16 0.png
 illustrates:
 - neptisch
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

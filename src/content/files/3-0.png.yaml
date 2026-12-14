@@ -1,8 +1,6 @@
 file: /files/3-0.png
 illustrates:
 - ninjasmine
-roles:
-- back-sprite-112px
 kind: Back Sprite
 size: 112px
 status: main

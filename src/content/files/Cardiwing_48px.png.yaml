@@ -1,8 +1,6 @@
 file: /files/Cardiwing 48px.png
 illustrates:
 - cardiwing
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

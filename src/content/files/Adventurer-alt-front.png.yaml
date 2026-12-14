@@ -1,8 +1,6 @@
 file: /files/Adventurer-alt-front.png
 illustrates:
 - adventurer
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

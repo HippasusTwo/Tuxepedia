@@ -1,8 +1,6 @@
 file: /files/Ghost.gif
 illustrates:
 - djinnbo
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

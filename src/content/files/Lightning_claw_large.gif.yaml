@@ -1,8 +1,6 @@
 file: /files/Lightning claw large.gif
 illustrates:
 - electrical_storm
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 128px
 status: main

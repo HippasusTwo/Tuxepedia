@@ -1,8 +1,6 @@
 file: /files/Boost 2.png
 illustrates:
 - boost_armor
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Burp 02.ogg
 illustrates:
 - conileaf
-roles:
-- call-main
 kind: Call
 status: main
 credits:

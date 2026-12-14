@@ -1,9 +1,6 @@
 file: /files/12 0.png
 illustrates:
 - palmpot
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

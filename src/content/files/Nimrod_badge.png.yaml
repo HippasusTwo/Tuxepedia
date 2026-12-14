@@ -1,8 +1,6 @@
 file: /files/Nimrod badge.png
 illustrates:
 - badge_nimrod
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

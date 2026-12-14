@@ -2,8 +2,6 @@ file: /files/Light-charge.gif
 illustrates:
 - fey_light
 - glowing_punch
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

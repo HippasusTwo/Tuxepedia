@@ -1,8 +1,6 @@
 file: /files/Girl Trainer.png
 illustrates:
 - picnicker
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

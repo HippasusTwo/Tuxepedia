@@ -1,9 +1,6 @@
 file: /files/18 1.png
 illustrates:
 - driper
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

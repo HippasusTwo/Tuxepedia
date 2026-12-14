@@ -1,8 +1,6 @@
 file: /files/Kitticaine.png
 illustrates:
 - kitticaine
-roles:
-- art-main
 kind: Art
 status: main
 credits:

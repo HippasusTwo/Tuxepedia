@@ -1,8 +1,6 @@
 file: /files/Cocrune back 64.png
 illustrates:
 - cocrune
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

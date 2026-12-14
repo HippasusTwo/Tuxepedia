@@ -1,8 +1,6 @@
 file: /files/Medipup-menu01.png
 illustrates:
 - medipup
-roles:
-- gallery
 kind: Face Sprite 1
 size: 24px
 status: alternative

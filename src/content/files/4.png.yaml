@@ -2,8 +2,6 @@ file: /files/4.png
 illustrates:
 - earth
 - rock
-roles:
-- main-sprite-12px
 kind: Main Sprite
 size: 12px
 status: main

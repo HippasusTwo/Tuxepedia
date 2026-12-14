@@ -1,8 +1,6 @@
 file: /files/Buff.png
 illustrates:
 - cosmic
-roles:
-- gallery
 kind: Main Sprite
 size: 32px
 status: alternative

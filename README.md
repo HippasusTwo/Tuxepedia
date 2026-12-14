@@ -22,6 +22,7 @@ npm run preview    # serve dist/
 | `src/content/files/` | Credit, licence and use of each file in `public/files/` |
 | `src/content.config.ts` | Fields for each type (the old wiki's properties) |
 | `src/lib/wiki.ts` | Lookups that replace the wiki's `#ask` queries |
+| `src/lib/slots.ts` | Which file fills which slot on a page, from each file's details |
 | `src/lib/render.ts` | Turns wiki links and categories in page text into links here |
 | `src/lib/ask.ts` | `<x-ask>` placeholders in page text |
 | `src/lib/sections.ts` | The site's sections and menus |
@@ -49,7 +50,6 @@ failures). Check it before committing. `npm run export:fixtures` runs the export
 
 Other tools:
 
-- `tools/reassign_files.py`: recompute each page's sprites and galleries from the file details.
 - `tools/evolutions.py`: convert old evolution phrases ("Time Night,30") to fields.
 - `tools/check_links.py`: after a build, ask the old wiki about links with no page here.
 - `tools/migrate_export.py`: update exports made before 20 November 2026.

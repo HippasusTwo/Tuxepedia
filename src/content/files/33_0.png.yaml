@@ -1,9 +1,6 @@
 file: /files/33 0.png
 illustrates:
 - charmella
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

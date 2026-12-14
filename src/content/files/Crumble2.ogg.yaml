@@ -1,8 +1,6 @@
 file: /files/Crumble2.ogg
 illustrates:
 - avalanche
-roles:
-- call-main
 kind: Call
 status: main
 credits:

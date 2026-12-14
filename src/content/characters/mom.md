@@ -5,9 +5,6 @@ trainer_class:
 sources:
 - Yalyn
 source_explanation: Sketches by Yalyn.
-gallery:
-- /files/Misc-2.jpg
-- /files/Misc-3.jpg
 contributors:
 - Jaskrendix
 - Sanglorian

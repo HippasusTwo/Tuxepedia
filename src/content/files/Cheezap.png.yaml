@@ -1,8 +1,6 @@
 file: /files/Cheezap.png
 illustrates:
 - cheezap
-roles:
-- art-main
 kind: Art
 status: main
 credits:

@@ -1,8 +1,6 @@
 file: /files/Backs4.png
 illustrates:
 - possessun
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

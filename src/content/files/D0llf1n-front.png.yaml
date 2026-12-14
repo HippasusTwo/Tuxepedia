@@ -1,8 +1,6 @@
 file: /files/D0llf1n-front.png
 illustrates:
 - d0llf1n
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

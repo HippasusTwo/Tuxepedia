@@ -1,9 +1,6 @@
 file: /files/4 1.png
 illustrates:
 - speetle
-roles:
-- art-main
-- front-sprite-128px
 kind: Art
 other_kinds:
 - Front Sprite

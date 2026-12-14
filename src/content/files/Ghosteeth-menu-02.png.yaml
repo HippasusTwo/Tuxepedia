@@ -1,9 +1,6 @@
 file: /files/Ghosteeth-menu-02.png
 illustrates:
 - ghosteeth
-roles:
-- face-sprite-2-24px
-- menu-sprite-2-24px
 kind: Face Sprite 2
 other_kinds:
 - Menu Sprite 2

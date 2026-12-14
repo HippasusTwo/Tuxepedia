@@ -1,8 +1,6 @@
 file: /files/Fire nymph.gif
 illustrates:
 - fire_nymph
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

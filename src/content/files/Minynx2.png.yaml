@@ -1,8 +1,6 @@
 file: /files/Minynx2.png
 illustrates:
 - onlynx
-roles:
-- front-sprite-64px
 kind: Front Sprite
 size: 64px
 status: main

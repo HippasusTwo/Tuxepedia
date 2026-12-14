@@ -1,8 +1,6 @@
 file: /files/Delfeco-back.png
 illustrates:
 - delfeco
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

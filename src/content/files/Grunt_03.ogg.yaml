@@ -1,8 +1,6 @@
 file: /files/Grunt 03.ogg
 illustrates:
 - sumchon
-roles:
-- call-main
 kind: Call
 status: main
 credits:

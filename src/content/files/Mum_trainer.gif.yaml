@@ -1,8 +1,6 @@
 file: /files/Mum trainer.gif
 illustrates:
 - homemaker
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

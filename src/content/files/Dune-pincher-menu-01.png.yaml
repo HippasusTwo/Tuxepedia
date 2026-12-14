@@ -1,8 +1,6 @@
 file: /files/Dune-pincher-menu-01.png
 illustrates:
 - dune_pincher
-roles:
-- gallery
 kind: Menu Sprite 1
 other_kinds:
 - Menu Sprite 2

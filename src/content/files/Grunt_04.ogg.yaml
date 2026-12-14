@@ -2,8 +2,6 @@ file: /files/Grunt 04.ogg
 illustrates:
 - noctalo
 - sludgehog
-roles:
-- call-main
 kind: Call
 status: main
 credits:

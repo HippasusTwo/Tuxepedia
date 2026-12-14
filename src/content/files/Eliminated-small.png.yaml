@@ -1,8 +1,6 @@
 file: /files/Eliminated-small.png
 illustrates:
 - eliminated
-roles:
-- main-sprite-main
 kind: Main Sprite
 status: main
 credits:

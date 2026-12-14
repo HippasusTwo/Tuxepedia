@@ -1,8 +1,6 @@
 file: /files/Gectile3.png
 illustrates:
 - gectile
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

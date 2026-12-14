@@ -1,8 +1,6 @@
 file: /files/Breem-menu01.png
 illustrates:
 - breem
-roles:
-- face-sprite-1-24px
 kind: Face Sprite 1
 size: 24px
 status: main

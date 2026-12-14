@@ -1,7 +1,4 @@
 file: /files/Fertiliser.png
-roles:
-- main-sprite-16px
-- overland-sprite-16px
 kind: Main Sprite
 other_kinds:
 - Overland Sprite

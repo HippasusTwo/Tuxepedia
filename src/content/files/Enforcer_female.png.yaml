@@ -1,8 +1,6 @@
 file: /files/Enforcer female.png
 illustrates:
 - enforcer_agent
-roles:
-- art-main
 kind: Art
 status: main
 credits:

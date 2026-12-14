@@ -8,8 +8,6 @@ illustrates:
 - infectious_bite
 - invictus
 - tooth_for_tooth
-roles:
-- call-main
 kind: Call
 status: main
 credits:

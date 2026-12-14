@@ -1,8 +1,6 @@
 file: /files/Noctalo 56px.png
 illustrates:
 - noctalo
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

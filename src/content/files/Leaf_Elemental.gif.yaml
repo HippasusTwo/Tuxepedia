@@ -8,9 +8,6 @@ illustrates:
 - sclairus
 - shybulb
 - trapsnap
-roles:
-- overland-sprite-16px
-- other-sprite-16px
 kind: Overland Sprite
 other_kinds:
 - Other Sprite

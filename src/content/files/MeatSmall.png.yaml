@@ -1,6 +1,4 @@
 file: /files/MeatSmall.png
-roles:
-- gallery
 kind: Main Sprite
 size: 32px
 status: alternative

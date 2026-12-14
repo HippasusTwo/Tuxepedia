@@ -1,8 +1,6 @@
 file: /files/Emerald - Clint Bellanger.png
 illustrates:
 - raise_ranged
-roles:
-- main-sprite-24px
 kind: Main Sprite
 size: 24px
 status: main

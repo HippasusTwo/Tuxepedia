@@ -1,8 +1,6 @@
 file: /files/Caper-48.png
 illustrates:
 - caper
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

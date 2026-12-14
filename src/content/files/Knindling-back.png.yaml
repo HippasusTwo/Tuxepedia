@@ -1,8 +1,6 @@
 file: /files/Knindling-back.png
 illustrates:
 - knindling
-roles:
-- gallery
 kind: Back Sprite
 size: 64px
 status: alternative

@@ -1,8 +1,6 @@
 file: /files/Duchice.png
 illustrates:
 - duchice
-roles:
-- art-main
 kind: Art
 status: main
 credits:

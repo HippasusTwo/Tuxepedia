@@ -1,8 +1,6 @@
 file: /files/Anoleaf 48px.png
 illustrates:
 - anoleaf
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

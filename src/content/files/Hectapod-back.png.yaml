@@ -1,8 +1,6 @@
 file: /files/Hectapod-back.png
 illustrates:
 - hectapod
-roles:
-- back-sprite-64px
 kind: Back Sprite
 size: 64px
 status: main

@@ -12,8 +12,6 @@ illustrates:
 - piece_of_cake
 - potluck
 - pouch
-roles:
-- call-main
 kind: Call
 status: main
 credits:

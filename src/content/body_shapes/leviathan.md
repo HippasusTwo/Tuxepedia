@@ -6,9 +6,6 @@ melee_multiplier: 6
 ranged_multiplier: 6
 armour_multiplier: 8
 dodge_multiplier: 4
-sprites:
-  other-sprite-16px: /files/Axylalien.gif
-  overland-sprite-16px: /files/Axylalien.gif
 contributors:
 - Sanglorian
 wiki_title: Leviathan

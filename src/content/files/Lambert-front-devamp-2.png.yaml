@@ -1,8 +1,6 @@
 file: /files/Lambert-front-devamp-2.png
 illustrates:
 - lambert
-roles:
-- front-sprite-56px
 kind: Front Sprite
 size: 56px
 status: main

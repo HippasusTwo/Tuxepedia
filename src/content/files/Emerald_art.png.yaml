@@ -1,8 +1,6 @@
 file: /files/Emerald art.png
 illustrates:
 - raise_ranged
-roles:
-- art-main
 kind: Art
 status: main
 credits:

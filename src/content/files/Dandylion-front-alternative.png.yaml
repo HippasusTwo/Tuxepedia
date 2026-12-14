@@ -1,8 +1,6 @@
 file: /files/Dandylion-front-alternative.png
 illustrates:
 - dandylion
-roles:
-- gallery
 kind: Front Sprite
 size: 32px
 status: alternative

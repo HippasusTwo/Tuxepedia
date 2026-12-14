@@ -1,8 +1,6 @@
 file: /files/Foofle-main.png
 illustrates:
 - foofle
-roles:
-- art-main
 kind: Art
 status: main
 credits:

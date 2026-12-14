@@ -1,8 +1,6 @@
 file: /files/Cochini 48px.png
 illustrates:
 - cochini
-roles:
-- front-sprite-48px
 kind: Front Sprite
 size: 48px
 status: main

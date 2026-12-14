@@ -1,8 +1,6 @@
 file: /files/Aardorn 8.png
 illustrates:
 - aardart
-roles:
-- back-sprite-80px
 kind: Back Sprite
 size: 80px
 status: main

@@ -1,8 +1,6 @@
 file: /files/Nimrod Boss Overland.gif
 illustrates:
 - knight_lord
-roles:
-- overland-sprite-16px
 kind: Overland Sprite
 size: 16px
 status: main

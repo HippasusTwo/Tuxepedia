@@ -2,8 +2,6 @@ file: /files/Amethyst absorb.gif
 illustrates:
 - revenge_stance
 - stabilo
-roles:
-- technique-animation-main
 kind: Technique Animation
 size: 64px
 status: main

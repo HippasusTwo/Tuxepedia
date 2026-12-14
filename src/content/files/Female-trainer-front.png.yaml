@@ -1,8 +1,6 @@
 file: /files/Female-trainer-front.png
 illustrates:
 - heroine
-roles:
-- gallery
 kind: Front Sprite
 size: 64px
 status: alternative

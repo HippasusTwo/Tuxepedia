@@ -1,8 +1,6 @@
 file: /files/Florist blue.gif
 illustrates:
 - florist
-roles:
-- gallery
 kind: Overland Sprite
 size: 16px
 status: alternative

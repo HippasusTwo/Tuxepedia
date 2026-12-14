@@ -1,8 +1,6 @@
 file: /files/Milk.png
 illustrates:
 - miaow_milk
-roles:
-- gallery
 kind: Main Sprite
 size: 24px
 status: alternative
