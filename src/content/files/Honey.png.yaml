@@ -1,0 +1,21 @@
+file: /files/Honey.png
+illustrates:
+  items:
+  - honey
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Item
+mime: image/png
+bytes: 776
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2026-01-24T04:31:06Z'

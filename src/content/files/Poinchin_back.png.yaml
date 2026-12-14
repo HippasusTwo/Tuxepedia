@@ -1,0 +1,20 @@
+file: /files/Poinchin back.png
+illustrates:
+  monsters:
+  - poinchin
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: Based on the front sprite by Serpexnessie.
+mime: image/png
+bytes: 1701
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-07-08T08:48:44Z'

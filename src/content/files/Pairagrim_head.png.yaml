@@ -1,0 +1,20 @@
+file: /files/Pairagrim head.png
+illustrates:
+  monsters:
+  - pairagrim
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Adam Chevalier
+license: CC-BY-SA-3.0
+other_categories:
+- Heart container
+mime: image/png
+bytes: 990
+width: 24
+height: 24
+uploader: TheStormWeaver
+uploaded: '2020-03-23T22:11:25Z'

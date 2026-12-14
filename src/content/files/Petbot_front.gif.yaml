@@ -1,0 +1,19 @@
+file: /files/Petbot front.gif
+illustrates:
+  monsters:
+  - k9
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: From an illustration by Leo.
+mime: image/gif
+bytes: 763
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-05T08:26:15Z'

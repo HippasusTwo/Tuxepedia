@@ -1,0 +1,20 @@
+file: /files/Flounce.png
+illustrates:
+  monsters:
+  - flounce
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- Spalding004
+license: CC-BY-4.0
+description: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+mime: image/png
+bytes: 499
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-01-05T09:26:14Z'

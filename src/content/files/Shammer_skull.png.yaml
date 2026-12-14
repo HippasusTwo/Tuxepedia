@@ -1,0 +1,23 @@
+file: /files/Shammer skull.png
+illustrates:
+  monsters:
+  - shammer
+  items:
+  - shammer_fossil
+kinds:
+- Main Sprite
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Redshrike
+- Sanglorian
+license: CC-BY-3.0
+description: Adapted by Sanglorian from a [CC BY 3.0 sprite by Redshrike, OGA](http://opengameart.org/content/fossil-undead-rpg-enemy-sprites)
+mime: image/png
+bytes: 1304
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-11-28T10:51:46Z'

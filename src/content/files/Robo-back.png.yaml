@@ -1,0 +1,20 @@
+file: /files/Robo-back.png
+illustrates:
+  monsters:
+  - chrome_robo
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Redshrike
+license: CC-BY-3.0
+description: '[CC BY 3.0 on OGA](https://opengameart.org/content/fighting-robot-for-ultimate-smash-friends)'
+mime: image/png
+bytes: 998
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:36:51Z'

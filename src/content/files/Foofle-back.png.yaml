@@ -1,0 +1,19 @@
+file: /files/Foofle-back.png
+illustrates:
+  monsters:
+  - foofle
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Josepharaoh99
+license: CC-BY-SA-3.0
+description: By josepharaoh99.
+mime: image/png
+bytes: 816
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T04:59:41Z'

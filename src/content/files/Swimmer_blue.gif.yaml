@@ -1,0 +1,21 @@
+file: /files/Swimmer blue.gif
+illustrates:
+  trainers:
+  - beachgoer
+  - swimmer
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+credits:
+- Catch Challenger
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Recolored by Jaskrendix. A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/gif
+bytes: 2248
+width: 16
+height: 32
+uploader: Jaskrendix
+uploaded: '2023-04-18T11:34:23Z'

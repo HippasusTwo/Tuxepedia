@@ -1,0 +1,19 @@
+file: /files/Frostuce.png
+illustrates:
+  monsters:
+  - frostuce
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/001-003-Coldrabi-Lettice-Frostuce-665601209)'
+mime: image/png
+bytes: 1605
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T12:40:59Z'

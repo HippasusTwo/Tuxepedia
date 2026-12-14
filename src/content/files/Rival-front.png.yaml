@@ -1,0 +1,20 @@
+file: /files/Rival-front.png
+illustrates:
+  trainers:
+  - adventurer
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Leo
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Adapted by Mircea Kitsune.
+mime: image/png
+bytes: 6086
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-07T13:11:39Z'

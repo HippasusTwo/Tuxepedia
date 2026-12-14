@@ -1,0 +1,20 @@
+file: /files/Tumblebee 56px.png
+illustrates:
+  monsters:
+  - tumblebee
+kinds:
+- Front Sprite
+sizes:
+- 56px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Cavalcadeur.
+mime: image/png
+bytes: 894
+width: 56
+height: 56
+uploader: Sanglorian
+uploaded: '2018-07-08T13:44:21Z'

@@ -1,0 +1,31 @@
+file: /files/Woosh-2.wav
+illustrates:
+  monsters:
+  - boxali
+  - brickhemoth
+  - elofly
+  - elostorm
+  - elowind
+  - enduros
+  - howl
+  - leviadile
+  - pairagrim
+  - pipis
+  - snowrilla
+  - strella
+  - uprout
+  - vigueur
+  - vividactil
+kinds:
+- Call
+status: main
+credits:
+- Superpowers Asset Packs
+license: CC0-1.0
+description: CC0
+mime: audio/wav
+bytes: 59812
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2017-04-30T08:49:22Z'

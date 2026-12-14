@@ -1,0 +1,20 @@
+file: /files/Flisces-back.png
+illustrates:
+  monsters:
+  - flisces
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 13767
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-01-26T07:28:07Z'

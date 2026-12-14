@@ -1,0 +1,20 @@
+file: /files/Volcanoturtle-front.png
+illustrates:
+  monsters:
+  - eruptibus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Josepharaoh99
+- Leo
+license: CC-BY-SA-3.0
+description: Sprited by josepharaoh99 from a design by Leo, then tweaked by Leo.
+mime: image/png
+bytes: 4098
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:20:15Z'

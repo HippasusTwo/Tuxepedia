@@ -1,0 +1,19 @@
+file: /files/Ruinsquito-menu01.png
+illustrates:
+  monsters:
+  - runesquito
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: alternative
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 295
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2024-08-04T11:34:42Z'

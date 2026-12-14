@@ -1,0 +1,19 @@
+file: /files/S Poison07.png
+illustrates:
+  conditions:
+  - slow
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Henrique Lazarini
+license: CC0-1.0
+description: Adapted by Jaskrendix from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.
+mime: image/png
+bytes: 12967
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2023-01-31T13:16:44Z'

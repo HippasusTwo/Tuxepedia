@@ -1,0 +1,21 @@
+file: /files/Terrex-menu01.png
+illustrates:
+  monsters:
+  - terrex
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: '[OGA CC BY-SA 3.0](https://opengameart.org/content/unsealed-terrex)'
+other_categories:
+- Wyverii
+mime: image/png
+bytes: 363
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2025-11-21T12:12:36Z'

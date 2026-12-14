@@ -1,0 +1,19 @@
+file: /files/Shaft boss.png
+illustrates:
+  trainers:
+  - mine_overseer
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: '[On the forums](https://forum.tuxemon.org/thread.php?pid=2077#p2077)'
+mime: image/png
+bytes: 3081
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-09-12T13:03:34Z'

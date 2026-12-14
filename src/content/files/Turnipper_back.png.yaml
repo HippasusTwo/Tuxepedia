@@ -1,0 +1,20 @@
+file: /files/Turnipper back.png
+illustrates:
+  monsters:
+  - turnipper
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Levaine
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Sanglorian from the front sprite by Levaine.
+mime: image/png
+bytes: 1783
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-12-01T02:24:08Z'

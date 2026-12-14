@@ -1,0 +1,18 @@
+file: /files/Psilopignon-front.png
+illustrates:
+  monsters:
+  - psilopignon
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 962
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-09-10T06:44:04Z'

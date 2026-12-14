@@ -1,0 +1,20 @@
+file: /files/Lambert1.png
+illustrates:
+  monsters:
+  - lambert
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Chairry-Art
+- Levaine
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a sprite by Levaine from an artwork by exty, from an artwork by Sanglorian, from an artwork by Leo.
+mime: image/png
+bytes: 1272
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T10:17:24Z'

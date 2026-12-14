@@ -1,0 +1,19 @@
+file: /files/Trojerror.png
+illustrates:
+  monsters:
+  - trojerror
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/41-42-Virware-Trojerror-665604928)'
+mime: image/png
+bytes: 1482
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T11:14:27Z'

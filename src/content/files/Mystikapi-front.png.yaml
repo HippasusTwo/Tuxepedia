@@ -1,0 +1,20 @@
+file: /files/Mystikapi-front.png
+illustrates:
+  monsters:
+  - mystikapi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Fauxlens
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Sanglorian from the art by fauxlens.
+mime: image/png
+bytes: 2809
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-11-29T11:29:48Z'

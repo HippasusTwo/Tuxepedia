@@ -1,0 +1,29 @@
+file: /files/Reverse Tux.ogg
+illustrates:
+  monsters:
+  - babysnitch
+  - blasdoor
+  - hoarseshoo
+  - loliferno
+  - lunight
+kinds:
+- Call
+status: main
+credits:
+- Hyperdriveguy
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Every monster call sound effect has a reverse (for the fainting noise), but reverse_Tux is unusual in that it is also used as a main call.
+
+
+  CC BY based upon magellanic penguin: <http://www.freesound.org/people/soundbytez/sounds/111079/>'
+other_categories:
+- Soundbytez
+mime: application/ogg
+bytes: 9877
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2025-10-10T22:00:41Z'

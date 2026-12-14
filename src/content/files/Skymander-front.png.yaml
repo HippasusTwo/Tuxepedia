@@ -1,0 +1,18 @@
+file: /files/Skymander-front.png
+illustrates:
+  monsters:
+  - skymander
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1061
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-11-19T08:07:02Z'

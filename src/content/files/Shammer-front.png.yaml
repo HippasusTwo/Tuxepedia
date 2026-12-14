@@ -1,0 +1,20 @@
+file: /files/Shammer-front.png
+illustrates:
+  monsters:
+  - shammer
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- Josepharaoh99
+license: CC-BY-SA-3.0
+description: By josepharaoh99 and HippasusTwo.
+mime: image/png
+bytes: 981
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2024-11-04T07:46:52Z'

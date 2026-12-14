@@ -1,0 +1,18 @@
+file: /files/Raynose.png
+illustrates:
+  monsters:
+  - nostray
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1116
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:17:14Z'

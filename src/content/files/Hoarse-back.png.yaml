@@ -1,0 +1,19 @@
+file: /files/Hoarse-back.png
+illustrates:
+  monsters:
+  - hoarse
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: by HippasusTwo
+mime: image/png
+bytes: 747
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-02-10T12:31:23Z'

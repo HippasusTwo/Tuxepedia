@@ -1,0 +1,17 @@
+file: /files/Fungus.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: Resized by Jaskrendix from a tileset by Kelvin Shadewing from [1](https://wiki.tuxemon.org/File:Outdoor_Tiles_-_City_and_Country_-_by_Kelvin_Shadewing.png)
+mime: image/png
+bytes: 12213
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2023-10-31T07:33:39Z'

@@ -1,0 +1,23 @@
+file: /files/Screen.gif
+illustrates:
+  techniques:
+  - energy_field
+  - wall_of_steel
+kinds:
+- Technique Animation
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+other_categories:
+- Used Technique Animation
+mime: image/gif
+bytes: 2321
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-31T01:55:42Z'

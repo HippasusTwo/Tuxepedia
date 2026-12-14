@@ -1,0 +1,19 @@
+file: /files/Lambert-back.gif
+illustrates:
+  monsters:
+  - lambert
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: By Sanglorian
+mime: image/gif
+bytes: 577
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:00:04Z'

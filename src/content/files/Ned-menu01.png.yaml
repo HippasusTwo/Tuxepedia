@@ -1,0 +1,25 @@
+file: /files/Ned-menu01.png
+illustrates:
+  monsters:
+  - ned
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: 'Adapted by Jaskrendix, art by Cécile Caplier from an idea by Néd Julien Édoire.
+
+
+  [CC BY-SA and FAL, OGA](https://opengameart.org/content/ned-the-masked-koala-with-striped-socks#comment-77201)'
+other_categories:
+- Cécile Caplier
+- Néd Julien Édoire
+mime: image/png
+bytes: 782
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-09-10T19:59:24Z'

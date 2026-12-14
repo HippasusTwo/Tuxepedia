@@ -1,0 +1,19 @@
+file: /files/Ghosteeth-front.png
+illustrates:
+  monsters:
+  - ghosteeth
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: By tamashihoshi
+mime: image/png
+bytes: 555
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T04:59:53Z'

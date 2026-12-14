@@ -1,0 +1,19 @@
+file: /files/Sharpfin front 2.png
+illustrates:
+  monsters:
+  - sharpfin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted from an artwork by exty.
+mime: image/png
+bytes: 1776
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-11-19T16:52:50Z'

@@ -1,0 +1,20 @@
+file: /files/Frog.ogg
+illustrates:
+  monsters:
+  - carcharock
+  - fribbit
+  - hectapod
+  - tadcool
+  - uglip
+  - weedlantis
+kinds:
+- Call
+status: main
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: application/ogg
+bytes: 10692
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2025-10-10T21:57:35Z'

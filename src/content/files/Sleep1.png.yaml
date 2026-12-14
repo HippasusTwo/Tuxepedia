@@ -1,0 +1,18 @@
+file: /files/Sleep1.png
+illustrates:
+  conditions:
+  - nodding_off
+kinds:
+- Main Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 162
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2018-05-27T07:45:42Z'

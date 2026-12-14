@@ -1,0 +1,20 @@
+file: /files/Squaffle-menu02.png
+illustrates:
+  monsters:
+  - squaffle
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 543
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2025-11-15T06:45:44Z'

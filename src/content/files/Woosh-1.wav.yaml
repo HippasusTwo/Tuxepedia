@@ -1,0 +1,26 @@
+file: /files/Woosh-1.wav
+illustrates:
+  monsters:
+  - bamboon
+  - cardiling
+  - cardinale
+  - cardiwing
+  - demosnow
+  - eaglace
+  - heronquak
+  - megafruitera
+  - pairagrin
+  - tweesher
+kinds:
+- Call
+status: main
+credits:
+- Superpowers Asset Packs
+license: CC0-1.0
+description: CC0
+mime: audio/wav
+bytes: 37100
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2017-04-30T08:49:20Z'

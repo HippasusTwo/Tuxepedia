@@ -1,0 +1,19 @@
+file: /files/GrumpyBack.png
+illustrates:
+  monsters:
+  - grumpi
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Cavalcadeur
+license: CC-BY-SA-3.0
+description: By Cavalcadeur.
+mime: image/png
+bytes: 1133
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-30T11:59:54Z'

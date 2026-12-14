@@ -1,0 +1,20 @@
+file: /files/Jeluna by piacarrot-dci6vx7.png
+illustrates:
+  monsters:
+  - jeluna
+kinds:
+- Front Sprite
+sizes:
+- 56px
+status: alternative
+variant: true
+credits:
+- FrozenFeather
+- Piacarrot
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 2252
+width: 138
+height: 32
+uploader: Sanglorian
+uploaded: '2018-07-26T10:18:09Z'

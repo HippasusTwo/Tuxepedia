@@ -1,0 +1,17 @@
+file: /files/Potion-yellow.png
+illustrates:
+  items:
+  - imperial_potion
+kinds:
+- Art
+status: main
+credits:
+- MELLE
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/fantasy-potion-set)'
+mime: image/png
+bytes: 64092
+width: 308
+height: 308
+uploader: Sanglorian
+uploaded: '2018-10-27T23:52:14Z'

@@ -1,0 +1,25 @@
+file: /files/Med pair.png
+illustrates:
+  trainers:
+  - med_pair
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'Scientist adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+
+
+  Nurse based loosely on [MomokaHirami''s template](http://momokahimari.deviantart.com/art/Base-boy-pokemon-trainer-sprite-277503155)'
+other_categories:
+- Duo
+mime: image/png
+bytes: 2062
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-12-25T13:00:47Z'

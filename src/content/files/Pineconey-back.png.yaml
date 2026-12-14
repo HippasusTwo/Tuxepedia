@@ -1,0 +1,19 @@
+file: /files/Pineconey-back.png
+illustrates:
+  monsters:
+  - pineconey
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chickenshowman
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 851
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:16:21Z'

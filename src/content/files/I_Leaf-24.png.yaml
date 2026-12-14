@@ -1,0 +1,19 @@
+file: /files/I Leaf-24.png
+illustrates:
+  types:
+  - wood
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Henrique Lazarini
+license: CC0-1.0
+description: Adapted by Sanglorian from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.
+mime: image/png
+bytes: 488
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2018-04-01T03:27:49Z'

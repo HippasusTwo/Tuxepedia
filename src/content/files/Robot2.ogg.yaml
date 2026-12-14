@@ -1,0 +1,23 @@
+file: /files/Robot2.ogg
+illustrates:
+  monsters:
+  - bedoo
+  - coaldiak
+  - cocrune
+  - conglolem
+  - flummack
+  - galasces
+  - gliffary
+  - lendos
+  - nebufin
+kinds:
+- Call
+status: main
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: application/ogg
+bytes: 17157
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2025-10-10T22:05:00Z'

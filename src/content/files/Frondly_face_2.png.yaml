@@ -1,0 +1,20 @@
+file: /files/Frondly face 2.png
+illustrates:
+  monsters:
+  - frondly
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Levaine
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from a sprite by Levaine.
+mime: image/png
+bytes: 926
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-10-24T11:34:08Z'

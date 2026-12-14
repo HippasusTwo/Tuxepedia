@@ -1,0 +1,19 @@
+file: /files/Fruitera-back.png
+illustrates:
+  monsters:
+  - fruitera
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Rawng
+license: CC-BY-SA-3.0
+description: By Rawng
+mime: image/png
+bytes: 1154
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:13:35Z'

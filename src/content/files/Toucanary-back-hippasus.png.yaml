@@ -1,0 +1,21 @@
+file: /files/Toucanary-back-hippasus.png
+illustrates:
+  monsters:
+  - toucanary
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 851
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-23T01:09:30Z'

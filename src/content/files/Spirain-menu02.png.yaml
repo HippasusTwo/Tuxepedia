@@ -1,0 +1,23 @@
+file: /files/Spirain-menu02.png
+illustrates:
+  monsters:
+  - spirain
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+- Rubberduck
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted from rubberduck''s original art by HippasusTwo.'
+mime: image/png
+bytes: 1018
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2024-09-15T03:41:50Z'

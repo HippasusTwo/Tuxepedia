@@ -1,0 +1,32 @@
+file: /files/Krokivip-back.png
+illustrates:
+  monsters:
+  - krokivip
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Georg Eckert
+- HippasusTwo
+license: CC-BY-4.0
+description: '## Summary
+
+
+  [Licence and source](https://github.com/limbusdev/guardian_monsters_artwork)
+
+
+  Creative Commons Attribution 4.0 licence
+
+
+  **Attribution:** Includes Guardian Monsters Artwork by Georg Eckert / limbusdev
+
+
+  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.'
+mime: image/png
+bytes: 1107
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-16T00:27:54Z'

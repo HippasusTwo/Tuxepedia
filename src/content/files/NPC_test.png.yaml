@@ -1,0 +1,16 @@
+file: /files/NPC test.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites)'
+other_categories:
+- ArMM1998
+mime: image/png
+bytes: 1447
+width: 64
+height: 128
+uploader: Sanglorian
+uploaded: '2017-03-12T23:46:35Z'

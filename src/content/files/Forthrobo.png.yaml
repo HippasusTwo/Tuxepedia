@@ -1,0 +1,19 @@
+file: /files/Forthrobo.png
+illustrates:
+  monsters:
+  - forthrobo
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chairry-Art
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a monster by josepharaoh99.
+mime: image/png
+bytes: 2268
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T12:48:35Z'

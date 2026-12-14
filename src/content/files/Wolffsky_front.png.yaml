@@ -1,0 +1,20 @@
+file: /files/Wolffsky front.png
+illustrates:
+  monsters:
+  - wolffsky
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Moritz gunz
+license: CC-BY-SA-3.0
+description: By moritz_gunz.
+mime: image/png
+bytes: 1848
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:07:21Z'

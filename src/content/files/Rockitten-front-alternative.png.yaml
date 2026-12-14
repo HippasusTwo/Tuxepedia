@@ -1,0 +1,19 @@
+file: /files/Rockitten-front-alternative.png
+illustrates:
+  monsters:
+  - rockitten
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 1496
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:06:15Z'

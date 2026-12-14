@@ -1,0 +1,18 @@
+file: /files/Grimachin-face.png
+illustrates:
+  monsters:
+  - grimachin
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 473
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2018-05-17T12:52:05Z'

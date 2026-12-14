@@ -1,0 +1,18 @@
+file: /files/Tux-front.png
+illustrates:
+  monsters:
+  - tux
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Hyperdriveguy
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1820
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:19:50Z'

@@ -1,0 +1,20 @@
+file: /files/Potturney-menu01.png
+illustrates:
+  monsters:
+  - potturney
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Fauxlens
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by fauxlens.
+mime: image/png
+bytes: 630
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2023-05-10T10:01:41Z'

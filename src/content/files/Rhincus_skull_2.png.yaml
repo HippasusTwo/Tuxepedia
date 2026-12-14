@@ -1,0 +1,21 @@
+file: /files/Rhincus skull 2.png
+illustrates:
+  monsters:
+  - rhincus
+kinds:
+- Main Sprite
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Redshrike
+- Sanglorian
+license: CC-BY-3.0
+description: Adapted by Sanglorian from a [CC BY 3.0 sprite by Redshrike, OGA](http://opengameart.org/content/fossil-undead-rpg-enemy-sprites)
+mime: image/png
+bytes: 1301
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2018-04-30T12:25:03Z'

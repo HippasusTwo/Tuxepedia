@@ -1,0 +1,20 @@
+file: /files/Nudiflot m face1.png
+illustrates:
+  monsters:
+  - nudiflot_male
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Levaine
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian, from the sprite by Levaine.
+mime: image/png
+bytes: 613
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-10-30T10:31:22Z'

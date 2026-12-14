@@ -1,0 +1,22 @@
+file: /files/Scoop.png
+illustrates:
+  items:
+  - badge_scoop
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Icycatelf
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Sanglorian from a design by icycatelf.
+other_categories:
+- Badge
+mime: image/png
+bytes: 510
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-07-21T08:52:18Z'

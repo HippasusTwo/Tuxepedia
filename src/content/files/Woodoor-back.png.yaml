@@ -1,0 +1,20 @@
+file: /files/Woodoor-back.png
+illustrates:
+  monsters:
+  - woodoor
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/47-48-Woodoor-Blasdoor-666023229)
+mime: image/png
+bytes: 426
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2023-04-29T11:33:41Z'

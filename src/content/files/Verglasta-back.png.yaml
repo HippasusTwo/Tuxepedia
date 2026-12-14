@@ -1,0 +1,22 @@
+file: /files/Verglasta-back.png
+illustrates:
+  monsters:
+  - verglasta
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Caos-cepi
+- HippasusTwo
+- Jaskrendix
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Older was by Jaskrendix, new is a modification of the front sprite by HippasusTwo to turn it into a backsprite.
+mime: image/png
+bytes: 1133
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2026-08-18T22:04:38Z'

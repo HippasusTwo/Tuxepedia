@@ -1,0 +1,25 @@
+file: /files/Gupphish-back.png
+illustrates:
+  monsters:
+  - gupphish
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- JustinNuggets
+- Piacarrot
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot. Redrawn slightly to make a backsprite by HippasusTwo.'
+mime: image/png
+bytes: 852
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-26T23:53:46Z'

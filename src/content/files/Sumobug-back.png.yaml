@@ -1,0 +1,19 @@
+file: /files/Sumobug-back.png
+illustrates:
+  monsters:
+  - sumchon
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: By tamashihoshi
+mime: image/png
+bytes: 734
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:06:52Z'

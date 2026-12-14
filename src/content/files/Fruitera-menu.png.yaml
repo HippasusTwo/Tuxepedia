@@ -1,0 +1,19 @@
+file: /files/Fruitera-menu.png
+illustrates:
+  monsters:
+  - fruitera
+kinds:
+- Menu Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Rawng
+license: CC-BY-SA-3.0
+description: By Rawng
+mime: image/png
+bytes: 1165
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:13:44Z'

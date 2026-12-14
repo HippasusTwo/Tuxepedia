@@ -1,0 +1,20 @@
+file: /files/Stomic-menu01.png
+illustrates:
+  monsters:
+  - stomic
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+- WDFA-Final
+license: CC-BY-SA-3.0
+description: Adapted by HippasusTwo.
+mime: image/png
+bytes: 274
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-08-22T08:55:58Z'

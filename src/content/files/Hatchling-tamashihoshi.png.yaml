@@ -1,0 +1,18 @@
+file: /files/Hatchling-tamashihoshi.png
+illustrates:
+  monsters:
+  - hatchling
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 652
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-30T01:43:51Z'

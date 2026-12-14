@@ -1,0 +1,23 @@
+file: /files/Ruffalo-back.png
+illustrates:
+  monsters:
+  - ruffalo
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Isaiah658
+- Jaskrendix
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
+
+
+  Adapted by Jaskrendix.'
+mime: image/png
+bytes: 749
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-09-10T07:29:00Z'

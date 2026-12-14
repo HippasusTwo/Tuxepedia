@@ -1,0 +1,24 @@
+file: /files/Hardshell-small.png
+illustrates:
+  conditions:
+  - hard_shell
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC0-1.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
+other_categories:
+- OwlishMedia
+mime: image/png
+bytes: 180
+width: 9
+height: 9
+uploader: Sanglorian
+uploaded: '2023-05-04T12:41:56Z'

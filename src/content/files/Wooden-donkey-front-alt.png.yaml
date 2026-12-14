@@ -1,0 +1,19 @@
+file: /files/Wooden-donkey-front-alt.png
+illustrates:
+  monsters:
+  - duntree
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo, from a sprite by Cavalcadeur, from an illustration by Leo.
+mime: image/png
+bytes: 1343
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-05-23T12:54:19Z'

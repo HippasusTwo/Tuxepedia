@@ -1,0 +1,19 @@
+file: /files/Nurse.gif
+illustrates:
+  trainers:
+  - nurse
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Based loosely on [MomokaHirami's template](http://momokahimari.deviantart.com/art/Base-boy-pokemon-trainer-sprite-277503155)
+mime: image/gif
+bytes: 1469
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-12-22T11:05:05Z'

@@ -1,0 +1,19 @@
+file: /files/Seraphice.png
+illustrates:
+  monsters:
+  - seraphice
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/61-65-Waysprite-Line-667561410)'
+mime: image/png
+bytes: 2904
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T12:08:05Z'

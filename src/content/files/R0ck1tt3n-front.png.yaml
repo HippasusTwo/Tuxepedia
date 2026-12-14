@@ -1,0 +1,21 @@
+file: /files/R0ck1tt3n-front.png
+illustrates:
+  monsters:
+  - r0ck1tt3n
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Based on <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a>.
+other_categories:
+- Glitch
+mime: image/png
+bytes: 5465
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-07T12:25:56Z'

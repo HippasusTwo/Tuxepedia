@@ -1,0 +1,19 @@
+file: /files/Robot.ogg
+illustrates:
+  monsters:
+  - dark_robo
+  - mk01_alpha
+  - sphake
+  - sprorm
+  - windeye
+kinds:
+- Call
+status: main
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: application/ogg
+bytes: 14552
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2025-10-10T22:04:15Z'

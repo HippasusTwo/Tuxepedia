@@ -1,0 +1,20 @@
+file: /files/Flacono 48px.png
+illustrates:
+  monsters:
+  - flacono
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Catch Challenger.
+mime: image/png
+bytes: 819
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-09T11:51:18Z'

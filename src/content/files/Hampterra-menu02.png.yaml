@@ -1,0 +1,20 @@
+file: /files/Hampterra-menu02.png
+illustrates:
+  monsters:
+  - hampterra
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 591
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2025-11-21T10:07:02Z'

@@ -1,0 +1,20 @@
+file: /files/Foxko-back.png
+illustrates:
+  monsters:
+  - foxko
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+other_categories:
+- Fusion
+mime: image/png
+bytes: 739
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T08:07:31Z'

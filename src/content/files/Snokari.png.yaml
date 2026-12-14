@@ -1,0 +1,20 @@
+file: /files/Snokari.png
+illustrates:
+  monsters:
+  - snokari
+kinds:
+- Art
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'GPL3 licensed, NOT CC BY licensed like the assets from the game itself:
+
+
+  [Source](https://github.com/alphaonex86/CatchChallenger-site/tree/master/images)'
+mime: image/png
+bytes: 25096
+width: 311
+height: 254
+uploader: Sanglorian
+uploaded: '2019-08-21T13:34:51Z'

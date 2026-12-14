@@ -1,0 +1,19 @@
+file: /files/Verpomme face 1.png
+illustrates:
+  monsters:
+  - spoilurm
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- OPMon
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 730
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2019-04-06T03:45:16Z'

@@ -1,0 +1,20 @@
+file: /files/Pairagrim back full.png
+illustrates:
+  monsters:
+  - pairagrim
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Adam Chevalier
+license: CC-BY-SA-3.0
+other_categories:
+- Heart container
+mime: image/png
+bytes: 2786
+width: 64
+height: 64
+uploader: TheStormWeaver
+uploaded: '2020-03-23T21:38:19Z'

@@ -1,0 +1,19 @@
+file: /files/Metoxique.png
+illustrates:
+  monsters:
+  - metoxic
+kinds:
+- Front Sprite
+sizes:
+- 80px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 579
+width: 80
+height: 80
+uploader: Sanglorian
+uploaded: '2016-07-31T02:02:48Z'

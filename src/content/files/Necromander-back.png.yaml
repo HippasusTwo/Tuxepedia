@@ -1,0 +1,20 @@
+file: /files/Necromander-back.png
+illustrates:
+  monsters:
+  - necromander
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/27-Necromander-665603896)'
+mime: image/png
+bytes: 665
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-24T08:07:58Z'

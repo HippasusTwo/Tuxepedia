@@ -1,0 +1,19 @@
+file: /files/Nuenflu back.png
+illustrates:
+  monsters:
+  - nuenflu
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Sanglorian from the front sprite by princess-phoenix.
+mime: image/png
+bytes: 1311
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-08-21T09:14:52Z'

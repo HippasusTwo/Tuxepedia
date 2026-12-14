@@ -1,0 +1,50 @@
+file: /files/Kick.ogg
+illustrates:
+  techniques:
+  - assault
+  - battery_discharge
+  - blade
+  - bullet
+  - depth_charge
+  - egg_smash
+  - energy_claws
+  - feint
+  - feline
+  - fire_claw
+  - goad
+  - hammerhead
+  - ice_claw
+  - leaf_stab
+  - one_million_talons
+  - one_two
+  - perfect_cut
+  - punch
+  - ram
+  - revenge_stance
+  - rift_dash
+  - riposte
+  - saber
+  - shuriken
+  - spiky_strike
+  - stabilo
+  - staff_smash
+  - strike
+  - tail_lash
+  - tip
+  - trample
+  - ubuntu
+  - wiggle
+  - woodsmash
+kinds:
+- Call
+status: main
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: From Kelvin Shadewing's [Sound Pack 2.](http://www.kelvinshadewing.net/res/sounds)
+mime: application/ogg
+bytes: 17368
+width: 0
+height: 0
+uploader: Jaskrendix
+uploaded: '2025-08-08T12:05:01Z'

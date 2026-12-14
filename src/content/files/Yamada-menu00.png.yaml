@@ -1,0 +1,19 @@
+file: /files/Yamada-menu00.png
+illustrates:
+  monsters:
+  - yamada
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 516
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2025-01-20T06:38:15Z'

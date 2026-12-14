@@ -1,0 +1,19 @@
+file: /files/Poinchin.png
+illustrates:
+  monsters:
+  - poinchin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/50-51-Poinchin-Saurchin-666805809)'
+mime: image/png
+bytes: 1252
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T13:42:44Z'

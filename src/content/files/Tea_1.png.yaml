@@ -1,0 +1,19 @@
+file: /files/Tea 1.png
+illustrates:
+  items:
+  - tea
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Fleurman
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/content/infusions-icons)'
+mime: image/png
+bytes: 617
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-01-04T04:39:34Z'

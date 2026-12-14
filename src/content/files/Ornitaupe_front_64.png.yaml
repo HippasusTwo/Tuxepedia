@@ -1,0 +1,19 @@
+file: /files/Ornitaupe front 64.png
+illustrates:
+  monsters:
+  - taupypus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- OPMon
+license: CC-BY-SA-3.0
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
+mime: image/png
+bytes: 1584
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-07-08T01:34:04Z'

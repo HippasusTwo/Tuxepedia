@@ -1,0 +1,19 @@
+file: /files/Fruitera-front.png
+illustrates:
+  monsters:
+  - fruitera
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Rawng
+license: CC-BY-SA-3.0
+description: Changes by Rawng. By Rawng
+mime: image/png
+bytes: 1725
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:13:38Z'

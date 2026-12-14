@@ -1,0 +1,20 @@
+file: /files/Ruption back.png
+illustrates:
+  monsters:
+  - ruption
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted from Spalding004's front sprite by Sanglorian.
+mime: image/png
+bytes: 1426
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-12-27T12:37:45Z'

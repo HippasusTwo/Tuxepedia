@@ -1,0 +1,19 @@
+file: /files/Nebufin.png
+illustrates:
+  monsters:
+  - nebufin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/007-009-Nebufin-Galasces-Novaquarius-665601928)'
+mime: image/png
+bytes: 936
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T12:46:55Z'

@@ -1,0 +1,17 @@
+file: /files/Snax llm.png
+illustrates:
+  monsters:
+  - snax
+kinds:
+- Art
+status: alternative
+credits:
+- SingingMagpie
+license: CC-BY-SA-3.0
+description: Original illustrations by [Snax](https://wiki.tuxemon.org/File:Snax.jpg) were enhanced into realistic visuals using a large language model (LLM).
+mime: image/png
+bytes: 18748
+width: 512
+height: 512
+uploader: Jaskrendix
+uploaded: '2025-08-19T19:17:23Z'

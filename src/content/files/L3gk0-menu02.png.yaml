@@ -1,0 +1,21 @@
+file: /files/L3gk0-menu02.png
+illustrates:
+  monsters:
+  - l3gk0
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Based on <a href="Legko" class="wikilink" title="Legko">Legko</a>.
+other_categories:
+- Glitch
+mime: image/png
+bytes: 8285
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-10-07T12:21:59Z'

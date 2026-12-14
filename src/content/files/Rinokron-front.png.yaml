@@ -1,0 +1,19 @@
+file: /files/Rinokron-front.png
+illustrates:
+  monsters:
+  - rinokron
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 1202
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2026-08-20T04:24:55Z'

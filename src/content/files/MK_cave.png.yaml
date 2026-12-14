@@ -1,0 +1,15 @@
+file: /files/MK cave.png
+kinds:
+- Tilesheet
+credits:
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Adapted from [Outdoor Tiles - City and Country](https://wiki.tuxemon.org/index.php?title=File:Outdoor_Tiles_-_City_and_Country_-_by_ArMM1998.png) and [Cave Tiles](https://wiki.tuxemon.org/index.php?title=File:Cave_Tiles_by_ArMM1998_(Tuxemon_Style).png) by ArMM1998.
+other_categories:
+- ArMM1998
+mime: image/png
+bytes: 28951
+width: 768
+height: 192
+uploader: Sanglorian
+uploaded: '2020-10-07T12:41:46Z'

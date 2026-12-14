@@ -1,0 +1,20 @@
+file: /files/Thumpurn-menu01.png
+illustrates:
+  monsters:
+  - thumpurn
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 600
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-09-10T20:01:22Z'

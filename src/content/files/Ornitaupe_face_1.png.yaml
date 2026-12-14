@@ -1,0 +1,20 @@
+file: /files/Ornitaupe face 1.png
+illustrates:
+  monsters:
+  - taupypus
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- OPMon
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite form [the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 389
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2019-04-06T03:43:13Z'

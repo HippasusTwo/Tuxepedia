@@ -1,0 +1,19 @@
+file: /files/Tungrub1.png
+illustrates:
+  monsters:
+  - tungrub
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chairry-Art
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a monster by TacoBot.
+mime: image/png
+bytes: 981
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T12:49:42Z'

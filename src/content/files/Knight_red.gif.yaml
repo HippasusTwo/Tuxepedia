@@ -1,0 +1,24 @@
+file: /files/Knight red.gif
+illustrates:
+  trainers:
+  - enforcer_agent
+  - enforcer_boss
+  - enforcer_rookie
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+status: alternative
+credits:
+- Jaskrendix
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: Recolored by Jaskrendix. Adapted by Sanglorian from the Superpowers Asset Packs.
+mime: image/gif
+bytes: 2601
+width: 16
+height: 32
+uploader: Jaskrendix
+uploaded: '2023-04-18T17:20:58Z'

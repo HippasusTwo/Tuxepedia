@@ -1,0 +1,19 @@
+file: /files/Sampsack face 2.png
+illustrates:
+  monsters:
+  - sampsack
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: From a sprite by Spalding004.
+mime: image/png
+bytes: 414
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-09-28T12:17:08Z'

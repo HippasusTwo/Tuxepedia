@@ -1,0 +1,25 @@
+file: /files/Leafstab.gif
+illustrates:
+  techniques:
+  - cutting_leaves
+  - healing_herb
+  - leaf_barrage
+  - leaf_stab
+kinds:
+- Technique Animation
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Boomerang
+- Used Technique Animation
+mime: image/gif
+bytes: 2524
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-02-21T22:56:45Z'

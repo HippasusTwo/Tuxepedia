@@ -1,0 +1,19 @@
+file: /files/Vulpyre-front.png
+illustrates:
+  monsters:
+  - vulpyre
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: Sprited by HippasusTwo, based on monsters by Leo.
+mime: image/png
+bytes: 834
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2024-09-21T02:44:02Z'

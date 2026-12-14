@@ -1,0 +1,21 @@
+file: /files/Yabba-back.png
+illustrates:
+  monsters:
+  - yabba
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Bigbadarmadillo
+- Jaskrendix
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Piacarrot and bigbadarmadillo.
+mime: image/png
+bytes: 796
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-09-10T07:41:53Z'

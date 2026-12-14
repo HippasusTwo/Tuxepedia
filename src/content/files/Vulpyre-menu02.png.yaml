@@ -1,0 +1,19 @@
+file: /files/Vulpyre-menu02.png
+illustrates:
+  monsters:
+  - vulpyre
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 350
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2024-09-19T07:26:54Z'

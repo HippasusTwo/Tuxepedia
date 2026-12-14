@@ -1,0 +1,29 @@
+file: /files/Robot trainer.gif
+illustrates:
+  monsters:
+  - chrome_robo
+  - dark_robo
+  - hydrone
+  - pigabyte
+  - windeye
+  - xeon
+  - xeon_2
+  trainers:
+  - robot
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+other_categories:
+- Birb Robo
+mime: image/gif
+bytes: 1001
+width: 16
+height: 24
+uploader: Sanglorian
+uploaded: '2019-08-25T11:41:46Z'

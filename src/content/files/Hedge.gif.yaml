@@ -1,0 +1,19 @@
+file: /files/Hedge.gif
+illustrates:
+  monsters:
+  - hedge
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Guido Bos
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/frogatto-friends-npc-pack)'
+mime: image/gif
+bytes: 4253
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-04-24T14:08:20Z'

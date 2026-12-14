@@ -1,0 +1,20 @@
+file: /files/Grunsel menu01.png
+illustrates:
+  monsters:
+  - grunsel
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- HippasusTwo
+- Kyu
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 547
+width: 24
+height: 24
+uploader: HippasusTwo
+uploaded: '2025-11-15T07:23:02Z'

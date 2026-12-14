@@ -1,0 +1,23 @@
+file: /files/Mingdyn-48-start.png
+illustrates:
+  monsters:
+  - mingdyn
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Recoloured and resized by Sanglorian from the original sprite by Spalding004.'
+mime: image/png
+bytes: 1301
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2024-01-04T15:55:00Z'

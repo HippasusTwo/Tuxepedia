@@ -1,0 +1,22 @@
+file: /files/Monsters.png
+illustrates:
+  monsters:
+  - pantherafira
+  - snokari
+  - volcoli
+kinds:
+- Art
+status: alternative
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'GPL3 licensed, NOT CC BY licensed like the assets from the game itself:
+
+
+  [Source](https://github.com/alphaonex86/CatchChallenger-site/tree/master/images)'
+mime: image/png
+bytes: 50414
+width: 675
+height: 254
+uploader: Sanglorian
+uploaded: '2018-07-29T09:18:18Z'

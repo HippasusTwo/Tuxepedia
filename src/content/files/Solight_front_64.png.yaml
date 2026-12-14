@@ -1,0 +1,20 @@
+file: /files/Solight front 64.png
+illustrates:
+  monsters:
+  - solight
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- FrozenFeather
+- Lejun
+- Piacarrot
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 845
+width: 64
+height: 64
+uploader: Lejun
+uploaded: '2021-08-19T09:25:29Z'

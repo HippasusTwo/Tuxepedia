@@ -1,0 +1,19 @@
+file: /files/Robotic-pig.mp3
+illustrates:
+  monsters:
+  - hotline
+  - mk01_omega
+  - pigabyte
+kinds:
+- Call
+status: main
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[CC0](https://www.freesound.org/people/josepharaoh99/sounds/354183/)'
+mime: audio/mpeg
+bytes: 44929
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2016-09-16T23:28:26Z'

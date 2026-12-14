@@ -1,0 +1,20 @@
+file: /files/Rain back island.png
+illustrates:
+  environments:
+  - rain
+kinds:
+- Back Island
+sizes:
+- 96px
+status: main
+credits:
+- Jaskrendix
+- Pixel32
+license: CC0-1.0
+description: Resized from pixel32's [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack). Edited and resized by Jaskrendix.
+mime: image/png
+bytes: 16009
+width: 96
+height: 57
+uploader: Jaskrendix
+uploaded: '2023-05-11T19:23:40Z'

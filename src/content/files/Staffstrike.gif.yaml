@@ -1,0 +1,22 @@
+file: /files/Staffstrike.gif
+illustrates:
+  techniques:
+  - curse
+  - magic_spell
+  - staff_smash
+  - stick
+kinds:
+- Technique Animation
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/gif
+bytes: 629
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-02-03T01:53:31Z'

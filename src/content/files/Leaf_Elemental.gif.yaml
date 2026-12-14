@@ -1,0 +1,27 @@
+file: /files/Leaf Elemental.gif
+illustrates:
+  monsters:
+  - banling
+  - dandylion
+  - frondly
+  - fruitera
+  - narcileaf
+  - sclairus
+  - shybulb
+  - trapsnap
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-leaf-elemental-sprites)'
+other_categories:
+- PixElthen
+mime: image/gif
+bytes: 415
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2019-04-07T09:17:32Z'

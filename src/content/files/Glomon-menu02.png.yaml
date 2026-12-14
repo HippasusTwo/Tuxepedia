@@ -1,0 +1,32 @@
+file: /files/Glomon-menu02.png
+illustrates:
+  monsters:
+  - glomon
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Georg Eckert
+- HippasusTwo
+license: CC-BY-4.0
+description: '[Licence and source](https://github.com/limbusdev/guardian_monsters_artwork)
+
+
+  Creative Commons Attribution 4.0 licence
+
+
+  **Attribution:** Includes Guardian Monsters Artwork by Georg Eckert / limbusdev
+
+
+  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
+
+
+  Adapted by HippasusTwo.'
+mime: image/png
+bytes: 336
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-02-12T07:53:18Z'

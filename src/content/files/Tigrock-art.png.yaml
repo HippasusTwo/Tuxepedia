@@ -1,0 +1,17 @@
+file: /files/Tigrock-art.png
+illustrates:
+  monsters:
+  - tigrock
+kinds:
+- Art
+status: alternative
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 75370
+width: 262
+height: 227
+uploader: ShadowApex
+uploaded: '2016-07-29T05:19:31Z'

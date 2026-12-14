@@ -1,0 +1,16 @@
+file: /files/Warmachine black and yellow.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[From OGA, CC0](https://opengameart.org/content/warmachine-sprite)'
+other_categories:
+- Drummyfish
+mime: image/png
+bytes: 4873
+width: 200
+height: 68
+uploader: Sanglorian
+uploaded: '2018-05-06T09:04:18Z'

@@ -1,0 +1,26 @@
+file: /files/Roar 05.ogg
+illustrates:
+  monsters:
+  - bricgard
+  - drashimi
+  - knightsand
+  - metesaur
+  - miaownolith
+  - mingdyn
+  - myrmison
+  - primordia
+  - scarlant
+  - shull
+kinds:
+- Call
+status: main
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/users/rubberduck)'
+mime: application/ogg
+bytes: 53819
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2018-08-06T11:55:54Z'

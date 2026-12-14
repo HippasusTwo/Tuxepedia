@@ -1,0 +1,19 @@
+file: /files/Flacono face 2.png
+illustrates:
+  monsters:
+  - flacono
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 290
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-10-22T07:47:47Z'

@@ -1,0 +1,21 @@
+file: /files/Moth.gif
+illustrates:
+  monsters:
+  - firomenis
+  - fluttaflap
+  - komothder
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/gif
+bytes: 2195
+width: 16
+height: 32
+uploader: HippasusTwo
+uploaded: '2025-01-22T22:26:07Z'

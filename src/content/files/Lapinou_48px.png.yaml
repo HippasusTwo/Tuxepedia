@@ -1,0 +1,20 @@
+file: /files/Lapinou 48px.png
+illustrates:
+  monsters:
+  - lapinou
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Cavalcadeur.
+mime: image/png
+bytes: 765
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-10T10:36:46Z'

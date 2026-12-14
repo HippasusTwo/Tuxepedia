@@ -1,0 +1,20 @@
+file: /files/Wolffsky-back.png
+illustrates:
+  monsters:
+  - wolffsky
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Moritz gunz
+license: CC-BY-SA-3.0
+description: By moritz_gunz.
+mime: image/png
+bytes: 955
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-02-18T11:45:45Z'

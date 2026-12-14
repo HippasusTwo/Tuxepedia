@@ -1,0 +1,21 @@
+file: /files/Reinsweet-front.png
+illustrates:
+  monsters:
+  - reinsweet
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- JustinNuggets
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix. from the original sprite by JustinNuggets and Piacarrot.
+mime: image/png
+bytes: 1283
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-11-19T08:48:41Z'

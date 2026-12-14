@@ -1,0 +1,19 @@
+file: /files/Hampotamos face.png
+illustrates:
+  monsters:
+  - hampotamos
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 229
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-09-06T09:22:56Z'

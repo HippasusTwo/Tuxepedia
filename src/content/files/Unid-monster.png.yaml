@@ -1,0 +1,19 @@
+file: /files/Unid-monster.png
+illustrates:
+  monsters:
+  - grumpi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Cavalcadeur
+license: CC-BY-SA-3.0
+description: By Cavalcadeur.
+mime: image/png
+bytes: 1347
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-02-05T02:40:53Z'

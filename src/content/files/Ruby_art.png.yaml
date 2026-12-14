@@ -1,0 +1,17 @@
+file: /files/Ruby art.png
+illustrates:
+  items:
+  - raise_melee
+kinds:
+- Art
+status: main
+credits:
+- MELLE
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/fantasy-crystal-set)'
+mime: image/png
+bytes: 78150
+width: 285
+height: 297
+uploader: Sanglorian
+uploaded: '2018-10-27T23:45:01Z'

@@ -1,0 +1,21 @@
+file: /files/Rocktot.png
+illustrates:
+  monsters:
+  - rocktot
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Manual fusion by Sanglorian from the original front sprites.
+other_categories:
+- Fusion
+mime: image/png
+bytes: 1559
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-11-23T22:19:11Z'

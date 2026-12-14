@@ -1,0 +1,20 @@
+file: /files/Octabode front.gif
+illustrates:
+  monsters:
+  - octabode
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Fauxlens
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Traced by Sanglorian from fauxlens' artwork.
+mime: image/gif
+bytes: 1745
+width: 60
+height: 64
+uploader: Sanglorian
+uploaded: '2016-12-26T13:31:42Z'

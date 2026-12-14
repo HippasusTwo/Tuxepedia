@@ -1,0 +1,22 @@
+file: /files/Flamgu-front.png
+illustrates:
+  monsters:
+  - flamgu
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted to be quadruped / hunched biped since description said they can be on all fours sometimes, and because it was difficult displaying it correctly as a standing upright biped due to the small space.'
+mime: image/png
+bytes: 6010
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2026-08-20T08:37:52Z'

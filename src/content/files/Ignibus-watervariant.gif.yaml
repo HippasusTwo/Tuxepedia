@@ -1,0 +1,19 @@
+file: /files/Ignibus-watervariant.gif
+illustrates:
+  monsters:
+  - ignibus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+variant: true
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+mime: image/gif
+bytes: 1422
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-12-28T23:13:22Z'

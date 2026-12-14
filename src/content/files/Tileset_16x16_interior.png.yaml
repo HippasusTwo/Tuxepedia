@@ -1,0 +1,16 @@
+file: /files/Tileset 16x16 interior.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY-SA 3.0](https://opengameart.org/content/interior-tileset-16x16)'
+other_categories:
+- Bonsaiheldin
+mime: image/png
+bytes: 12242
+width: 256
+height: 256
+uploader: Sanglorian
+uploaded: '2017-05-13T02:48:29Z'

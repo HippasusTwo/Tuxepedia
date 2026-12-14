@@ -1,0 +1,18 @@
+file: /files/Vivimorph-front.png
+illustrates:
+  monsters:
+  - vivimorph
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 892
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-09-08T07:14:44Z'

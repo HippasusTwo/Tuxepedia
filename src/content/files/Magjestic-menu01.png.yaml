@@ -1,0 +1,20 @@
+file: /files/Magjestic-menu01.png
+illustrates:
+  monsters:
+  - magjestic
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 12363
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2023-01-19T18:15:46Z'

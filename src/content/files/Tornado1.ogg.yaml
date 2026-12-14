@@ -1,0 +1,45 @@
+file: /files/Tornado1.ogg
+illustrates:
+  monsters:
+  - tornicane
+  techniques:
+  - air_chain
+  - altitude
+  - chill_mist
+  - clairaudience
+  - cloud_aether
+  - electrical_storm
+  - firestorm
+  - fledgling
+  - gust
+  - hawk
+  - ice_storm
+  - levitate
+  - meltdown
+  - nest
+  - peregrine
+  - rust_bomb
+  - shrapnel
+  - sleep_bomb
+  - snowstorm
+  - splinter
+  - ten_thousand_feathers
+  - tornado
+  - webs_wind
+  - whirlwind
+  - wing_tip
+kinds:
+- Call
+status: main
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: From Kelvin Shadewing's [Sound Pack 1.](http://www.kelvinshadewing.net/res/sounds)
+other_categories:
+- Biting Wind
+mime: application/ogg
+bytes: 17767
+width: 0
+height: 0
+uploader: Jaskrendix
+uploaded: '2025-08-08T12:07:49Z'

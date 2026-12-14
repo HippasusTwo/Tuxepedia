@@ -1,0 +1,25 @@
+file: /files/Golnagi-back.png
+illustrates:
+  monsters:
+  - golnagi
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- JustinNuggets
+- Piacarrot
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot. Redrawn to backsprite by HippasusTwo.'
+mime: image/png
+bytes: 915
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-27T00:45:28Z'

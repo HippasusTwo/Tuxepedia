@@ -1,0 +1,19 @@
+file: /files/Pirate2.png
+illustrates:
+  trainers:
+  - pirate
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Antifarea
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/10-more-fantasy-rpg-enemies-plus-a-boss)'
+mime: image/png
+bytes: 2346
+width: 128
+height: 64
+uploader: Sanglorian
+uploaded: '2017-09-03T14:45:09Z'

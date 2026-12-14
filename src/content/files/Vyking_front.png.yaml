@@ -1,0 +1,18 @@
+file: /files/Vyking front.png
+illustrates:
+  monsters:
+  - vyking
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chickenshowman
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1030
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-01-14T23:30:47Z'

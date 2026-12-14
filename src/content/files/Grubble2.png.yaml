@@ -1,0 +1,21 @@
+file: /files/Grubble2.png
+illustrates:
+  monsters:
+  - grubble
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chairry-Art
+- Royaba
+- Spalding004
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a sprite by Spalding004 and Royaba.
+mime: image/png
+bytes: 1921
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T13:50:57Z'

@@ -1,0 +1,20 @@
+file: /files/Varmint.gif
+illustrates:
+  body_shapes:
+  - varmint
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: From the Superpowers Asset Packs.
+mime: image/gif
+bytes: 1862
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2016-07-31T03:30:42Z'

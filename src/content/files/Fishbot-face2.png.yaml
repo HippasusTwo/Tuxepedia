@@ -1,0 +1,18 @@
+file: /files/Fishbot-face2.png
+illustrates:
+  monsters:
+  - picc
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 479
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-11-19T18:03:21Z'

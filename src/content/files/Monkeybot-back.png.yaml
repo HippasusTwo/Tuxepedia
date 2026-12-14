@@ -1,0 +1,19 @@
+file: /files/Monkeybot-back.png
+illustrates:
+  monsters:
+  - mrmoswitch
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: By Sanglorian.
+mime: image/png
+bytes: 1216
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-11-19T17:28:07Z'

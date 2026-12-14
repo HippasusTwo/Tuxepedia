@@ -1,0 +1,20 @@
+file: /files/Oxifeuille-menu01.png
+illustrates:
+  monsters:
+  - oxifeuille
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: Adapted by HippasusTwo from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 321
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-08-08T09:53:30Z'

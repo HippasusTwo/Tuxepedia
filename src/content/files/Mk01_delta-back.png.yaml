@@ -1,0 +1,19 @@
+file: /files/Mk01 delta-back.png
+illustrates:
+  monsters:
+  - mk01_delta
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259)'
+mime: image/png
+bytes: 744
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-23T06:31:56Z'

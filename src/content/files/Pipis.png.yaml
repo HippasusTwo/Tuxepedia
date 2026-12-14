@@ -1,0 +1,19 @@
+file: /files/Pipis.png
+illustrates:
+  monsters:
+  - pipis
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Spalding004
+license: CC-BY-4.0
+description: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+mime: image/png
+bytes: 1205
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-26T12:03:08Z'

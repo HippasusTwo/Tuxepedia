@@ -1,0 +1,19 @@
+file: /files/Saurchin back.png
+illustrates:
+  monsters:
+  - saurchin
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite by Serpexnessie.
+mime: image/png
+bytes: 1737
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-07-09T14:34:42Z'

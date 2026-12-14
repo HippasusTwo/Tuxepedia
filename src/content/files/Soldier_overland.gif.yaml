@@ -1,0 +1,21 @@
+file: /files/Soldier overland.gif
+illustrates:
+  trainers:
+  - aviator
+  - soldier
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/gif
+bytes: 1913
+width: 16
+height: 24
+uploader: Sanglorian
+uploaded: '2016-11-07T08:09:49Z'

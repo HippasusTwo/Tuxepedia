@@ -1,0 +1,20 @@
+file: /files/Nuenflu front.png
+illustrates:
+  monsters:
+  - nuenflu
+kinds:
+- Front Sprite
+sizes:
+- 64px
+- 80px
+status: main
+credits:
+- Princess-phoenix
+license: CC-BY-SA-3.0
+description: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.
+mime: image/png
+bytes: 1477
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:16:21Z'

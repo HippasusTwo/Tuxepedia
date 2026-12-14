@@ -1,0 +1,18 @@
+file: /files/Squabbit back.png
+illustrates:
+  monsters:
+  - squabbit
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- NikitaKurylev
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1064
+width: 64
+height: 64
+uploader: NikitaKurylev
+uploaded: '2016-08-18T09:37:45Z'

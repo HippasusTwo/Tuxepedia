@@ -1,0 +1,18 @@
+file: /files/Item4.png
+illustrates:
+  items:
+  - escape_key
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 245
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:14:33Z'

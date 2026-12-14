@@ -1,0 +1,20 @@
+file: /files/Monkeybot-front.png
+illustrates:
+  monsters:
+  - mrmoswitch
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: By Cavalcadeur from a sketch by Leo.
+mime: image/png
+bytes: 2235
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-10-29T02:45:27Z'

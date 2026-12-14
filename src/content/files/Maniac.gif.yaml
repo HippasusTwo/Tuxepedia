@@ -1,0 +1,19 @@
+file: /files/Maniac.gif
+illustrates:
+  trainers:
+  - maniac
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/gif
+bytes: 2887
+width: 16
+height: 32
+uploader: Jaskrendix
+uploaded: '2023-04-18T12:13:25Z'

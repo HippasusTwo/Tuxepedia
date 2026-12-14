@@ -1,0 +1,20 @@
+file: /files/Rockat-56px.png
+illustrates:
+  monsters:
+  - rockat
+kinds:
+- Front Sprite
+sizes:
+- 56px
+status: main
+credits:
+- Leo
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Leo.
+mime: image/png
+bytes: 1456
+width: 56
+height: 56
+uploader: Sanglorian
+uploaded: '2018-07-11T09:49:10Z'

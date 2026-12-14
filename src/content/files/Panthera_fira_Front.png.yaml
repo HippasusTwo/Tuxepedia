@@ -1,0 +1,19 @@
+file: /files/Panthera fira Front.png
+illustrates:
+  monsters:
+  - pantherafira
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 865
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-04-30T12:39:44Z'

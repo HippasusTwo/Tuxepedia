@@ -1,0 +1,19 @@
+file: /files/Miaownolith face 2.png
+illustrates:
+  monsters:
+  - miaownolith
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Based heavily on a sprite by Levaine.
+mime: image/png
+bytes: 1238
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-08-28T03:20:15Z'

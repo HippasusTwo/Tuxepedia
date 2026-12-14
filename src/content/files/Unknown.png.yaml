@@ -1,0 +1,21 @@
+file: /files/Unknown.png
+illustrates:
+  monsters:
+  - topaspin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: By tamashihoshi from a design/sprite by Sandy.
+other_categories:
+- Sandy
+mime: image/png
+bytes: 555
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2021-07-06T10:13:49Z'

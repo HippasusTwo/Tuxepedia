@@ -1,0 +1,20 @@
+file: /files/Nuenflu front cgb.png
+illustrates:
+  monsters:
+  - nuenflu
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+license: CC-BY-SA-3.0
+description: CGB compatible version of ![](/files/Nuenflu%20front.png "Nuenflu_front.png")
+other_categories:
+- Basxto
+- Cgb
+mime: image/png
+bytes: 586
+width: 64
+height: 64
+uploader: Basxto
+uploaded: '2020-06-09T15:52:06Z'

@@ -1,0 +1,19 @@
+file: /files/Islfin1.png
+illustrates:
+  monsters:
+  - dollfin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Chairry-Art
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a monster by Cavalcadeur.
+mime: image/png
+bytes: 1473
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T14:41:35Z'

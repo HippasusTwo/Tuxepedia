@@ -1,0 +1,19 @@
+file: /files/Nemo01-menu01.png
+illustrates:
+  monsters:
+  - pyraminx
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 919
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:01:24Z'

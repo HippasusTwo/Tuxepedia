@@ -1,0 +1,20 @@
+file: /files/Magmortis face.png
+illustrates:
+  monsters:
+  - magmortis
+kinds:
+- Art
+- Front Sprite
+sizes:
+- 112px
+status: main
+credits:
+- OPMon
+license: CC-BY-SA-3.0
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
+mime: image/png
+bytes: 4707
+width: 100
+height: 100
+uploader: Sanglorian
+uploaded: '2018-03-31T22:08:48Z'

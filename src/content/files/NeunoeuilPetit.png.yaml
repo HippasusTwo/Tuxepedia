@@ -1,0 +1,18 @@
+file: /files/NeunoeuilPetit.png
+illustrates:
+  monsters:
+  - eyenemy
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Cavalcadeur
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 602
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-07-30T11:48:08Z'

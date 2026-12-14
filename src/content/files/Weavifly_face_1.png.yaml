@@ -1,0 +1,20 @@
+file: /files/Weavifly face 1.png
+illustrates:
+  monsters:
+  - weavifly
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from a sprite by Spalding004.
+mime: image/png
+bytes: 594
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-07-29T15:00:26Z'

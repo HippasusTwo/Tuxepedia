@@ -1,0 +1,20 @@
+file: /files/Grass front island.png
+illustrates:
+  environments:
+  - grass
+kinds:
+- Front Island
+- Back Island
+sizes:
+- 96px
+status: main
+credits:
+- Pixel32
+license: CC0-1.0
+description: Resized from pixel32's [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack)
+mime: image/png
+bytes: 1298
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2023-05-12T23:00:21Z'

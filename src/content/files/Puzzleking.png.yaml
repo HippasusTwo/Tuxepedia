@@ -1,0 +1,21 @@
+file: /files/Puzzleking.png
+illustrates:
+  monsters:
+  - puzzleking
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Davidliang
+mime: image/png
+bytes: 2742
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-15T08:50:19Z'

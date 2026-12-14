@@ -1,0 +1,22 @@
+file: /files/Tux.ogg
+illustrates:
+  monsters:
+  - tux
+kinds:
+- Call
+status: main
+credits:
+- Hyperdriveguy
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  CC BY based upon magellanic penguin: <http://www.freesound.org/people/soundbytez/sounds/111079/>'
+other_categories:
+- Soundbytez
+mime: application/ogg
+bytes: 11359
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2025-10-08T11:23:58Z'

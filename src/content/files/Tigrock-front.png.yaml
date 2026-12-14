@@ -1,0 +1,19 @@
+file: /files/Tigrock-front.png
+illustrates:
+  monsters:
+  - tigrock
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo
+mime: image/png
+bytes: 2586
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-05-19T23:54:56Z'

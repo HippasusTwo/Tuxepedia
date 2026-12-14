@@ -1,0 +1,20 @@
+file: /files/Waiter.gif
+illustrates:
+  trainers:
+  - shopkeeper
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adjusted sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/gif
+bytes: 1776
+width: 16
+height: 24
+uploader: Sanglorian
+uploaded: '2016-09-12T09:19:44Z'

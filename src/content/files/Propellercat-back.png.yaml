@@ -1,0 +1,19 @@
+file: /files/Propellercat-back.png
+illustrates:
+  monsters:
+  - propellercat
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: Fix also by tamashihoshi By tamashihoshi
+mime: image/png
+bytes: 675
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:02:32Z'

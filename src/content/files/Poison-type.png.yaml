@@ -1,0 +1,21 @@
+file: /files/Poison-type.png
+illustrates:
+  types:
+  - venom
+kinds:
+- Main Sprite
+sizes:
+- 12px
+- 16px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from a sprite in the Superpowers Asset Packs.
+mime: image/png
+bytes: 182
+width: 9
+height: 11
+uploader: Sanglorian
+uploaded: '2016-07-30T01:30:57Z'

@@ -1,0 +1,19 @@
+file: /files/Ruffalo.png
+illustrates:
+  monsters:
+  - ruffalo
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Isaiah658
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)'
+mime: image/png
+bytes: 723
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-11-13T10:39:21Z'

@@ -1,0 +1,16 @@
+file: /files/Scene.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[From OGA, CC0](https://opengameart.org/content/top-down-rpg-mockup-scene)'
+other_categories:
+- Drummyfish
+mime: image/png
+bytes: 226922
+width: 534
+height: 401
+uploader: Sanglorian
+uploaded: '2018-05-06T09:30:05Z'

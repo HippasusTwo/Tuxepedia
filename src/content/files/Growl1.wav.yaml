@@ -1,0 +1,23 @@
+file: /files/Growl1.wav
+illustrates:
+  monsters:
+  - furnursus
+  - grumpi
+  - moloch
+  - pyraminx
+  - rockat
+  - sapragon
+  - sapsnap
+kinds:
+- Call
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY-SA 3.0](https://opengameart.org/content/6-monstrous-growls)'
+other_categories:
+- Bart
+mime: audio/wav
+bytes: 367604
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2017-04-30T09:09:39Z'

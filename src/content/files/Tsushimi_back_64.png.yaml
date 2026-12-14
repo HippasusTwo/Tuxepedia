@@ -1,0 +1,19 @@
+file: /files/Tsushimi back 64.png
+illustrates:
+  monsters:
+  - tsushimi
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Lejun
+- Princess-phoenix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1028
+width: 64
+height: 64
+uploader: Lejun
+uploaded: '2021-08-12T16:07:16Z'

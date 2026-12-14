@@ -1,0 +1,20 @@
+file: /files/Muscletaur-back.png
+illustrates:
+  monsters:
+  - muscletaur
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/54-55-Bulkcow-Muscletaur-666806106)'
+mime: image/png
+bytes: 1130
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:12:19Z'

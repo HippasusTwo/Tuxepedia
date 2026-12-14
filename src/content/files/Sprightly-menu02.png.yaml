@@ -1,0 +1,20 @@
+file: /files/Sprightly-menu02.png
+illustrates:
+  monsters:
+  - sprightly
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 512
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-09-14T06:35:12Z'

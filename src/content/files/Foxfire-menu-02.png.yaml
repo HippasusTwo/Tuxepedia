@@ -1,0 +1,20 @@
+file: /files/Foxfire-menu-02.png
+illustrates:
+  monsters:
+  - foxfire
+  - foxko
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: By Sanglorian
+mime: image/png
+bytes: 1071
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T04:59:49Z'

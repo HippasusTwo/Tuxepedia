@@ -1,0 +1,21 @@
+file: /files/Rocktot-back.png
+illustrates:
+  monsters:
+  - rocktot
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Manual fusion by Sanglorian from the original front sprites.
+other_categories:
+- Fusion
+mime: image/png
+bytes: 835
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T08:07:28Z'

@@ -1,0 +1,20 @@
+file: /files/Turnipper-face2.png
+illustrates:
+  monsters:
+  - turnipper
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Levaine
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite by Levaine.
+mime: image/png
+bytes: 629
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2019-12-03T07:04:58Z'

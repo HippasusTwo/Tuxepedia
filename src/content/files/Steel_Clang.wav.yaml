@@ -1,0 +1,27 @@
+file: /files/Steel Clang.wav
+illustrates:
+  monsters:
+  - arthrobolt
+  - bolt
+  - boltnu
+  - hydrone
+  - mk01_delta
+  - mk01_proto
+  - nut
+  - viviteel
+kinds:
+- Call
+status: main
+credits:
+- Superpowers Asset Packs
+license: CC0-1.0
+description: 'CC0
+
+
+  Original name: 4.wav'
+mime: audio/wav
+bytes: 13934
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2017-04-30T08:17:25Z'

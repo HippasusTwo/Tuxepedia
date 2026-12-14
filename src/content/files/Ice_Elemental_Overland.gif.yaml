@@ -1,0 +1,19 @@
+file: /files/Ice Elemental Overland.gif
+illustrates:
+  monsters:
+  - foofle
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-ice-elemental-small)'
+other_categories:
+- PixElthen
+mime: image/gif
+bytes: 327
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2019-04-21T05:29:07Z'

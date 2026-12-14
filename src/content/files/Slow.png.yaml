@@ -1,0 +1,19 @@
+file: /files/Slow.png
+illustrates:
+  conditions:
+  - stuck
+kinds:
+- Main Sprite
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
+other_categories:
+- OwlishMedia
+mime: image/png
+bytes: 453
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2018-07-01T14:26:44Z'

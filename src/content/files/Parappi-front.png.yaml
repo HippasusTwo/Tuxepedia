@@ -1,0 +1,21 @@
+file: /files/Parappi-front.png
+illustrates:
+  monsters:
+  - parappi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- FrozenFeather
+- Jaskrendix
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix
+mime: image/png
+bytes: 959
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-02-18T07:34:50Z'

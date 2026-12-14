@@ -1,0 +1,19 @@
+file: /files/Tumblequill.png
+illustrates:
+  monsters:
+  - tumblequill
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA](https://forum.tuxemon.org/thread.php?pid=1849)'
+mime: image/png
+bytes: 1338
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-03-13T00:21:03Z'

@@ -1,0 +1,20 @@
+file: /files/Lambert3.png
+illustrates:
+  monsters:
+  - moloch
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Chairry-Art
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a sprite by Sanglorian.
+mime: image/png
+bytes: 2556
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-09-26T10:26:10Z'

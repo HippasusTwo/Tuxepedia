@@ -1,0 +1,23 @@
+file: /files/Microbe.png
+illustrates:
+  monsters:
+  - primordia
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- JaskRendix
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Primordia was named by JaskRendix, sprite is by me.'
+mime: image/png
+bytes: 944
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-15T07:27:38Z'

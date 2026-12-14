@@ -1,0 +1,19 @@
+file: /files/Spyder bite.png
+illustrates:
+  conditions:
+  - spyder_bite
+kinds:
+- Main Sprite
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/2d-spider-animated)'
+other_categories:
+- SpinachChicken
+mime: image/png
+bytes: 176
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2018-05-27T04:33:54Z'

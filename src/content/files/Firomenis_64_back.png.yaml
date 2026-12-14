@@ -1,0 +1,23 @@
+file: /files/Firomenis 64 back.png
+illustrates:
+  monsters:
+  - firomenis
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Princess-phoenix
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.
+
+
+  Sprite modified by Sanglorian to convert it from an 80x80px sprite to a 64x64px one.'
+mime: image/png
+bytes: 1744
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-12-14T12:24:59Z'

@@ -1,0 +1,20 @@
+file: /files/Ninjasmine-menu01.png
+illustrates:
+  monsters:
+  - ninjasmine
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- OPMon
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 482
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-09-17T15:02:47Z'

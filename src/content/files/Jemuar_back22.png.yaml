@@ -1,0 +1,19 @@
+file: /files/Jemuar back22.png
+illustrates:
+  monsters:
+  - jemuar
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Farwater
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 1008
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2022-09-07T11:48:42Z'

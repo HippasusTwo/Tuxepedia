@@ -1,0 +1,24 @@
+file: /files/Night grass island front.png
+illustrates:
+  environments:
+  - night_grass
+kinds:
+- Front Island
+- Back Island
+sizes:
+- 96px
+status: main
+credits:
+- Pixel32
+- Sanglorian
+license: CC0-1.0
+description: '## Summary
+
+
+  Resized and recolored from pixel32''s [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack) by Sanglorian.'
+mime: image/png
+bytes: 1284
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2026-05-10T13:07:52Z'

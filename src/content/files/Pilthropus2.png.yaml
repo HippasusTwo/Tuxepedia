@@ -1,0 +1,18 @@
+file: /files/Pilthropus2.png
+illustrates:
+  monsters:
+  - pilthropus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Tricoelacanth
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1280
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-07-17T23:28:25Z'

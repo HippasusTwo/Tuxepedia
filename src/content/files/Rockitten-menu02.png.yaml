@@ -1,0 +1,19 @@
+file: /files/Rockitten-menu02.png
+illustrates:
+  monsters:
+  - rockitten
+kinds:
+- Menu Sprite 2
+sizes:
+- 24px
+status: main
+license: CC-BY-SA-3.0
+description: By ShadowApex.
+other_categories:
+- ShadowApex
+mime: image/png
+bytes: 510
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:06:28Z'

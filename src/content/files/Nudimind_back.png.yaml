@@ -1,0 +1,19 @@
+file: /files/Nudimind back.png
+illustrates:
+  monsters:
+  - nudimind
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Based on a sprite by Levaine.
+mime: image/png
+bytes: 1508
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-10-22T09:26:24Z'

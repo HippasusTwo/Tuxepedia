@@ -1,0 +1,22 @@
+file: /files/Ghost Trainer.png
+illustrates:
+  trainers:
+  - ghost
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'Our wiki can''t deal with transparencies in GIFs, so here''s the sheet as a PNG.
+
+
+  A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.'
+mime: image/png
+bytes: 467
+width: 48
+height: 96
+uploader: Sanglorian
+uploaded: '2016-09-10T23:55:36Z'

@@ -1,0 +1,20 @@
+file: /files/Howl-back.png
+illustrates:
+  monsters:
+  - howl
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Isaiah658
+- Jaskrendix
+license: CC0-1.0
+description: Adapted by Jaskrendix [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
+mime: image/png
+bytes: 10193
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-02-12T08:17:53Z'

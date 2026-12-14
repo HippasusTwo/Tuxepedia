@@ -1,0 +1,22 @@
+file: /files/Metal.png
+illustrates:
+  types:
+  - metal
+kinds:
+- Main Sprite
+sizes:
+- 12px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from ![](/files/6.png "6.png")
+other_categories:
+- Steel
+mime: image/png
+bytes: 561
+width: 12
+height: 12
+uploader: Sanglorian
+uploaded: '2025-08-10T01:58:29Z'

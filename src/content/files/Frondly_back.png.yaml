@@ -1,0 +1,19 @@
+file: /files/Frondly back.png
+illustrates:
+  monsters:
+  - frondly
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Based on the front sprite by Levaine.
+mime: image/png
+bytes: 2268
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-10-30T11:05:53Z'

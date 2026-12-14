@@ -1,0 +1,19 @@
+file: /files/Rockat-back.png
+illustrates:
+  monsters:
+  - rockat
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 1868
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:06:10Z'

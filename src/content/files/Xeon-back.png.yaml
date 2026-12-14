@@ -1,0 +1,22 @@
+file: /files/Xeon-back.png
+illustrates:
+  monsters:
+  - xeon
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Redshrike
+license: CC-BY-3.0
+description: '[CC BY 3.0 on OGA](https://opengameart.org/content/xeon-ultimate-smash-friends)'
+other_categories:
+- Bart
+mime: image/png
+bytes: 1089
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:06:41Z'

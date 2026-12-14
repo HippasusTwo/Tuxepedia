@@ -1,0 +1,23 @@
+file: /files/Penguin back.png
+illustrates:
+  trainers:
+  - tux_fan
+kinds:
+- Back Sprite
+sizes:
+- 128px
+status: alternative
+credits:
+- HippasusTwo
+- JaskRendix
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  By JaskRendix.'
+mime: image/png
+bytes: 1417
+width: 64
+height: 125
+uploader: Sanglorian
+uploaded: '2025-07-27T04:04:19Z'

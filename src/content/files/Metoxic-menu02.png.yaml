@@ -1,0 +1,20 @@
+file: /files/Metoxic-menu02.png
+illustrates:
+  monsters:
+  - metoxic
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: Adapted by HippasusTwo from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 305
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-08-10T06:41:58Z'

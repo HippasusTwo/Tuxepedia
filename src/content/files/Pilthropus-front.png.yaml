@@ -1,0 +1,18 @@
+file: /files/Pilthropus-front.png
+illustrates:
+  monsters:
+  - pilthropus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tricoelacanth
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1746
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-03-03T14:28:18Z'

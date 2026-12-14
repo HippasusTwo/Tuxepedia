@@ -1,0 +1,22 @@
+file: /files/Squid.gif
+illustrates:
+  monsters:
+  - manosting
+  - nudikill
+  - skwib
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: From the Superpowers Asset Packs.
+mime: image/gif
+bytes: 1903
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2017-04-24T13:56:16Z'

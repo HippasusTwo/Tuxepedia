@@ -1,0 +1,20 @@
+file: /files/Ninjasmine-back.png
+illustrates:
+  monsters:
+  - ninjasmine
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- OPMon
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 951
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2024-09-16T01:18:28Z'

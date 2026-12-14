@@ -1,0 +1,19 @@
+file: /files/Nut-back.png
+illustrates:
+  monsters:
+  - nut
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- TacoBot
+license: CC-BY-SA-3.0
+description: By TacoBot.
+mime: image/png
+bytes: 521
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:16:25Z'

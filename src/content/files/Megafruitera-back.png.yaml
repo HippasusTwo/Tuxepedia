@@ -1,0 +1,19 @@
+file: /files/Megafruitera-back.png
+illustrates:
+  monsters:
+  - megafruitera
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: By HippasusTwo
+mime: image/png
+bytes: 1353
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-08-04T07:31:46Z'

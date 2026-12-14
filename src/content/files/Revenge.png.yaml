@@ -1,0 +1,24 @@
+file: /files/Revenge.png
+illustrates:
+  conditions:
+  - revenge
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC BY 3.0](https://opengameart.org/content/140-military-icons-set-fixed)'
+other_categories:
+- AngryMeteor.com
+mime: image/png
+bytes: 257
+width: 9
+height: 9
+uploader: Sanglorian
+uploaded: '2023-06-15T13:16:01Z'

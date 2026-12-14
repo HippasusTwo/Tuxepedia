@@ -1,0 +1,20 @@
+file: /files/Grumpi face2.png
+illustrates:
+  monsters:
+  - grumpi
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from front sprite by Cavalcadeur.
+mime: image/png
+bytes: 448
+width: 24
+height: 23
+uploader: Sanglorian
+uploaded: '2019-04-06T00:37:32Z'

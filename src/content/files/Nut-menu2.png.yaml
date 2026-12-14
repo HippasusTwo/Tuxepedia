@@ -1,0 +1,19 @@
+file: /files/Nut-menu2.png
+illustrates:
+  monsters:
+  - nut
+kinds:
+- Menu Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- TacoBot
+license: CC-BY-SA-3.0
+description: By TacoBot.
+mime: image/png
+bytes: 317
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:16:34Z'

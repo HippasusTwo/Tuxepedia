@@ -1,0 +1,16 @@
+file: /files/Teddisun-back.png
+illustrates:
+  monsters:
+  - teddisun
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1015
+width: 64
+height: 64
+uploader: LeogamesFun
+uploaded: '2023-04-05T22:15:25Z'

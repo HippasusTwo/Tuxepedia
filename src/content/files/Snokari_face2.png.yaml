@@ -1,0 +1,20 @@
+file: /files/Snokari face2.png
+illustrates:
+  monsters:
+  - snokari
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from back sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 271
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2019-04-06T02:35:51Z'

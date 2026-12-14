@@ -1,0 +1,20 @@
+file: /files/Nut 48px.png
+illustrates:
+  monsters:
+  - nut
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Sanglorian
+- TacoBot
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by TacoBot.
+mime: image/png
+bytes: 611
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-08T13:48:17Z'

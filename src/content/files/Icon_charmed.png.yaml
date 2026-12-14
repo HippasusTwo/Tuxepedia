@@ -1,0 +1,19 @@
+file: /files/Icon charmed.png
+illustrates:
+  conditions:
+  - charmed
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 139
+width: 9
+height: 9
+uploader: Sanglorian
+uploaded: '2025-07-31T09:18:31Z'

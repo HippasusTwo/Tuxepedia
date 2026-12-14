@@ -1,0 +1,19 @@
+file: /files/Samuraibug-front.png
+illustrates:
+  monsters:
+  - bugnin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Cavalcadeur
+license: CC-BY-SA-3.0
+description: By Cavalcadeur
+mime: image/png
+bytes: 1430
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:17:44Z'

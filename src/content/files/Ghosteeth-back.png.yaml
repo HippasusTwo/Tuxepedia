@@ -1,0 +1,19 @@
+file: /files/Ghosteeth-back.png
+illustrates:
+  monsters:
+  - ghosteeth
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: By tamashihoshi
+mime: image/png
+bytes: 423
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-30T01:34:32Z'

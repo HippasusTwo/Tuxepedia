@@ -1,0 +1,21 @@
+file: /files/Snow front island.png
+illustrates:
+  environments:
+  - snow
+kinds:
+- Front Island
+- Back Island
+sizes:
+- 96px
+status: main
+credits:
+- Mircea Kitsune
+- Pixel32
+license: CC0-1.0
+description: Resized and recoloured from pixel32's [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack).
+mime: image/png
+bytes: 1777
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2023-05-15T13:10:23Z'

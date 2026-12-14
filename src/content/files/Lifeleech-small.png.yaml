@@ -1,0 +1,23 @@
+file: /files/Lifeleech-small.png
+illustrates:
+  conditions:
+  - lifeleech
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from a sprite in the Superpowers Asset Packs.'
+mime: image/png
+bytes: 202
+width: 8
+height: 8
+uploader: Sanglorian
+uploaded: '2023-05-04T12:41:04Z'

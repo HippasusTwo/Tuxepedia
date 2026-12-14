@@ -1,0 +1,18 @@
+file: /files/Pilthropus-back.png
+illustrates:
+  monsters:
+  - pilthropus
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tricoelacanth
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1857
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-03-03T14:28:38Z'

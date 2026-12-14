@@ -1,0 +1,20 @@
+file: /files/TumbleBee-back.png
+illustrates:
+  monsters:
+  - tumblebee
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite by Cavalcadeur.
+mime: image/png
+bytes: 964
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-05-17T12:48:35Z'

@@ -1,0 +1,19 @@
+file: /files/Tigrock-back.png
+illustrates:
+  monsters:
+  - tigrock
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 1639
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-29T15:05:28Z'

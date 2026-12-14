@@ -1,0 +1,24 @@
+file: /files/Pantherafira-menu01-Hipp.png
+illustrates:
+  monsters:
+  - pantherafira
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: alternative
+credits:
+- Catch Challenger
+- HippasusTwo
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Resized by Sanglorian and adapted by HippasusTwo from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.'
+mime: image/png
+bytes: 590
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2024-01-04T05:41:18Z'

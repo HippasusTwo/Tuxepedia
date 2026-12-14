@@ -1,0 +1,23 @@
+file: /files/Poisoned-small.png
+illustrates:
+  conditions:
+  - poisoned
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from a sprite in the Superpowers Asset Packs.'
+mime: image/png
+bytes: 199
+width: 7
+height: 9
+uploader: Sanglorian
+uploaded: '2023-05-08T12:23:02Z'

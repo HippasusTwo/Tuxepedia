@@ -1,0 +1,21 @@
+file: /files/Wendigger-back.png
+illustrates:
+  monsters:
+  - wendigger
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- DarkySG
+- HippasusTwo
+- Levaine
+license: CC-BY-SA-3.0
+description: Adapted by HippasusTwo, from Levaine, using art by DarkySG as a base.
+mime: image/png
+bytes: 1410
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-08-08T10:08:45Z'

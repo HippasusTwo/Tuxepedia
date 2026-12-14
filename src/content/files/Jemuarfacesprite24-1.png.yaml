@@ -1,0 +1,19 @@
+file: /files/Jemuarfacesprite24-1.png
+illustrates:
+  monsters:
+  - jemuar
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Farwater
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 12414
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2022-09-07T11:48:22Z'

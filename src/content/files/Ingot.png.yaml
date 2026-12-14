@@ -1,0 +1,19 @@
+file: /files/Ingot.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the Superpowers Asset Packs.
+other_categories:
+- Ingot
+mime: image/png
+bytes: 314
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:14:28Z'

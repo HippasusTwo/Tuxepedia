@@ -1,0 +1,20 @@
+file: /files/Mauai-menu02.png
+illustrates:
+  monsters:
+  - mauai
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Chairry-Art
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Chairry-Art.
+mime: image/png
+bytes: 15269
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2023-01-26T07:34:02Z'

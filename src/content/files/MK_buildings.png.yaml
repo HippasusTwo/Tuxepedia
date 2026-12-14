@@ -1,0 +1,18 @@
+file: /files/MK buildings.png
+kinds:
+- Tilesheet
+credits:
+- Kelvin Shadewing
+- Mircea Kitsune
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'Adapted from [Buildings and Features](https://wiki.tuxemon.org/index.php?title=File:Buildings_and_Features_-_Kelvin_Shadewing.png) and [Doors](https://wiki.tuxemon.org/index.php?title=File:Doors_-_Kelvin_Shadewing.png) by Kelvin Shadewing
+
+
+  Hospital adapted by Sanglorian.'
+mime: image/png
+bytes: 19690
+width: 512
+height: 448
+uploader: Sanglorian
+uploaded: '2020-10-11T12:23:28Z'

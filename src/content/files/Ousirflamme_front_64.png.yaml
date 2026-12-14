@@ -1,0 +1,19 @@
+file: /files/Ousirflamme front 64.png
+illustrates:
+  monsters:
+  - furnursus
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- OPMon
+license: CC-BY-SA-3.0
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
+mime: image/png
+bytes: 2025
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-03-31T22:17:51Z'

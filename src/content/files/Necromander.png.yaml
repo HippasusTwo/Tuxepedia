@@ -1,0 +1,19 @@
+file: /files/Necromander.png
+illustrates:
+  monsters:
+  - necromander
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/27-Necromander-665603896)'
+mime: image/png
+bytes: 1817
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T14:26:05Z'

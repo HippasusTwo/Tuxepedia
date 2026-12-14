@@ -1,0 +1,31 @@
+file: /files/X attack.gif
+illustrates:
+  techniques:
+  - evasion
+  - gust
+  - mending
+  - muck
+  - pit
+  - saber
+  - shapechange
+  - strangulation
+  - terror
+  - time_crisis
+  - undertaker
+kinds:
+- Technique Animation
+sizes:
+- 64px
+status: main
+credits:
+- Josepharaoh99
+license: CC-BY-SA-3.0
+description: Animation by josepharaoh99 and created for the Tuxemon project.
+other_categories:
+- Used Technique Animation
+mime: image/gif
+bytes: 1138
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2016-07-30T00:49:22Z'

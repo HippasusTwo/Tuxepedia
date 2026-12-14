@@ -1,0 +1,19 @@
+file: /files/Frog.gif
+illustrates:
+  body_shapes:
+  - polliwog
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+license: CC0-1.0
+description: '[CC0 on OGA](https://opengameart.org/content/platformer-baddies)'
+other_categories:
+- GrafxKid
+mime: image/gif
+bytes: 520
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2017-04-11T09:52:57Z'

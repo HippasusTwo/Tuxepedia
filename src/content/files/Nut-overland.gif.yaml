@@ -1,0 +1,21 @@
+file: /files/Nut-overland.gif
+illustrates:
+  monsters:
+  - arthrobolt
+  - bolt
+  - nut
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/gif
+bytes: 1802
+width: 16
+height: 32
+uploader: HippasusTwo
+uploaded: '2025-01-19T00:26:14Z'

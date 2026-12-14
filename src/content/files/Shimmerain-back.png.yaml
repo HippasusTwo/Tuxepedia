@@ -1,0 +1,19 @@
+file: /files/Shimmerain-back.png
+illustrates:
+  monsters:
+  - shimmerain
+kinds:
+- Back Sprite
+sizes:
+- 64px
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 16016
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-01-19T18:58:12Z'

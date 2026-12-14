@@ -1,0 +1,20 @@
+file: /files/Mystikapi-face1.png
+illustrates:
+  monsters:
+  - mystikapi
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Fauxlens
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprited by Sanglorian from the art by fauxlens.
+mime: image/png
+bytes: 985
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2019-11-30T05:00:17Z'

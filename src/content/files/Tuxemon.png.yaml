@@ -1,0 +1,23 @@
+file: /files/Tuxemon.png
+illustrates:
+  trainers:
+  - pro
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- DOGMATICAL
+- David Revoy
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Commissioned from DOGMATICAL by Sanglorian from [CC BY art by David Revoy](https://wiki.tuxemon.org/index.php?title=File:Handball-characters.png).'
+mime: image/png
+bytes: 1826
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2023-04-28T22:20:58Z'

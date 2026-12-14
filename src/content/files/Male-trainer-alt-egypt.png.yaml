@@ -1,0 +1,18 @@
+file: /files/Male-trainer-alt-egypt.png
+illustrates:
+  trainers:
+  - desert_trainer_male
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1468
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-08-19T11:37:30Z'

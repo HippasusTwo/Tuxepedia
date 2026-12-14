@@ -1,0 +1,20 @@
+file: /files/Water front island.png
+illustrates:
+  environments:
+  - water_environment
+kinds:
+- Front Island
+- Back Island
+sizes:
+- 96px
+status: main
+license: CC-BY-SA-3.0
+description: Resized from Yar's [CC BY on OGA sprites](https://opengameart.org/content/isometric-64x64-outside-tileset).
+other_categories:
+- Yar
+mime: image/png
+bytes: 829
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2023-05-16T12:40:07Z'

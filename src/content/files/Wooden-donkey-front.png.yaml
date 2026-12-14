@@ -1,0 +1,19 @@
+file: /files/Wooden-donkey-front.png
+illustrates:
+  monsters:
+  - duntree
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Cavalcadeur
+license: CC-BY-SA-3.0
+description: By Cavalcadeur.
+mime: image/png
+bytes: 2103
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:24:54Z'

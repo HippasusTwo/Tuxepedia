@@ -1,0 +1,23 @@
+file: /files/Fluttaflap-new.png
+illustrates:
+  monsters:
+  - fluttaflap
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Giovani rubio
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Sprited by Sanglorian from the art by giovani_rubio'
+mime: image/png
+bytes: 1831
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2023-12-17T07:41:59Z'

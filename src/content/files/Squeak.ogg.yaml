@@ -1,0 +1,32 @@
+file: /files/Squeak.ogg
+illustrates:
+  techniques:
+  - ants
+  - blood_nets
+  - blossom
+  - clamp_on
+  - constrict
+  - evasion
+  - kraken
+  - lick_lash
+  - needle
+  - proboscis
+  - pseudopod
+  - sleeping_powder
+  - sting
+  - take_cover
+  - tonguespear
+  - web
+kinds:
+- Call
+status: main
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: From Kelvin Shadewing's [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
+mime: application/ogg
+bytes: 11625
+width: 0
+height: 0
+uploader: Jaskrendix
+uploaded: '2025-08-08T12:07:54Z'

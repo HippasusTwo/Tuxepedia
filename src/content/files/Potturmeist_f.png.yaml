@@ -1,0 +1,19 @@
+file: /files/Potturmeist f.png
+illustrates:
+  monsters:
+  - potturmeist
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Kohari nk
+license: CC-BY-SA-3.0
+description: Commissioned by Sanglorian. Based on art by fauxlens.
+mime: image/png
+bytes: 1334
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2021-03-05T03:50:23Z'

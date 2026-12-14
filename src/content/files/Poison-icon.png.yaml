@@ -1,0 +1,17 @@
+file: /files/Poison-icon.png
+illustrates:
+  conditions:
+  - wasting
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+license: CC-BY-SA-3.0
+description: Unknown artist. Found in Tuxemon code.
+mime: image/png
+bytes: 217
+width: 7
+height: 7
+uploader: Sanglorian
+uploaded: '2016-07-31T01:41:25Z'

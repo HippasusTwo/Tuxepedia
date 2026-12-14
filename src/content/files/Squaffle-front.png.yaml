@@ -1,0 +1,18 @@
+file: /files/Squaffle-front.png
+illustrates:
+  monsters:
+  - squaffle
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1489
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-09-18T06:36:08Z'

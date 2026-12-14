@@ -1,0 +1,18 @@
+file: /files/Prophetoise-back.png
+illustrates:
+  monsters:
+  - prophetoise
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chickenshowman
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1280
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-01-09T09:13:37Z'

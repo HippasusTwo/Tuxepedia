@@ -1,0 +1,19 @@
+file: /files/Lambert-overland.gif
+illustrates:
+  monsters:
+  - lambert
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/gif
+bytes: 2575
+width: 16
+height: 32
+uploader: HippasusTwo
+uploaded: '2025-01-19T00:20:41Z'

@@ -1,0 +1,17 @@
+file: /files/Musydra llm.png
+illustrates:
+  monsters:
+  - musydra
+kinds:
+- Art
+status: alternative
+credits:
+- SingingMagpie
+license: CC-BY-SA-3.0
+description: Original illustrations by [Musydra](https://wiki.tuxemon.org/File:Musydra.jpg) were enhanced into realistic visuals using a large language model (LLM).
+mime: image/png
+bytes: 37579
+width: 512
+height: 768
+uploader: Jaskrendix
+uploaded: '2025-08-20T05:16:35Z'

@@ -1,0 +1,19 @@
+file: /files/Panthera fira Back 64.png
+illustrates:
+  monsters:
+  - pantherafira
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Adapted for 64px by Sanglorian.
+mime: image/png
+bytes: 655
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-05-23T12:37:36Z'

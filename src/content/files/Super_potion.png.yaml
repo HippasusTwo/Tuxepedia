@@ -1,0 +1,19 @@
+file: /files/Super potion.png
+illustrates:
+  items:
+  - super_potion
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+license: CC0-1.0
+description: '[CC0](http://opengameart.org/content/potions-3)'
+other_categories:
+- Programmer16
+mime: image/png
+bytes: 505
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:19:15Z'

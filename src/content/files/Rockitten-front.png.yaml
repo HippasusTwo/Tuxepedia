@@ -1,0 +1,18 @@
+file: /files/Rockitten-front.png
+illustrates:
+  monsters:
+  - rockitten
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+license: CC-BY-SA-3.0
+other_categories:
+- ShadowApex
+mime: image/png
+bytes: 819
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:06:17Z'

@@ -1,0 +1,20 @@
+file: /files/Volconey-back.png
+illustrates:
+  monsters:
+  - volconey
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix, from the sprite by Spalding004.
+mime: image/png
+bytes: 1182
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2023-04-29T11:56:23Z'

@@ -1,0 +1,18 @@
+file: /files/Swim.png
+illustrates:
+  trainers:
+  - adventurer
+  - heroine
+kinds:
+- Other Sprite
+status: alternative
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 568
+width: 48
+height: 96
+uploader: Sanglorian
+uploaded: '2016-07-30T13:05:08Z'

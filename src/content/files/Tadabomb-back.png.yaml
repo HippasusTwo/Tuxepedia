@@ -1,0 +1,19 @@
+file: /files/Tadabomb-back.png
+illustrates:
+  monsters:
+  - tadabomb
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 860
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2026-05-10T08:22:48Z'

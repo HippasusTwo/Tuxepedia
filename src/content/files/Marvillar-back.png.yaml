@@ -1,0 +1,18 @@
+file: /files/Marvillar-back.png
+illustrates:
+  monsters:
+  - marvillar
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 758
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-08-04T07:15:38Z'

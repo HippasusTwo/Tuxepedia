@@ -1,0 +1,20 @@
+file: /files/Tarpeur evolutionback.png
+illustrates:
+  monsters:
+  - vigueur
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Updated by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 478
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-08-18T12:33:29Z'

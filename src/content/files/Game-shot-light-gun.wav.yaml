@@ -1,0 +1,22 @@
+file: /files/Game-shot-light-gun.wav
+illustrates:
+  monsters:
+  - av8r
+  - botbot
+  - fancair
+  - k9
+  - komoduel
+  - mrmoswitch
+kinds:
+- Call
+status: main
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[CC0](https://www.freesound.org/people/josepharaoh99/sounds/353624/)'
+mime: audio/wav
+bytes: 60964
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2016-09-16T23:56:48Z'

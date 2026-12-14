@@ -1,0 +1,20 @@
+file: /files/Forthrobo-back.png
+illustrates:
+  monsters:
+  - forthrobo
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chairry-Art
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Sprited by Chairry-Art, based on a monster by josepharaoh99.
+mime: image/png
+bytes: 902
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:18:39Z'

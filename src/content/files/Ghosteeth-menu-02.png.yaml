@@ -1,0 +1,20 @@
+file: /files/Ghosteeth-menu-02.png
+illustrates:
+  monsters:
+  - ghosteeth
+kinds:
+- Face Sprite 2
+- Menu Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: By tamashihoshi
+mime: image/png
+bytes: 173
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T04:59:56Z'

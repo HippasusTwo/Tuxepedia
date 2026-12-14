@@ -1,0 +1,19 @@
+file: /files/Vulpyre-back.png
+illustrates:
+  monsters:
+  - vulpyre
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: Sprited by HippasusTwo, based on monsters by Leo.
+mime: image/png
+bytes: 2646
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-01-07T12:41:58Z'

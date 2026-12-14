@@ -1,0 +1,19 @@
+file: /files/Muscletaur.png
+illustrates:
+  monsters:
+  - muscletaur
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/54-55-Bulkcow-Muscletaur-666806106)'
+mime: image/png
+bytes: 2316
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T12:16:26Z'

@@ -1,0 +1,19 @@
+file: /files/Revive.png
+illustrates:
+  items:
+  - revive
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: alternative
+credits:
+- Ryanhanli
+license: CC-BY-SA-3.0
+description: '[Source](https://github.com/Tuxemon/Tuxemon/pull/784/files#diff-5dc4548a73bed01e9154f3bc74a9f74e)'
+mime: image/png
+bytes: 1443
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-05-11T14:10:07Z'

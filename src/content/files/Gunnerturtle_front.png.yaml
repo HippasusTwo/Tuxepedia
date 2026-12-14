@@ -1,0 +1,20 @@
+file: /files/Gunnerturtle front.png
+illustrates:
+  monsters:
+  - embazook
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Josepharaoh99
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted from josepharaoh99's sprite by Sanglorian.
+mime: image/png
+bytes: 1939
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-24T03:12:24Z'

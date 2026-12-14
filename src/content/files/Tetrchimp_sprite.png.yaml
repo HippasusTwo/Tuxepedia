@@ -1,0 +1,19 @@
+file: /files/Tetrchimp sprite.png
+illustrates:
+  monsters:
+  - tetrchimp
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Involuntary Twitch
+license: CC-BY-SA-3.0
+description: 'Commissioned by Sanglorian from Involuntary Twitch. Watch making of: <https://www.twitch.tv/videos/461655781#%23>'
+mime: image/png
+bytes: 1022
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-08-06T13:13:02Z'

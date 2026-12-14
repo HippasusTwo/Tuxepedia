@@ -1,0 +1,21 @@
+file: /files/Vyking naked.png
+illustrates:
+  monsters:
+  - vyking
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+variant: true
+credits:
+- Chickenshowman
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Sprite by Chickenshowman. Modified by Sanglorian.
+mime: image/png
+bytes: 1385
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-03-30T20:51:52Z'

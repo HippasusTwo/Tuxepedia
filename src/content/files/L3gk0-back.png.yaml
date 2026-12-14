@@ -1,0 +1,21 @@
+file: /files/L3gk0-back.png
+illustrates:
+  monsters:
+  - l3gk0
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Based on <a href="Legko" class="wikilink" title="Legko">Legko</a>.
+other_categories:
+- Glitch
+mime: image/png
+bytes: 12470
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-10-07T12:21:44Z'

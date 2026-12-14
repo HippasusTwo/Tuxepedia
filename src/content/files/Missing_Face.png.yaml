@@ -1,0 +1,27 @@
+file: /files/Missing Face.png
+illustrates:
+  monsters:
+  - bearloch
+  - chrome_robo
+  - dark_robo
+  - mk01_alpha
+  - mk01_beta
+  - shade
+  - xeon
+  - xeon_2
+kinds:
+- Face Sprite 1
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+license: CC-BY-SA-3.0
+description: Cropped from [this file](https://wiki.tuxemon.org/index.php?title=File:Missing.png)
+other_categories:
+- Birb Robo
+mime: image/png
+bytes: 244
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-10-17T13:49:15Z'

@@ -1,0 +1,20 @@
+file: /files/Gastronium-front.png
+illustrates:
+  monsters:
+  - gastronium
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- WDFA-Final
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix.
+mime: image/png
+bytes: 934
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-09-14T06:38:42Z'

@@ -1,0 +1,19 @@
+file: /files/Grunsel-back.png
+illustrates:
+  monsters:
+  - grunsel
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Kyu
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 664
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-26T06:32:59Z'

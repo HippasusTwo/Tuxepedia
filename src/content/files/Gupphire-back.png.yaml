@@ -1,0 +1,25 @@
+file: /files/Gupphire-back.png
+illustrates:
+  monsters:
+  - gupphire
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- JustinNuggets
+- Piacarrot
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Redrawn into backsprite by Hippasus. Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot.'
+mime: image/png
+bytes: 821
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-27T00:23:17Z'

@@ -1,0 +1,19 @@
+file: /files/Nemo01-front.png
+illustrates:
+  monsters:
+  - pyraminx
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 4090
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:01:23Z'

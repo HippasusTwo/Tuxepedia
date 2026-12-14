@@ -1,0 +1,21 @@
+file: /files/Small.png
+illustrates:
+  monsters:
+  - elofly
+  - elostorm
+  - elowind
+kinds:
+- Menu Sprite 1
+sizes:
+- 32px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 254
+width: 32
+height: 32
+uploader: Sanglorian
+uploaded: '2016-07-30T23:24:17Z'

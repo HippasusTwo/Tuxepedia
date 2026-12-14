@@ -1,0 +1,24 @@
+file: /files/Spyderbite-small.png
+illustrates:
+  conditions:
+  - spyder_bite
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC0-1.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC0 on OGA](https://opengameart.org/content/2d-spider-animated)'
+other_categories:
+- SpinachChicken
+mime: image/png
+bytes: 150
+width: 9
+height: 6
+uploader: Sanglorian
+uploaded: '2023-05-03T13:09:51Z'

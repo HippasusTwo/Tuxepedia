@@ -1,0 +1,25 @@
+file: /files/MK objects.png
+illustrates:
+  monsters:
+  - budaye
+  - dragarbor
+  - fruitera
+  - legko
+kinds:
+- Tilesheet
+- Other Sprite
+status: alternative
+credits:
+- Isaiah658
+- Kelvin Shadewing
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: Adapted from [Buildings and Features](https://wiki.tuxemon.org/index.php?title=File:Buildings_and_Features_-_Kelvin_Shadewing.png) by Kelvin Shadewing, [Truck](https://wiki.tuxemon.org/index.php?title=File:Truck-red-all.png) and [Car](https://wiki.tuxemon.org/index.php?title=File:Car,_Black_by_Isaiah658.png) by Isaiah658, [Roguelike City](https://wiki.tuxemon.org/index.php?title=File:RoguelikeCity_magenta.png) by Kenney and <a href="Dragarbor" class="wikilink" title="Dragarbor">Dragarbor</a>, <a href="Legko" class="wikilink" title="Legko">Legko</a>, <a href="Budaye" class="wikilink" title="Budaye">Budaye</a> and <a href="Fruitera" class="wikilink" title="Fruitera">Fruitera</a>.
+other_categories:
+- Kenney
+mime: image/png
+bytes: 37470
+width: 512
+height: 256
+uploader: Sanglorian
+uploaded: '2020-10-07T12:41:51Z'

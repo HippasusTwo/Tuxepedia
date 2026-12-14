@@ -1,0 +1,19 @@
+file: /files/Image2.png
+illustrates:
+  monsters:
+  - rockitten
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Zughy
+mime: image/png
+bytes: 7255
+width: 487
+height: 202
+uploader: Sanglorian
+uploaded: '2022-09-07T11:34:00Z'

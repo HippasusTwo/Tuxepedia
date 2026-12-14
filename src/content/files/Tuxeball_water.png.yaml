@@ -1,0 +1,19 @@
+file: /files/Tuxeball water.png
+illustrates:
+  items:
+  - water_tuxeball
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Tamashihoshi
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 465
+width: 24
+height: 24
+uploader: Jaskrendix
+uploaded: '2024-10-09T16:16:29Z'

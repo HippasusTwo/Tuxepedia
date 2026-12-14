@@ -1,0 +1,20 @@
+file: /files/Mk01 omega-back.png
+illustrates:
+  monsters:
+  - mk01_omega
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259)'
+mime: image/png
+bytes: 928
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T08:22:11Z'

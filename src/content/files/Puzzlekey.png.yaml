@@ -1,0 +1,21 @@
+file: /files/Puzzlekey.png
+illustrates:
+  monsters:
+  - puzzlekey
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Davidliang
+mime: image/png
+bytes: 848
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-15T08:49:35Z'

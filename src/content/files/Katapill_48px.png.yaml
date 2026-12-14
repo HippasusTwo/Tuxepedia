@@ -1,0 +1,20 @@
+file: /files/Katapill 48px.png
+illustrates:
+  monsters:
+  - katapill
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Sanglorian
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by tamashihoshi.
+mime: image/png
+bytes: 717
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-08T13:47:03Z'

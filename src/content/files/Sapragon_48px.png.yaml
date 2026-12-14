@@ -1,0 +1,20 @@
+file: /files/Sapragon 48px.png
+illustrates:
+  monsters:
+  - sapragon
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Spalding004.
+mime: image/png
+bytes: 903
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-10T11:18:29Z'

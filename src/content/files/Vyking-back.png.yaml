@@ -1,0 +1,19 @@
+file: /files/Vyking-back.png
+illustrates:
+  monsters:
+  - vyking
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Chickenshowman
+- Jaskrendix
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 937
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-23T06:28:57Z'

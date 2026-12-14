@@ -1,0 +1,20 @@
+file: /files/Zunna 48px.png
+illustrates:
+  monsters:
+  - zunna
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Spalding004.
+mime: image/png
+bytes: 852
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-08T13:43:41Z'

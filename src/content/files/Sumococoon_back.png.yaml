@@ -1,0 +1,18 @@
+file: /files/Sumococoon back.png
+illustrates:
+  monsters:
+  - katacoon
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1469
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:19:05Z'

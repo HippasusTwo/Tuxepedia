@@ -1,0 +1,20 @@
+file: /files/Legko2.png
+illustrates:
+  monsters:
+  - legko
+kinds:
+- Back Sprite
+sizes:
+- 56px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+other_categories:
+- Pia Carrot
+mime: image/png
+bytes: 921
+width: 56
+height: 56
+uploader: Sanglorian
+uploaded: '2018-07-25T12:16:01Z'

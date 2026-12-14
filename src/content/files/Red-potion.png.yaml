@@ -1,0 +1,15 @@
+file: /files/Red-potion.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+credits:
+- Ryanhanli
+license: CC-BY-SA-3.0
+description: '[Source](https://github.com/Tuxemon/Tuxemon/pull/784/files#diff-5dc4548a73bed01e9154f3bc74a9f74e)'
+mime: image/png
+bytes: 1296
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-05-11T14:11:00Z'

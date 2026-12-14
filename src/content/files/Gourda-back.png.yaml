@@ -1,0 +1,22 @@
+file: /files/Gourda-back.png
+illustrates:
+  monsters:
+  - gourda
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- JustinNuggets
+- Piacarrot
+- Ultidonki
+license: CC-BY-SA-3.0
+description: Adapted by HippasusTwo and ultidonki.
+mime: image/png
+bytes: 1533
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2024-05-27T07:55:24Z'

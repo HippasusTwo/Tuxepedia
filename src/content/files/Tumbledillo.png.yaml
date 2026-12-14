@@ -1,0 +1,19 @@
+file: /files/Tumbledillo.png
+illustrates:
+  monsters:
+  - tumbledillo
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA](https://forum.tuxemon.org/thread.php?pid=1849)'
+mime: image/png
+bytes: 1583
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-03-13T00:20:35Z'

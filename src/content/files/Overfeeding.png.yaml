@@ -1,0 +1,23 @@
+file: /files/Overfeeding.png
+illustrates:
+  conditions:
+  - slow
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Henrique Lazarini
+- Sanglorian
+license: CC0-1.0
+description: '## Summary
+
+
+  Adapted by Jaskrendix and Sanglorian from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.'
+mime: image/png
+bytes: 157
+width: 9
+height: 6
+uploader: Sanglorian
+uploaded: '2023-05-03T13:10:40Z'

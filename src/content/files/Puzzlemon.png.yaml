@@ -1,0 +1,22 @@
+file: /files/Puzzlemon.png
+illustrates:
+  monsters:
+  - puzzlemon
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Variant yellow? Electric maybe?'
+mime: image/png
+bytes: 558
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-15T08:42:56Z'

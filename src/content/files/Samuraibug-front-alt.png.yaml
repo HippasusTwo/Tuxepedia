@@ -1,0 +1,19 @@
+file: /files/Samuraibug-front-alt.png
+illustrates:
+  monsters:
+  - bugnin
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo from a sprite by Cavalcadeur from an illustration by Leo.
+mime: image/png
+bytes: 2311
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2018-05-19T23:56:16Z'

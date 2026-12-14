@@ -1,0 +1,24 @@
+file: /files/Wizardstaff.png
+illustrates:
+  items:
+  - wizard_staff
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC BY](https://opengameart.org/content/oceans-icons)'
+other_categories:
+- Ocean
+mime: image/png
+bytes: 529
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2025-09-18T00:31:00Z'

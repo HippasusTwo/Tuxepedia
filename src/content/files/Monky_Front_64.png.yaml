@@ -1,0 +1,20 @@
+file: /files/Monky Front 64.png
+illustrates:
+  monsters:
+  - capinyah
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Resized by Sanglorian.
+mime: image/png
+bytes: 767
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2019-03-31T11:53:33Z'

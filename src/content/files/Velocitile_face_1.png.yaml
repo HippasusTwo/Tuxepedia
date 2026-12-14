@@ -1,0 +1,20 @@
+file: /files/Velocitile face 1.png
+illustrates:
+  monsters:
+  - velocitile
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian, from the sprite by Spalding004.
+mime: image/png
+bytes: 553
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-10-30T09:41:53Z'

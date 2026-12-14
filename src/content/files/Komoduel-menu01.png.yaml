@@ -1,0 +1,20 @@
+file: /files/Komoduel-menu01.png
+illustrates:
+  monsters:
+  - komoduel
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA](https://forum.tuxemon.org/thread.php?pid=1849)'
+mime: image/png
+bytes: 476
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2023-12-23T04:43:13Z'

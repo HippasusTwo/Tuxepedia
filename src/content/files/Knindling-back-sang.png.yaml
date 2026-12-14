@@ -1,0 +1,24 @@
+file: /files/Knindling-back-sang.png
+illustrates:
+  monsters:
+  - knindling
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- Sanglorian
+- Spalding004
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by HippasusTwo, from the sprite by Spalding004. Small changes by Sanglorian.'
+mime: image/png
+bytes: 1587
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2024-01-06T06:18:17Z'

@@ -1,0 +1,21 @@
+file: /files/Herotint brown.png
+illustrates:
+  monsters:
+  - herotint
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+variant: true
+credits:
+- Chairry-Art
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix. Sprited by Chairry-Art, based on a monster by Leo.
+mime: image/png
+bytes: 6084
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2023-10-18T05:51:30Z'

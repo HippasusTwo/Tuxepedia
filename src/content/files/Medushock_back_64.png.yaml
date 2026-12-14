@@ -1,0 +1,21 @@
+file: /files/Medushock back 64.png
+illustrates:
+  monsters:
+  - medushock
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Kyu
+- Lejun
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Design by Kyu. Named by Sanglorian.
+mime: image/png
+bytes: 7588
+width: 64
+height: 64
+uploader: Lejun
+uploaded: '2021-08-12T16:04:35Z'

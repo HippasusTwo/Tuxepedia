@@ -1,0 +1,16 @@
+file: /files/Worm Sprite Sheet.png
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-monster-worm-sprites)'
+other_categories:
+- PixElthen
+mime: image/png
+bytes: 24609
+width: 256
+height: 256
+uploader: Sanglorian
+uploaded: '2019-04-07T09:44:36Z'

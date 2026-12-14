@@ -1,0 +1,18 @@
+file: /files/Forturtle-face2.png
+illustrates:
+  monsters:
+  - forturtle
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Chickenshowman
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 278
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2017-01-09T09:12:10Z'

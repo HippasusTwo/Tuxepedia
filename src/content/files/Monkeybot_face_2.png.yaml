@@ -1,0 +1,20 @@
+file: /files/Monkeybot face 2.png
+illustrates:
+  monsters:
+  - mrmoswitch
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
+status: main
+credits:
+- Cavalcadeur
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian, from the sprite by Cavalcadeur.
+mime: image/png
+bytes: 581
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-10-30T10:25:07Z'

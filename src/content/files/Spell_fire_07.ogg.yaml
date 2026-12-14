@@ -1,0 +1,23 @@
+file: /files/Spell fire 07.ogg
+illustrates:
+  monsters:
+  - cobarett
+  - embazook
+  - graffiki
+  - ignibus
+  - prophetoise
+  - volconey
+  - vulpyre
+kinds:
+- Call
+status: main
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/users/rubberduck)'
+mime: application/ogg
+bytes: 24862
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2018-08-01T13:16:52Z'

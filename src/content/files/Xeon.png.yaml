@@ -1,0 +1,21 @@
+file: /files/Xeon.png
+illustrates:
+  monsters:
+  - xeon
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Redshrike
+license: CC-BY-3.0
+description: '[CC BY 3.0 on OGA](https://opengameart.org/content/xeon-ultimate-smash-friends)'
+other_categories:
+- Bart
+mime: image/png
+bytes: 2819
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-04-11T09:59:27Z'

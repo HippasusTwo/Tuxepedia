@@ -1,0 +1,24 @@
+file: /files/Focused-small.png
+illustrates:
+  conditions:
+  - focused
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC0-1.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
+other_categories:
+- OwlishMedia
+mime: image/png
+bytes: 152
+width: 9
+height: 8
+uploader: Sanglorian
+uploaded: '2023-05-04T12:52:29Z'

@@ -1,0 +1,20 @@
+file: /files/Raptoucan-back-hippasus.png
+illustrates:
+  monsters:
+  - raptoucan
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+- Spalding004
+license: CC-BY-SA-3.0
+description: '## Summary'
+mime: image/png
+bytes: 1158
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-23T01:49:39Z'

@@ -1,0 +1,21 @@
+file: /files/Regalance-back.png
+illustrates:
+  monsters:
+  - regalance
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- JustinNuggets
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix
+mime: image/png
+bytes: 1088
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2024-09-10T19:56:11Z'

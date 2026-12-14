@@ -1,0 +1,19 @@
+file: /files/Merlicun front.png
+illustrates:
+  monsters:
+  - merlicun
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Princess-phoenix
+license: CC-BY-SA-3.0
+description: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.
+mime: image/png
+bytes: 963
+width: 64
+height: 64
+uploader: ShadowApex
+uploaded: '2016-07-29T05:15:25Z'

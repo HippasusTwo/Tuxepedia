@@ -1,0 +1,19 @@
+file: /files/MK terrain.png
+kinds:
+- Tilesheet
+credits:
+- Kelvin Shadewing
+- Mircea Kitsune
+- Rubberduck
+license: CC-BY-SA-3.0
+description: Adapted from [Set Pieces](https://wiki.tuxemon.org/index.php?title=File:Set_Pieces_by_Kelvin_Shadewing.png) and [Buildings and Features](https://wiki.tuxemon.org/index.php?title=File:Buildings_and_Features_-_Kelvin_Shadewing.png) by Kelvin Shadewing, and [1](https://wiki.tuxemon.org/index.php?title=File:Updated_ground_tiles_by_rubberduck.png) by numerous contributors.
+other_categories:
+- Buch
+- Luke83
+- PastTheFuture
+mime: image/png
+bytes: 39774
+width: 512
+height: 320
+uploader: Sanglorian
+uploaded: '2020-10-07T12:41:53Z'

@@ -1,0 +1,24 @@
+file: /files/Sledgehammer.png
+illustrates:
+  items:
+  - sledgehammer
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/tool-icons)
+
+
+  Adapted from 32x32px sprites by Sanglorian.'
+other_categories:
+- BizmasterStudios
+mime: image/png
+bytes: 505
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2020-10-24T01:34:43Z'

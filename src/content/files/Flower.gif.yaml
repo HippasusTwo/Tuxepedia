@@ -1,0 +1,22 @@
+file: /files/Flower.gif
+illustrates:
+  techniques:
+  - flower_armor
+  - flower_bloom
+kinds:
+- Technique Animation
+sizes:
+- 64px
+status: main
+credits:
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: '## Summary'
+other_categories:
+- Used Technique Animation
+mime: image/gif
+bytes: 2548
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-02-22T03:21:38Z'

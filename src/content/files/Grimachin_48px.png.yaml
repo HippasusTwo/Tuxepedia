@@ -1,0 +1,20 @@
+file: /files/Grimachin 48px.png
+illustrates:
+  monsters:
+  - grimachin
+kinds:
+- Front Sprite
+sizes:
+- 48px
+status: main
+credits:
+- Leo
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Recoloured by Sanglorian from the original sprite by Sanglorian from a drawing by Leo.
+mime: image/png
+bytes: 746
+width: 48
+height: 48
+uploader: Sanglorian
+uploaded: '2018-07-11T11:49:16Z'

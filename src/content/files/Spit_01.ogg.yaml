@@ -1,0 +1,31 @@
+file: /files/Spit 01.ogg
+illustrates:
+  monsters:
+  - axolightl
+  - coproblight
+  - dollfin
+  - duggot
+  - hoodoll
+  - lesmagu
+  - manosting
+  - metoxic
+  - ninjasmine
+  - poinchin
+  - selket
+  - shelagu
+  - snaki
+  - snokari
+  - ziggurat
+kinds:
+- Call
+status: main
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/users/rubberduck)'
+mime: application/ogg
+bytes: 28176
+width: 0
+height: 0
+uploader: Sanglorian
+uploaded: '2018-08-01T13:07:32Z'

@@ -1,0 +1,20 @@
+file: /files/Magmortis-back.png
+illustrates:
+  monsters:
+  - magmortis
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- OPMon
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 1211
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-21T20:06:47Z'

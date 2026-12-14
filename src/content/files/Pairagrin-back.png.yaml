@@ -1,0 +1,18 @@
+file: /files/Pairagrin-back.png
+illustrates:
+  monsters:
+  - pairagrin
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+mime: image/png
+bytes: 1778
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2020-07-19T12:53:17Z'

@@ -1,0 +1,20 @@
+file: /files/Magmortis-front.png
+illustrates:
+  monsters:
+  - magmortis
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- OPMon
+license: CC-BY-SA-3.0
+description: Adapted by Jaskrendix [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
+mime: image/png
+bytes: 2818
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-21T20:07:37Z'

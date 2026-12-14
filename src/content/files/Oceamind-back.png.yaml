@@ -1,0 +1,20 @@
+file: /files/Oceamind-back.png
+illustrates:
+  monsters:
+  - oceamind
+kinds:
+- Back Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Jaskrendix
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/43-Oceamind-666022784)'
+mime: image/png
+bytes: 597
+width: 64
+height: 64
+uploader: Jaskrendix
+uploaded: '2025-08-22T07:17:02Z'

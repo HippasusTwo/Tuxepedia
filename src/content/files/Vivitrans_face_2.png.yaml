@@ -1,0 +1,20 @@
+file: /files/Vivitrans face 2.png
+illustrates:
+  monsters:
+  - vivitrans
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Adapted by Sanglorian from the front sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+mime: image/png
+bytes: 1256
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2016-12-27T13:48:23Z'

@@ -1,0 +1,24 @@
+file: /files/Stuck-small.png
+illustrates:
+  conditions:
+  - stuck
+kinds:
+- Main Sprite
+sizes:
+- 9px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC BY-SA on OGA](https://opengameart.org/content/roguelikerpg-icons)'
+other_categories:
+- Joe Williamson
+mime: image/png
+bytes: 198
+width: 8
+height: 9
+uploader: Sanglorian
+uploaded: '2023-05-04T12:45:45Z'

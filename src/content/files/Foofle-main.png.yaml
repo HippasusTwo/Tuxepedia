@@ -1,0 +1,17 @@
+file: /files/Foofle-main.png
+illustrates:
+  monsters:
+  - foofle
+kinds:
+- Art
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: By Leo.
+mime: image/png
+bytes: 60016
+width: 245
+height: 227
+uploader: ShadowApex
+uploaded: '2016-07-29T05:13:17Z'

@@ -1,0 +1,19 @@
+file: /files/Pickoon.png
+illustrates:
+  monsters:
+  - pickoon
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Serpexnessie
+license: CC-BY-SA-3.0
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/68-69-Pickoon-Raccscal-669261777)'
+mime: image/png
+bytes: 1391
+width: 64
+height: 64
+uploader: Sanglorian
+uploaded: '2017-08-19T10:54:01Z'

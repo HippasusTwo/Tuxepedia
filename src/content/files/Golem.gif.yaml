@@ -1,0 +1,23 @@
+file: /files/Golem.gif
+illustrates:
+  monsters:
+  - grinflare
+  - grintot
+  - grintrock
+  - polyrock
+kinds:
+- Overland Sprite
+- Other Sprite
+sizes:
+- 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-totem-sprites)'
+other_categories:
+- PixElthen
+mime: image/gif
+bytes: 1366
+width: 17
+height: 24
+uploader: Sanglorian
+uploaded: '2019-04-07T09:55:58Z'

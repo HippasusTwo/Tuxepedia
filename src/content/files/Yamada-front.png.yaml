@@ -1,0 +1,22 @@
+file: /files/Yamada-front.png
+illustrates:
+  monsters:
+  - yamada
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Piacarrot
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adjusted to 64 px standard.'
+mime: image/png
+bytes: 1056
+width: 64
+height: 64
+uploader: HippasusTwo
+uploaded: '2025-01-20T05:50:33Z'

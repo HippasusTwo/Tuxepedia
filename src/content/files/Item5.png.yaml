@@ -1,0 +1,19 @@
+file: /files/Item5.png
+illustrates:
+  items:
+  - spyder_pass
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Tamashihoshi
+license: CC-BY-SA-4.0
+description: adapted by Sanglorian from a sprite by tamashihoshi, licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+mime: image/png
+bytes: 429
+width: 24
+height: 24
+uploader: ShadowApex
+uploaded: '2016-07-29T05:14:34Z'

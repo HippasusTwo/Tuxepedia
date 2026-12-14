@@ -1,0 +1,19 @@
+file: /files/Fruitera-sprites.png
+illustrates:
+  monsters:
+  - fruitera
+kinds:
+- Other Sprite
+sizes:
+- 64px
+status: alternative
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: By Kelvin, adapting Rawng's sprites (shown on the left).
+mime: image/png
+bytes: 8593
+width: 256
+height: 192
+uploader: ShadowApex
+uploaded: '2016-07-29T05:13:45Z'
