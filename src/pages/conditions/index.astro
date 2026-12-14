@@ -10,6 +10,7 @@ const plain = (s: string) => s.replace(/[#*_`>\[\]()]/g, '').replace(/\s+/g, ' '
 ---
 <Base title="Conditions">
   <h1>Conditions <span class="muted count">({cs.length})</span></h1>
+  <ListCategoryText category="Condition" />
   <table class="cards" data-title-col="2">
     <thead><tr><th></th><th></th><th>Condition</th><th>Positive or negative</th><th>Details</th><th>Techniques</th></tr></thead>
     <tbody>
@@ -30,7 +31,6 @@ const plain = (s: string) => s.replace(/[#*_`>\[\]()]/g, '').replace(/\s+/g, ' '
       })}
     </tbody>
   </table>
-  <ListCategoryText category="Condition" />
 </Base>
 <style>
   .count { font-weight:400; font-size:1.2rem; }

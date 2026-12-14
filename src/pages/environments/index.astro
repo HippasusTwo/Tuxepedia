@@ -14,5 +14,5 @@ const es = await sorted('environments');
       { text: e.data.sources.join(', '), small: true },
     ],
   }))}>
-  <ListCategoryText category="Environment" />
+  <ListCategoryText slot="before" category="Environment" />
 </SimpleList>

@@ -17,5 +17,5 @@ const overland = new Map(await Promise.all(bs.map(async (b) => [b.id, (await fil
       { text: String(ms.filter((m) => m.data.body_shape.some((s) => slugify(s) === b.id)).length || '') },
     ],
   }))}>
-  <ListCategoryText category="Body Shape" />
+  <ListCategoryText slot="before" category="Body Shape" />
 </SimpleList>

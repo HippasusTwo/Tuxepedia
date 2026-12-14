@@ -1,5 +1,6 @@
 ---
 // The old category page's text on its list page (Category:Type on /types/), with subcategories.
+// It goes above the list, so people see it.
 import { categoryIndex, listCategoryText, slugify, url } from '../lib/wiki';
 import { markdown } from '../lib/render';
 import CategoryMembers from './CategoryMembers.astro';
@@ -18,6 +19,7 @@ const html = md(page?.body);
   </section>
 )}
 <style>
-  .about-list { margin-top:2.5rem; border-top:1px solid var(--line); padding-top:1rem; }
+  .about-list { margin:0 0 1.5rem; border-bottom:1px solid var(--line); padding-bottom:1rem; }
+  .about-list h2.about { margin-top:0; }
   .small { font-size:.82rem; }
 </style>

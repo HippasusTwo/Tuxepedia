@@ -18,6 +18,7 @@ const groups = [
 <Base title="Items">
   <h1>Items <span class="muted count">({is.length})</span></h1>
   <SectionGuide section="items" />
+  <ListCategoryText category="Item" />
   <p>{groups.map((g) => <a class="chip" href={`#${anchor(g.cat)}`}>{g.heading} ({g.items.length})</a>)}</p>
   {groups.map((g) => (
     <section id={anchor(g.cat)}>
@@ -43,7 +44,6 @@ const groups = [
     </section>
   ))}
   <p class="muted">As data: <a href={url('/data/items.json')}>items.json</a></p>
-  <ListCategoryText category="Item" />
 </Base>
 <style>
   .count { font-weight:400; font-size:1.2rem; }

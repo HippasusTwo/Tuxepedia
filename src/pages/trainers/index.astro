@@ -24,5 +24,5 @@ const vals = (f: (t: any) => string[]) => [...new Set(ts.flatMap(f))].sort();
     ],
   }))} >
   <SectionGuide slot="before" section="trainers" />
-  <ListCategoryText category="Trainer" />
+  <ListCategoryText slot="before" category="Trainer" />
 </SimpleList>
