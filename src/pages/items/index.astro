@@ -18,7 +18,7 @@ const groups = [
 <Base title="Items">
   <h1>Items <span class="muted count">({is.length})</span></h1>
   <SectionGuide section="items" />
-  <ListCategoryText category="Item" />
+  <ListCategoryText category="Item" section="items" />
   <p>{groups.map((g) => <a class="chip" href={`#${anchor(g.cat)}`}>{g.heading} ({g.items.length})</a>)}</p>
   {groups.map((g) => (
     <section id={anchor(g.cat)}>

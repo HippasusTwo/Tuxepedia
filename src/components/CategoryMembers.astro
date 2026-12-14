@@ -3,8 +3,11 @@
 // (with a name filter). Shown on category pages and on a category's main page.
 import FileGallery from './FileGallery.astro';
 import { categoryIndex, categoryUrl, type FileCategory } from '../lib/wiki';
-interface Props { c: FileCategory; heading?: string; skipPages?: boolean }
-const { c, heading, skipPages = false } = Astro.props;
+// skip: addresses already linked elsewhere on the page (a section guide), left out here.
+interface Props { c: FileCategory; heading?: string; skipPages?: boolean; skip?: Set<string> }
+const { c: c0, heading, skipPages = false, skip } = Astro.props;
+const c = skip ? { ...c0, children: c0.children.filter((s) => !skip.has(categoryUrl(s))),
+  articles: c0.articles.filter((a) => !skip.has(a.href)) } : c0;
 const all = await categoryIndex();
 const name = (s: string) => all.get(s)?.label ?? s;
 const pages = skipPages ? [] : c.articles;

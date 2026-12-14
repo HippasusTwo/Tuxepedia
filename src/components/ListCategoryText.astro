@@ -4,8 +4,13 @@
 import { categoryIndex, listCategoryText, slugify, url } from '../lib/wiki';
 import { markdown } from '../lib/render';
 import CategoryMembers from './CategoryMembers.astro';
-interface Props { category: string }
+import { sectionGroups } from '../lib/sectionPages';
+// section: the section guide shown on the same page; its links aren't repeated here.
+interface Props { category: string; section?: string }
 const slug = slugify(Astro.props.category);
+const skip = Astro.props.section
+  ? new Set((await sectionGroups(Astro.props.section)).flatMap((g) => [...g.links.map((l) => l.href), ...g.pages.map((p) => p.href)]))
+  : undefined;
 const page = await listCategoryText(slug);
 const c = (await categoryIndex()).get(slug);
 const md = await markdown();
@@ -14,7 +19,7 @@ const html = md(page?.body);
 {(html || c) && (
   <section class="about-list">
     {html && <><h2 class="about">About {page!.data.title.toLowerCase()}s</h2><Fragment set:html={html} /></>}
-    {c && <CategoryMembers c={c} heading="Related" />}
+    {c && <CategoryMembers c={c} heading="Related" skip={skip} />}
     {page && <p class="muted small"><a href={url(`/admin/#/collections/pages/entries/${page.id}`)}>Edit this text</a></p>}
   </section>
 )}

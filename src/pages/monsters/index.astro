@@ -15,7 +15,7 @@ const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[])
 <Base title="Monsters">
   <h1>Monsters <span class="muted count">({ms.length})</span></h1>
   <SectionGuide section="monsters" />
-  <ListCategoryText category="Monster" />
+  <ListCategoryText category="Monster" section="monsters" />
   <form class="filters" id="filters">
     <input type="search" name="q" placeholder="Filter by name or species" />
     {filters.map((f) => (
