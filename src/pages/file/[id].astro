@@ -45,9 +45,9 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
   <p class="muted crumbs"><a href={url('/files/')}>Files</a></p>
   <h1>{name}</h1>
   {conflicts.length > 0 && (
-    <aside class="nf">This file is one of two tagged for the same slot on
+    <aside class="nf">This file is one of two tagged for the same slot on{' '}
       {conflicts.map((u, i) => { const p = pages.get(u.page); return <>{i > 0 && ', '}<a href={p?.href}>{p?.title ?? u.page}</a></>; })}
-      — see the Needs fixing box there.</aside>
+      {' '}— see the Needs fixing box there.</aside>
   )}
 
   <div class="media">
@@ -98,7 +98,7 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
 <style>
   .crumbs { margin:0; }
   h1 { font-size:1.8rem; margin:.3rem 0 1rem; word-break:break-word; }
-  .media img { max-width:100%; max-height:32rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; }
+  .media img { box-sizing:content-box; max-width:calc(100% - 1rem - 2px); max-height:32rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; }
   .media audio { width:min(100%, 28rem); }
   .nf { border:2px solid var(--red); border-radius:8px; padding:.5rem .75rem; margin:0 0 1rem; }
   .small { font-size:.85rem; }

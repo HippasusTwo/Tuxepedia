@@ -44,11 +44,11 @@ name_origin: '*frond* and *lemur* (evoking *friendly*)
   DE: *Wedel* (frond) + *Lemur* backwards + *rum wedeln* (to wave around)'
 spyder_campaign: Evolution of a starting monster. Used by a trainer in Omnichannel HQ and Walled Garden.
 techniques:
+- technique: Radiance
+  on_evolution: true
 - technique: Stick
   level: 1
 - technique: Clamp On
-  level: 1
-- technique: Radiance
   level: 1
 - technique: Mending
   level: 7
