@@ -1,0 +1,3 @@
+Grassland is open country with few trees.
+
+{{Terrains}}

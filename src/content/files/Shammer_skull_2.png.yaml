@@ -1,0 +1,25 @@
+file: /files/Shammer skull 2.png
+illustrates:
+- shammer
+roles:
+- main-sprite-24px
+- face-sprite-2-24px
+kind: Main Sprite
+other_kinds:
+- Face Sprite 2
+size: 24px
+status: main
+credits:
+- Redshrike
+- Sanglorian
+license: CC-BY-3.0
+description: 'Adapted by Sanglorian from a [CC BY 3.0 sprite by Redshrike, OGA](http://opengameart.org/content/fossil-undead-rpg-enemy-sprites)
+
+
+  <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Shammer" class="wikilink" title="Category:Shammer">Category:Shammer</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Redshrike" class="wikilink" title="Category:Redshrike">Category:Redshrike</a>'
+mime: image/png
+bytes: 1302
+width: 24
+height: 24
+uploader: Sanglorian
+uploaded: '2018-04-30T12:24:45Z'

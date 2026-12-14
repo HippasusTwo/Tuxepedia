@@ -1,0 +1,11 @@
+{{Item
+|TXMN ID=2
+|Item Category=Capture Item, Story Item
+|TXMN Effects=capture
+|TXMN Cost=100
+|TXMN Usable In=combat
+|TXMN Description=Catches wild monsters.
+|TXMN Consumable=yes
+|TXMN Key Item=
+|Sources=AnotherArtist
+}}

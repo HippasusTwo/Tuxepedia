@@ -1,0 +1,15 @@
+---
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, effectUrl } from '../../lib/wiki';
+const es = await sorted('effects');
+const plain = (s: string) => s.replace(/[#*_`>\[\]()]/g, '').replace(/\.\.\/\S*/g, '').replace(/\s+/g, ' ').trim();
+---
+<SimpleList title="Effects" columns={['#', 'Effect', 'Details']}
+  rows={es.map((e) => ({
+    q: e.data.title,
+    cells: [
+      { text: e.data.txmn_id?.toString() ?? '' },
+      { text: e.data.title, href: effectUrl(e.id) },
+      { text: plain(e.body ?? '').slice(0, 160), small: true },
+    ],
+  }))} />

@@ -1,0 +1,3 @@
+from: Waiter
+to: Shop Assistant
+to_slug: shop_assistant

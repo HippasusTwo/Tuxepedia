@@ -1,0 +1,55 @@
+---
+import ListCategoryText from '../../components/ListCategoryText.astro';
+// Items grouped by category, as on the wiki's item list.
+import Base from '../../layouts/Base.astro';
+import SectionGuide from '../../components/SectionGuide.astro';
+import { allItems, itemUrl, mainSprite, mainArt, url } from '../../lib/wiki';
+import { ITEM_CATEGORIES } from '../../content.config';
+
+const is = await allItems();
+const anchor = (c: string) => c.toLowerCase().replace(/[^a-z]+/g, '-');
+const NO_COST = new Set(['Story Item', 'Functional Item', 'Exploration Item', 'Morph Item', 'Held Item']);
+const known = new Set(ITEM_CATEGORIES.map(([c]) => c));
+const groups = [
+  ...ITEM_CATEGORIES.map(([cat, heading]) => ({ cat, heading, items: is.filter((i) => i.data.item_category.includes(cat)) })),
+  { cat: 'Uncategorised', heading: 'Uncategorised', items: is.filter((i) => !i.data.item_category.some((c) => known.has(c))) },
+].filter((g) => g.items.length);
+---
+<Base title="Items">
+  <h1>Items <span class="muted count">({is.length})</span></h1>
+  <SectionGuide section="items" />
+  <p>{groups.map((g) => <a class="chip" href={`#${anchor(g.cat)}`}>{g.heading} ({g.items.length})</a>)}</p>
+  {groups.map((g) => (
+    <section id={anchor(g.cat)}>
+      <h2>{g.heading}</h2>
+      <table class="cards">
+        <thead><tr><th>Item</th>{g.cat === 'Held Item' && <th>Art</th>}<th>Sprite</th>{!NO_COST.has(g.cat) && <th>Cost</th>}<th>Description</th></tr></thead>
+        <tbody>
+          {g.items.map((i) => {
+            const s = mainSprite(i);
+            const a = mainArt(i);
+            return (
+              <tr>
+                <td><a href={itemUrl(i.id)}>{i.data.title}</a></td>
+                {g.cat === 'Held Item' && <td>{a && <img src={a} alt="" width="48" height="48" loading="lazy" class="art" />}</td>}
+                <td>{s ? <img class="px" src={s} alt="" width="32" height="32" loading="lazy" /> : <span class="miss">Missing</span>}</td>
+                {!NO_COST.has(g.cat) && <td>{i.data.cost ?? ''}</td>}
+                <td class="desc">{i.data.description}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </section>
+  ))}
+  <p class="muted">As data: <a href={url('/data/items.json')}>items.json</a></p>
+  <ListCategoryText category="Item" />
+</Base>
+<style>
+  .count { font-weight:400; font-size:1.2rem; }
+  td { font-size:.9rem; }
+  .art { object-fit:contain; }
+  .miss { color:var(--red); font-size:.8rem; }
+  .desc { min-width:18rem; }
+  section { scroll-margin-top:1rem; }
+</style>

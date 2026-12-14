@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+tools/export-report.json
+__pycache__/
+*.patch
+tools/export-report-*.json

@@ -1,0 +1,62 @@
+---
+// Contributor page (Template:Contributor).
+import { markdown } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import FileGallery from '../../components/FileGallery.astro';
+import { allContributors, allMonsters, url, slugify, monsterUrl, allFiles } from '../../lib/wiki';
+import LastEdited from '../../components/LastEdited.astro';
+
+export async function getStaticPaths() {
+  const [cs, ms, fs] = await Promise.all([allContributors(), allMonsters(), allFiles()]);
+  return cs.map((c) => {
+    const credited = ms.filter((m) => m.data.sources.some((s) => slugify(s) === c.id));
+    // Files tagged with this contributor's name, as [[Category:{{PAGENAME}}]] finds them.
+    const theirs = fs.filter((f) => f.categories.some((cat) => slugify(cat) === c.id));
+    return { params: { slug: c.id }, props: { c, credited, theirs } };
+  });
+}
+const { c, credited, theirs } = Astro.props;
+const d = c.data;
+const md = await markdown();
+const SPRITES = ['Menu Sprite', 'Menu Sprite 1', 'Menu Sprite 2', 'Back Sprite', 'Main Sprite', 'Front Sprite', 'Other Sprite',
+  'Technique Animation', 'Face Sprite 1', 'Face Sprite 2', 'Front Island', 'Back Island', 'Tilesheet'];
+const art = theirs.filter((f) => f.categories.includes('Art'));
+const sprites = theirs.filter((f) => f.categories.some((x) => SPRITES.includes(x)));
+const otherFiles = theirs.filter((f) => !art.includes(f) && !sprites.includes(f));
+// Completed = TXMN Completed::Complete; Yet to Be Completed = no Completed value at all.
+const done = credited.filter((m) => m.data.completed.includes('Complete'));
+const todo = credited.filter((m) => m.data.completed.length === 0);
+---
+<Base title={d.title}>
+  <h1>{d.title}</h1>
+  {d.preferred_attribution && <p><strong>Other Names:</strong> {d.preferred_attribution}</p>}
+  {d.main_website && <p><strong>Main Website:</strong> <a href={d.main_website} rel="nofollow">{d.main_website}</a></p>}
+  <p><strong>Nature of Contribution:</strong> {d.contributor_types.map((t, i) => <>{i > 0 && ', '}<a href={url(`/contributors/?type=${encodeURIComponent(t)}`)}>{t}</a></>)}</p>
+  <Fragment set:html={md(c.body)} />
+
+  {[{ intro: 'Completed', list: done }, { intro: 'Yet to Be Completed', list: todo }].filter((g) => g.list.length).map((g) => (
+    <div class="ask">
+      <p><strong>{g.intro}</strong></p>
+      <table class="cards">
+        <thead><tr><th></th><th>Source Explanation</th></tr></thead>
+        <tbody>
+          {g.list.map((m) => <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td><td class="expl"><Fragment set:html={md(m.data.source_explanation)} /></td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  ))}
+
+  <FileGallery files={art} intro="Art" />
+  <FileGallery files={sprites} intro="Sprites" />
+  <FileGallery files={otherFiles} intro="Other files" />
+
+  <PageCategories body={c.body} />
+  <footer class="page-meta muted"><a href={url(`/admin/#/collections/contributors/entries/${c.id}`)}>Edit this page</a><div class="last-edited"><LastEdited file={c.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .ask { margin:1rem 0; }
+  .expl :global(p) { margin:0; font-size:.9rem; }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+</style>

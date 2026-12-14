@@ -1,0 +1,27 @@
+---
+// All file categories, grouped like the fields they come from.
+import Base from '../../layouts/Base.astro';
+import { categoryIndex, categoryUrl, url } from '../../lib/wiki';
+
+const cats = [...(await categoryIndex()).values()];
+const GROUPS = ['Page categories', 'Pages', 'Kinds', 'Sizes', 'Status', 'Credits', 'Other categories'];
+const LABELS: Record<string, string> = { 'Page categories': 'Categories of pages', Pages: 'Files for a page' };
+const bySize = (a: string, b: string) => (parseInt(a) || 0) - (parseInt(b) || 0) || a.localeCompare(b);
+---
+<Base title="Categories" search={false}>
+  <h1>Categories</h1>
+  <p>Every category used on pages and files, as on the old wiki. See also the <a href={url('/files/')}>full file list</a>.</p>
+  {GROUPS.map((g) => {
+    const items = cats.filter((c) => c.group === g)
+      .sort((a, b) => (g === 'Sizes' ? bySize(a.label, b.label) : a.label.localeCompare(b.label)));
+    return items.length > 0 && (
+      <section>
+        <h2>{LABELS[g] ?? g}</h2>
+        <p class="cats">{items.map((c) => <a class="chip" href={categoryUrl(c.slug)}>{c.label} {c.files.length + c.articles.length > 0 && <span class="muted">({c.files.length + c.articles.length})</span>}</a>)}</p>
+      </section>
+    );
+  })}
+</Base>
+<style>
+  .cats { line-height:2; }
+</style>

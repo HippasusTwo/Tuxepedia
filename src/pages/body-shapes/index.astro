@@ -1,0 +1,21 @@
+---
+import ListCategoryText from '../../components/ListCategoryText.astro';
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, bodyShapeUrl, slugify, allMonsters, filesWhere } from '../../lib/wiki';
+const [bs, ms] = await Promise.all([sorted('body_shapes'), allMonsters()]);
+const n = (v?: number | null) => (v == null ? '' : String(v));
+const overland = new Map(await Promise.all(bs.map(async (b) => [b.id, (await filesWhere(b.id, ['Overland Sprite', '16px']))[0]?.src] as const)));
+---
+<SimpleList title="Body shapes" columns={['Body shape', 'Overland', 'Speed', 'HP', 'Melee', 'Ranged', 'Armour', 'Dodge', 'Members']}
+  rows={bs.map((b) => ({
+    q: b.data.title,
+    cells: [
+      { text: b.data.title, href: bodyShapeUrl(b.id) },
+      { img: overland.get(b.id) },
+      { text: n(b.data.speed_multiplier) }, { text: n(b.data.hp_multiplier) }, { text: n(b.data.melee_multiplier) },
+      { text: n(b.data.ranged_multiplier) }, { text: n(b.data.armour_multiplier) }, { text: n(b.data.dodge_multiplier) },
+      { text: String(ms.filter((m) => m.data.body_shape.some((s) => slugify(s) === b.id)).length || '') },
+    ],
+  }))}>
+  <ListCategoryText category="Body Shape" />
+</SimpleList>

@@ -1,0 +1,19 @@
+file: /files/Warmachine black and yellow.png
+roles:
+- tilesheet-16px
+kind: Tilesheet
+size: 16px
+status: main
+license: CC0-1.0
+description: '[From OGA, CC0](https://opengameart.org/content/warmachine-sprite)
+
+
+  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:drummyfish" class="wikilink" title="Category:drummyfish">Category:drummyfish</a>'
+other_categories:
+- Drummyfish
+mime: image/png
+bytes: 4873
+width: 200
+height: 68
+uploader: Sanglorian
+uploaded: '2018-05-06T09:04:18Z'

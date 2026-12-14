@@ -1,0 +1,10 @@
+---
+// An image linking to its file page, if it has one.
+import { filePageFor } from '../lib/wiki';
+interface Props { src?: string; alt?: string; class?: string; loading?: 'lazy' | 'eager' }
+const { src, alt = '', class: cls = 'px', loading } = Astro.props;
+const page = await filePageFor(src);
+---
+{src && (page
+  ? <a href={page} class="file-link"><img class={cls} src={src} alt={alt} loading={loading} /></a>
+  : <img class={cls} src={src} alt={alt} loading={loading} />)}

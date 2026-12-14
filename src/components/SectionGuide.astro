@@ -1,0 +1,41 @@
+---
+// A section's pages, shown compactly above its list (Monsters, Techniques…).
+import { sectionByKey } from '../lib/sections';
+import { sectionGroups } from '../lib/sectionPages';
+interface Props { section: string }
+const s = sectionByKey.get(Astro.props.section)!;
+const groups = await sectionGroups(s.key);
+---
+{groups.length > 0 && (
+  <section class="guide" aria-label={`About ${s.title.toLowerCase()}`}>
+    {s.intro && <p class="intro">{s.intro}</p>}
+    <dl>
+      {groups.map((g) => (
+        <div>
+          {/* The id goes on the dt: the div is display:contents, so it has no box to scroll to. */}
+          <dt id={g.key}>{g.key === 'browse' ? 'Related lists' : g.title}</dt>
+          <dd>
+            {[...g.links.map((l) => ({ ...l, proposed: false })), ...g.pages].map((x, i) => <>
+              {i > 0 && <span class="sep"> · </span>}<a href={x.href}>{x.title}</a>{x.proposed && <> <span class="badge-proposed">Proposed</span></>}
+            </>)}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+)}
+<style>
+  .guide { border:1px solid var(--line); background:var(--card); border-radius:8px; padding:.6rem .9rem; margin:0 0 1.25rem; font-size:.9rem; }
+  .intro { margin:0 0 .5rem; }
+  dl { margin:0; display:grid; grid-template-columns:max-content 1fr; gap:.3rem 1rem; }
+  dl > div { display:contents; }
+  dt { font-weight:600; color:var(--muted); scroll-margin-top:1rem; }
+  /* The menu links here (Items › Using and buying items); mark the row it points to. */
+  dt:target, dt:target + dd { animation:flash 1.6s ease-out; }
+  dt:target { color:var(--accent); }
+  @keyframes flash { from { background:color-mix(in srgb, var(--accent) 20%, transparent); } to { background:transparent; } }
+  dd { margin:0; }
+  .sep { color:var(--muted); }
+  .badge-proposed { font-size:.62rem; padding:0 .35rem; }
+  @media (max-width: 36rem) { dl { grid-template-columns:1fr; } dd { margin-bottom:.4rem; } }
+</style>

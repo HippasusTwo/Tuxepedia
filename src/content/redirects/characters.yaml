@@ -1,0 +1,4 @@
+from: Characters
+to: Character
+to_slug: ''
+generated: characters/

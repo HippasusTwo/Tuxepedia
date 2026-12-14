@@ -1,0 +1,23 @@
+---
+// The old category page's text on its list page (Category:Type on /types/), with subcategories.
+import { categoryIndex, listCategoryText, slugify, url } from '../lib/wiki';
+import { markdown } from '../lib/render';
+import CategoryMembers from './CategoryMembers.astro';
+interface Props { category: string }
+const slug = slugify(Astro.props.category);
+const page = await listCategoryText(slug);
+const c = (await categoryIndex()).get(slug);
+const md = await markdown();
+const html = md(page?.body);
+---
+{(html || c) && (
+  <section class="about-list">
+    {html && <><h2 class="about">About {page!.data.title.toLowerCase()}s</h2><Fragment set:html={html} /></>}
+    {c && <CategoryMembers c={c} heading="Related" />}
+    {page && <p class="muted small"><a href={url(`/admin/#/collections/pages/entries/${page.id}`)}>Edit this text</a></p>}
+  </section>
+)}
+<style>
+  .about-list { margin-top:2.5rem; border-top:1px solid var(--line); padding-top:1rem; }
+  .small { font-size:.82rem; }
+</style>

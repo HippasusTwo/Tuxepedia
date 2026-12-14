@@ -1,0 +1,3 @@
+Stories and background for the fixture world. See the [[Game Bible]].
+
+[[Category:Design]]

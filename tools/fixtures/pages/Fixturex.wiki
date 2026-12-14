@@ -1,0 +1,21 @@
+{{Monster
+|Sources=ExampleArtist
+|Species=Test Hound
+|Evolves=Fixturo
+|Main Details=The evolved form of [[Fixturo]].
+|TXMN Types=Wood, Metal
+|TXMN Sub-Elements=Wood, Metal
+|TXMN Completed=Complete
+|TXMN Body Shape=Quadruped
+|TXMN ID=902
+|TXMN Blurb=Guards the main branch.
+|TXMN Height=110
+|TXMN Weight=42
+|TXMN Sexes=Male, Female
+|TXMN Stages=Stage1
+|TXMN Terrains=Woodland, Ruins
+}}
+{{Technique Allocation
+|Has_Technique=Tackle
+|Technique_Level=1
+}}

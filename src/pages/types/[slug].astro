@@ -1,0 +1,98 @@
+---
+// Type page (Template:Type).
+import { markdown, wikiHref } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import StatsBox from '../../components/StatsBox.astro';
+import FileGallery from '../../components/FileGallery.astro';
+import NeedsFixing from '../../components/NeedsFixing.astro';
+import FileImg from '../../components/FileImg.astro';
+import { sorted, sprite, url, slugify, typeUrl, monsterUrl, allMonsters, filesWhere, type Monster } from '../../lib/wiki';
+import LastEdited from '../../components/LastEdited.astro';
+
+export async function getStaticPaths() {
+  const [ts, ms] = await Promise.all([sorted('types'), allMonsters()]);
+  return ts.map((t) => ({ params: { slug: t.id }, props: { t, all: ts, ms } }));
+}
+const { t, all, ms } = Astro.props;
+const d = t.data;
+const md = await markdown();
+const thirteenHref = await wikiHref('Thirteen-Element System');
+const fiveHref = await wikiHref('Five-Type System');
+const edit = url(`/admin/#/collections/types/entries/${t.id}`);
+const link = (n: string) => { const x = all.find((o) => o.id === slugify(n)); return { title: x?.data.title ?? n, href: x ? typeUrl(x.id) : undefined }; };
+const pointingHere = (field: 'generative_type' | 'overcoming_type' | 'more_damage_against' | 'less_damage_against') =>
+  all.filter((o) => o.data[field].some((n) => slugify(n) === t.id)).map((o) => ({ title: o.data.title, href: typeUrl(o.id) }));
+const icons = ['12px', '24px', '32px', '64px'].map((s) => sprite(t, `main-sprite-${s}`) ?? sprite(t, `icon-${s}`)).filter(Boolean) as string[];
+const altSprites = await filesWhere(t.id, ['Main Sprite', 'Alternative']);
+// Members: monsters in "Category:<Type> (element)", i.e. with this sub-element.
+const members = ms.filter((m) => m.data.sub_elements.some((e) => slugify(e) === t.id));
+const done = members.filter((m) => m.data.completed.includes('Complete'));
+const todo = members.filter((m) => m.data.completed.length === 0);
+const art = (m: Monster) => sprite(m, 'art-main');
+const front = (m: Monster) => sprite(m, 'front-sprite-64px');
+---
+<Base title={d.title} image={icons.at(-1)}>
+  <h1>{d.title}</h1>
+  <NeedsFixing items={d.needs_fixing} edit={edit} />
+
+  <StatsBox title={`<a href="${thirteenHref}">Thirteen-Element System</a>`} rows={[
+    ['Does more damage against', d.more_damage_against.map(link)],
+    ['Does less damage against', d.less_damage_against.map(link)],
+    ['Takes more damage from', pointingHere('more_damage_against')],
+    ['Takes less damage from', pointingHere('less_damage_against')],
+  ]} />
+
+  {icons.length > 0 && <p class="icons">{icons.map((src) => <FileImg src={src} />)}</p>}
+  <FileGallery files={altSprites} intro="Alternative sprites" format="list" />
+  <Fragment set:html={md(t.body)} />
+
+  <h2>Monsters of This Element</h2>
+  <p>There are {done.length} completed {d.title}-element monsters.</p>
+  {done.length > 0 && (
+    <table class="cards">
+      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
+      <tbody>{done.map((m) => (
+        <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
+          <td>{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
+          <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
+      ))}</tbody>
+    </table>
+  )}
+  <h3>Not completed</h3>
+  <p>There are {todo.length} incomplete {d.title}-element monsters.</p>
+  {todo.length > 0 && (
+    <table class="cards">
+      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Type</th><th>Species</th><th>Blurb</th></tr></thead>
+      <tbody>{todo.map((m) => (
+        <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
+          <td>{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
+          <td>{m.data.types.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
+      ))}</tbody>
+    </table>
+  )}
+
+  <h2>Five-Type System</h2>
+  <StatsBox title={`<a href="${fiveHref}">Five-Type System</a>`} rows={[
+    ['ID', d.txmn_id],
+    ['Does less damage against', d.generative_type.map(link)],
+    ['Does more damage against', d.overcoming_type.map(link)],
+    ['Takes more damage from', pointingHere('generative_type')],
+    ['Takes less damage from', pointingHere('overcoming_type')],
+  ]} />
+
+  <PageCategories body={t.body} />
+  <footer class="page-meta muted">
+    {d.contributors.length > 0 && <>Edited on the old wiki by {d.contributors.join(', ')} · </>}
+    <a href={edit}>Edit this page</a>
+  <div class="last-edited"><LastEdited file={t.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .icons img { margin-right:.75rem; vertical-align:bottom; }
+  .cell { width:48px; height:48px; object-fit:contain; }
+  .small { font-size:.85rem; }
+  .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
+</style>

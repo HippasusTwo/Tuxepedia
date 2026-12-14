@@ -1,0 +1,12 @@
+---
+// A list of contributor names, linked to their pages where one exists.
+import { getCollection } from 'astro:content';
+import { contributorUrl, slugify } from '../lib/wiki';
+interface Props { names: string[] }
+const { names } = Astro.props;
+const known = new Set((await getCollection('contributors')).map((c) => c.id));
+---
+{names.map((n, i) => {
+  const id = slugify(n);
+  return <>{i > 0 && ', '}{known.has(id) ? <a href={contributorUrl(id)}>{n}</a> : n}</>;
+})}

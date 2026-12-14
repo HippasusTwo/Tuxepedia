@@ -1,0 +1,8 @@
+{{Trainer
+|Alternative Names=Park Ranger
+|Genre=Modern
+|Combat Type=1v1
+|Sources=ExampleArtist
+|Source Explanation=Sprite by ExampleArtist.
+|Main Details=Rangers patrol the [[Fixturo|woods]].
+}}

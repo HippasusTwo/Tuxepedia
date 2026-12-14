@@ -1,0 +1,5 @@
+from: Story Item
+to: Item
+to_slug: ''
+generated: items/
+section: Story Item

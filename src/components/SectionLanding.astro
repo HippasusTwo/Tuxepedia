@@ -1,0 +1,40 @@
+---
+// Overview page for a section with no list of its own.
+import Base from '../layouts/Base.astro';
+import { sectionByKey } from '../lib/sections';
+import { sectionGroups } from '../lib/sectionPages';
+interface Props { section: string }
+const s = sectionByKey.get(Astro.props.section)!;
+const groups = await sectionGroups(s.key);
+---
+<Base title={s.title} description={s.intro ?? undefined} crumbs={[]}>
+  <h1>{s.title}</h1>
+  {s.intro && <p class="intro">{s.intro}</p>}
+  <nav class="toc" aria-label="Contents">{groups.map((g) => <a class="chip" href={`#${g.key}`}>{g.title}</a>)}</nav>
+  {groups.map((g) => (
+    <section id={g.key}>
+      <h2>{g.title}</h2>
+      {g.intro && <p class="muted">{g.intro}</p>}
+      <ul class="cols">
+        {g.links.map((l) => <li class:list={['list', { nested: l.depth }]}><a href={l.href}>{l.title}</a></li>)}
+        {g.pages.map((p) => <li><a href={p.href}>{p.title}</a>{p.proposed && <> <span class="badge-proposed">Proposed</span></>}</li>)}
+      </ul>
+    </section>
+  ))}
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 .5rem; }
+  .intro { font-size:1.05rem; max-width:44rem; }
+  .toc { margin:1rem 0 1.5rem; }
+  section { scroll-margin-top:1rem; margin-bottom:1.5rem; }
+  /* On a short page the browser can't scroll to a #subsection, so a menu click
+     looks like it did nothing; mark the section it points to instead. */
+  section:target { border-left:3px solid var(--accent); padding-left:.8rem; margin-left:calc(-.8rem - 3px); animation:flash 1.2s ease-out; }
+  @keyframes flash { from { background:color-mix(in srgb, var(--accent) 18%, transparent); } to { background:transparent; } }
+  h2 { border-bottom:1px solid var(--line); padding-bottom:.2rem; }
+  .cols { columns:16rem; padding-left:1.1rem; }
+  .cols li { break-inside:avoid; margin:.15rem 0; }
+  .cols li.list { font-weight:600; list-style:square; }
+  .cols li.nested { margin-left:1rem; }
+  .cols .badge-proposed { font-size:.65rem; padding:0 .4rem; }
+</style>

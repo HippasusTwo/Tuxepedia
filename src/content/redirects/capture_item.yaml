@@ -1,0 +1,5 @@
+from: Capture Item
+to: Item
+to_slug: ''
+generated: items/
+section: Capture Item

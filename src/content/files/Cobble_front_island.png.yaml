@@ -1,0 +1,29 @@
+file: /files/Cobble front island.png
+illustrates:
+- cobblestones
+roles:
+- front-island-96px
+- back-island-96px
+kind: Front Island
+other_kinds:
+- Back Island
+size: 96px
+status: main
+credits:
+- Pixel32
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Resized and adapted from [CC BY on OGA](https://opengameart.org/content/isometric-64x64-medieval-building-tileset), using the base by pixel32
+
+
+  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Island" class="wikilink" title="Category:Back Island">Category:Back Island</a> <a href="Category:Front_Island" class="wikilink" title="Category:Front Island">Category:Front Island</a> <a href="Category:Cobblestones" class="wikilink" title="Category:Cobblestones">Category:Cobblestones</a> <a href="Category:Seth_Galbraith" class="wikilink" title="Category:Seth Galbraith">Category:Seth Galbraith</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a> <a href="Category:pixel32" class="wikilink" title="Category:pixel32">Category:pixel32</a>'
+other_categories:
+- Seth Galbraith
+mime: image/png
+bytes: 971
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2023-05-15T13:29:29Z'

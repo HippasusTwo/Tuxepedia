@@ -1,0 +1,4 @@
+{{Environment
+|Sources=ExampleArtist
+|Main Details=A mossy battle island.
+}}

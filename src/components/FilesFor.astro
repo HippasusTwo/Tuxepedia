@@ -1,0 +1,8 @@
+---
+// "Files for X": every file in the wiki category named after this page.
+import { categoryIndex, categoryUrl } from '../lib/wiki';
+interface Props { id: string; title: string }
+const { id, title } = Astro.props;
+const n = (await categoryIndex()).get(id)?.files.length ?? 0;
+---
+{n > 0 ? <><a href={categoryUrl(id)}>Files for {title}</a> ({n}, with credit and licence)</> : <>No files for {title} yet</>}

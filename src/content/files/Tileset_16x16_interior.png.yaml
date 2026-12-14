@@ -1,0 +1,19 @@
+file: /files/Tileset 16x16 interior.png
+roles:
+- tilesheet-16px
+kind: Tilesheet
+size: 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY-SA 3.0](https://opengameart.org/content/interior-tileset-16x16)
+
+
+  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Bonsaiheldin" class="wikilink" title="Category:Bonsaiheldin">Category:Bonsaiheldin</a>'
+other_categories:
+- Bonsaiheldin
+mime: image/png
+bytes: 12242
+width: 256
+height: 256
+uploader: Sanglorian
+uploaded: '2017-05-13T02:48:29Z'

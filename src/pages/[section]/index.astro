@@ -1,0 +1,8 @@
+---
+// Overview pages for World, Rules, Contributing and About.
+import SectionLanding from '../../components/SectionLanding.astro';
+export function getStaticPaths() {
+  return ['world', 'rules', 'contributing', 'about'].map((section) => ({ params: { section } }));
+}
+---
+<SectionLanding section={Astro.params.section!} />

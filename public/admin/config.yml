@@ -1,0 +1,1150 @@
+# Sveltia CMS: the form editor (the wiki's Form: pages). Editors sign in with a
+# GitHub token; see CONTRIBUTING.md.
+
+backend:
+  name: github
+  repo: Sanglorian/Tuxepedia   # change if the repository moves
+  branch: master
+  # Uncomment to make every save a pull request:
+  # publish_mode: editorial_workflow
+
+media_folder: public/files
+public_folder: /files
+
+collections:
+  - name: monsters
+    label: Monsters
+    label_singular: Monster
+    folder: src/content/monsters
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{txmn_id}} {{title}} — {{species}}"
+    sortable_fields: [txmn_id, title]
+    fields:
+      # --- Header ---
+      - { name: title, label: Name, widget: string }
+      - { name: alternative_names, label: Alternative names, widget: list, required: false }
+      - { name: first_url, label: First URL, hint: Webpage where first introduced, widget: string, required: false }
+      - name: sources
+        label: Sources
+        hint: Contributor(s) who designed it
+        widget: relation
+        collection: contributors
+        value_field: title
+        search_fields: [title, preferred_attribution]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - { name: source_explanation, label: Source explanation, widget: markdown, required: false }
+      - { name: species, label: Species name, widget: string, required: false }
+      - name: evolves_from
+        label: Evolves from
+        widget: relation
+        collection: monsters
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        required: false
+
+      # --- Origin ---
+      - { name: name_origin, label: Name origin, widget: markdown, required: false }
+      - { name: design_origin, label: Design origin, widget: markdown, required: false }
+
+      # --- Main details (page body) ---
+      - { name: body, label: Main details, widget: markdown, required: false }
+
+      # --- In game ---
+      - { name: spyder_campaign, label: Spyder campaign, widget: markdown, required: false }
+
+      # --- TXMN game stats ---
+      - { name: types, label: Types, widget: select, multiple: true, required: false,
+          options: [Earth, Fire, Metal, Water, Wood] }
+      - { name: sub_elements, label: Sub-elements, widget: select, multiple: true, required: false,
+          options: [Earth, Fire, Frost, Heroic, Lightning, Cosmic, Metal, Normal, Shadow, Sky, Venom, Water, Wood] }
+      - { name: completed, label: Completed, widget: select, multiple: true, required: false,
+          options: [Complete, Complete Threat] }
+      - { name: body_shape, label: Body shape, widget: list, required: false }
+      - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
+      - { name: blurb, label: Blurb, widget: text, required: false }
+      - { name: height_cm, label: Height (cm), widget: number, value_type: float, required: false }
+      - { name: weight_kg, label: Weight (kg), widget: number, value_type: float, required: false }
+      - { name: catch_rate, label: Catch rate (0 = can't be caught), widget: number, value_type: float, required: false }
+      - { name: sexes, label: Sexes, widget: select, multiple: true, required: false,
+          options: [Male, Female, Neuter] }
+      - { name: stages, label: Stages, widget: select, multiple: true, required: false,
+          options: [Standalone, Basic, Stage1, Stage2, Stage3] }
+      - { name: terrains, label: Terrains, widget: select, multiple: true, required: false,
+          options: [Any, Boreal/Snow, Coastal, Desert, Extraplanar, Extraterrestrial, Freshwater, Grassland,
+                    Jungle, Mountains, Ruins, Sea, Swamp, Underground, Urban, Woodland, Other] }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: fusion_first, label: Fusion first, widget: string, required: false }
+      - { name: fusion_second, label: Fusion second, widget: string, required: false }
+
+      # --- TXMN evolutions (repeatable, was {{Evolutions}}) ---
+      - name: evolutions
+        label: Evolves into
+        widget: list
+        required: false
+        summary: "{{fields.to}} (level {{fields.at_level}})"
+        hint: Fill in only what applies; they all have to be true for it to evolve.
+        fields:
+          - name: to
+            label: Monster
+            widget: relation
+            collection: monsters
+            value_field: "{{slug}}"
+            search_fields: [title]
+            display_fields: [title]
+          - { name: at_level, label: At level, widget: number, value_type: int, required: false }
+          - name: items
+            label: Items (any one of them)
+            widget: relation
+            collection: items
+            value_field: title
+            search_fields: [title]
+            display_fields: [title]
+            multiple: true
+            required: false
+          - { name: gender, label: Gender, widget: select, options: [male, female], required: false }
+          - { name: time_of_day, label: Time of day, widget: select, options: [day, night], required: false }
+          - { name: season, label: Season, widget: select, options: [spring, summer, autumn, winter], required: false }
+          - { name: min_bond, label: Bond at least, widget: number, value_type: int, required: false }
+          - name: party_monster
+            label: Monster in the party
+            widget: relation
+            collection: monsters
+            value_field: "{{slug}}"
+            search_fields: [title]
+            display_fields: [title]
+            required: false
+          - { name: party_count, label: How many of that monster, widget: number, value_type: int, required: false, hint: Leave empty for one. }
+          - { name: party_element, label: Element of a monster in the party, widget: string, required: false }
+          - { name: technique, label: Knows the technique, widget: string, required: false }
+          - { name: inside, label: Must be inside a building, widget: boolean, required: false }
+          - { name: taste, label: Has the taste, widget: string, required: false }
+          - name: stats
+            label: Stat comparison
+            widget: object
+            required: false
+            collapsed: true
+            fields:
+              - { name: stat, label: Stat, widget: select, options: [hp, melee, ranged, armour, dodge, speed] }
+              - { name: comparison, label: Is, widget: select, options: [greater_than, less_than, equals] }
+              - { name: than, label: Than, widget: select, options: [hp, melee, ranged, armour, dodge, speed] }
+          - { name: steps, label: Steps walked, widget: number, value_type: int, required: false }
+          - { name: note, label: Anything else, widget: string, required: false, hint: 'e.g. "To be defined"' }
+
+      # --- TXMN techniques (repeatable, was {{Technique Allocation}}) ---
+      - name: techniques
+        label: Techniques
+        widget: list
+        required: false
+        summary: "Lv {{fields.level}} {{fields.technique}}"
+        fields:
+          - { name: technique, label: Technique, widget: string }
+          - { name: level, label: Level, widget: number, value_type: int, required: false }
+
+      # --- In other languages --- (others can be added on GitHub)
+      - name: translations
+        label: In other languages
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - name: es
+            label: Spanish
+            widget: object
+            required: false
+            fields: &lang
+              - { name: name, label: Name, widget: string, required: false }
+              - { name: species, label: Species, widget: string, required: false }
+              - { name: blurb, label: Blurb, widget: text, required: false }
+          - { name: de, label: German, widget: object, required: false, fields: *lang }
+          - { name: fr, label: French, widget: object, required: false, fields: *lang }
+          - { name: pt, label: Portuguese, widget: object, required: false, fields: *lang }
+
+      # --- Sprites and art (new: the wiki form had no upload fields) ---
+      - name: sprites
+        label: Sprites and art
+        widget: object
+        required: false
+        collapsed: true
+        hint: After uploading, add the credit and licence for the file under "Files".
+        fields:
+          - { name: art-main, label: Main art, widget: image, required: false }
+          - { name: front-sprite-64px, label: Front sprite (64px), widget: image, required: false }
+          - { name: back-sprite-64px, label: Back sprite (64px), widget: image, required: false }
+          - { name: front-sprite-48px, label: Front sprite (48px), widget: image, required: false }
+          - { name: back-sprite-48px, label: Back sprite (48px), widget: image, required: false }
+          - { name: front-sprite-56px, label: Front sprite (56px), widget: image, required: false }
+          - { name: back-sprite-56px, label: Back sprite (56px), widget: image, required: false }
+          - { name: front-sprite-80px, label: Front sprite (80px), widget: image, required: false }
+          - { name: back-sprite-80px, label: Back sprite (80px), widget: image, required: false }
+          - { name: face-sprite-1-24px, label: Face sprite 1 (24px), widget: image, required: false }
+          - { name: face-sprite-2-24px, label: Face sprite 2 (24px), widget: image, required: false }
+          - { name: menu-sprite-1-32px, label: Menu sprite 1 (32px), widget: image, required: false }
+          - { name: menu-sprite-2-32px, label: Menu sprite 2 (32px), widget: image, required: false }
+          - { name: overland-sprite-32px, label: Overland sprite (32px), widget: image, required: false }
+          - { name: fusion-blank-64px, label: Fusion blank (64px), widget: image, required: false }
+          - { name: call-main, label: Main call (sound), widget: file, required: false }
+      - name: gallery
+        label: Alternative art
+        widget: list
+        required: false
+        field: { name: image, label: Image, widget: image }
+
+      # --- Attribution carried over from the wiki; don't edit ---
+      - name: needs_fixing
+        label: Needs fixing
+        hint: Problems found during migration. Delete an entry once it's sorted.
+        widget: list
+        required: false
+        summary: "{{fields.issue}}"
+        fields:
+          - { name: issue, label: Problem, widget: string }
+          - { name: file, label: File not shown, widget: string, required: false }
+          - { name: conflicts_with, label: File in the slot, widget: string, required: false }
+      - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
+      - { name: anonymous_edits, label: Anonymous wiki edits (pre-migration), widget: number, required: false, readonly: true }
+      - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+
+  - name: techniques
+    label: Techniques
+    label_singular: Technique
+    folder: src/content/techniques
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{txmn_id}} {{title}}"
+    sortable_fields: [txmn_id, title]
+    fields:
+      - { name: title, label: Name, widget: string }
+      - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
+      - { name: blurb, label: Blurb, widget: text, required: false }
+      - { name: completed, label: Completed, widget: select, multiple: true, required: false, options: [Complete] }
+      - { name: category, label: Category, widget: select, multiple: true, required: false,
+          options: [Melee, Ranged, Touch, Reach, Reliable, Special] }
+      - { name: type_1, label: Type 1, widget: select, multiple: true, required: false,
+          options: [Earth, Fire, Metal, Water, Wood, Aether] }
+      - { name: type_2, label: Type 2, widget: select, multiple: true, required: false,
+          options: [Earth, Fire, Metal, Water, Wood, Aether] }
+      - { name: sub_elements, label: Elements, widget: select, multiple: true, required: false,
+          options: [Earth, Fire, Frost, Heroic, Lightning, Cosmic, Metal, Normal, Shadow, Sky, Venom, Water, Wood] }
+      - { name: family, label: Family, widget: select, multiple: true, required: false,
+          options: [Basic, Condition imposer, Simple, Exotic, Powerful, Reserved, Special] }
+      - { name: speed, label: Speed, widget: select, required: false,
+          options: [Extremely Slow, Very Slow, Slow, Normal, Fast, Very Fast, Extremely Fast] }
+      - { name: accuracy, label: Accuracy, hint: 0 to 1 (0.8 = 80%), widget: number, value_type: float, min: 0, max: 1, required: false }
+      - { name: power, label: Power, hint: 0.0 to 3.0, widget: number, value_type: float, required: false }
+      - { name: effects, label: Effects, widget: list, required: false }
+      - { name: healing_power, label: Healing power, hint: 0.0 to 3.0, widget: number, value_type: float, required: false }
+      - { name: potency, label: Potency, hint: 0 to 1 (0.3 = 30%), widget: number, value_type: float, min: 0, max: 1, required: false }
+      - { name: recharge, label: Recharge, widget: number, value_type: int, required: false }
+      - name: user_condition
+        label: User condition
+        widget: relation
+        collection: conditions
+        value_field: title
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - name: target_condition
+        label: Target condition
+        widget: relation
+        collection: conditions
+        value_field: title
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - { name: animation_target, label: Animation target, widget: select, required: false,
+          options: [User, Target, Both, Middle of the screen] }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: body, label: Main details, widget: markdown, required: false }
+      - name: sources
+        label: Sources
+        hint: Contributor(s) who designed it
+        widget: relation
+        collection: contributors
+        value_field: title
+        search_fields: [title, preferred_attribution]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - { name: source_explanation, label: Source explanation, widget: markdown, required: false }
+      - name: translations
+        label: In other languages
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - name: es
+            label: Spanish
+            widget: object
+            required: false
+            fields:
+              - { name: name, label: Name, widget: string, required: false }
+              - { name: blurb, label: Blurb, widget: text, required: false }
+      - name: sprites
+        label: Animation and sound
+        widget: object
+        required: false
+        collapsed: true
+        hint: After uploading, add the credit and licence for the file under "Files".
+        fields:
+          - { name: technique-animation-main, label: Main animation, widget: image, required: false }
+          - { name: call-main, label: Main call (sound), widget: file, required: false }
+      - { name: gallery, label: Alternative animations, widget: list, required: false, field: { name: image, label: Image, widget: image } }
+      - name: needs_fixing
+        label: Needs fixing
+        hint: Problems found during migration. Delete an entry once it's sorted.
+        widget: list
+        required: false
+        summary: "{{fields.issue}}"
+        fields:
+          - { name: issue, label: Problem, widget: string }
+          - { name: file, label: File not shown, widget: string, required: false }
+          - { name: conflicts_with, label: File in the slot, widget: string, required: false }
+      - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
+      - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+
+  - name: items
+    label: Items
+    label_singular: Item
+    folder: src/content/items
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}} ({{item_category}})"
+    sortable_fields: [txmn_id, title, cost]
+    fields:
+      - { name: title, label: Name, widget: string }
+      - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
+      - { name: item_category, label: Item category, widget: select, multiple: true, required: false,
+          options: [Story Item, Functional Item, Exploration Item, Capture Item, Morph Item, Held Item, Medicine,
+                    Combat Consumable, Out of Combat Consumable, Technique Teaching Item, Crafting Item, Tool Item,
+                    Ingredient Item, Food Item, No Current Use] }
+      - { name: effects, label: Effects, widget: list, required: false }
+      - { name: target, label: Target, widget: select, multiple: true, required: false, options: [player] }
+      - { name: cost, label: Cost, widget: number, value_type: int, required: false }
+      - { name: type, label: Type, widget: string, required: false }
+      - { name: requirements, label: Requirements, widget: string, required: false }
+      - { name: usable_in, label: Usable in, widget: select, multiple: true, required: false, options: [world, combat] }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: consumable, label: Consumable, widget: boolean, required: false }
+      - { name: key_item, label: Key item, widget: boolean, required: false }
+      - { name: body, label: Main details, widget: markdown, required: false }
+      - { name: spyder_campaign, label: Spyder campaign, widget: markdown, required: false }
+      - name: sources
+        label: Sources
+        widget: relation
+        collection: contributors
+        value_field: title
+        search_fields: [title, preferred_attribution]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - { name: source_explanation, label: Source explanation, widget: markdown, required: false }
+      - name: translations
+        label: In other languages
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - name: es
+            label: Spanish
+            widget: object
+            required: false
+            fields:
+              - { name: name, label: Name, widget: string, required: false }
+              - { name: description, label: Description, widget: text, required: false }
+      - name: sprites
+        label: Sprite and art
+        widget: object
+        required: false
+        collapsed: true
+        hint: After uploading, add the credit and licence for the file under "Files".
+        fields:
+          - { name: main-sprite-main, label: Main sprite, widget: image, required: false }
+          - { name: art-main, label: Main art, widget: image, required: false }
+      - { name: gallery, label: Other art and alternative sprites, widget: list, required: false, field: { name: image, label: Image, widget: image } }
+      - name: needs_fixing
+        label: Needs fixing
+        hint: Problems found during migration. Delete an entry once it's sorted.
+        widget: list
+        required: false
+        summary: "{{fields.issue}}"
+        fields:
+          - { name: issue, label: Problem, widget: string }
+          - { name: file, label: File not shown, widget: string, required: false }
+          - { name: conflicts_with, label: File in the slot, widget: string, required: false }
+      - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
+      - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+
+  - name: conditions
+    label: Conditions
+    label_singular: Condition
+    folder: src/content/conditions
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}} ({{positive_or_negative}})"
+    fields:
+      - { name: title, label: Name, widget: string }
+      - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
+      - { name: positive_or_negative, label: Positive or negative, widget: select, required: false, options: [Positive, Negative] }
+      - { name: response_to_positive_condition, label: Response to positive condition, widget: string, required: false }
+      - { name: response_to_negative_condition, label: Response to negative condition, widget: string, required: false }
+      - { name: response_to_technique_use, label: Response to technique use, widget: string, required: false }
+      - { name: response_to_item_use, label: Response to item use, widget: string, required: false }
+      - { name: response_to_end_of_round, label: Response to end of round, widget: string, required: false }
+      - name: replacement_conditions
+        label: Replacement conditions
+        widget: relation
+        collection: conditions
+        value_field: title
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+      - { name: text_when_gained, label: Text when gained, widget: string, required: false }
+      - { name: end_of_round_text, label: End of round text, widget: string, required: false }
+      - { name: speed_multiplier, label: Speed multiplier, widget: number, value_type: float, required: false }
+      - { name: melee_multiplier, label: Melee multiplier, widget: number, value_type: float, required: false }
+      - { name: ranged_multiplier, label: Ranged multiplier, widget: number, value_type: float, required: false }
+      - { name: armour_multiplier, label: Armour multiplier, widget: number, value_type: float, required: false }
+      - { name: dodge_multiplier, label: Dodge multiplier, widget: number, value_type: float, required: false }
+      - { name: body, label: Details, widget: markdown, required: false }
+      - name: translations
+        label: In other languages
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - name: es
+            label: Spanish
+            widget: object
+            required: false
+            fields:
+              - { name: name, label: Name, widget: string, required: false }
+              - { name: text_when_gained, label: Text when gained, widget: string, required: false }
+              - { name: end_of_round_text, label: End of round text, widget: string, required: false }
+      - name: sprites
+        label: Icons
+        widget: object
+        required: false
+        collapsed: true
+        hint: After uploading, add the credit and licence for the file under "Files".
+        fields:
+          - { name: icon-16px, label: Icon (16px), widget: image, required: false }
+          - { name: icon-9px, label: Icon (9px), widget: image, required: false }
+      - name: needs_fixing
+        label: Needs fixing
+        hint: Problems found during migration. Delete an entry once it's sorted.
+        widget: list
+        required: false
+        summary: "{{fields.issue}}"
+        fields:
+          - { name: issue, label: Problem, widget: string }
+          - { name: file, label: File not shown, widget: string, required: false }
+          - { name: conflicts_with, label: File in the slot, widget: string, required: false }
+      - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
+      - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+
+  - name: trainers
+    label: Trainers
+    label_singular: Trainer
+    folder: src/content/trainers
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: alternative_names
+      label: Alternative names
+      widget: list
+      required: false
+    - name: genre
+      label: Genre
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - Modern
+      - Sci-Fi
+      - Fantasy
+      - Historical
+      - Gijinka
+    - name: combat_type
+      label: Combat type
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - 1v1
+      - 2v2
+    - &id001
+      name: sources
+      label: Sources
+      widget: relation
+      collection: contributors
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - &id002
+      name: source_explanation
+      label: Source explanation
+      widget: markdown
+      required: false
+    - name: body
+      label: Main details
+      widget: markdown
+      required: false
+    - name: sprites
+      label: Art and sprites
+      widget: object
+      required: false
+      collapsed: true
+      hint: After uploading, add the credit and licence for the file under "Files".
+      fields:
+      - name: art-main
+        label: Main art
+        widget: image
+        required: false
+      - name: front-sprite-64px
+        label: Front sprite (64px)
+        widget: image
+        required: false
+      - name: back-sprite-64px
+        label: Back sprite (64px)
+        widget: image
+        required: false
+      - name: front-sprite-48px
+        label: Front sprite (48px)
+        widget: image
+        required: false
+      - name: front-sprite-56px
+        label: Front sprite (56px)
+        widget: image
+        required: false
+      - name: front-sprite-80px
+        label: Front sprite (80px)
+        widget: image
+        required: false
+      - name: overland-sprite-16px
+        label: Overland sprite (16px)
+        widget: image
+        required: false
+      - name: face-sprite-main
+        label: Face sprite
+        widget: image
+        required: false
+    - name: gallery
+      label: Other art and alternative sprites
+      widget: list
+      required: false
+      field: &id003
+        name: image
+        label: Image
+        widget: image
+        required: false
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Problems found during migration. Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: &id004
+      - name: issue
+        label: Problem
+        widget: string
+      - name: file
+        label: File not shown
+        widget: string
+        required: false
+      - name: conflicts_with
+        label: File in the slot
+        widget: string
+        required: false
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+  - name: characters
+    label: Characters
+    label_singular: Character
+    folder: src/content/characters
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: trainer_class
+      label: Trainer class
+      widget: relation
+      collection: trainers
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: first_url
+      label: First URL
+      widget: string
+      required: false
+    - *id001
+    - *id002
+    - name: body
+      label: Main details
+      widget: markdown
+      required: false
+    - name: sprites
+      label: Art
+      widget: object
+      required: false
+      collapsed: true
+      hint: After uploading, add the credit and licence for the file under "Files".
+      fields:
+      - name: art-main
+        label: Main art
+        widget: image
+        required: false
+    - name: gallery
+      label: Other art and alternative sprites
+      widget: list
+      required: false
+      field: *id003
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Problems found during migration. Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: *id004
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+  - name: types
+    label: Types
+    label_singular: Type
+    folder: src/content/types
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: txmn_id
+      label: TXMN ID
+      widget: number
+      value_type: int
+      required: false
+    - name: present_in
+      label: Present in
+      widget: list
+      required: false
+    - name: generative_type
+      label: Does more damage against (five-type)
+      widget: relation
+      collection: types
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: overcoming_type
+      label: Does less damage against (five-type)
+      widget: relation
+      collection: types
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: more_damage_against
+      label: Does more damage against (thirteen-element)
+      widget: relation
+      collection: types
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: less_damage_against
+      label: Does less damage against (thirteen-element)
+      widget: relation
+      collection: types
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: body
+      label: Main details
+      widget: markdown
+      required: false
+    - name: sprites
+      label: Icons
+      widget: object
+      required: false
+      collapsed: true
+      hint: After uploading, add the credit and licence for the file under "Files".
+      fields:
+      - name: main-sprite-12px
+        label: Icon (12px)
+        widget: image
+        required: false
+      - name: main-sprite-24px
+        label: Icon (24px)
+        widget: image
+        required: false
+      - name: main-sprite-32px
+        label: Icon (32px)
+        widget: image
+        required: false
+      - name: main-sprite-64px
+        label: Icon (64px)
+        widget: image
+        required: false
+    - name: gallery
+      label: Other art and alternative sprites
+      widget: list
+      required: false
+      field: *id003
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Problems found during migration. Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: *id004
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+  - name: body_shapes
+    label: Body shapes
+    label_singular: Body shape
+    folder: src/content/body_shapes
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: speed_multiplier
+      label: Speed multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: hp_multiplier
+      label: HP multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: melee_multiplier
+      label: Melee multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: ranged_multiplier
+      label: Ranged multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: armour_multiplier
+      label: Armour multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: dodge_multiplier
+      label: Dodge multiplier
+      widget: number
+      value_type: float
+      required: false
+    - name: body
+      label: Main details
+      widget: markdown
+      required: false
+    - name: sprites
+      label: Overland sprite
+      widget: object
+      required: false
+      collapsed: true
+      hint: After uploading, add the credit and licence for the file under "Files".
+      fields:
+      - name: overland-sprite-16px
+        label: Overland sprite (16px)
+        widget: image
+        required: false
+    - name: gallery
+      label: Other art and alternative sprites
+      widget: list
+      required: false
+      field: *id003
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Problems found during migration. Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: *id004
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+  - name: pages
+    label: Other pages
+    label_singular: Page
+    folder: src/content/pages
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: section
+      label: Section
+      hint: Where this page sits in the site's topics
+      widget: select
+      required: false
+      options: [monsters, techniques, items, trainers, world, rules, contributing, about]
+    - name: subsection
+      label: Subsection
+      hint: 'Monsters: biology, design. Techniques: mechanics, categories. Items: using. Trainers: teams. World: regions, settlements, routes, places, environments, factions, story. Rules: mechanics, battle, capturing, activities, design. Contributing: start, creating, art, code. About: project, community.'
+      widget: string
+      required: false
+    - name: categories
+      label: Categories
+      hint: Add "Proposed content" to mark the page as an idea not yet in the game
+      widget: list
+      required: false
+    - name: category
+      label: Main page of category
+      hint: 'If this page is about a category (e.g. Variant), name it here: the page then lists everything in that category, and links to the category lead here'
+      widget: string
+      required: false
+    - name: body
+      label: Text
+      widget: markdown
+      required: false
+    - name: old_templates
+      label: Old wiki templates still to rebuild
+      hint: Remove a name once its list or box has been rebuilt on this page
+      widget: list
+      required: false
+    - name: contributors
+      widget: hidden
+      required: false
+    - name: wiki_title
+      widget: hidden
+      required: false
+  - name: environments
+    label: Environments
+    label_singular: Environment
+    folder: src/content/environments
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: first_url
+      label: First URL
+      widget: string
+      required: false
+    - *id001
+    - *id002
+    - name: body
+      label: Main details
+      widget: markdown
+      required: false
+    - name: sprites
+      label: Islands
+      widget: object
+      required: false
+      collapsed: true
+      hint: After uploading, add the credit and licence for the file under "Files".
+      fields:
+      - name: front-island-96px
+        label: Front island (96px)
+        widget: image
+        required: false
+      - name: back-island-96px
+        label: Back island (96px)
+        widget: image
+        required: false
+    - name: gallery
+      label: Other art and alternative sprites
+      widget: list
+      required: false
+      field: *id003
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Problems found during migration. Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: *id004
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+  - name: effects
+    label: Effects
+    label_singular: Effect
+    folder: src/content/effects
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: txmn_id
+      label: TXMN ID
+      widget: number
+      value_type: int
+      required: false
+    - name: contributors
+      label: Wiki contributors (pre-migration)
+      widget: list
+      required: false
+      readonly: true
+    - name: wiki_title
+      label: Original wiki title
+      widget: hidden
+      required: false
+    - name: body
+      label: Details
+      widget: markdown
+      required: false
+
+  - name: contributors
+    label: Contributors
+    label_singular: Contributor
+    folder: src/content/contributors
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}}"
+    fields:
+      - { name: title, label: Name, hint: The name used in Sources fields and file credits, widget: string }
+      - { name: preferred_attribution, label: Preferred attribution, widget: string, required: false }
+      - { name: main_website, label: Main website, widget: string, required: false }
+      - { name: contributor_types, label: Nature of contribution, widget: select, multiple: true, required: false,
+          options: [Contributed to Tuxemon project, Commissioned to create, Released works under a free and open licence,
+                    Contributed to a different open source monster taming project] }
+      - { name: body, label: Main details, widget: markdown, required: false }
+      - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
+      - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+
+  - name: files
+    label: Files
+    label_singular: File
+    folder: src/content/files
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: file
+    summary: '{{file}}'
+    fields:
+    - name: file
+      label: File
+      widget: file
+    - name: illustrates
+      label: Illustrates
+      hint: 'Monsters this file depicts. (Other pages: edit the list on GitHub for now.)'
+      widget: relation
+      collection: monsters
+      value_field: '{{slug}}'
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: kind
+      label: Kind
+      widget: select
+      required: false
+      options:
+      - Front Sprite
+      - Back Sprite
+      - Face Sprite 1
+      - Face Sprite 2
+      - Menu Sprite 1
+      - Menu Sprite 2
+      - Menu Sprite
+      - Face Sprite
+      - Overland Sprite
+      - Other Sprite
+      - Main Sprite
+      - Art
+      - Call
+      - Technique Animation
+      - Fusion Blank
+      - Front Island
+      - Back Island
+      - Tilesheet
+    - name: other_kinds
+      label: Also counts as
+      hint: Further kinds, e.g. Art that is also a Front Sprite
+      widget: list
+      required: false
+    - name: size
+      label: Size
+      hint: e.g. 64px
+      widget: string
+      required: false
+    - name: status
+      label: Status
+      hint: Main fills the slot on the page; Alternative goes under Variations
+      widget: select
+      required: false
+      options:
+      - main
+      - alternative
+    - name: variant
+      label: Colour variant
+      widget: boolean
+      required: false
+    - name: credits
+      label: Credits
+      widget: relation
+      collection: contributors
+      value_field: title
+      search_fields:
+      - title
+      display_fields:
+      - title
+      multiple: true
+      required: false
+    - name: license
+      label: Licence
+      widget: select
+      default: CC-BY-SA-3.0
+      options:
+      - CC-BY-SA-3.0
+      - CC-BY-SA-4.0
+      - CC-BY-SA-2.0
+      - CC-BY-4.0
+      - CC-BY-3.0
+      - CC0-1.0
+      - Public-Domain
+      - OGA-BY-3.0
+      - GPL
+      - Fair-use
+    - name: description
+      label: Description
+      hint: Credit and source, as on the old wiki's file page
+      widget: markdown
+      required: false
+    - name: other_categories
+      label: Other categories
+      widget: list
+      required: false
+    - name: uploader
+      label: Uploader
+      widget: string
+      required: false
+    - name: uploaded
+      label: Uploaded
+      widget: datetime
+      required: false
+    - name: roles
+      widget: hidden
+      required: false
+    - name: mime
+      widget: hidden
+      required: false
+    - name: bytes
+      widget: hidden
+      required: false
+    - name: width
+      widget: hidden
+      required: false
+    - name: height
+      widget: hidden
+      required: false

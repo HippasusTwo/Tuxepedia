@@ -1,0 +1,52 @@
+---
+// Creature Progress Tracker: every unfinished monster, with what it still needs.
+import Base from '../layouts/Base.astro';
+import { allMonsters, isComplete, isThreat, sprite, thumb, call, url, monsterUrl, CORE_SPRITES } from '../lib/wiki';
+
+// Threats ("Complete Threat") are finished in their own way, so they're left out, as on the wiki.
+const ms = (await allMonsters()).filter((m) => !isComplete(m) && !isThreat(m))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+const done = (await allMonsters()).filter(isComplete).length;
+const edit = (id: string) => url(`/admin/#/collections/monsters/entries/${id}`);
+---
+<Base title="Creature Progress Tracker">
+  <h1>Creature Progress Tracker</h1>
+  <p>See <a href={url('/monsters/')}>all monsters</a>, or <a href={url('/completed/')}>completed tuxemon</a> ({done}) for those with a full set of sprites.</p>
+  <p class="muted">Migration problems waiting for a person are on <a href={url('/needs-fixing/')}>Needs fixing</a>.</p>
+  <p><strong>{ms.length === 1 ? 'There is 1 unfinished tuxemon.' : `There are ${ms.length} unfinished tuxemon.`}</strong> Click any <span class="missing-txt">Missing</span> to help fill it in.</p>
+  <div class="scroll">
+    <table class="tracker cards">
+      <thead>
+        <tr><th>Tuxemon</th><th>64px</th><th>Type</th><th>Stage</th>
+          {CORE_SPRITES.map((c) => <th>{c.label}</th>)}<th>Blurb</th><th>Call</th></tr>
+      </thead>
+      <tbody>
+        {ms.map((m) => {
+          const c = call(m);
+          return (
+            <tr>
+              <td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
+              <td>{thumb(m) ? <img class="px" src={thumb(m)} alt="" width="48" height="48" loading="lazy" /> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              <td>{m.data.types.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              <td>{m.data.stages.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              {CORE_SPRITES.map((s) => {
+                const p = sprite(m, s.role);
+                return <td>{p ? <img class="px" src={p} alt={s.label} width="48" height="48" loading="lazy" /> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>;
+              })}
+              <td class="blurb">{m.data.blurb || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              <td>{c ? <audio controls preload="none" src={c}></audio> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</Base>
+<style>
+  .scroll { overflow-x:auto; }
+  .tracker td { font-size:.88rem; }
+  .tracker img { display:block; }
+  .tracker audio { width:9rem; height:1.8rem; }
+  .blurb { min-width:16rem; }
+  .miss, .missing-txt { color:var(--red); }
+</style>

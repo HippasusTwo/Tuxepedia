@@ -1,0 +1,285 @@
+---
+import '@fontsource/fredoka/latin-500.css';
+import '@fontsource/fredoka/latin-600.css';
+import { url } from '../lib/wiki';
+import { SECTIONS, crumbsForPath, type Crumb } from '../lib/sections';
+// search: false keeps a page out of search. image: shown in link previews.
+interface Props { title: string; description?: string; search?: boolean; crumbs?: Crumb[]; image?: string }
+const { title, description, search = true } = Astro.props;
+const shareImage = new URL(Astro.props.image ?? url('/apple-touch-icon.png'), Astro.site);
+const pageUrl = new URL(Astro.url.pathname, Astro.site);
+const crumbs = Astro.props.crumbs ?? crumbsForPath(Astro.url.pathname);
+// Each section's menu: its overview and its lists.
+const menuItems = (s: (typeof SECTIONS)[number], home = s.homeTitle ?? 'Overview') => [
+  { title: home, href: url(s.home), depth: 0 },
+  ...s.subsections.flatMap((sub) => (sub.links ?? []).map((l) => ({ ...l, href: url(l.href), depth: l.depth ?? 0 }))),
+];
+// About and Contributing share one menu, under About.
+const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
+  ...s,
+  items: s.key === 'about'
+    ? [...menuItems(s), ...menuItems(SECTIONS.find((x) => x.key === 'contributing')!, 'Contributing')]
+    : menuItems(s),
+}));
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} · Tuxepedia</title>
+  {description && <meta name="description" content={description} />}
+  <meta property="og:site_name" content="Tuxepedia" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  {description && <meta property="og:description" content={description} />}
+  <meta property="og:url" content={pageUrl.href} />
+  <meta property="og:image" content={shareImage.href} />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href={pageUrl.href} />
+  <link rel="icon" type="image/png" href={url('/favicon.png')} />
+  <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
+  <meta name="theme-color" content="#ff9a00" />
+  <slot name="head" />
+  <link rel="stylesheet" href={url('/pagefind/pagefind-ui.css')} />
+  <style is:global>
+    /* Colours from the Tuxemon banner: orange and yellow lettering, blue outline. */
+    :root { --bg:#f5f6f8; --fg:#1b1e25; --muted:#5b6270; --line:#dde1e8; --accent:#1d5fa6; --red:#b8322a; --card:#fff;
+      --brand:#ff9a00; --brand-2:#ffc600; --brand-tint:#fff3e0;
+      --heading:'Fredoka', system-ui, sans-serif; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#12151b; --fg:#e6e8ed; --muted:#9aa2b0; --line:#2b313c; --accent:#80b4f5;
+      --red:#f08378; --card:#1a1e26; --brand-tint:#2e2314; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.15em; }
+    a:hover { text-decoration-thickness:2px; }
+    h1, h2, h3, h4 { font-family:var(--heading); font-weight:600; line-height:1.2; letter-spacing:.005em; }
+    h1 { font-size:2.2rem; }
+    main h2 { padding-bottom:.25rem; border-bottom:1px solid var(--line); }
+    .missing { color:var(--red); }
+    header.site { background:var(--card); border-bottom:3px solid var(--brand); box-shadow:inset 0 -3px 0 var(--brand-2);
+      padding:.55rem 1.25rem; display:flex; gap:1.5rem; align-items:center; flex-wrap:wrap; }
+    header.site .logo { display:flex; align-items:center; gap:.5rem; text-decoration:none; color:var(--fg);
+      font-family:var(--heading); font-weight:600; font-size:1.45rem; }
+    header.site .logo img { width:48px; height:48px; image-rendering:pixelated; }
+    header.site nav { display:flex; gap:1.1rem; align-items:center; flex-wrap:wrap; font-weight:500; }
+    header.site nav > a, header.site .more summary { color:var(--fg); text-decoration:none; }
+    header.site nav > a:hover, header.site .more summary:hover, header.site .more[open] summary { color:var(--accent); }
+    header.site .edit { border:1px solid var(--line); border-radius:6px; padding:.15rem .6rem; font-size:.9rem; }
+    .more { position:relative; }
+    .more summary { cursor:pointer; list-style:none; }
+    .more summary::-webkit-details-marker { display:none; }
+    .more summary::after { content:' ▾'; font-size:.8em; }
+    .more .menu { position:absolute; z-index:10; top:1.8rem; left:0; display:flex; flex-direction:column; gap:.1rem; min-width:13rem;
+      background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.4rem; box-shadow:0 6px 20px rgb(0 0 0 / .12); }
+    .more .menu a { padding:.3rem .5rem; border-radius:5px; text-decoration:none; font-weight:400; }
+    .more .menu a:hover { background:var(--bg); }
+    .more .menu a.sub { padding-left:1.3rem; font-size:.92em; }
+    .more .menu a.subsub { padding-left:2.1rem; font-size:.92em; }
+    nav.crumbs { font-size:.85rem; color:var(--muted); margin:0 0 .3rem; }
+    nav.crumbs ol { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.3rem; }
+    nav.crumbs li + li::before { content:'›'; margin-right:.3rem; }
+    .badge-proposed { display:inline-block; vertical-align:middle; font-size:.75rem; font-weight:600; letter-spacing:.03em; text-transform:uppercase;
+      padding:.1rem .5rem; border-radius:999px; border:1px solid #c90; color:#8a6400; background:#fff6dc; }
+    @media (prefers-color-scheme: dark) { .badge-proposed { color:#f0c560; background:#3a2f12; } }
+    header.site #search { margin-left:auto; min-width:12rem; flex:0 1 16rem;
+      --pagefind-ui-scale:.8; --pagefind-ui-primary:var(--accent); --pagefind-ui-text:var(--fg); --pagefind-ui-background:var(--card);
+      --pagefind-ui-border:var(--line); --pagefind-ui-tag:var(--bg); --pagefind-ui-border-radius:8px; }
+    /* Phones: logo and search on one row, the menus wrapped below them. */
+    @media (max-width: 700px) {
+      header.site { gap:.5rem .9rem; }
+      header.site .logo { font-size:1.2rem; }
+      header.site .logo img { width:24px; height:24px; }
+      header.site #search { flex:1 1 8rem; min-width:0; }
+      header.site nav { order:3; width:100%; gap:.2rem .9rem; font-size:.95rem; }
+    }
+    main { max-width:72rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+    footer.site { border-top:1px solid var(--line); background:var(--card); color:var(--muted); font-size:.85rem; padding:1.25rem; text-align:center; }
+    footer.site nav { display:flex; justify-content:center; flex-wrap:wrap; gap:1.25rem; margin-bottom:.5rem; }
+    table { border-collapse:collapse; width:100%; }
+    th, td { text-align:left; padding:.4rem .6rem; border-bottom:1px solid var(--line); vertical-align:middle; }
+    th { font-size:.85rem; font-weight:600; color:var(--muted); }
+    img.px { image-rendering: pixelated; }
+    /* Pixel art (256px or smaller) is shown at its native size: the script below
+       adds .native once an image has loaded and its real size is known, then sets
+       its width and height to a whole number of device pixels per image pixel. */
+    main img.native { width:auto !important; height:auto !important; max-width:none !important;
+      max-height:none !important; object-fit:fill !important; image-rendering:pixelated; }
+    .chip { display:inline-block; padding:.05rem .5rem; border:1px solid var(--line); border-radius:999px; font-size:.82rem; margin:0 .25rem .25rem 0; text-decoration:none; }
+    .muted { color:var(--muted); }
+    .last-edited { margin-top:.3rem; }
+    /* Results of <x-ask> queries in page text (src/lib/ask.ts). */
+    .ask-gallery { display:flex; flex-wrap:wrap; gap:.6rem; margin:.6rem 0 1rem; }
+    .ask-card { flex:0 0 7.5rem; min-height:7rem; display:flex; flex-direction:column; align-items:center; gap:.25rem; padding:.45rem;
+      background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; text-align:center; }
+    .ask-card img { margin:auto 0; max-width:100%; max-height:6rem; object-fit:contain; }
+    .ask-card span { font-size:.78rem; word-break:break-word; }
+    .ask-card small { font-size:.7rem; color:var(--muted); }
+    .ask-card audio { width:100%; }
+    .ask-noimg { flex:1; }
+    .ask-list { columns:14rem; padding-left:1.2rem; }
+    .ask-scroll { overflow-x:auto; margin:.6rem 0 1rem; }
+    .ask-table { width:auto; min-width:50%; }
+    .ask-table img { max-height:4rem; max-width:6rem; object-fit:contain; vertical-align:middle; }
+    .ask-table audio { width:14rem; }
+    .ask-cols { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; }
+    /* Phones: list tables (class "cards") turn into one card per row. Each cell
+       gets its column's heading as a label (data-label, set by the script below);
+       the title column (data-title-col, default the first) heads the card. */
+    @media (max-width: 640px) {
+      .scroll:has(> table.cards), .ask-scroll:has(> table.cards) { overflow-x:visible; }
+      table.cards, table.cards tbody { display:block; width:100%; min-width:0; }
+      table.cards thead { display:none; }
+      table.cards tr { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:.5rem .75rem; margin:0 0 .6rem; }
+      table.cards tr[hidden] { display:none; }
+      table.cards td { display:grid; grid-template-columns:7rem minmax(0, 1fr); gap:.6rem; align-items:start;
+        border:0; padding:.2rem 0; width:auto; text-align:left; }
+      table.cards td::before { content:attr(data-label); font-size:.8rem; font-weight:600; color:var(--muted); padding-top:.1rem; }
+      table.cards td[data-label=""] { display:block; }
+      table.cards td[data-label=""]::before { content:none; }
+      table.cards td.card-title { display:block; order:-1; font-size:1.1rem; font-weight:600; padding:0 0 .3rem; }
+      table.cards td.card-title::before { content:none; }
+      table.cards td.card-empty { display:none; }
+      table.cards td img { max-width:100%; height:auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <a class="logo" href={url('/')}><img src={url('/favicon.png')} alt="" width="48" height="48" />Tuxepedia</a>
+    <nav>
+      {menus.map((m) => (
+        <details class="more">
+          <summary>{m.title}</summary>
+          <div class="menu">
+            {m.items.map((i) => <a href={i.href} class:list={{ sub: i.depth === 1, subsub: i.depth >= 2 }}>{i.title}</a>)}
+          </div>
+        </details>
+      ))}
+      <a class="edit" href={url('/admin/')}>Edit</a>
+    </nav>
+    <div id="search"></div>
+  </header>
+  {(() => {
+    const trail = crumbs.length > 0 && (
+      <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore><ol>
+        {crumbs.map((c) => <li>{c.href ? <a href={c.href}>{c.title}</a> : c.title}</li>)}
+      </ol></nav>
+    );
+    return search ? <main data-pagefind-body>{trail}<slot /></main> : <main>{trail}<slot /></main>;
+  })()}
+  <footer class="site">
+    <nav>
+      <a href={url('/about/')}>About Tuxepedia</a>
+      <a href={url('/contributing/')}>Contributing</a>
+      <a href="https://github.com/Tuxemon/Tuxemon">The Tuxemon game</a>
+      <a href="https://github.com/Tuxemon/Tuxemon/discussions">Forum</a>
+    </nav>
+    Content available under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> unless otherwise noted.
+    Contributors are listed on each page.
+  </footer>
+  <script is:inline>
+    // Only one menu open at a time; a click elsewhere closes it.
+    (() => {
+      const menus = [...document.querySelectorAll('header.site details.more')];
+      menus.forEach((d) => d.addEventListener('toggle', () => { if (d.open) menus.forEach((o) => o !== d && (o.open = false)); }));
+      document.addEventListener('click', (e) => menus.forEach((d) => { if (!d.contains(e.target)) d.open = false; }));
+    })();
+  </script>
+  <script is:inline>
+    (() => {
+      const MAX = 256;
+      // At 125% or 150% scaling, 1 CSS pixel isn't a whole number of screen pixels, so
+      // pixel art comes out uneven. Snap to whole screen pixels and align the corner.
+      const size = (img) => {
+        const dpr = window.devicePixelRatio || 1;
+        let k = Math.max(1, Math.round(dpr)) / dpr;
+        // Don't let snapping push an image past 256px (e.g. 220px art at 150% would
+        // become 293px); keep those at one image pixel per CSS pixel.
+        if (Math.max(img.naturalWidth, img.naturalHeight) * k > MAX) k = 1;
+        // Browsers lay out in 1/64px steps; round up so the image isn't a sliver short.
+        const css = (n) => Math.ceil(n * k * 64 - 1e-6) / 64 + 'px';
+        img.style.setProperty('width', css(img.naturalWidth), 'important');
+        img.style.setProperty('height', css(img.naturalHeight), 'important');
+        align(img);
+      };
+      // Use relative offsets (a transform would blur); positioned images use translate.
+      const align = (img) => {
+        const dpr = window.devicePixelRatio || 1;
+        if (!('pxPos' in img.dataset)) img.dataset.pxPos = getComputedStyle(img).position;
+        const own = img.dataset.pxPos === 'static' || img.dataset.pxPos === 'relative';
+        if (own) img.style.left = img.style.top = '';
+        else img.style.translate = '';
+        if (dpr === 1) return;
+        const r = img.getBoundingClientRect();
+        const nudge = (v) => (Math.round(v * dpr) - v * dpr) / dpr + 'px';
+        const dx = nudge(r.left + scrollX), dy = nudge(r.top + scrollY);
+        if (own) {
+          img.style.position = 'relative';
+          img.style.left = dx;
+          img.style.top = dy;
+        } else img.style.translate = `${dx} ${dy}`;
+      };
+      const natives = [];
+      const check = (img) => {
+        if (img.naturalWidth && img.naturalWidth <= MAX && img.naturalHeight <= MAX) {
+          img.classList.add('native');
+          natives.push(img);
+          size(img);
+        }
+      };
+      const watch = (img) => (img.complete ? check(img) : img.addEventListener('load', () => check(img), { once: true }));
+      document.querySelectorAll('main img').forEach(watch);
+      // Browser zoom or moving the window to another monitor changes devicePixelRatio.
+      const track = () => {
+        matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`).addEventListener('change', () => {
+          natives.forEach(size);
+          track();
+        }, { once: true });
+      };
+      track();
+      // Anything that moves the layout (window resize, fonts or other images loading)
+      // can leave an image between device pixels again.
+      let queued = false;
+      const realign = () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => { queued = false; natives.forEach(align); });
+      };
+      addEventListener('load', realign);
+      new ResizeObserver(realign).observe(document.body);
+    })();
+  </script>
+  <script is:inline>
+    // "Last edited 12 December 2026" → "Last edited 3 days ago".
+    (() => {
+      const units = [['year', 31536e6], ['month', 2592e6], ['week', 6048e5], ['day', 864e5], ['hour', 36e5], ['minute', 6e4]];
+      const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+      document.querySelectorAll('time.ago').forEach((t) => {
+        const ms = new Date(t.dateTime) - Date.now();
+        const [unit, size] = units.find(([, n]) => Math.abs(ms) >= n) ?? ['minute', 6e4];
+        t.textContent = rtf.format(Math.round(ms / size), unit);
+      });
+    })();
+  </script>
+  <script is:inline>
+    // Label each cell of a list table with its column heading, for the phone card layout.
+    document.querySelectorAll('table.cards').forEach((t) => {
+      const heads = [...(t.tHead?.rows[0]?.cells ?? [])].map((th) => th.textContent.trim());
+      const titleCol = Number(t.dataset.titleCol ?? 0);
+      for (const body of t.tBodies) for (const tr of body.rows) [...tr.cells].forEach((td, i) => {
+        td.dataset.label = heads[i] ?? '';
+        if (i === titleCol) td.classList.add('card-title');
+        else if (!td.textContent.trim() && !td.querySelector('img, audio, video')) td.classList.add('card-empty');
+      });
+    });
+  </script>
+  <script is:inline define:vars={{ pf: url('/pagefind/pagefind-ui.js') }}>
+    const s = document.createElement('script');
+    s.src = pf;
+    s.onload = () => new PagefindUI({ element: '#search', showSubResults: true, resetStyles: false });
+    document.head.appendChild(s);
+  </script>
+</body>
+</html>

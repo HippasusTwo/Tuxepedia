@@ -1,0 +1,4 @@
+from: Monsters
+to: Monster
+to_slug: ''
+generated: monsters/

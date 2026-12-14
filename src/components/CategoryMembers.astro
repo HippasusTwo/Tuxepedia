@@ -1,0 +1,45 @@
+---
+// What's in a wiki category: its subcategories, the pages in it and its files
+// (with a name filter). Shown on category pages and on a category's main page.
+import FileGallery from './FileGallery.astro';
+import { categoryIndex, categoryUrl, type FileCategory } from '../lib/wiki';
+interface Props { c: FileCategory; heading?: string; skipPages?: boolean }
+const { c, heading, skipPages = false } = Astro.props;
+const all = await categoryIndex();
+const name = (s: string) => all.get(s)?.label ?? s;
+const pages = skipPages ? [] : c.articles;
+const any = c.children.length + pages.length + c.files.length > 0;
+---
+{any && heading && <h2>{heading}</h2>}
+{c.children.length > 0 && (
+  <>
+    <h3>Subcategories</h3>
+    <ul class="cols">{[...c.children].sort((a, b) => name(a).localeCompare(name(b))).map((s) => <li><a href={categoryUrl(s)}>{name(s)}</a></li>)}</ul>
+  </>
+)}
+{pages.length > 0 && (
+  <>
+    <h3>Pages</h3>
+    <ul class="cols">{pages.map((a) => <li><a href={a.href}>{a.title}</a></li>)}</ul>
+  </>
+)}
+{c.files.length > 0 && (
+  <>
+    {(pages.length > 0 || c.children.length > 0) && <h3>Files</h3>}
+    <p>{c.files.length} file{c.files.length === 1 ? '' : 's'}. <input class="cq" type="search" placeholder="Filter by name" /></p>
+    <div class="gal"><FileGallery files={c.files} /></div>
+  </>
+)}
+<script>
+  for (const input of document.querySelectorAll<HTMLInputElement>('input.cq')) {
+    const figs = [...(input.closest('p')?.nextElementSibling?.querySelectorAll<HTMLElement>('figure') ?? [])];
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase().trim();
+      for (const f of figs) f.hidden = !(f.textContent ?? '').toLowerCase().includes(q);
+    });
+  }
+</script>
+<style>
+  .cols { columns:16rem; }
+  .cq { font:inherit; padding:.3rem .5rem; margin-left:.5rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+</style>

@@ -1,0 +1,14 @@
+{{Threat
+|TXMN Types=Wood
+|Threat Completed=Complete
+|TXMN Body Shape=Quadruped
+|TXMN ID=1
+|TXMN Height=300
+|TXMN Weight=900
+|Sources=AnotherArtist
+|Main Details=A huge fungal beast.
+}}
+{{Technique Allocation
+|Has_Technique=Leaf Blade
+|Technique_Level=1
+}}

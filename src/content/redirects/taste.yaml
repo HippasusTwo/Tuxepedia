@@ -1,0 +1,4 @@
+from: Taste
+to: Stats
+to_slug: stats
+section: Tastes

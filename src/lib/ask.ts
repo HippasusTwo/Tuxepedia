@@ -1,0 +1,259 @@
+// Build-time replacements for the wiki's inline {{#ask:…}} queries.
+//
+// In page text, write a placeholder on its own line (or inline, for counts):
+//
+//   <x-ask query="monsters" tag="Amphibian"></x-ask>
+//   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
+//
+// query: monsters | techniques | items | trainers | conditions | types | body_shapes |
+//        files | source_counts | monster_maths
+// Filters (monsters): status (complete | incomplete | threat), tag, type, element,
+//   body_shape, stage, source, set (1–3), has (a field that must be filled:
+//   fusion, spyder_campaign, call, art, translations, species).
+//   Comma-separated values match any of them.
+// Filters (techniques): tag, type, has (call). (items): category, has (spyder_campaign).
+//   (trainers): genre. (files): category (all of them), any (at least one), text
+//   (words in the description).
+// format: gallery (default) | list | table | count. columns (tables): see COLUMNS.
+import { getCollection, type CollectionEntry } from 'astro:content';
+import {
+  allMonsters, allTechniques, allItems, sorted, allFiles, thumb, call, isComplete, isThreat, setOf,
+  monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, slugify, sprite, pick,
+  icon, mainSprite, pct, type Monster, type FileInfo,
+} from './wiki';
+
+const esc = (s: unknown) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const plain = (s?: string | null) => (s ?? '').replace(/<[^>]+>/g, '').replace(/[*_`]/g, '').trim();
+
+export type AskContext = Awaited<ReturnType<typeof load>>;
+async function load() {
+  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries] = await Promise.all([
+    allMonsters(), allTechniques(), allItems(), sorted('trainers'), sorted('conditions'), sorted('types'),
+    sorted('body_shapes'), allFiles(), getCollection('files'),
+  ]);
+  const descriptions = new Map(fileEntries.map((f) => [f.id, (f.data.description ?? '').toLowerCase()]));
+  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions };
+}
+let _ctx: Promise<AskContext> | undefined;
+export const askContext = () => (_ctx ??= load());
+
+// ------------------------------------------------------------------ helpers
+const list = (v?: string) => (v ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+const anyOf = (values: string[], wanted: string[]) =>
+  wanted.length === 0 || values.some((v) => wanted.some((w) => slugify(v) === slugify(w)));
+const byTitle = <T extends { data: { title: string } }>(a: T, b: T) => a.data.title.localeCompare(b.data.title);
+
+function card(href: string, title: string, img?: string, sub?: string) {
+  return `<a class="ask-card" href="${esc(href)}">${img ? `<img class="px" src="${esc(img)}" alt="" loading="lazy" />` : '<span class="ask-noimg"></span>'}`
+    + `<span>${esc(title)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+}
+const gallery = (cards: string[]) => cards.length ? `<div class="ask-gallery">${cards.join('')}</div>` : none();
+const ul = (items: string[]) => items.length ? `<ul class="ask-list">${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : none();
+const link = (href: string, text: string) => `<a href="${esc(href)}">${esc(text)}</a>`;
+const none = () => '<p class="muted ask-none">Nothing matches yet.</p>';
+function table(head: string[], rows: string[][]) {
+  if (!rows.length) return none();
+  return `<div class="ask-scroll"><table class="ask-table cards"><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>`
+    + `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+const audio = (src?: string) => (src ? `<audio controls preload="none" src="${esc(src)}"></audio>` : '');
+const img = (src?: string, size?: number) => (src ? `<img class="px" src="${esc(src)}" alt=""${size ? ` width="${size}" height="${size}"` : ''} loading="lazy" />` : '');
+
+// ----------------------------------------------------------------- monsters
+const HAS: Record<string, (m: Monster) => boolean> = {
+  fusion: (m) => !!(m.data.fusion_first || m.data.fusion_second),
+  spyder_campaign: (m) => !!m.data.spyder_campaign,
+  call: (m) => !!call(m),
+  art: (m) => !!sprite(m, 'art-main', 'art'),
+  translations: (m) => Object.keys(m.data.translations).length > 0,
+  species: (m) => !!m.data.species,
+};
+
+function monsters(ctx: AskContext, a: Record<string, string>) {
+  const status = a.status;
+  return ctx.monsters.filter((m) =>
+    (!status || (status === 'complete' ? isComplete(m) : status === 'threat' ? isThreat(m)
+      : status === 'incomplete' ? m.data.completed.length === 0 : true))
+    && anyOf(m.data.tags, list(a.tag)) && anyOf(m.data.types, list(a.type))
+    && anyOf(m.data.sub_elements, list(a.element)) && anyOf(m.data.body_shape, list(a.body_shape))
+    && anyOf(m.data.stages, list(a.stage)) && anyOf(m.data.sources, list(a.source))
+    && (!a.set || String(setOf(m)) === a.set)
+    && list(a.has).every((h) => HAS[h]?.(m) ?? true));
+}
+
+const LANGS: [string, string][] = [['de', 'German'], ['es', 'Spanish'], ['fr', 'French'], ['pt', 'Portuguese']];
+// Table columns for monsters: column key -> [heading, cell].
+const COLUMNS: Record<string, [string, (m: Monster) => string]> = {
+  id: ['#', (m) => esc(m.data.txmn_id ?? '')],
+  sprite: ['', (m) => img(thumb(m))],
+  name: ['Monster', (m) => link(monsterUrl(m.id), m.data.title)],
+  species: ['Species', (m) => esc(m.data.species ?? '')],
+  types: ['Types', (m) => esc(m.data.types.join(', '))],
+  elements: ['Elements', (m) => esc(m.data.sub_elements.join(', '))],
+  body_shape: ['Body shape', (m) => esc(m.data.body_shape.join(', '))],
+  stage: ['Stage', (m) => esc(m.data.stages.join(', '))],
+  fusion_first: ['Prefix', (m) => esc(m.data.fusion_first ?? '')],
+  fusion_second: ['Suffix', (m) => esc(m.data.fusion_second ?? '')],
+  call: ['Call', (m) => audio(call(m))],
+  art: ['Art', (m) => img(sprite(m, 'art-main') ?? pick(m, 'art'))],
+  sources: ['Sources', (m) => esc(m.data.sources.join(', '))],
+  spyder_campaign: ['Spyder campaign', (m) => esc(plain(m.data.spyder_campaign))],
+  ...Object.fromEntries(LANGS.map(([code, label]) => [code, [label, (m: Monster) => esc(m.data.translations[code]?.name ?? '')]])),
+};
+
+function showMonsters(ms: Monster[], a: Record<string, string>) {
+  const format = a.format ?? 'gallery';
+  if (format === 'count') return String(ms.length);
+  if (format === 'list') return ul(ms.map((m) => link(monsterUrl(m.id), m.data.title)));
+  if (format === 'table') {
+    const cols = list(a.columns || 'sprite,name').filter((c) => COLUMNS[c]);
+    return table(cols.map((c) => COLUMNS[c][0]), ms.map((m) => cols.map((c) => COLUMNS[c][1](m))));
+  }
+  if (format === 'art') return gallery(ms.map((m) => card(monsterUrl(m.id), m.data.title, sprite(m, 'art-main') ?? pick(m, 'art') ?? thumb(m))));
+  return gallery(ms.map((m) => card(monsterUrl(m.id), m.data.title, thumb(m))));
+}
+
+// ------------------------------------------------------------- other types
+type Technique = CollectionEntry<'techniques'>;
+type Item = CollectionEntry<'items'>;
+
+function showTechniques(ctx: AskContext, a: Record<string, string>) {
+  const ts = ctx.techniques.filter((t) => anyOf(t.data.tags, list(a.tag))
+    && anyOf([...t.data.type_1, ...t.data.type_2, ...t.data.sub_elements], list(a.type))
+    && (a.has !== 'call' || !!pick(t, 'call')));
+  const format = a.format ?? 'list';
+  if (format === 'count') return String(ts.length);
+  if (format === 'table') {
+    const callCol = list(a.columns).includes('call');
+    return table(['Technique', 'Types', 'Power', 'Accuracy', ...(callCol ? ['Call'] : [])], ts.map((t: Technique) => [
+      link(techniqueUrl(t.id), t.data.title), esc([...t.data.type_1, ...t.data.type_2].join(', ')),
+      esc(t.data.power ?? ''), esc(pct(t.data.accuracy)), ...(callCol ? [audio(pick(t, 'call'))] : []),
+    ]));
+  }
+  return ul(ts.map((t) => link(techniqueUrl(t.id), t.data.title)));
+}
+
+function showItems(ctx: AskContext, a: Record<string, string>) {
+  const is = ctx.items.filter((i: Item) => anyOf(i.data.item_category, list(a.category))
+    && (a.has !== 'spyder_campaign' || !!i.data.spyder_campaign));
+  const format = a.format ?? 'gallery';
+  if (format === 'count') return String(is.length);
+  if (format === 'list') return ul(is.map((i) => link(itemUrl(i.id), i.data.title)));
+  if (format === 'table') return table(['', 'Item', 'Spyder campaign'], is.map((i) => [
+    img(mainSprite(i)), link(itemUrl(i.id), i.data.title), esc(plain(i.data.spyder_campaign)),
+  ]));
+  return gallery(is.map((i) => card(itemUrl(i.id), i.data.title, mainSprite(i))));
+}
+
+function showTrainers(ctx: AskContext, a: Record<string, string>) {
+  const ts = ctx.trainers.filter((t: any) => anyOf(t.data.genre, list(a.genre)));
+  const format = a.format ?? 'gallery';
+  if (format === 'count') return String(ts.length);
+  if (format === 'list') return ul(ts.map((t: any) => link(trainerUrl(t.id), t.data.title)));
+  return gallery(ts.map((t: any) => card(trainerUrl(t.id), t.data.title,
+    sprite(t, 'front-sprite-64px') ?? pick(t, 'front-sprite', 'overland-sprite', 'art'))));
+}
+
+function showConditions(ctx: AskContext, a: Record<string, string>) {
+  if (a.format === 'count') return String(ctx.conditions.length);
+  return gallery(ctx.conditions.map((c: any) => card(conditionUrl(c.id), c.data.title, icon(c, '16px'), c.data.positive_or_negative ?? undefined)));
+}
+
+function showTypes(ctx: AskContext, a: Record<string, string>) {
+  const names = list(a.names);
+  const ts = names.length ? names.map((n) => ctx.types.find((t: any) => slugify(t.data.title) === slugify(n))).filter(Boolean) as any[] : ctx.types;
+  const typeLinks = (vs: string[]) => vs.map((v) => {
+    const t = ctx.types.find((x: any) => slugify(x.data.title) === slugify(v));
+    return t ? link(typeUrl(t.id), t.data.title) : esc(v);
+  }).join(', ');
+  if (a.columns === 'cycle') {
+    return table(['', 'Type', 'Generates', 'Overcomes'], ts.map((t: any) => [img(icon(t, '16px')), link(typeUrl(t.id), t.data.title),
+      typeLinks(t.data.generative_type), typeLinks(t.data.overcoming_type)]));
+  }
+  return table(['', '', 'Type'], ts.map((t: any) => [img(icon(t, '16px')), img(icon(t, '9px')), link(typeUrl(t.id), t.data.title)]));
+}
+
+function showBodyShapes(ctx: AskContext) {
+  const n = (v?: number | null) => esc(v ?? '');
+  const count = (id: string) => ctx.monsters.filter((m) => m.data.body_shape.some((b) => slugify(b) === id)).length;
+  return table(['', 'Body shape', 'HP', 'Speed', 'Melee', 'Ranged', 'Armour', 'Dodge', 'Monsters'], ctx.shapes.map((s: any) => [
+    img(pick(s, 'main-sprite', 'icon', 'art')), link(bodyShapeUrl(s.id), s.data.title), n(s.data.hp_multiplier), n(s.data.speed_multiplier),
+    n(s.data.melee_multiplier), n(s.data.ranged_multiplier), n(s.data.armour_multiplier), n(s.data.dodge_multiplier), String(count(s.id) || ''),
+  ]));
+}
+
+function showFiles(ctx: AskContext, a: Record<string, string>) {
+  const all = list(a.category), any = list(a.any), words = list(a.text).map((w) => w.toLowerCase());
+  const fs = ctx.files.filter((f: FileInfo) => all.every((c) => f.categories.includes(c))
+    && (any.length === 0 || any.some((c) => f.categories.includes(c)))
+    && words.every((w) => ctx.descriptions.get(f.id)?.includes(w) || f.name.toLowerCase().includes(w)));
+  if (a.format === 'count') return String(fs.length);
+  const isImg = (n: string) => /\.(png|gif|jpe?g|webp|svg)$/i.test(n);
+  return gallery(fs.map((f) => isImg(f.name) ? card(f.page, f.name, f.src)
+    : `<div class="ask-card">${audio(f.src)}<a href="${esc(f.page)}">${esc(f.name)}</a></div>`));
+}
+
+// "Name" or "Label=source name" pairs: how many monsters name each as a source.
+function sourceCounts(ctx: AskContext, a: Record<string, string>) {
+  const rows = list(a.sources).map((s) => {
+    const [label, src] = s.includes('=') ? s.split('=').map((x) => x.trim()) : [s, s];
+    const ms = ctx.monsters.filter((m) => anyOf(m.data.sources, list(src.replace(/\+/g, ','))));
+    return [label, ms.filter((m) => !isComplete(m)).length, ms.filter(isComplete).length] as const;
+  });
+  if (a.total === 'yes') {
+    const done = ctx.monsters.filter(isComplete).length;
+    return table(['Name', 'Not completed', 'Completed'], [[`<strong>Total</strong>`, String(ctx.monsters.length - done), String(done)]]);
+  }
+  return table(['Name', 'Not completed', 'Completed'], rows.map(([l, n, c]) => [`<strong>${esc(l)}</strong>`, String(n), String(c)]));
+}
+
+// Every source (contributor or project) and the monsters credited to it.
+function monstersBySource(ctx: AskContext, a: Record<string, string>) {
+  const by = new Map<string, { label: string; ms: Monster[] }>();
+  for (const m of ctx.monsters) for (const s of m.data.sources) {
+    if (/^technique:/i.test(s)) continue;
+    const k = slugify(s);
+    const e = by.get(k) ?? { label: s, ms: [] };
+    if (!e.ms.includes(m)) e.ms.push(m);
+    by.set(k, e);
+  }
+  const groups = [...by.values()].sort((x, y) => x.label.localeCompare(y.label, undefined, { sensitivity: 'base' }));
+  return groups.map((g) => `<h4>${esc(g.label)} <span class="muted">(${g.ms.length})</span></h4>`
+    + showMonsters(g.ms, { format: a.format ?? 'gallery' })).join('\n');
+}
+
+// How completed monsters spread across types, body shapes and stages.
+function monsterMaths(ctx: AskContext) {
+  const done = ctx.monsters.filter(isComplete);
+  const tally = (f: (m: Monster) => string[]) => {
+    const c = new Map<string, number>();
+    for (const m of done) for (const v of new Set(f(m))) c.set(v, (c.get(v) ?? 0) + 1);
+    return [...c].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]));
+  };
+  const block = (title: string, rows: [string, number][]) =>
+    `<div><h3>${esc(title)}</h3>${table([title, 'Monsters', 'Share'], rows.map(([k, n]) => [esc(k), String(n), `${Math.round((n / done.length) * 100)}%`]))}</div>`;
+  return `<p>Counts are of the ${done.length} completed tuxemon.</p><div class="ask-cols">`
+    + block('Type', tally((m) => m.data.types)) + block('Element', tally((m) => m.data.sub_elements))
+    + block('Body shape', tally((m) => m.data.body_shape)) + block('Stage', tally((m) => m.data.stages))
+    + '</div>';
+}
+
+/** Replace one <x-ask …> placeholder (its attribute string) with HTML. */
+export function runAsk(ctx: AskContext, attrs: string): string {
+  const a: Record<string, string> = {};
+  for (const m of attrs.matchAll(/([\w-]+)="([^"]*)"/g)) a[m[1]] = m[2].replace(/&amp;/g, '&');
+  switch (a.query) {
+    case 'monsters': return showMonsters(monsters(ctx, a), a);
+    case 'monsters_by_source': return monstersBySource(ctx, a);
+    case 'techniques': return showTechniques(ctx, a);
+    case 'items': return showItems(ctx, a);
+    case 'trainers': return showTrainers(ctx, a);
+    case 'conditions': return showConditions(ctx, a);
+    case 'types': return showTypes(ctx, a);
+    case 'body_shapes': return showBodyShapes(ctx);
+    case 'files': return showFiles(ctx, a);
+    case 'source_counts': return sourceCounts(ctx, a);
+    case 'monster_maths': return monsterMaths(ctx);
+    default: return `<p class="missing">Unknown query “${esc(a.query)}”.</p>`;
+  }
+}

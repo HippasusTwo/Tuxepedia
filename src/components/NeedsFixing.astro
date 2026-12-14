@@ -1,0 +1,49 @@
+---
+// Highlighted box listing a page's unresolved migration problems.
+import { url, filePageFor } from '../lib/wiki';
+interface Props {
+  items: { issue: string; file?: string | null; conflicts_with?: string | null }[];
+  edit: string;
+}
+const { items, edit } = Astro.props;
+const name = (p?: string | null) => (p ? decodeURIComponent(p.split('/').pop() ?? p) : '');
+const isImg = (p?: string | null) => !!p && /\.(png|gif|jpe?g|webp|svg)$/i.test(p);
+const pages = new Map(await Promise.all(items.flatMap((n) => [n.file, n.conflicts_with]).filter(Boolean).map(async (p) => [p!, (await filePageFor(p!)) ?? url(p!)] as const)));
+const href = (p?: string | null) => (p ? pages.get(p) ?? url(p) : undefined);
+---
+{items.length > 0 && (
+  <aside class="needs-fixing" role="note">
+    <h2>Needs fixing ({items.length})</h2>
+    <ul>
+      {items.map((n) => (
+        <li>
+          <p>{n.issue}</p>
+          {(n.file || n.conflicts_with) && (
+            <div class="pair">
+              {n.conflicts_with && (
+                <figure>{isImg(n.conflicts_with) && <a href={href(n.conflicts_with)}><img class="px" src={url(n.conflicts_with)} alt="" /></a>}
+                  <figcaption>In the slot: <a href={href(n.conflicts_with)}>{name(n.conflicts_with)}</a></figcaption></figure>
+              )}
+              {n.file && (
+                <figure>{isImg(n.file) && <a href={href(n.file)}><img class="px" src={url(n.file)} alt="" /></a>}
+                  <figcaption>Not shown: <a href={href(n.file)}>{name(n.file)}</a></figcaption></figure>
+              )}
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+    <p class="how">To fix: tag the file that isn't the main one as "Alternative" on the wiki and re-export,
+      or <a href={edit}>edit this page</a>, put the right file in the slot, and delete the entry.</p>
+  </aside>
+)}
+<style>
+  .needs-fixing { border:2px solid var(--red); border-radius:10px; padding:.75rem 1rem; margin:1rem 0 1.5rem; background:color-mix(in srgb, var(--red) 6%, transparent); }
+  .needs-fixing h2 { margin:0 0 .5rem; font-size:1rem; color:var(--red); text-transform:uppercase; letter-spacing:.05em; }
+  ul { margin:0; padding-left:1.1rem; }
+  li p { margin:.25rem 0; }
+  .pair { display:flex; gap:1rem; flex-wrap:wrap; margin:.25rem 0 .5rem; }
+  figure { margin:0; font-size:.8rem; }
+  figure img { width:64px; height:64px; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:6px; display:block; }
+  .how { font-size:.85rem; margin:.5rem 0 0; }
+</style>

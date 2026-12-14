@@ -1,0 +1,45 @@
+# Contributing to Tuxepedia
+
+You need a GitHub account. There are three ways to make changes.
+
+## 1. The editor (forms, no git needed)
+
+The site's **Edit** link opens a form-based editor, similar to the wiki's "Edit with form".
+
+1. Ask a maintainer to add you to the editors team.
+2. Create a fine-grained personal access token at
+   <https://github.com/settings/personal-access-tokens/new>:
+   - Repository access: only this repository
+   - Permissions → Contents: **Read and write**
+3. Open the editor, choose **Sign In with Token**, and paste the token.
+
+Saving commits straight to the repository; the site rebuilds within a few minutes.
+If maintainers turn on review mode, saves become pull requests instead.
+
+When you upload a sprite or artwork, also add an entry under **Files** with the credit
+and licence (CC BY-SA compatible, or a fair use note). The build checks for this.
+
+## 2. Edit on GitHub
+
+Every monster is a text file in `src/content/monsters/`. Click the pencil icon on GitHub,
+edit, and propose the change. GitHub opens a pull request for you.
+
+## 3. Locally
+
+Clone, edit, `npm run dev` to preview, and open a pull request.
+
+## Rules of thumb
+
+- Field names and allowed values are defined in `src/content.config.ts`; the build
+  tells you if something doesn't fit.
+- Link to another monster in Markdown with a relative link: `[Fixturex](../fixturex/)`.
+- Don't edit the `contributors` field: it records who worked on the page on the old wiki.
+- Text exported from the wiki still contains wiki links such as
+  `<a href="Nudiflot_♀" class="wikilink">` and category tags such as
+  `<a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>`.
+  Leave them: the build points the links at the right page and turns the tags into
+  the page's categories.
+- To show an automatic list (the wiki's `{{#ask}}`), put a placeholder on its own line:
+  `<x-ask query="monsters" tag="Bird"></x-ask>`. For a number in a sentence:
+  `There are <x-ask query="items" format="count"></x-ask> items.` The queries and their
+  options are listed at the top of `src/lib/ask.ts`.

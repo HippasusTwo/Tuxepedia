@@ -1,0 +1,15 @@
+---
+// The page's categories, as links.
+import { categoryIndex, categoryTags, categoryUrl, slugify } from '../lib/wiki';
+interface Props { body?: string | null; extra?: string[] }
+const { body, extra = [] } = Astro.props;
+const names = [...new Set([...extra, ...categoryTags(body)])];
+const cats = await categoryIndex();
+---
+{names.length > 0 && (
+  <p class="page-cats">Categories: {names.map((c) => { const s = slugify(c);
+    return cats.has(s) ? <a class="chip" href={categoryUrl(s)}>{c}</a> : <span class="chip">{c}</span>; })}</p>
+)}
+<style>
+  .page-cats { clear:both; margin-top:2rem; }
+</style>

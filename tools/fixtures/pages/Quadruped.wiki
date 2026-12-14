@@ -1,0 +1,9 @@
+{{Body Shape
+|Speed Multiplier=1.1
+|HP Multiplier=1
+|Melee Multiplier=1.2
+|Ranged Multiplier=0.8
+|Armour Multiplier=1
+|Dodge Multiplier=1
+|Main Details=Four-legged monsters.
+}}

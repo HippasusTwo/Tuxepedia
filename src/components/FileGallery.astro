@@ -1,0 +1,53 @@
+---
+// A category-query result, as the wiki's {{#ask}} galleries/lists show it.
+import type { FileInfo } from '../lib/wiki';
+// 'tiles' lays sprites out as a row-wrapping set of equal-height cards, each
+// sprite centred at its native size (see Base.astro) with its name beneath.
+interface Props { files: FileInfo[]; intro?: string; format?: 'gallery' | 'list' | 'tiles' }
+const { files, intro, format = 'gallery' } = Astro.props;
+const isImg = (n: string) => /\.(png|gif|jpe?g|webp|svg)$/i.test(n);
+const isAudio = (n: string) => /\.(ogg|wav|mp3|flac)$/i.test(n);
+---
+{files.length > 0 && (
+  <div class="ask">
+    {intro && <p class="intro"><strong>{intro}</strong></p>}
+    {format === 'gallery' ? (
+      <div class="gallery">
+        {files.map((f) => (
+          <figure>
+            {isImg(f.name) ? <a href={f.page}><img class="px" src={f.src} alt={f.name} loading="lazy" /></a>
+              : isAudio(f.name) ? <audio controls preload="none" src={f.src}></audio> : null}
+            <figcaption><a href={f.page}>{f.name}</a></figcaption>
+          </figure>
+        ))}
+      </div>
+    ) : format === 'tiles' ? (
+      <div class="tiles">
+        {files.map((f) => (
+          <a class="tile" href={f.page} title={f.name}>
+            {isImg(f.name) ? <img class="px" src={f.src} alt={f.name} loading="lazy" />
+              : isAudio(f.name) ? <audio controls preload="none" src={f.src}></audio> : null}
+            <span>{f.name}</span>
+          </a>
+        ))}
+      </div>
+    ) : (
+      <ul class="list">{files.map((f) => <li>{isImg(f.name) && <a href={f.page}><img class="px" src={f.src} alt="" loading="lazy" /></a>}<a href={f.page}>{f.name}</a></li>)}</ul>
+    )}
+  </div>
+)}
+<style>
+  .intro { margin:.5rem 0; }
+  .gallery { display:flex; flex-wrap:wrap; gap:.8rem; }
+  figure { margin:0; text-align:center; max-width:10rem; }
+  figure img { height:6rem; width:auto; max-width:10rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:6px; }
+  figcaption { font-size:.72rem; word-break:break-word; }
+  .tiles { display:flex; flex-wrap:wrap; gap:.6rem; }
+  .tile { flex:0 0 8rem; min-height:8rem; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; gap:.3rem;
+    padding:.5rem; background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; }
+  .tile img { margin:auto 0; max-width:100%; }
+  .tile span { font-size:.72rem; text-align:center; word-break:break-word; }
+  .list { list-style:none; padding:0; }
+  .list li { display:flex; gap:.5rem; align-items:center; margin:.2rem 0; font-size:.9rem; }
+  .list img { width:32px; height:32px; object-fit:contain; }
+</style>

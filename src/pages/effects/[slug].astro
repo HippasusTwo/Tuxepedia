@@ -1,0 +1,40 @@
+---
+// Effect page, following Template:Effect: a table of TXMN ID and Details.
+import { markdown } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import { sorted, url, slugify, techniqueUrl, itemUrl } from '../../lib/wiki';
+import { getCollection } from 'astro:content';
+import LastEdited from '../../components/LastEdited.astro';
+export async function getStaticPaths() {
+  const [es, ts, is] = await Promise.all([sorted('effects'), getCollection('techniques'), getCollection('items')]);
+  const using = <T extends { data: { effects: string[]; title: string } }>(list: T[], id: string) =>
+    list.filter((x) => x.data.effects.some((v) => slugify(v) === id)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+  return es.map((e) => ({ params: { slug: e.id }, props: { e, techs: using(ts, e.id), items: using(is, e.id) } }));
+}
+const { e, techs, items } = Astro.props;
+const md = await markdown();
+---
+<Base title={e.data.title}>
+  <h1>{e.data.title}</h1>
+  <table class="wikitable">
+    <tr><th>ID</th><td>{e.data.txmn_id}</td></tr>
+    <tr><th>Details</th><td><Fragment set:html={md(e.body)} /></td></tr>
+    {Object.entries(e.data.other_fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
+  </table>
+  {techs.length > 0 && <><h2>Techniques with this effect ({techs.length})</h2>
+    <ul class="cols">{techs.map((t) => <li><a href={techniqueUrl(t.id)}>{t.data.title}</a></li>)}</ul></>}
+  {items.length > 0 && <><h2>Items with this effect ({items.length})</h2>
+    <ul class="cols">{items.map((i) => <li><a href={itemUrl(i.id)}>{i.data.title}</a></li>)}</ul></>}
+
+  <PageCategories body={e.body} />
+  <footer class="page-meta muted"><a href={url(`/admin/#/collections/effects/entries/${e.id}`)}>Edit this page</a><div class="last-edited"><LastEdited file={e.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .wikitable { width:auto; max-width:100%; border:1px solid var(--line); }
+  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
+  .wikitable td :global(p) { margin:0; }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+  .cols { columns:14rem; }
+</style>

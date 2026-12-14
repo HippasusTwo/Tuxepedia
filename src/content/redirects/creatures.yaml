@@ -1,0 +1,3 @@
+from: Creatures
+to: Creature
+to_slug: creature

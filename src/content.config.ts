@@ -1,0 +1,361 @@
+// Fields for each content type (the wiki's SMW properties). The build checks every page.
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
+import { glob } from 'astro/loaders';
+import { SECTION_KEYS } from './lib/sections';
+
+const list = z.array(z.string()).default([]);
+
+// Values from Form:Monster. TODO: z.enum once the data is clean.
+export const MONSTER_OPTIONS = {
+  types: ['Earth', 'Fire', 'Metal', 'Water', 'Wood'],
+  sub_elements: ['Earth', 'Fire', 'Frost', 'Heroic', 'Lightning', 'Cosmic', 'Metal', 'Normal',
+    'Shadow', 'Sky', 'Venom', 'Water', 'Wood'],
+  completed: ['Complete', 'Complete Threat'],
+  sexes: ['Male', 'Female', 'Neuter'],
+  stages: ['Standalone', 'Basic', 'Stage1', 'Stage2', 'Stage3'],
+  terrains: ['Any', 'Boreal/Snow', 'Coastal', 'Desert', 'Extraplanar', 'Extraterrestrial',
+    'Freshwater', 'Grassland', 'Jungle', 'Mountains', 'Ruins', 'Sea', 'Swamp', 'Underground',
+    'Urban', 'Woodland', 'Other'],
+};
+
+const monsters = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/monsters' }),
+  schema: z.object({
+    title: z.string(),
+    txmn_id: z.number().nullish(),
+    species: z.string().nullish(),
+    alternative_names: list,
+    types: list,
+    sub_elements: list,
+    completed: list,
+    body_shape: list,
+    sexes: list,
+    stages: list,
+    terrains: list,
+    blurb: z.string().nullish(),
+    height_cm: z.number().nullish(),
+    weight_kg: z.number().nullish(),
+    catch_rate: z.number().nullish(),   // 0 = can't be caught (the wiki's "TXMN Catch Resistance")
+    tags: list,
+    fusion_first: z.string().nullish(),
+    fusion_second: z.string().nullish(),
+    sources: list,
+    source_explanation: z.string().nullish(),
+    first_url: z.string().nullish(),
+    evolves_from: z.string().nullish(),
+    name_origin: z.string().nullish(),
+    design_origin: z.string().nullish(),
+    spyder_campaign: z.string().nullish(),
+    // One entry per evolution, with the game's condition fields (see tools/evolutions.py).
+    evolutions: z.array(z.object({
+      to: z.string(),
+      at_level: z.number().int().nullish(),
+      items: z.array(z.string()).nullish(),
+      gender: z.enum(['male', 'female']).nullish(),
+      time_of_day: z.enum(['day', 'night']).nullish(),
+      season: z.enum(['spring', 'summer', 'autumn', 'winter']).nullish(),
+      min_bond: z.number().int().nullish(),
+      party_monster: z.string().nullish(),
+      party_count: z.number().int().nullish(),
+      party_element: z.string().nullish(),
+      technique: z.string().nullish(),
+      inside: z.boolean().nullish(),
+      taste: z.string().nullish(),
+      stats: z.object({
+        stat: z.string(),
+        comparison: z.enum(['greater_than', 'less_than', 'equals']),
+        than: z.string(),
+      }).nullish(),
+      steps: z.number().int().nullish(),
+      note: z.string().nullish(),
+    })).default([]),
+    techniques: z.array(z.object({
+      technique: z.string(),
+      level: z.number().nullish(),
+    })).default([]),
+    // language code -> field -> text; whatever has been contributed.
+    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    sprites: z.record(z.string(), z.string()).default({}),
+    gallery: list,
+    contributors: list,
+    anonymous_edits: z.number().nullish(),
+    wiki_title: z.string().nullish(),
+    // Migration problems to sort out by hand; delete each once fixed.
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
+    // Wiki template fields the form doesn't define (kept so nothing is lost).
+    other_fields: z.record(z.string(), z.string()).default({}),
+  }),
+});
+
+// Techniques: Form:Technique / Template:Technique. Accuracy and potency are
+// fractions (0.8 = 80%), as in the game's own data.
+const techniques = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/techniques' }),
+  schema: z.object({
+    title: z.string(),
+    txmn_id: z.number().nullish(),
+    blurb: z.string().nullish(),
+    completed: list,
+    category: list,
+    type_1: list,
+    type_2: list,
+    sub_elements: list,
+    family: list,
+    speed: z.string().nullish(),
+    accuracy: z.number().nullish(),
+    power: z.number().nullish(),
+    effects: list,
+    healing_power: z.number().nullish(),
+    potency: z.number().nullish(),
+    recharge: z.number().nullish(),
+    user_condition: list,
+    target_condition: list,
+    animation_target: z.string().nullish(),
+    is_area: z.string().nullish(),
+    tags: list,
+    sources: list,
+    source_explanation: z.string().nullish(),
+    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    sprites: z.record(z.string(), z.string()).default({}),
+    gallery: list,
+    contributors: list,
+    anonymous_edits: z.number().nullish(),
+    wiki_title: z.string().nullish(),
+    // Migration problems to sort out by hand; delete each once fixed.
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
+    // Wiki template fields the form doesn't define (kept so nothing is lost).
+    other_fields: z.record(z.string(), z.string()).default({}),
+  }),
+});
+
+// Contributors: Form:Contributor. What they made is worked out at build time from
+// the Sources of monsters/techniques and the categories on files.
+export const CONTRIBUTOR_TYPES = [
+  'Contributed to Tuxemon project',
+  'Commissioned to create',
+  'Released works under a free and open licence',
+  'Contributed to a different open source monster taming project',
+];
+const contributors = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/contributors' }),
+  schema: z.object({
+    title: z.string(),
+    preferred_attribution: z.string().nullish(),
+    main_website: z.string().nullish(),
+    contributor_types: list,
+    contributors: list,
+    anonymous_edits: z.number().nullish(),
+    wiki_title: z.string().nullish(),
+    // Migration problems to sort out by hand; delete each once fixed.
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
+    // Wiki template fields the form doesn't define (kept so nothing is lost).
+    other_fields: z.record(z.string(), z.string()).default({}),
+  }),
+});
+
+// Conditions: Form:Condition. Icons are files tagged with the condition's name + size + Main.
+const conditions = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/conditions' }),
+  schema: z.object({
+    title: z.string(),
+    txmn_id: z.number().nullish(),
+    positive_or_negative: z.string().nullish(),
+    response_to_positive_condition: z.string().nullish(),
+    response_to_negative_condition: z.string().nullish(),
+    response_to_technique_use: z.string().nullish(),
+    response_to_item_use: z.string().nullish(),
+    response_to_end_of_round: z.string().nullish(),
+    replacement_conditions: list,
+    text_when_gained: z.string().nullish(),
+    end_of_round_text: z.string().nullish(),
+    speed_multiplier: z.number().nullish(),
+    melee_multiplier: z.number().nullish(),
+    ranged_multiplier: z.number().nullish(),
+    armour_multiplier: z.number().nullish(),
+    dodge_multiplier: z.number().nullish(),
+    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    sprites: z.record(z.string(), z.string()).default({}),
+    gallery: list,
+    contributors: list,
+    anonymous_edits: z.number().nullish(),
+    wiki_title: z.string().nullish(),
+    // Migration problems to sort out by hand; delete each once fixed.
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
+    // Wiki template fields the form doesn't define (kept so nothing is lost).
+    other_fields: z.record(z.string(), z.string()).default({}),
+  }),
+});
+
+// Items: Form:Item. Images by kind + role: Main Sprite / Art, Main / Alternative.
+// Item categories in the order the wiki's item list uses, with its group headings.
+export const ITEM_CATEGORIES: [string, string][] = [
+  ['Story Item', 'Story Items'],
+  ['Functional Item', 'Functional Items'],
+  ['Exploration Item', 'Exploration Items'],
+  ['Capture Item', 'Capture Items'],
+  ['Morph Item', 'Morph Items'],
+  ['Held Item', 'Held Items'],
+  ['Medicine', 'Medicine'],
+  ['Technique Teaching Item', 'Technique Teaching Items'],
+  ['Combat Consumable', 'Combat Consumable'],
+  ['Out of Combat Consumable', 'Out of Combat Consumable'],
+  ['Ingredient Item', 'Ingredients'],
+  ['Food Item', 'Food / Dishes'],
+  ['Crafting Item', 'Components (aka Ingredients for Tools)'],
+  ['Tool Item', 'Tools (Analyzer Devices)'],
+  ['No Current Use', 'No Current Use'],
+];
+const items = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/items' }),
+  schema: z.object({
+    title: z.string(),
+    txmn_id: z.number().nullish(),
+    item_category: list,
+    effects: list,
+    target: list,
+    cost: z.number().nullish(),
+    type: z.string().nullish(),
+    requirements: z.string().nullish(),
+    usable_in: list,
+    description: z.string().nullish(),
+    consumable: z.boolean().nullish(),
+    key_item: z.boolean().nullish(),
+    spyder_campaign: z.string().nullish(),
+    sources: list,
+    source_explanation: z.string().nullish(),
+    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    sprites: z.record(z.string(), z.string()).default({}),
+    gallery: list,
+    contributors: list,
+    anonymous_edits: z.number().nullish(),
+    wiki_title: z.string().nullish(),
+    // Migration problems to sort out by hand; delete each once fixed.
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
+    // Wiki template fields the form doesn't define (kept so nothing is lost).
+    other_fields: z.record(z.string(), z.string()).default({}),
+  }),
+});
+
+// Fields every migrated page type shares.
+const common = {
+  title: z.string(),
+  translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+  sprites: z.record(z.string(), z.string()).default({}),
+  gallery: list,
+  contributors: list,
+  anonymous_edits: z.number().nullish(),
+  wiki_title: z.string().nullish(),
+  needs_fixing: z.array(z.object({
+    issue: z.string(),
+    file: z.string().nullish(),
+    conflicts_with: z.string().nullish(),
+  })).default([]),
+  other_fields: z.record(z.string(), z.string()).default({}),
+};
+const credits = { sources: list, source_explanation: z.string().nullish() };
+const page = (folder: string, fields: Record<string, z.ZodTypeAny>) => defineCollection({
+  loader: glob({ pattern: '**/*.md', base: `./src/content/${folder}` }),
+  schema: z.object({ ...common, ...fields }),
+});
+
+const trainers = page('trainers', { alternative_names: list, genre: list, combat_type: list, ...credits });
+const characters = page('characters', { trainer_class: list, first_url: z.string().nullish(), ...credits });
+// Types: five-type cycle (generative / overcoming) and the thirteen-element table.
+const types = page('types', {
+  txmn_id: z.number().nullish(),
+  present_in: list,
+  generative_type: list,
+  overcoming_type: list,
+  more_damage_against: list,   // wiki: 13_Weak
+  less_damage_against: list,   // wiki: 13_Strong
+});
+const body_shapes = page('body_shapes', {
+  speed_multiplier: z.number().nullish(), hp_multiplier: z.number().nullish(),
+  melee_multiplier: z.number().nullish(), ranged_multiplier: z.number().nullish(),
+  armour_multiplier: z.number().nullish(), dodge_multiplier: z.number().nullish(),
+});
+const environments = page('environments', { first_url: z.string().nullish(), ...credits });
+const effects = page('effects', { txmn_id: z.number().nullish() });
+// Every other wiki article (Game Bible, guides, lore…): free-form Markdown.
+const pages = page('pages', {
+  // Where the page sits in the site's topics (src/lib/sections.ts): e.g. world / settlements.
+  section: z.enum(SECTION_KEYS).nullish(),
+  subsection: z.string().nullish(),
+  categories: list,
+  old_templates: list,   // templates / #ask queries the old page used, not rebuilt yet
+  value_of: z.enum(['terrains', 'stages', 'sexes']).nullish(),   // a value page: its list is made by the site
+  // This page is the main page of that wiki category (e.g. "Variant").
+  category: z.string().nullish(),
+});
+// Text written on wiki category pages; categories = the categories it sits in (parents).
+const category_pages = page('category_pages', {
+  categories: list,
+  old_templates: list,
+});
+// Old page names that redirected: where each now leads.
+const redirects = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/redirects' }),
+  schema: z.object({
+    from: z.string(),
+    to: z.string(),
+    to_slug: z.string(),
+    section: z.string().nullish(),
+    generated: z.string().nullish(),   // a page the site makes itself, e.g. "completed/"
+  }),
+});
+
+// One entry per uploaded file: the old File: page (description = licence/credit).
+const files = defineCollection({
+  // The id is the exact file name, not a slug.
+  loader: glob({ pattern: '**/*.yaml', base: './src/content/files', generateId: ({ entry }) => entry.replace(/\.yaml$/, '') }),
+  schema: z.object({
+    file: z.string(),
+    illustrates: list,                 // pages this file depicts (any content type)
+    roles: list,                       // slots it fills on those pages, worked out from kind/size/status
+    role: z.string().nullish(),        // (older exports: a single slot)
+    kind: z.string().nullish(),        // Front Sprite, Back Sprite, Art, Call, Technique Animation, …
+    other_kinds: list,                 // further kinds it's tagged with (e.g. Art that is also a Front Sprite)
+    size: z.string().nullish(),        // 64px, 24px, …
+    status: z.enum(['main', 'alternative']).nullish(),
+    variant: z.boolean().nullish(),    // a colour variant
+    credits: list,                     // contributor names
+    license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
+    description: z.string().nullish(),
+    other_categories: list,            // wiki categories with no field of their own (e.g. projects)
+    mime: z.string().nullish(),
+    bytes: z.number().nullish(),
+    width: z.number().nullish(),
+    height: z.number().nullish(),
+    uploader: z.string().nullish(),
+    uploaded: z.coerce.string().nullish(),
+    wiki_name: z.string().nullish(),   // the wiki's name, when saved under another (capitals clash)
+    categories: list,                  // only in details exported before structured fields
+  }),
+});
+
+export const collections = {
+  monsters, techniques, contributors, conditions, items,
+  trainers, characters, types, body_shapes, environments, effects,
+  pages, category_pages, redirects, files,
+};

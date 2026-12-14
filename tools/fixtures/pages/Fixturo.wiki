@@ -1,0 +1,44 @@
+{{Monster
+|Alternative Names=Fixtoo, Fixie
+|Sources=ExampleArtist
+|Source Explanation=Designed for the '''migration test'''.
+|First URL=https://example.org/fixturo
+|Species=Test Pup
+|Evolves=
+|Name Origin=From ''fixture'' + ''-o''.
+|Design Origin=A small dog made of [[Wiki markup|markup]].
+|Main Details=Fixturo is a '''sample monster''' used to test the exporter.
+
+[[File:Fixturo-art.svg|thumb|120px|Exported art]] [[File:Not yet exported.png]]
+
+== Behaviour ==
+* Sits still during tests
+* Barks at broken links
+|TXMN Types=Wood
+|TXMN Sub-Elements=Wood, Normal
+|TXMN Completed=Complete
+|TXMN Body Shape=Quadruped
+|TXMN ID=901
+|TXMN Blurb=It wags when a build passes.
+|TXMN Height=40
+|TXMN Weight=8.5
+|TXMN Catch Resistance=1.2
+|TXMN Sexes=Male, Female
+|TXMN Stages=Basic
+|TXMN Terrains=Grassland, Woodland
+|Tags=test, dog
+|TXMN_ES Name=Fixturito
+|TXMN_ES Blurb=Mueve la cola cuando pasa una compilación.
+}}
+{{Evolutions
+|Has Evolution=Fixturex
+|Evolution Level=20
+}}
+{{Technique Allocation
+|Has_Technique=Tackle
+|Technique_Level=1
+}}
+{{Technique Allocation
+|Has_Technique=Leaf Blade
+|Technique_Level=12
+}}

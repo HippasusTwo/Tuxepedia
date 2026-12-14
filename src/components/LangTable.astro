@@ -1,0 +1,29 @@
+---
+// "In other languages": the given languages plus any others present; hidden if empty.
+interface Props {
+  heading?: string;
+  translations: Record<string, Record<string, string>>;
+  languages: [code: string, label: string][];
+  columns: [key: string, label: string][];
+}
+const { heading = 'In other languages', translations, languages, columns } = Astro.props;
+const has = (code: string) => Object.values(translations[code] ?? {}).some((v) => v && String(v).trim());
+const extra = Object.keys(translations).filter((c) => !languages.some(([l]) => l === c)).map((c) => [c, c.toUpperCase()] as [string, string]);
+// Only languages that actually have a translation are listed.
+const rows = [...languages, ...extra].filter(([code]) => has(code));
+---
+{rows.length > 0 && <>
+<h2>{heading}</h2>
+<table class="formtable">
+  <thead><tr><th>Language</th>{columns.map(([, l]) => <th>{l}</th>)}</tr></thead>
+  <tbody>
+    {rows.map(([code, label]) => (
+      <tr><th>{label}</th>{columns.map(([k]) => <td>{translations[code]?.[k] ?? ''}</td>)}</tr>
+    ))}
+  </tbody>
+</table>
+</>}
+<style>
+  .formtable { width:auto; min-width:60%; }
+  .formtable tbody th { text-transform:none; letter-spacing:0; font-size:.9rem; color:var(--fg); }
+</style>

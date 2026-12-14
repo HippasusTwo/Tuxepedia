@@ -1,0 +1,23 @@
+file: /files/Fertiliser.png
+roles:
+- main-sprite-16px
+- overland-sprite-16px
+kind: Main Sprite
+other_kinds:
+- Overland Sprite
+size: 16px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'Adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+
+
+  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a>'
+mime: image/png
+bytes: 215
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2018-06-11T02:52:41Z'

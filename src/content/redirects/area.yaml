@@ -1,0 +1,4 @@
+from: Area
+to: Techniques
+to_slug: techniques
+section: Attack Properties

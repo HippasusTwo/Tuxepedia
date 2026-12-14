@@ -1,0 +1,19 @@
+---
+import ListCategoryText from '../../components/ListCategoryText.astro';
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, sprite, typeUrl } from '../../lib/wiki';
+const ts = await sorted('types');
+---
+<SimpleList title="Types" columns={['Type', 'Icon', 'Present in', 'More damage against (13)', 'Less damage against (13)']}
+  rows={ts.map((t) => ({
+    q: t.data.title,
+    cells: [
+      { text: t.data.title, href: typeUrl(t.id) },
+      { img: sprite(t, 'main-sprite-24px') ?? sprite(t, 'main-sprite-32px') ?? sprite(t, 'icon-24px') },
+      { text: t.data.present_in.join(', ') },
+      { text: t.data.more_damage_against.join(', '), small: true },
+      { text: t.data.less_damage_against.join(', '), small: true },
+    ],
+  }))}>
+  <ListCategoryText category="Type" />
+</SimpleList>

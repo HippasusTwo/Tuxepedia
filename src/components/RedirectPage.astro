@@ -1,0 +1,15 @@
+---
+// An old wiki page name that redirected, or a page that has moved: sends the reader on.
+import Base from '../layouts/Base.astro';
+interface Props { from: string; to: string; href: string; search?: boolean }
+const { from, to, href } = Astro.props;
+const moved = from === to;   // same name, new place (e.g. a value page): keep out of search
+---
+<Base title={from} search={Astro.props.search ?? !moved}>
+  <meta slot="head" http-equiv="refresh" content={`0; url=${href}`} />
+  <link slot="head" rel="canonical" href={href} />
+  <h1>{from}</h1>
+  {moved
+    ? <p>This page has moved to <a href={href}>{to}</a>. Taking you there…</p>
+    : <p>“{from}” is another name for <a href={href}>{to}</a>. Taking you there…</p>}
+</Base>

@@ -1,0 +1,37 @@
+---
+title: Rift Dash
+txmn_id: 206
+blurb: The user creates a temporary rift in space and dash through it, reappearing at a different location and striking the opponent with a swift attack.
+completed:
+- Complete
+category:
+- Melee
+type_1:
+- Metal
+sub_elements:
+- Lightning
+- Cosmic
+family:
+- Simple
+speed: Extremely Fast
+accuracy: 0.8
+power: 1
+effects:
+- Disappear Strike
+potency: 1.0
+recharge: 4
+animation_target: User
+tags:
+- Machine
+- Electricity
+- Speed
+sources:
+- Jaskrendix
+sprites:
+  call-main: /files/Kick.ogg
+contributors:
+- Jaskrendix
+wiki_title: Rift Dash
+---
+
+<a href="Rift_Dash" class="wikilink" title="Rift Dash">Rift Dash</a> is creating a temporary rift in space and it's followed by <a href="Strike" class="wikilink" title="Strike">Strike</a> where the monster reappears. The monster is unable to create a temporary rift if under the effect <a href="Stuck" class="wikilink" title="Stuck">Stuck</a> or <a href="Grabbed" class="wikilink" title="Grabbed">Grabbed</a>.

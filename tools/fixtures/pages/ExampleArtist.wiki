@@ -1,0 +1,6 @@
+{{Contributor
+|Preferred Attribution=Example Artist (EA)
+|Main Website=[https://example.org/ea Example Artist's portfolio]
+|Contributor Types=Contributed to Tuxemon project, Released works under a free and open licence
+|Main Details=Draws [[Fixturo]] and friends.
+}}

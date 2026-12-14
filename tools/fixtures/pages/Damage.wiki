@@ -1,0 +1,4 @@
+{{Effect
+|TXMN ID=1
+|Details=Deals damage based on power. Used by [[Tackle]].
+}}

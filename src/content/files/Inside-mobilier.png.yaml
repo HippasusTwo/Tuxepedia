@@ -1,0 +1,19 @@
+file: /files/Inside-mobilier.png
+roles:
+- tilesheet-16px
+kind: Tilesheet
+size: 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+
+
+  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a>'
+mime: image/png
+bytes: 11202
+width: 512
+height: 512
+uploader: Sanglorian
+uploaded: '2017-08-20T08:32:18Z'

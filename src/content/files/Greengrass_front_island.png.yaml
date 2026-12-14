@@ -1,0 +1,27 @@
+file: /files/Greengrass front island.png
+roles:
+- front-island-96px
+- back-island-96px
+kind: Front Island
+other_kinds:
+- Back Island
+size: 96px
+status: main
+credits:
+- Pixel32
+license: CC0-1.0
+description: '## Summary
+
+
+  Resized from pixel32''s [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack)
+
+
+  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Island" class="wikilink" title="Category:Back Island">Category:Back Island</a> <a href="Category:Front_Island" class="wikilink" title="Category:Front Island">Category:Front Island</a> <a href="Category:Fresh_Grass" class="wikilink" title="Category:Fresh Grass">Category:Fresh Grass</a> <a href="Category:pixel32" class="wikilink" title="Category:pixel32">Category:pixel32</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a>'
+other_categories:
+- Fresh Grass
+mime: image/png
+bytes: 2635
+width: 96
+height: 57
+uploader: Sanglorian
+uploaded: '2023-05-16T13:05:55Z'

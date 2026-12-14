@@ -1,0 +1,19 @@
+file: /files/Character.png
+roles:
+- overland-sprite-16px
+kind: Overland Sprite
+size: 16px
+status: main
+license: CC0-1.0
+description: '[CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites)
+
+
+  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:ArMM1998" class="wikilink" title="Category:ArMM1998">Category:ArMM1998</a>'
+other_categories:
+- ArMM1998
+mime: image/png
+bytes: 10952
+width: 272
+height: 256
+uploader: Sanglorian
+uploaded: '2017-03-12T23:45:59Z'

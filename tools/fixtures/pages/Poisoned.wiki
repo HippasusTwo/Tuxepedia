@@ -1,0 +1,15 @@
+{{Condition
+|TXMN ID=7
+|Positive or Negative=Negative
+|Response to End of Round=Lose 1/8 of max HP
+|Replacement Conditions=Festering
+|Text When Gained={name} was poisoned!
+|End of Round Text={name} is hurt by poison.
+|Speed Multiplier=1
+|Melee Multiplier=1
+|Ranged Multiplier=1
+|Armour Multiplier=0.9
+|Dodge Multiplier=1
+|Details=Caused by techniques like [[Leaf Blade]].
+|TXMN_ES Name=Envenenado
+}}

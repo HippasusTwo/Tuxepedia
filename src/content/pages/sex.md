@@ -1,0 +1,9 @@
+---
+title: Sex
+section: monsters
+subsection: biology
+category: Sex
+wiki_title: Category:Sex
+---
+
+Tuxemon has three gender types - <a href="Male" class="wikilink" title="Male">Male</a>, <a href="Female" class="wikilink" title="Female">Female</a> and <a href="Neuter" class="wikilink" title="Neuter">Neuter</a>.

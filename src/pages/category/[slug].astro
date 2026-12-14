@@ -1,0 +1,43 @@
+---
+// One page per file category. Categories with a main page redirect to it.
+import Base from '../../layouts/Base.astro';
+import CategoryMembers from '../../components/CategoryMembers.astro';
+import RedirectPage from '../../components/RedirectPage.astro';
+import { categoryIndex, categoryUrl, slugify, url, contributorUrl } from '../../lib/wiki';
+import { getCollection, getEntry } from 'astro:content';
+import { markdown } from '../../lib/render';
+
+export async function getStaticPaths() {
+  return [...(await categoryIndex()).values()].map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const all = await categoryIndex();
+const entry = !c.main && c.text ? await getEntry('category_pages', c.text) : undefined;
+const md = await markdown();
+const html = md(entry?.body);
+const name = (s: string) => all.get(s)?.label ?? s;
+const person = c.group === 'Credits'
+  ? (await getCollection('contributors')).find((p) => slugify(p.data.title) === c.slug) : undefined;
+---
+{c.main ? <RedirectPage search={false} from={`Category: ${c.label}`} to={c.main.title} href={c.main.href} /> : (
+<Base title={`Category: ${c.label}`} search={false}>
+  <p class="muted crumbs"><a href={url('/category/')}>Categories</a></p>
+  <h1>Category: {c.label}</h1>
+  {html && <div class="text"><Fragment set:html={html} /></div>}
+  {entry && entry.data.old_templates.length > 0 && <p class="muted">The old category page also used: {entry.data.old_templates.join(', ')} (not rebuilt yet).</p>}
+  {c.list && <p>See <a href={c.list.href}>{c.list.label}</a> for every page in this category.</p>}
+  {c.href && <p>Every file in this category, as on the old wiki. See the page: <a href={c.href}>{c.label}</a>.</p>}
+  {person && <p>Files credited to <a href={contributorUrl(person.id)}>{person.data.title}</a>.</p>}
+  <CategoryMembers c={c} />
+  {!html && !c.list && c.files.length + c.articles.length + c.children.length === 0 && (
+    <p>Nothing on this site has been tagged with this category yet.</p>
+  )}
+  {c.parents.length > 0 && (
+    <p class="parents">Part of: {c.parents.map((s) => <a class="chip" href={categoryUrl(s)}>{name(s)}</a>)}</p>
+  )}
+</Base>
+)}
+<style>
+  .crumbs { margin:0; }
+  .parents { margin-top:2rem; }
+</style>

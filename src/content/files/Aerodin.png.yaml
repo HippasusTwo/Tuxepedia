@@ -1,0 +1,35 @@
+file: /files/Aerodin.png
+illustrates:
+- aerodin
+roles:
+- front-sprite-128px
+kind: Front Sprite
+size: 128px
+status: main
+credits:
+- Georg Eckert
+license: CC-BY-4.0
+description: 'The monsters and sprites listed here are under Creative Commons 4.0 (CC-BY-4.0). This means you are free to use them anywhere with only a few strings attached. This is to make sure the monsters are known everywhere under the same names. Rules:
+
+
+  - always give proper credit to the author of the monsters: Georg Eckert
+
+  - always use the monster names provided here
+
+  - if you alter the sprites, make sure to still pass the original authors name on
+
+  - the license only applies to the sprites, not to your code
+
+  - otherwise do whatever you want
+
+
+  [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
+
+
+  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Aerodin" class="wikilink" title="Category:Aerodin">Category:Aerodin</a> <a href="Category:128px" class="wikilink" title="Category:128px">Category:128px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+mime: image/png
+bytes: 1840
+width: 128
+height: 128
+uploader: Sanglorian
+uploaded: '2018-08-01T08:30:20Z'

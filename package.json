@@ -1,0 +1,18 @@
+{
+  "name": "tuxepedia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist && node tools/sitemap.mjs",
+    "preview": "astro preview",
+    "export": "python3 tools/export_wiki.py",
+    "export:fixtures": "python3 tools/export_wiki.py --fixtures tools/fixtures"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "astro": "^7.4.13",
+    "marked": "^18.2.1",
+    "pagefind": "^1.6.0"
+  }
+}

@@ -1,0 +1,101 @@
+---
+import ListCategoryText from '../../components/ListCategoryText.astro';
+// List of techniques, with the columns the wiki's list uses, plus filters.
+import Base from '../../layouts/Base.astro';
+import SectionGuide from '../../components/SectionGuide.astro';
+import { allMonsters, allTechniques, learnedBy, techniqueUrl, url, pct, animation } from '../../lib/wiki';
+
+const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
+const users = learnedBy(ms);
+const opts = (f: (t: (typeof ts)[number]) => string[]) => [...new Set(ts.flatMap(f))].sort();
+const filters = [
+  { key: 'types', label: 'Type', values: opts((t) => [...t.data.type_1, ...t.data.type_2]) },
+  { key: 'elements', label: 'Element', values: opts((t) => t.data.sub_elements) },
+  { key: 'category', label: 'Category', values: opts((t) => t.data.category) },
+  { key: 'family', label: 'Family', values: opts((t) => t.data.family) },
+];
+---
+<Base title="Techniques">
+  <h1>Techniques <span class="muted count">({ts.length})</span></h1>
+  <SectionGuide section="techniques" />
+  <form class="filters" id="filters">
+    <input type="search" name="q" placeholder="Filter by name, tag or effect" />
+    {filters.map((f) => (
+      <label>{f.label}
+        <select name={f.key}><option value="">Any</option>{f.values.map((v) => <option>{v}</option>)}</select>
+      </label>
+    ))}
+    <span class="muted" id="shown"></span>
+  </form>
+  <div class="scroll">
+    <table id="list" class="cards" data-title-col="2">
+      <thead><tr><th>#</th><th>Animation</th><th>Technique</th><th>Type</th><th>Element</th><th>Category</th><th>Tags</th>
+        <th>Acc.</th><th>Potency</th><th>Power</th><th>Recharge</th><th>Healing</th><th>Effects</th><th>Target</th><th>Monsters</th></tr></thead>
+      <tbody>
+        {ts.map((t) => {
+          const d = t.data;
+          const anim = animation(t);
+          return (
+            <tr
+              data-q={`${d.title} ${d.tags.join(' ')} ${d.effects.join(' ')}`.toLowerCase()}
+              data-types={[...d.type_1, ...d.type_2].join('|')}
+              data-elements={d.sub_elements.join('|')}
+              data-category={d.category.join('|')}
+              data-family={d.family.join('|')}
+            >
+              <td class="muted">{d.txmn_id ?? ''}</td>
+              <td>{anim && <img class="px" src={anim} alt="" width="40" height="40" loading="lazy" />}</td>
+              <td><a href={techniqueUrl(t.id)}>{d.title}</a></td>
+              <td>{[...d.type_1, ...d.type_2].join(' / ')}</td>
+              <td>{d.sub_elements.join(', ')}</td>
+              <td>{d.category.join(', ')}</td>
+              <td>{d.tags.join(', ')}</td>
+              <td>{pct(d.accuracy)}</td>
+              <td>{pct(d.potency)}</td>
+              <td>{d.power ?? ''}</td>
+              <td>{d.recharge ?? ''}</td>
+              <td>{d.healing_power ?? ''}</td>
+              <td>{d.effects.join(', ')}</td>
+              <td>{d.animation_target ?? ''}</td>
+              <td>{users(t.id).length || ''}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">As data: <a href={url('/data/techniques.json')}>techniques.json</a></p>
+  <ListCategoryText category="Technique" />
+</Base>
+<script>
+  const form = document.getElementById('filters') as HTMLFormElement;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#list tbody tr')];
+  const shown = document.getElementById('shown')!;
+  for (const [k, v] of new URLSearchParams(location.search)) {
+    const el = form.elements.namedItem(k) as HTMLInputElement | null; if (el) el.value = v;
+  }
+  function apply() {
+    const fd = new FormData(form);
+    const q = String(fd.get('q') ?? '').toLowerCase().trim();
+    let n = 0;
+    for (const r of rows) {
+      let ok = !q || r.dataset.q!.includes(q);
+      for (const [k, v] of fd) if (k !== 'q' && v && !(r.dataset[k] ?? '').split('|').includes(String(v))) ok = false;
+      r.hidden = !ok; if (ok) n++;
+    }
+    shown.textContent = `${n} shown`;
+    const qs = new URLSearchParams([...fd].filter(([, v]) => v) as [string, string][]).toString();
+    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+  }
+  form.addEventListener('input', apply);
+  apply();
+</script>
+<style>
+  .count { font-weight:400; font-size:1.2rem; }
+  .scroll { overflow-x:auto; }
+  td { font-size:.88rem; }
+  .filters { display:flex; flex-wrap:wrap; gap:.75rem; align-items:end; margin-bottom:1rem; }
+  .filters label { display:flex; flex-direction:column; font-size:.8rem; color:var(--muted); }
+  .filters input, .filters select { font:inherit; padding:.35rem .5rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  .filters input { min-width:16rem; }
+</style>

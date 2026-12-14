@@ -1,0 +1,13 @@
+---
+title: Gijinka
+section: trainers
+subsection: teams
+category: Gijinka
+categories:
+- Story
+wiki_title: Category:Gijinka
+---
+
+This is the **Gijinka** category.
+
+At the moment, the gijinka are just used as trainer sprites. These trainers may have been inspired to dress like the tuxemon that they resemble, or they may just have an affinity for them. There could be a new region in an alternative dimension where the people are tuxemon and the tuxemon are people.

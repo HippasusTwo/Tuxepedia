@@ -1,0 +1,15 @@
+__NOTOC__
+'''Game Bible''' describes the world of the fixture monsters.
+
+== Places ==
+* [[Fixturo]] lives here.
+* Read [[Lore page|the lore]] or the [[Game Bible/Lore|lore subpage]] directly.
+* See the [[Completed Tuxemon|completed list]] and a page that was never written: [[Nowhere Page]].
+
+[[File:Fixturo-art.svg|64px]]
+
+{{#ask:[[Species::Blob]]|?Species}}
+{{Infobox thing|x=1}}
+
+[[Category:Lore]]
+[[Category:Design]]

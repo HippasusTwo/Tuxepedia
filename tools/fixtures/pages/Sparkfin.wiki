@@ -1,0 +1,15 @@
+{{Monster
+|Sources=AnotherArtist
+|Species=Spark Fish
+|Main Details=A standalone water monster with no evolutions.
+|TXMN Types=Water
+|TXMN Sub-Elements=Water, Lightning
+|TXMN Completed=Complete Threat
+|TXMN Body Shape=Aquatic
+|TXMN ID=903
+|TXMN Blurb=Its fins crackle in storms.
+|TXMN Sexes=Neuter
+|TXMN Stages=Standalone
+|TXMN Terrains=Sea, Coastal
+|Mystery Field=leftover value
+}}

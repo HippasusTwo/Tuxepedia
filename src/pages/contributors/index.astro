@@ -1,0 +1,64 @@
+---
+// List of contributors, with what each has been credited for.
+import Base from '../../layouts/Base.astro';
+import { allContributors, creditIndex, contributorUrl } from '../../lib/wiki';
+import { CONTRIBUTOR_TYPES } from '../../content.config';
+
+const [cs, credits] = await Promise.all([allContributors(), creditIndex()]);
+---
+<Base title="Contributors">
+  <h1>Contributors <span class="muted count">({cs.length})</span></h1>
+  <form class="filters" id="filters">
+    <input type="search" name="q" placeholder="Filter by name" />
+    <label>Nature of contribution
+      <select name="type"><option value="">Any</option>{CONTRIBUTOR_TYPES.map((t) => <option>{t}</option>)}</select>
+    </label>
+    <span class="muted" id="shown"></span>
+  </form>
+  <table id="list" class="cards">
+    <thead><tr><th>Contributor</th><th>Nature of contribution</th><th>Pages</th><th>Files</th><th>Website</th></tr></thead>
+    <tbody>
+      {cs.map((c) => {
+        const f = credits.files(c.id);
+        const nFiles = f.art.length + f.sprites.length + f.other.length;
+        return (
+          <tr data-q={`${c.data.title} ${c.data.preferred_attribution ?? ''}`.toLowerCase()} data-type={c.data.contributor_types.join('|')}>
+            <td><a href={contributorUrl(c.id)}>{c.data.title}</a>
+              {c.data.preferred_attribution && <><br /><small class="muted">{c.data.preferred_attribution}</small></>}</td>
+            <td><small>{c.data.contributor_types.join('; ')}</small></td>
+            <td>{credits.pages(c.id).length || ''}</td>
+            <td>{nFiles || ''}</td>
+            <td>{c.data.main_website && <a href={c.data.main_website} rel="nofollow">link</a>}</td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</Base>
+<script>
+  const form = document.getElementById('filters') as HTMLFormElement;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#list tbody tr')];
+  const shown = document.getElementById('shown')!;
+  for (const [k, v] of new URLSearchParams(location.search)) {
+    const el = form.elements.namedItem(k) as HTMLInputElement | null; if (el) el.value = v;
+  }
+  function apply() {
+    const q = (form.elements.namedItem('q') as HTMLInputElement).value.toLowerCase().trim();
+    const type = (form.elements.namedItem('type') as HTMLSelectElement).value;
+    let n = 0;
+    for (const r of rows) {
+      const ok = (!q || r.dataset.q!.includes(q)) && (!type || r.dataset.type!.split('|').includes(type));
+      r.hidden = !ok; if (ok) n++;
+    }
+    shown.textContent = `${n} shown`;
+  }
+  form.addEventListener('input', apply);
+  apply();
+</script>
+<style>
+  .count { font-weight:400; font-size:1.2rem; }
+  .filters { display:flex; flex-wrap:wrap; gap:.75rem; align-items:end; margin-bottom:1rem; }
+  .filters label { display:flex; flex-direction:column; font-size:.8rem; color:var(--muted); }
+  .filters input, .filters select { font:inherit; padding:.35rem .5rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  .filters input { min-width:16rem; }
+</style>

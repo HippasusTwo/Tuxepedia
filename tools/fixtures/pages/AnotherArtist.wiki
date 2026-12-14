@@ -1,0 +1,4 @@
+{{Contributor
+|Contributor Types=Contributed to a different open source monster taming project
+|Main Details=Made the sea creatures.
+}}

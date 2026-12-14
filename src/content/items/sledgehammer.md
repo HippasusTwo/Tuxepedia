@@ -1,0 +1,19 @@
+---
+title: Sledgehammer
+item_category:
+- Exploration Item
+usable_in:
+- world
+description: Smash apart gray boulders.
+key_item: true
+spyder_campaign: Given by trainer Zoolander on Route 3 after defeating them; smashes a boulder blocking Route 3 exit.
+sources:
+- BizmasterStudios
+- Sanglorian
+source_explanation: Sprite adapted by Sanglorian from BizmasterStudios' 32x32px sprites.
+sprites:
+  main-sprite-24px: /files/Sledgehammer.png
+contributors:
+- Sanglorian
+wiki_title: Sledgehammer
+---

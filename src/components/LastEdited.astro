@@ -1,0 +1,15 @@
+---
+// "Last edited <date> by <author> · History". Base.astro shows the date as "3 days ago".
+import { lastEdit, historyUrl } from '../lib/history';
+
+interface Props { file?: string }
+const { file } = Astro.props;
+const e = lastEdit(file);
+const when = e && new Date(e.date);
+---
+{file && (
+  <>
+    {e && when && <>Last edited <time class="ago" datetime={e.date} title={when.toUTCString()}>{when.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</time> by {e.author} · </>}
+    <a href={historyUrl(file)}>History</a>
+  </>
+)}

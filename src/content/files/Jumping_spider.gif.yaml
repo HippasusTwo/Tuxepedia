@@ -1,0 +1,24 @@
+file: /files/Jumping spider.gif
+illustrates:
+- araignee
+roles:
+- overland-sprite-16px
+- other-sprite-16px
+kind: Overland Sprite
+other_kinds:
+- Other Sprite
+size: 16px
+status: main
+license: CC-BY-SA-3.0
+description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-spider-sprites)
+
+
+  <a href="Category:Other_Sprite" class="wikilink" title="Category:Other Sprite">Category:Other Sprite</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:PixElthen" class="wikilink" title="Category:PixElthen">Category:PixElthen</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Araignee" class="wikilink" title="Category:Araignee">Category:Araignee</a>'
+other_categories:
+- PixElthen
+mime: image/gif
+bytes: 804
+width: 16
+height: 16
+uploader: Sanglorian
+uploaded: '2019-04-07T09:38:38Z'

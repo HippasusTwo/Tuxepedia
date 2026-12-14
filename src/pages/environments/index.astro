@@ -1,0 +1,18 @@
+---
+import ListCategoryText from '../../components/ListCategoryText.astro';
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, pick, environmentUrl } from '../../lib/wiki';
+const es = await sorted('environments');
+---
+<SimpleList title="Environments" columns={['Environment', 'Front island', 'Back island', 'Sources']}
+  rows={es.map((e) => ({
+    q: e.data.title,
+    cells: [
+      { text: e.data.title, href: environmentUrl(e.id) },
+      { img: pick(e, 'front-island'), text: pick(e, 'front-island') ? '' : 'Missing' },
+      { img: pick(e, 'back-island'), text: pick(e, 'back-island') ? '' : 'Missing' },
+      { text: e.data.sources.join(', '), small: true },
+    ],
+  }))}>
+  <ListCategoryText category="Environment" />
+</SimpleList>

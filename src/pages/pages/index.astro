@@ -1,0 +1,27 @@
+---
+import SimpleList from '../../components/SimpleList.astro';
+import { getCollection } from 'astro:content';
+import { articleHref } from '../../lib/wiki';
+import { sectionByKey, isProposed } from '../../lib/sections';
+const where = (sec?: string | null, sub?: string | null) => {
+  const s = sec ? sectionByKey.get(sec) : undefined;
+  return s ? [s.title, s.subsections.find((x) => x.key === sub)?.title].filter(Boolean).join(' › ') : '';
+};
+const ps = (await getCollection('pages')).filter((p) => !p.data.value_of).sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+<SimpleList title="All pages" intro="Guides, lore, design notes and everything else from the old wiki. Each section's overview groups these by topic."
+  columns={['Page', 'Section', 'Categories', 'Still to rebuild']}
+  rows={ps.map((p) => ({
+    q: `${p.data.title} ${where(p.data.section, p.data.subsection)} ${p.data.categories.join(' ')}`,
+    facets: { section: [p.data.section ? sectionByKey.get(p.data.section)!.title : 'Not yet sorted'], proposed: [isProposed(p.data.categories) ? 'Proposed' : 'In the game or agreed'] },
+    cells: [
+      { text: p.data.title, href: articleHref(p) },
+      { text: where(p.data.section, p.data.subsection), small: true },
+      { text: p.data.categories.join(', '), small: true },
+      { text: p.data.old_templates.join(', '), small: true },
+    ],
+  }))}
+  filters={[
+    { key: 'section', label: 'Section', values: [...[...sectionByKey.values()].map((s) => s.title), 'Not yet sorted'] },
+    { key: 'proposed', label: 'Status', values: ['Proposed', 'In the game or agreed'] },
+  ]} />

@@ -1,0 +1,9 @@
+{{Type
+|TXMN ID=4
+|Present In=Tuxemon
+|TXMN Generative Type=Water
+|TXMN Overcoming Type=Wood
+|13_Weak=Wood
+|13_Strong=Fire
+|Main Details=Metal is one of the five types.
+}}

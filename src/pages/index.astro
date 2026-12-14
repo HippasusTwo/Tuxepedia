@@ -1,0 +1,92 @@
+---
+// Home page, based on the old Main Page.
+import Base from '../layouts/Base.astro';
+import { allMonsters, allFiles, setOf, thumb, url, slugify } from '../lib/wiki';
+import { SECTIONS } from '../lib/sections';
+import { linkResolver } from '../lib/render';
+const ms = await allMonsters();
+const types = [...new Set(ms.flatMap((m) => m.data.types))].sort();
+const recent = ms.slice(-12);
+const set1 = ms.filter((m) => setOf(m) === 1).length;
+// Images from the old Main Page, if they've been exported.
+const files = await allFiles();
+const file = (name: string) => files.find((f) => f.name === name);
+const setPic = file('Set 1, A3 pixel.png');
+const banner = file('Tuxemon-banner.png');
+// Links to migrated pages (redirects followed), or to the old wiki until they're migrated.
+const page = await linkResolver().then((r) => (title: string) => r(title).href);
+const about: [string, string][] = [
+  ['Game Bible', page('Game Bible')],
+  ['How to Contribute', page('How to Contribute')],
+  ['How to Upload Content to the Wiki', page('How to Upload Content to the Wiki')],
+  ['Forum', 'https://github.com/Tuxemon/Tuxemon/discussions'],
+  ['Github', 'https://github.com/Tuxemon/Tuxemon'],
+  ['Other media', page('Other media')],
+];
+---
+<Base title="Home">
+  <h1>Tuxepedia</h1>
+  <figure class="set1">
+    <a href={url('/sets/1/')}>{setPic ? <img class="px" src={setPic.src} alt="Set 1" /> : <span class="noimg">Set 1</span>}</a>
+    <figcaption><strong>Check out the {set1} completed tuxemon in <a href={url('/sets/1/')}>Set 1</a></strong>
+      {setPic && <> · <a class="muted" href={setPic.page}>file</a></>}</figcaption>
+  </figure>
+  {banner && <p><a href={banner.page}><img class="banner" src={banner.src} alt="Tuxemon" /></a></p>}
+  <p>The Tuxemon Project has two objectives:</p>
+  <ul>
+    <li>create an open source monster catching game and</li>
+    <li>design and illustrate open source monsters and describe the world in which they live</li>
+  </ul>
+  <p>All contributions are welcome!</p>
+
+  <h2>About the Game</h2>
+  <ul>{about.map(([t, h]) => <li><a href={h}>{t}</a></li>)}</ul>
+
+  <h2>Topics</h2>
+  <ul class="topics">
+    {SECTIONS.map((s) => <li><a href={url(s.home)}><strong>{s.title}</strong></a>{s.intro && <> <span class="muted">{s.intro}</span></>}</li>)}
+  </ul>
+
+  <h2>Browse</h2>
+  <p>
+    <a class="chip" href={url('/monsters/')}>All monsters ({ms.length})</a>
+    {types.map((t) => <a class="chip" href={url(`/types/${slugify(t)}/`)}>{t}</a>)}
+    <a class="chip" href={url('/techniques/')}>Techniques</a>
+    <a class="chip" href={url('/items/')}>Items</a>
+    <a class="chip" href={url('/trainers/')}>Trainers</a>
+    <a class="chip" href={url('/characters/')}>Characters</a>
+    <a class="chip" href={url('/conditions/')}>Conditions</a>
+    <a class="chip" href={url('/types/')}>Types</a>
+    <a class="chip" href={url('/body-shapes/')}>Body shapes</a>
+    <a class="chip" href={url('/threats/')}>Threats</a>
+    <a class="chip" href={url('/environments/')}>Environments</a>
+    <a class="chip" href={url('/effects/')}>Effects</a>
+    <a class="chip" href={url('/pages/')}>All pages</a>
+    <a class="chip" href={url('/contributors/')}>Contributors</a>
+    <a class="chip" href={url('/completed/')}>Completed tuxemon</a>
+    <a class="chip" href={url('/progress/')}>Creature Progress Tracker</a>
+    <a class="chip" href={url('/files/')}>All files</a>
+    <a class="chip" href={url('/needs-fixing/')}>Needs fixing</a>
+  </p>
+  <h2>Monsters</h2>
+  <ul class="grid">
+    {recent.map((m) => (
+      <li><a href={url(`/monsters/${m.id}/`)}>{thumb(m) && <img class="px" src={thumb(m)} alt="" width="64" height="64" />}{m.data.title}</a></li>
+    ))}
+  </ul>
+  <h2>Contributing</h2>
+  <p>Anyone with a GitHub account can suggest changes. Use the <a href={url('/admin/')}>editor</a> for form-based editing,
+    or edit the files directly on GitHub. See CONTRIBUTING.md in the repository.</p>
+</Base>
+<style>
+  .topics { padding-left:1.1rem; }
+  .topics li { margin:.25rem 0; }
+  .set1 { float:right; clear:right; width:16rem; max-width:45%; margin:0 0 1rem 1.5rem; padding:.4rem; border:1px solid var(--line); border-radius:8px; background:var(--card); font-size:.88rem; }
+  .set1 img { width:100%; display:block; }
+  .set1 figcaption { margin-top:.4rem; }
+  .noimg { display:block; padding:2rem; text-align:center; }
+  .banner { width:500px; max-width:100%; }
+  h2 { clear:both; }
+  .grid { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(8rem, 1fr)); gap:.75rem; }
+  .grid a { display:flex; flex-direction:column; align-items:center; gap:.3rem; padding:.6rem; border:1px solid var(--line); border-radius:8px; background:var(--card); text-decoration:none; }
+</style>

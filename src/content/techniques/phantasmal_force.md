@@ -1,0 +1,31 @@
+---
+title: Phantasmal Force
+txmn_id: 162
+blurb: The user creates an illusionary copy of itself that attacks the opponent.
+completed:
+- Complete
+category:
+- Melee
+type_1:
+- Wood
+sub_elements:
+- Shadow
+family:
+- Basic
+speed: Normal
+accuracy: 0.9
+power: 1.1
+recharge: 1
+animation_target: Target
+tags:
+- Ghost
+sources:
+- Jaskrendix
+sprites:
+  call-main: /files/Pulse1.ogg
+  technique-animation-main: /files/Sparks green.gif
+contributors:
+- Jaskrendix
+- Sanglorian
+wiki_title: Phantasmal Force
+---

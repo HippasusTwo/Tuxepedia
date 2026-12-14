@@ -1,0 +1,19 @@
+---
+// Condition names linked to their pages (with icon) where the page exists.
+import { getCollection } from 'astro:content';
+import { conditionUrl, icon, slugify } from '../lib/wiki';
+interface Props { names: string[] }
+const { names } = Astro.props;
+const byId = new Map((await getCollection('conditions')).map((c) => [c.id, c]));
+---
+{names.map((n, i) => {
+  const c = byId.get(slugify(n));
+  const ic = c && icon(c);
+  return <>{i > 0 && ', '}{c
+    ? <a href={conditionUrl(c.id)} class="cond">{ic && <img class="px" src={ic} alt="" width="16" height="16" />}{c.data.title}</a>
+    : n}</>;
+})}
+<style>
+  .cond { display:inline-flex; align-items:center; gap:.25rem; }
+  .cond img { width:16px; height:16px; }
+</style>

@@ -1,0 +1,19 @@
+---
+// Threats: monster pages marked "Complete Threat" (the wiki's Threat form is unused).
+import SimpleList from '../../components/SimpleList.astro';
+import { sprite, allMonsters, isThreat, thumb, monsterUrl } from '../../lib/wiki';
+const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+<SimpleList title="Threats" intro="Monsters marked “Complete Threat”."
+  columns={['#', 'Threat', 'Art', 'Sprite', 'Types', 'Body shape']}
+  rows={ms.map((m) => ({
+    q: m.data.title,
+    cells: [
+      { text: m.data.txmn_id?.toString() ?? '' },
+      { text: m.data.title, href: monsterUrl(m.id) },
+      { img: sprite(m, 'art-main') },
+      { img: thumb(m) },
+      { text: m.data.types.join(', ') },
+      { text: m.data.body_shape.join(', ') },
+    ],
+  }))} />

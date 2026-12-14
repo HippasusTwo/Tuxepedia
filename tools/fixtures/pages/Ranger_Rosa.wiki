@@ -1,0 +1,6 @@
+{{Character
+|Trainer Class=Ranger
+|First URL=https://example.org/rosa
+|Sources=ExampleArtist
+|Main Details=Rosa guards Route 1.
+}}

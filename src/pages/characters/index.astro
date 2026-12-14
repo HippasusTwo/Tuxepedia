@@ -1,0 +1,19 @@
+---
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, pick, characterUrl, linker } from '../../lib/wiki';
+const cs = await sorted('characters');
+const trainer = await linker('trainers');
+---
+<SimpleList title="Characters" columns={['Character', 'Image', 'Trainer class', 'Sources']}
+  rows={cs.map((c) => {
+    const t = c.data.trainer_class[0] ? trainer(c.data.trainer_class[0]) : undefined;
+    return {
+      q: c.data.title,
+      cells: [
+        { text: c.data.title, href: characterUrl(c.id) },
+        { img: pick(c, 'art-main', 'art', 'front-sprite', 'overland-sprite') },
+        { text: t?.title ?? c.data.trainer_class.join(', '), href: t?.href },
+        { text: c.data.sources.join(', '), small: true },
+      ],
+    };
+  })} />

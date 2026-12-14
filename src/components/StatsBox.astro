@@ -1,0 +1,40 @@
+---
+// The infobox. Rows with no value are left out.
+import { filePageFor } from '../lib/wiki';
+export type Value = string | number | null | undefined | { title: string; href?: string; icon?: string }[] | { html: string };
+interface Props {
+  title?: string;
+  images?: { src?: string; alt: string; audio?: boolean }[];
+  rows: [label: string, value: Value][];
+}
+const { title, images = [] } = Astro.props;
+const empty = (v: Value) => v == null || v === '' || (Array.isArray(v) && v.length === 0);
+const rows = Astro.props.rows.filter(([, v]) => !empty(v));
+const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ ...i, page: await filePageFor(i.src) })));
+---
+<aside class="statsbox">
+  {pics.map((i) => i.page ? <a href={i.page}><img class="px thumb" src={i.src} alt={i.alt} /></a> : <img class="px thumb" src={i.src} alt={i.alt} />)}
+  <table>
+    {title && <tr><th colspan="2" class="head"><Fragment set:html={title} /></th></tr>}
+    {rows.map(([label, v]) => (
+      <tr>
+        <th>{label}</th>
+        <td>{Array.isArray(v)
+          ? v.map((l, i) => <>{i > 0 && (l.icon ? ' ' : ', ')}{l.icon && <img class="px icon" src={l.icon} alt="" />}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)
+          : v && typeof v === 'object' && 'html' in v ? <Fragment set:html={v.html} /> : (v ?? '')}</td>
+      </tr>
+    ))}
+  </table>
+</aside>
+<style>
+  .statsbox { float:right; clear:right; width:22rem; max-width:100%; margin:0 0 1rem 1.5rem; font-size:.9rem; }
+  @media (max-width: 700px) { .statsbox { float:none; width:100%; margin:0 0 1rem; } }
+  .thumb { display:block; margin:0 auto .5rem; max-width:14rem; width:100%; max-height:14rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; margin-bottom:.5rem; }
+  table { border:1px solid var(--line); background:var(--card); border-radius:8px; border-collapse:separate; width:100%; table-layout:fixed; }
+  td { overflow-wrap:anywhere; }
+  th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--muted); width:42%; vertical-align:top; }
+  th.head { text-align:center; color:var(--fg); font-family:var(--heading); font-size:1.1rem; font-weight:600; background:var(--brand-tint);
+    border-bottom:2px solid var(--brand); width:auto; }
+  td .icon { vertical-align:middle; margin-right:.3rem; }
+  td :global(audio) { width:100%; min-width:0; height:2rem; }
+</style>

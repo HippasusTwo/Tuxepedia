@@ -1,0 +1,4 @@
+from: Conditions
+to: Condition
+to_slug: ''
+generated: conditions/

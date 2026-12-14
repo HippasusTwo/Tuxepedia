@@ -1,0 +1,15 @@
+{{Item
+|TXMN ID=1
+|Item Category=Medicine
+|TXMN Effects=heal
+|TXMN Target=player
+|TXMN Cost=25
+|TXMN Type=Consumable
+|TXMN Usable In=world, combat
+|TXMN Description=Restores a little HP.
+|TXMN Consumable=yes
+|Main Details=Brewed from [[Leaf Blade|leaves]] and water.
+|Sources=ExampleArtist
+|TXMN_ES Name=Poción
+|TXMN_ES Description=Restaura un poco de PS.
+}}

@@ -1,0 +1,107 @@
+---
+// File page: details, credit, licence and where it's used.
+import { getCollection } from 'astro:content';
+import { markdown } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, contributorUrl, filePageUrl, categoryIndex, categoryUrl } from '../../lib/wiki';
+import LastEdited from '../../components/LastEdited.astro';
+
+export async function getStaticPaths() {
+  const files = await getCollection('files');
+  // Where each file appears: a slot, Variations, or a slot conflict, on which page.
+  const collections = ['monsters', 'techniques', 'items', 'conditions', 'trainers', 'characters', 'types',
+    'body_shapes', 'environments'] as const;
+  const uses = new Map<string, { page: string; where: string }[]>();
+  const add = (file: string, page: string, where: string) => uses.set(file, [...(uses.get(file) ?? []), { page, where }]);
+  for (const c of collections) {
+    for (const e of (await getCollection(c)) as any[]) {
+      for (const [role, file] of Object.entries(e.data.sprites ?? {})) add(file as string, e.id, `fills the ${role} slot`);
+      for (const file of e.data.gallery ?? []) add(file, e.id, 'shown under Variations');
+      for (const n of e.data.needs_fixing ?? []) if (n.file) add(n.file, e.id, `competes for a slot with another file (needs fixing)`);
+    }
+  }
+  const byPath = new Map(files.map((f) => [f.data.file, f.id]));
+  return files.map((f) => ({ params: { id: f.id }, props: { f, uses: uses.get(f.data.file) ?? [], byPath } }));
+}
+
+const { f, uses, byPath } = Astro.props;
+const d = f.data;
+const name = decodeURIComponent(d.file.split('/').pop() ?? '');
+const src = url(d.file);
+const pages = await pageIndex();
+const people = new Set((await getCollection('contributors')).map((c) => c.id));
+const md = await markdown();
+const isImg = d.mime?.startsWith('image/') || /\.(png|gif|jpe?g|webp|svg)$/i.test(name);
+const isAudio = d.mime?.includes('audio') || d.mime?.includes('ogg') || /\.(ogg|wav|mp3|flac)$/i.test(name);
+const lic = d.license ? LICENCE_NAMES[d.license] ?? [d.license] : undefined;
+await categoryIndex();   // so categoryUrl knows which categories have a main page
+const cat = (c: string) => categoryUrl(slugify(c));
+const kb = (n?: number | null) => (n ? (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`) : '');
+const conflicts = uses.filter((u) => u.where.startsWith('competes'));
+const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}`);
+---
+<Base title={name} search={false}>
+  <p class="muted crumbs"><a href={url('/files/')}>Files</a></p>
+  <h1>{name}</h1>
+  {conflicts.length > 0 && (
+    <aside class="nf">This file is one of two tagged for the same slot on
+      {conflicts.map((u, i) => { const p = pages.get(u.page); return <>{i > 0 && ', '}<a href={p?.href}>{p?.title ?? u.page}</a></>; })}
+      — see the Needs fixing box there.</aside>
+  )}
+
+  <div class="media">
+    {isImg ? <a href={src}><img class="px" src={src} alt={name} /></a>
+      : isAudio ? <audio controls src={src}></audio>
+      : <a href={src}>Download</a>}
+  </div>
+  <p class="muted small"><a href={src}>Original file</a>
+    {d.width ? ` · ${d.width} × ${d.height} pixels` : ''}{d.bytes ? ` · ${kb(d.bytes)}` : ''}{d.mime ? ` · ${d.mime}` : ''}</p>
+
+  <h2>Summary</h2>
+  {d.description ? <Fragment set:html={md(d.description)} /> : <p class="muted">No description.</p>}
+
+  <h2>Licensing</h2>
+  <p>{lic && (lic[1] ? <a href={lic[1]}>{lic[0]}</a> : lic[0])}
+    {d.license === 'CC-BY-SA-3.0' && !/sa[^a-z]*3\.0|share ?alike/i.test(d.description ?? '') &&
+      <span class="muted small"> (the wiki's default; the description doesn't name a licence)</span>}</p>
+  {d.credits.length > 0 && (
+    <p>Credits: {d.credits.map((c, i) => { const id = slugify(c); return <>{i > 0 && ', '}<a href={people.has(id) ? contributorUrl(id) : cat(c)}>{c}</a></>; })}</p>
+  )}
+
+  <h2>Illustrates</h2>
+  {d.illustrates.length === 0 ? <p class="muted">Not linked to any page.</p> : (
+    <ul>
+      {d.illustrates.map((id) => {
+        const p = pages.get(id);
+        const here = uses.filter((u) => u.page === id).map((u) => u.where);
+        return <li>{p ? <a href={p.href}>{p.title}</a> : id}{' — '}<span class="muted">{here.length ? here.join('; ') : 'not placed on the page'}</span></li>;
+      })}
+    </ul>
+  )}
+
+  <h2>Details</h2>
+  <table class="wikitable">
+    <tr><th>Kind</th><td>{[d.kind, ...d.other_kinds].filter(Boolean).map((k, i) => <>{i > 0 && ', '}<a href={cat(k!)}>{k}</a></>)}</td></tr>
+    <tr><th>Size</th><td>{d.size ? <a href={cat(d.size)}>{d.size}</a> : ''}</td></tr>
+    <tr><th>Status</th><td>{d.status === 'main' ? <a href={cat('Main')}>Main</a> : d.status === 'alternative' ? <a href={cat('Alternative')}>Alternative</a> : ''}</td></tr>
+    <tr><th>Colour variant</th><td>{d.variant ? <a href={cat('Variant')}>Yes</a> : ''}</td></tr>
+    {d.wiki_name && <tr><th>Name on the wiki</th><td>{d.wiki_name} <span class="muted">(saved under a new name: another file differs only in capitals)</span></td></tr>}
+    <tr><th>Uploaded</th><td>{d.uploader}{d.uploaded && <span class="muted"> · {d.uploaded.slice(0, 10)}</span>}</td></tr>
+  </table>
+
+  <h2>Categories</h2>
+  <p>{catsOf(d).map((c) => <a class="chip" href={cat(c)}>{c}</a>)}</p>
+
+  <footer class="page-meta muted"><a href={edit}>Edit this file's details</a><div class="last-edited"><LastEdited file={f.filePath} /></div></footer>
+</Base>
+<style>
+  .crumbs { margin:0; }
+  h1 { font-size:1.8rem; margin:.3rem 0 1rem; word-break:break-word; }
+  .media img { max-width:100%; max-height:32rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; }
+  .media audio { width:min(100%, 28rem); }
+  .nf { border:2px solid var(--red); border-radius:8px; padding:.5rem .75rem; margin:0 0 1rem; }
+  .small { font-size:.85rem; }
+  .wikitable { width:auto; border:1px solid var(--line); }
+  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+</style>

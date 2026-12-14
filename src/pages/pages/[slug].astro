@@ -1,0 +1,71 @@
+---
+// Other wiki articles, and redirect pages for old names.
+import { markdown, linkResolver } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, categoryUrl, categoryIndex, slugify, pageIndex, articleHref, articleUrl } from '../../lib/wiki';
+import CategoryMembers from '../../components/CategoryMembers.astro';
+import RedirectPage from '../../components/RedirectPage.astro';
+import { crumbsFor, isProposed } from '../../lib/sections';
+import LastEdited from '../../components/LastEdited.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  const taken = new Set(pages.map((p) => p.id));
+  const index = await pageIndex();
+  const resolve = await linkResolver();
+  await categoryIndex();   // so categoryUrl knows which categories have a main page
+  const redirects = (await getCollection('redirects')).filter((r) => !taken.has(r.id)).map((r) => {
+    const d = r.data;
+    const cat = d.generated?.match(/^category\/([^/]+)\/$/)?.[1];
+    const href = cat ? categoryUrl(cat) : d.generated != null ? url(`/${d.generated}`)
+      : index.get(d.to_slug)?.href ?? resolve(d.to).href;
+    return { params: { slug: r.id }, props: { p: undefined, redirect: { from: d.from, to: index.get(d.to_slug)?.title ?? d.to, href } } };
+  });
+  // Value pages (Desert, Stage1…) now live with their list of monsters.
+  const toValue = (p: any) => ({ from: p.data.title, to: p.data.title, href: url(`/monsters/values/${p.id}/`) });
+  // The main page of a list-backed category (Category:Type) is shown on that list (/types/).
+  const toList = (p: any) => ({ from: p.data.title, to: p.data.title, href: articleHref(p) });
+  const moved = (p: any) => p.data.value_of ? toValue(p) : articleHref(p) !== articleUrl(p.id) ? toList(p) : undefined;
+  return [...pages.map((p) => ({ params: { slug: p.id }, props: moved(p) ? { p: undefined, redirect: moved(p) } : { p, redirect: undefined } })), ...redirects];
+}
+const { p, redirect } = Astro.props;
+const d = p?.data;
+const md = await markdown();
+const html = md(p?.body);
+const edit = url(`/admin/#/collections/pages/entries/${p?.id}`);
+const cats = await categoryIndex();
+const queries = d?.old_templates.filter((t) => t.startsWith('#')) ?? [];
+const templates = d?.old_templates.filter((t) => !t.startsWith('#')) ?? [];
+---
+{redirect ? <RedirectPage {...redirect} /> : d && p && (
+<Base title={d.title} crumbs={crumbsFor(d.section, d.subsection)}>
+  <h1>{d.title}{isProposed(d.categories) && <> <span class="badge-proposed" title="An idea for the game that hasn't been adopted yet">Proposed</span></>}</h1>
+  {d.old_templates.length > 0 && (
+    <aside class="note">
+      On the old wiki this page also used
+      {queries.length > 0 && <> automatic lists ({queries.join(', ')})</>}
+      {queries.length > 0 && templates.length > 0 && ' and'}
+      {templates.length > 0 && <> templates ({templates.join(', ')})</>}, which haven't been rebuilt here yet.
+      {d.wiki_title && <> The original wikitext is kept in the archive. </>}
+      <a href={edit}>Edit this page</a>
+    </aside>
+  )}
+  <Fragment set:html={html} />
+  {d.category && cats.get(slugify(d.category)) && <CategoryMembers c={cats.get(slugify(d.category))!} heading={`In this category`} />}
+  {d.categories.length > 0 && (
+    <p class="cats">Categories: {d.categories.map((c) => { const s = slugify(c);
+      return cats.has(s) ? <a class="chip" href={categoryUrl(s)}>{c}</a> : <span class="chip">{c}</span>; })}</p>
+  )}
+  <footer class="page-meta muted">
+    {d.contributors.length > 0 && <>Edited on the old wiki by {d.contributors.join(', ')}{d.anonymous_edits ? ` and ${d.anonymous_edits} anonymous edit(s)` : ''} · </>}
+    <a href={edit}>Edit this page</a>
+  <div class="last-edited"><LastEdited file={p.filePath} /></div></footer>
+</Base>
+)}
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .note { border:1px solid var(--line); border-left:4px solid #c90; background:var(--card); padding:.6rem .8rem; border-radius:6px; margin:0 0 1rem; font-size:.9rem; }
+  .cats { margin-top:2rem; }
+  .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
+</style>

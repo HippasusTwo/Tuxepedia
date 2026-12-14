@@ -1,0 +1,85 @@
+---
+// Shared list page for the smaller types: a table with chosen columns and,
+// optionally, a text filter and dropdown filters.
+import Base from '../layouts/Base.astro';
+export type Cell = { text?: string; href?: string; img?: string; small?: boolean };
+interface Props {
+  title: string;
+  intro?: string;
+  columns: string[];
+  rows: { cells: Cell[]; q: string; facets?: Record<string, string[]> }[];
+  filters?: { key: string; label: string; values: string[] }[];
+}
+const { title, intro, columns, rows, filters = [] } = Astro.props;
+---
+<Base title={title}>
+  <h1>{title} <span class="muted count">({rows.length})</span></h1>
+  {intro && <p>{intro}</p>}
+  <slot name="before" />
+  {rows.length > 8 || filters.length > 0 ? (
+    <form class="filters" id="filters">
+      <input type="search" name="q" placeholder="Filter" />
+      {filters.map((f) => (
+        <label>{f.label}
+          <select name={f.key}><option value="">Any</option>{f.values.map((v) => <option>{v}</option>)}</select>
+        </label>
+      ))}
+      <span class="muted" id="shown"></span>
+    </form>
+  ) : null}
+  <div class="scroll">
+    <table id="list" class="cards">
+      <thead><tr>{columns.map((c) => <th>{c}</th>)}</tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr data-q={r.q.toLowerCase()} {...Object.fromEntries(Object.entries(r.facets ?? {}).map(([k, v]) => [`data-${k}`, v.join('|')]))}>
+            {r.cells.map((c) => (
+              <td class:list={{ small: c.small }}>
+                {c.img && <img src={c.img} alt="" loading="lazy" />}
+                {c.href ? <a href={c.href}>{c.text}</a> : c.text}
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <slot />
+</Base>
+<script>
+  const form = document.getElementById('filters') as HTMLFormElement | null;
+  if (form) {
+    const rows = [...document.querySelectorAll<HTMLTableRowElement>('#list tbody tr')];
+    const shown = document.getElementById('shown')!;
+    for (const [k, v] of new URLSearchParams(location.search)) {
+      const el = form.elements.namedItem(k) as HTMLInputElement | null; if (el) el.value = v;
+    }
+    const apply = () => {
+      const fd = new FormData(form);
+      const q = String(fd.get('q') ?? '').toLowerCase().trim();
+      let n = 0;
+      for (const r of rows) {
+        let ok = !q || r.dataset.q!.includes(q);
+        for (const [k, v] of fd) if (k !== 'q' && v && !(r.dataset[k] ?? '').split('|').includes(String(v))) ok = false;
+        r.hidden = !ok; if (ok) n++;
+      }
+      shown.textContent = `${n} shown`;
+    };
+    form.addEventListener('input', apply);
+    apply();
+  }
+</script>
+<style>
+  .count { font-weight:400; font-size:1.2rem; }
+  .scroll { overflow-x:auto; }
+  td { font-size:.9rem; }
+  /* Up to 256px (the largest pixel art), keeping the image's proportions. Bigger
+     images are scaled down to fit; pixel art 256px or smaller is shown at native
+     size by Base.astro. */
+  td img { vertical-align:middle; margin-right:.4rem; max-width:256px; max-height:256px; width:auto; height:auto; }
+  td.small { font-size:.82rem; }
+  .filters { display:flex; flex-wrap:wrap; gap:.75rem; align-items:end; margin-bottom:1rem; }
+  .filters label { display:flex; flex-direction:column; font-size:.8rem; color:var(--muted); }
+  .filters input, .filters select { font:inherit; padding:.35rem .5rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  .filters input { min-width:14rem; }
+</style>

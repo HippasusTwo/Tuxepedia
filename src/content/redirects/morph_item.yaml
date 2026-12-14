@@ -1,0 +1,5 @@
+from: Morph Item
+to: Item
+to_slug: ''
+generated: items/
+section: Morph Item

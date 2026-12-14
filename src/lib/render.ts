@@ -1,0 +1,129 @@
+// Exported page text (Markdown with wiki links, category tags and <x-ask>) to HTML.
+import { marked } from 'marked';
+import { getCollection } from 'astro:content';
+import { resolveFilesInHtml } from './files.mjs';
+import {
+  url, slugify, pageIndex, contributorUrl, categoryIndex, categoryUrl, filePageUrl, articleUrl, typeUrl,
+  decodeEntities, stripCategoryTags,
+} from './wiki';
+export { categoryTags } from './wiki';
+import { askContext, runAsk } from './ask';
+import { resolveTitle, oldWikiTitle, fileKey, type LinkTables, type Resolved } from './resolve';
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Wiki pages the site makes itself under another address.
+const GENERATED: Record<string, string> = {
+  set_1: '/sets/1/', set_2: '/sets/2/', set_3: '/sets/3/', threats: '/threats/', threat: '/threats/',
+  completed_tuxemon: '/completed/', creature_progress_tracker: '/progress/', main_page: '/',
+  monsters: '/monsters/', items: '/items/', trainers: '/trainers/',
+  characters: '/characters/', conditions: '/conditions/', types: '/types/', contributors: '/contributors/',
+  body_shapes: '/body-shapes/', environments: '/environments/', effects: '/effects/', needs_fixing: '/needs-fixing/',
+};
+
+export type { Resolved } from './resolve';
+
+let _tables: Promise<LinkTables> | undefined;
+/** Every site address a wiki title can lead to, by slug (also served as data/old-urls.json). */
+export function linkTables() {
+  return (_tables ??= (async () => {
+    const pages = await pageIndex();
+    const cats = await categoryIndex();
+    const href = new Map<string, string>();
+    for (const [id, p] of pages) href.set(id, p.href);
+    for (const p of await getCollection('pages')) {
+      if (p.data.value_of) href.set(p.id, url(`/monsters/values/${p.id}/`));
+      else if (!href.has(p.id)) href.set(p.id, articleUrl(p.id));
+    }
+    for (const c of await getCollection('contributors')) if (!href.has(c.id)) href.set(c.id, contributorUrl(c.id));
+    // Former and alternative names ("Birdbot" for AV8R): pages renamed on the wiki
+    // without a redirect left behind are still linked under the old name.
+    for (const c of ['monsters', 'trainers'] as const) {
+      for (const e of await getCollection(c)) {
+        const to = href.get(e.id);
+        if (to) for (const a of e.data.alternative_names) if (slugify(a) && !href.has(slugify(a))) href.set(slugify(a), to);
+      }
+    }
+    for (const r of await getCollection('redirects')) {
+      if (href.has(r.id)) continue;
+      const d = r.data;
+      const cat = d.generated?.match(/^category\/([^/]+)\/$/)?.[1];
+      // A redirect's target may be any kind of page (a contributor, say), not just an article.
+      const to = cat ? categoryUrl(cat) : d.generated != null ? url(`/${d.generated}`) : href.get(d.to_slug);
+      if (to) href.set(r.id, to);
+    }
+    for (const [k, v] of Object.entries(GENERATED)) if (!href.has(k)) href.set(k, url(v));
+    // Category pages first, then types ("Category:Fire" is the Fire type page).
+    const categories = new Map<string, string>();
+    for (const s of cats.keys()) categories.set(s, categoryUrl(s));
+    for (const t of await getCollection('types')) if (!categories.has(t.id)) categories.set(t.id, typeUrl(t.id));
+    // Files by their wiki name (spaces or underscores, first letter in either case).
+    const files = new Map<string, string>();
+    for (const f of await getCollection('files')) {
+      const name = decodeURIComponent(f.data.file.split('/').pop() ?? '');
+      for (const n of [f.id, name, f.data.wiki_name]) if (n) files.set(fileKey(n), filePageUrl(f.id));
+    }
+    // The wiki's "TM: <Technique>" item pages were merged into one item.
+    const prefixes: Record<string, string> = {};
+    if (href.has('technical_manual')) prefixes.tm = href.get('technical_manual')!;
+    return {
+      pages: Object.fromEntries(href), categories: Object.fromEntries(categories), files: Object.fromEntries(files), prefixes,
+    };
+  })());
+}
+
+let _resolver: Promise<(target: string) => Resolved> | undefined;
+/** Where a wiki link target ("Nudiflot_♀", "Category:Variant", "File:X.png", "#Plot") leads on this site. */
+export function linkResolver() {
+  return (_resolver ??= linkTables().then((tables) => (raw: string) => resolveTitle(tables, decodeEntities(raw))));
+}
+
+/** Where a wiki page title leads on this site (or, if not migrated, on the old wiki). */
+export async function wikiHref(title: string) {
+  return (await linkResolver())(title).href;
+}
+
+const WIKILINK = /<a href="([^"]*)" class="wikilink"( title="[^"]*")?>([\s\S]*?)<\/a>/g;
+
+/** Point wiki links at their pages here; links to missing pages become red text. */
+export function resolveWikiLinks(html: string, resolve: (t: string) => Resolved) {
+  return html.replace(WIKILINK, (_, target: string, title = '', text: string) => {
+    const r = resolve(target);
+    if (r.missing) {
+      let name = decodeEntities(target);
+      try { name = decodeURIComponent(name); } catch { /* keep as is */ }
+      name = name.replace(/_/g, ' ').replace(/^:/, '').trim();
+      return `<span class="missing" data-wiki-title="${esc(name)}" title="${esc(`There's no page called “${name}” yet`)}">${text}</span>`;
+    }
+    return `<a href="${esc(r.href)}"${r.external ? ' rel="external"' : ''}${title}>${text}</a>`;
+  });
+}
+
+// Full links to the old wiki typed into page text, in any of its URL forms:
+// /Page, /index.php?title=Page&…, /index.php/Page, /wiki/Page, /images/x/xy/Name.png.
+const OLD_WIKI_URL = /href="https?:\/\/(?:www\.)?wiki\.tuxemon\.org\/([^"]*)"/g;
+
+/** Point full old-wiki URLs at the migrated page, where there is one. */
+export function resolveOldWikiUrls(html: string, resolve: (t: string) => Resolved) {
+  return html.replace(OLD_WIKI_URL, (all, path: string) => {
+    const title = oldWikiTitle(decodeEntities(path));
+    if (!title || /^special:/i.test(title)) return all;
+    const r = resolve(title);
+    return r.missing ? all : `href="${esc(r.href)}"`;
+  });
+}
+
+/** A Markdown renderer for page text: files, wiki links, category tags and queries. */
+export async function markdown() {
+  const resolve = await linkResolver();
+  const ctx = await askContext();
+  const base = import.meta.env.BASE_URL;
+  const finish = (html: string) => {
+    html = resolveFilesInHtml(stripCategoryTags(html), base);
+    html = html.replace(/<x-ask\b([^>]*)>(?:<\/x-ask>)?/g, (_, attrs: string) => runAsk(ctx, attrs));
+    return resolveWikiLinks(resolveOldWikiUrls(html, resolve), resolve);
+  };
+  const md = (s?: string | null) => (s ? finish(marked.parse(s) as string) : '');
+  md.inline = (s?: string | null) => (s ? finish(marked.parseInline(s) as string) : '');
+  return md;
+}
