@@ -18,7 +18,7 @@ stages:
 terrains:
 - Ruins
 - Underground
-blurb: Allagon are drawn to relics made from the metals left behind by their ancestors, and will be violent to retrieve them.
+blurb: ALLAGON are drawn to relics made from the metals left behind by their ancestors, and will be violent to retrieve them.
 height_cm: 162
 weight_kg: 145
 catch_rate: 70
@@ -39,7 +39,7 @@ name_origin: '*alloy* + *dragon*'
 spyder_campaign: Used by trainers in Dragon's Cave and Dryad's Grove.
 evolutions:
 - to: ferricran
-  at_level: 55
+  at_level: 54
 techniques:
 - technique: Tail Lash
   level: 1

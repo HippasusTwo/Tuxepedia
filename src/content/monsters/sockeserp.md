@@ -17,7 +17,7 @@ stages:
 - Stage1
 terrains:
 - Urban
-blurb: An otherwise formiddable enemy, SOCKESERP is easily dispatched if it gets tangled up.
+blurb: An otherwise formidable enemy, SOCKESERP is easily dispatched if it gets tangled up.
 height_cm: 100
 weight_kg: 1
 catch_rate: 70

@@ -31,7 +31,7 @@ name_origin: '*eye* + *enemy*'
 spyder_campaign: Found in the wild in City Park. Your Rival uses an Eyenemy, as does a trainer in Greenwash HQ.
 evolutions:
 - to: eyesore
-  at_level: 20
+  at_level: 18
 techniques:
 - technique: Bullet
   level: 1

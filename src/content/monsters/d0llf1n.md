@@ -11,40 +11,42 @@ sexes:
 - Neuter
 stages:
 - Standalone
-height_cm: 0
+height_cm: 250
 weight_kg: 25
 sources:
 - Mircea Kitsune
 source_explanation: Based on Dollfin. Adapted by Mircea Kitsune.
 techniques:
 - technique: Goad
-  level: 2
+  level: 1
 - technique: Flood
-  level: 2
+  level: 1
 - technique: Flow
-  level: 6
+  level: 4
 - technique: Frostbite
-  level: 8
+  level: 7
 - technique: Spit Poison
-  level: 12
+  level: 13
 - technique: Midnight Mantle
   level: 16
 - technique: Orbs
-  level: 20
+  level: 19
 - technique: Shapechange
-  level: 24
+  level: 25
 - technique: Ice Storm
   level: 28
 - technique: Kraken
-  level: 32
+  level: 31
 - technique: Ice Shield
-  level: 36
+  level: 37
 - technique: Proboscis
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: D0llf1n
+sub_elements:
+- Water
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>

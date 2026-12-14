@@ -1,7 +1,7 @@
 ---
 title: Agnsher
 txmn_id: 0
-species: Fusion
+species: Threat
 types:
 - Fire
 - Water
@@ -27,33 +27,36 @@ sources:
 source_explanation: Manual fusion of <a href="Agnite" class="wikilink" title="Agnite">Agnite</a> and <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>, by Sanglorian from sprites by aviculor and Levaine. Adapted by HippasusTwo.
 techniques:
 - technique: Fire Shield
-  level: 2
+  level: 1
 - technique: Sunburst
-  level: 2
+  level: 1
 - technique: Salamander
-  level: 6
+  level: 4
 - technique: Energy Claws
-  level: 8
+  level: 7
 - technique: Surge
-  level: 12
+  level: 13
 - technique: Invictus
   level: 16
 - technique: Shapechange
-  level: 20
+  level: 19
 - technique: Berserk
-  level: 24
+  level: 25
 - technique: Fiery
   level: 28
 - technique: Torch
-  level: 32
+  level: 31
 - technique: Proboscis
-  level: 36
+  level: 37
 - technique: Firestorm
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Agnsher
+sub_elements:
+- Fire
+- Water
 ---
 
 Fusion of <a href="Agnite" class="wikilink" title="Agnite">Agnite</a> and <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>

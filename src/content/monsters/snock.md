@@ -38,7 +38,7 @@ design_origin: Sock puppets and snakes.
 spyder_campaign: N/A
 evolutions:
 - to: pythock
-  at_level: 23
+  at_level: 24
 techniques:
 - technique: Strike
   level: 1

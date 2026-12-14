@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Stage1
-blurb: Often seen on construction sites, they can use their huge hands and tail to scoop up dirt and rubble. Underneath the tuxemon are caterpillar tyres, giving them a beter balance and grip while climbing heaps of rubble.
+blurb: Often seen on construction sites, they can use their huge hands and tail to scoop up dirt and rubble. Underneath the Tuxemon are caterpillar tires, giving them a better balance and grip while climbing heaps of rubble.
 height_cm: 213
 weight_kg: 1000
 catch_rate: 70

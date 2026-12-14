@@ -32,7 +32,7 @@ name_origin: '*shy* + *bulb*'
 spyder_campaign: Found in the wild in Dryad's Grove, Route 3 and Side Route A. Used by trainers in Citypark, Greenwash HQ, Mansion, Route 4, Route 6 and Side Route A.
 evolutions:
 - to: narcileaf
-  at_level: 20
+  at_level: 18
 techniques:
 - technique: Pseudopod
   level: 1

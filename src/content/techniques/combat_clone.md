@@ -15,6 +15,7 @@ family:
 speed: Slow
 accuracy: 1.0
 power: 1
+potency: 1
 effects:
 - foresight 3
 recharge: 3

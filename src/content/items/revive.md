@@ -12,7 +12,7 @@ requirements: target unconscious
 usable_in:
 - world
 - combat
-description: Revives an unconscious monster and restores half HP.
+description: Revives knocked out Tuxemon and restores half HP.
 consumable: true
 spyder_campaign: Sold at Paper, Cotton, Leather, Flower, Timber, and Candy Scoop
 sources:

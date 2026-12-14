@@ -4,7 +4,7 @@ item_category:
 - Capture Item
 effects:
 - Capture
-cost: 300
+cost: 350
 usable_in:
 - combat
 description: Captures more easily during nighttime, but its effectiveness is significantly reduced during the day.

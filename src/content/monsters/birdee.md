@@ -46,10 +46,10 @@ techniques:
   level: 4
 - technique: Negation
   level: 7
-- technique: Gust
-  level: 10
 - technique: Fledgling
   level: 16
+- technique: Gust
+  level: 19
 - technique: Fluff Up
   level: 22
 - technique: Peregrine

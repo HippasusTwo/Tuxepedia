@@ -63,4 +63,7 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Nostray
+evolutions:
+- to: shnark
+  at_level: 18
 ---

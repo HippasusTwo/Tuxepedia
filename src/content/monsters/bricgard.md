@@ -19,7 +19,7 @@ stages:
 terrains:
 - Ruins
 - Urban
-blurb: When the winter comes, Imbrickcile builds a defensive cocoon of bricks to protect it from predators.
+blurb: When the winter comes, IMBRICKCILE builds a defensive cocoon of bricks to protect it from predators.
 height_cm: 50
 weight_kg: 35
 catch_rate: 70

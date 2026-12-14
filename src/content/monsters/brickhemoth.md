@@ -19,7 +19,7 @@ stages:
 terrains:
 - Ruins
 - Urban
-blurb: Be wary when kicking a Bricgard's nest, because percussive force is the trigger the tuxemon needs to burst forth once it has formed into a Brickhemoth.
+blurb: Be wary when kicking a BRICGARD's nest, because percussive force is the trigger the tuxemon needs to burst forth once it has formed into a BRICKHEMOTH.
 height_cm: 180
 weight_kg: 120
 catch_rate: 35

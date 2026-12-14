@@ -147,6 +147,7 @@ collections:
         fields:
           - { name: technique, label: Technique, widget: string }
           - { name: level, label: Level, widget: number, value_type: int, required: false }
+          - { name: on_evolution, label: Learned on evolution, hint: Tick instead of a level if it's learned when evolving into this monster, widget: boolean, required: false }
 
       # --- In other languages --- (others can be added on GitHub)
       - name: translations

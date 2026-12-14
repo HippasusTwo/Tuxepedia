@@ -18,7 +18,7 @@ stages:
 terrains:
 - Extraplanar
 - Ruins
-blurb: While ghosts are known for being tricksters, Yamada tend to take the law seriously, even seeing good behavior as more important than physical might.
+blurb: While ghosts are known for being tricksters, YAMADA tend to take the law seriously, even seeing good behavior as more important than physical might.
 height_cm: 150
 weight_kg: 0
 catch_rate: 50

@@ -21,7 +21,7 @@ terrains:
 - Urban
 blurb: It makes its nest in long-burning fires, either of its own creation or in memorials, smithies and glassworks.
 height_cm: 95
-weight_kg: 9
+weight_kg: 6
 catch_rate: 70
 tags:
 - Shapeshifter

@@ -13,6 +13,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: 'Badge: Omnichannel'
+description: Tuxemon purchased from Omnichannel require this badge to morph.
 ---
 
 No current use.

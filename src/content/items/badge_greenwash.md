@@ -13,6 +13,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: 'Badge: Greenwash'
+description: Tuxemon purchased from Greenwash require this badge to morph.
 ---
 
 No current use.

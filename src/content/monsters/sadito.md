@@ -40,8 +40,6 @@ spyder_campaign: Used by trainers in Datacenter.
 techniques:
 - technique: Buzz
   level: 1
-- technique: Mind Vise
-  level: 1
 - technique: Blade
   level: 4
 - technique: Strike
@@ -50,6 +48,8 @@ techniques:
   level: 13
 - technique: Shuriken
   level: 19
+- technique: Mind Vise
+  level: 22
 - technique: Frostbite
   level: 25
 - technique: Shrapnel

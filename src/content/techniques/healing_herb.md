@@ -27,6 +27,7 @@ sources:
 contributors:
 - HippasusTwo
 wiki_title: Healing Herb
+potency: 1
 ---
 
 Dandelion, but could be used for a few others here and there. May need tweaking for game play, meant to be late game. Kin to the move Damage Division, but faster and with a much better cooldown perhaps.

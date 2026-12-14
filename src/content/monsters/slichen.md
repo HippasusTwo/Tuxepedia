@@ -36,7 +36,7 @@ first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 spyder_campaign: Found in the wild on Route 7.
 evolutions:
 - to: glombroc
-  at_level: 25
+  at_level: 26
 techniques:
 - technique: Solar Synthesis
   level: 1

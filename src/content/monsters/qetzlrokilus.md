@@ -22,7 +22,7 @@ stages:
 terrains:
 - Jungle
 - Mountains
-blurb: This tuxemon would dive into groups of other dinosaur tuxemon and burn them. They also enjoy setting forests alight and dropping their ashes into water to spoil its purity.
+blurb: This Tuxemon would dive into groups of other dinosaur Tuxemon and burn them. They also enjoy setting forests alight and dropping their ashes into water to spoil its purity.
 height_cm: 183
 weight_kg: 41
 catch_rate: 70

@@ -30,6 +30,7 @@ source_explanation: Catch Challenger is an open source project, with assets unde
 spyder_campaign: Used by trainers in Route 7.
 evolutions:
 - to: exapode
+  steps: 2500
 techniques:
 - technique: Rock
   level: 1

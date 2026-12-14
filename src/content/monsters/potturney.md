@@ -15,7 +15,7 @@ sexes:
 - Neuter
 stages:
 - Stage1
-blurb: By the time a Potturmeist has reached its maturity, its protective urn has so changed shape that it resembles no pottery made by human hands. Some insist that the designs on a Potturmeist's urn are writings from the far future.
+blurb: By the time a POTTURMEIST has reached its maturity, its protective urn has so changed shape that it resembles no pottery made by human hands. Some insist that the designs on a POTTURMEIST's urn are writings from the far future.
 height_cm: 45
 weight_kg: 6
 catch_rate: 70

@@ -48,6 +48,8 @@ techniques:
   level: 1
 - technique: Clamp On
   level: 1
+- technique: Radiance
+  level: 1
 - technique: Mending
   level: 7
 - technique: Tail Lash
@@ -64,8 +66,6 @@ techniques:
   level: 31
 - technique: Flower Bloom
   level: 34
-- technique: Radiance
-  level: null
 translations:
   de:
     name: Rumwed

@@ -18,7 +18,7 @@ terrains:
 blurb: By night, SAURCHIN emerge from the coral reefs to hunt bigger prey on land.
 height_cm: 800
 weight_kg: 3000
-catch_rate: 100
+catch_rate: 70.0
 tags:
 - Sharp
 - Toxic
@@ -63,4 +63,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Saurchin
+stages:
+- Stage1
 ---

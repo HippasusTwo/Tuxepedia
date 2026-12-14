@@ -1,5 +1,5 @@
 ---
-title: Enraged
+title: Berserk
 txmn_id: 12
 positive_or_negative: Positive
 response_to_positive_condition: Replace

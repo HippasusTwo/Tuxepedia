@@ -56,4 +56,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Poinchin
+stages:
+- Basic
 ---

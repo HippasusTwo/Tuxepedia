@@ -15,7 +15,7 @@ sexes:
 - Male
 - Female
 stages:
-- Stage1
+- Stage2
 terrains:
 - Jungle
 blurb: This leaf-winged bat is omnivorous, but prefers fruit. Both the male and female look after young.

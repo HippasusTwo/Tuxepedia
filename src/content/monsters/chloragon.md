@@ -33,7 +33,7 @@ source_explanation: Spalding004 has released his Sitran Fakedex under a Creative
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 spyder_campaign: N/A
 evolutions:
-- to: chloragon
+- to: sapragon
   at_level: 32
 techniques:
 - technique: Ram

@@ -17,7 +17,7 @@ stages:
 - Standalone
 terrains:
 - Extraplanar
-blurb: KERNEL is a core component of the monster system (kennel) and item system (locker), and serves as the main interface between the computer’s physical hardware and the processes running on it. Known as JAS-KERI-BIT from its creators.
+blurb: KERNEL is a core component of the monster system (kennel) and item system (locker), and serves as the main interface between the computer's physical hardware and the processes running on it. Known as JAS-KERI-BIT from its creators.
 height_cm: 30
 weight_kg: 0
 catch_rate: 100

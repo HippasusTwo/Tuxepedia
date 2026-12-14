@@ -53,13 +53,13 @@ techniques:
   level: 19
 - technique: Clairaudience
   level: 25
-- technique: Tonguespear
+- technique: Avalanche
   level: 28
 - technique: Chameleon
   level: 31
 - technique: Needle
   level: 37
-- technique: Charge
+- technique: Fester
   level: 40
 contributors:
 - HippasusTwo

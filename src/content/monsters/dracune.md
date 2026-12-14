@@ -51,7 +51,7 @@ techniques:
   level: 10
 - technique: Goad
   level: 13
-- technique: Geyser
+- technique: Tonguespear
   level: 16
 - technique: Sleeping Powder
   level: 19

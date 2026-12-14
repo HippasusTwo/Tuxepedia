@@ -34,6 +34,7 @@ name_origin: '*hatchling*'
 spyder_campaign: Used by trainers in Scoop HQ.
 evolutions:
 - to: birdling
+  at_level: 18
 techniques:
 - technique: Roll
   level: 1

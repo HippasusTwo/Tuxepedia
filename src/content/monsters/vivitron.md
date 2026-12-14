@@ -49,12 +49,12 @@ techniques:
   level: 7
 - technique: Wallow
   level: 13
-- technique: Electrical Storm
-  level: 16
 - technique: Sudden Glow
-  level: 19
+  level: 24
 - technique: Battery Acid
   level: 25
+- technique: Electrical Storm
+  level: 28
 - technique: Rift Dash
   level: 31
 - technique: Electric Multibite

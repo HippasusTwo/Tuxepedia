@@ -46,13 +46,13 @@ techniques:
 - technique: Perfect Cut
   level: 10
 - technique: Blade
-  level: 10
-- technique: Lineage
   level: 13
-- technique: Viper
+- technique: Lineage
   level: 16
-- technique: Shuriken
+- technique: Viper
   level: 19
+- technique: Shuriken
+  level: 22
 - technique: Eyebite
   level: 25
 contributors:

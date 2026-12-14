@@ -9,7 +9,7 @@ target:
 cost: 550
 usable_in:
 - combat
-description: For the rest of the combat, increase Armour by two stages.
+description: For the rest of the combat, increase Armor by two stages.
 consumable: true
 sources:
 - Sanglorian

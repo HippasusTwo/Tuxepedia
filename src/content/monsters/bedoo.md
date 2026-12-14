@@ -18,7 +18,7 @@ stages:
 terrains:
 - Mountains
 - Woodland
-blurb: It swallows its victims whole, forcing them into a deep sleep for a few hours whilst it feasts on their dreams. Often, it will accidentally put their victims into a permanent sleep
+blurb: It swallows its victims whole, forcing them into a deep sleep for a few hours whilst it feasts on their dreams. Often, it will accidentally put their victims into a permanent sleep.
 height_cm: 200
 weight_kg: 15
 catch_rate: 70

@@ -22,7 +22,7 @@ terrains:
 - Coastal
 - Desert
 - Mountains
-blurb: It is called a "false dragon", because it appears to be a dragon, but actually evolved from a different line of ancient reptiles.
+blurb: It is called a 'false dragon', because it appears to be a dragon, but actually evolved from a different line of ancient reptiles.
 height_cm: 600
 weight_kg: 2000
 catch_rate: 35
@@ -67,7 +67,7 @@ techniques:
 - technique: Supernova
   level: 31
 - technique: Shadow Blast
-  level: 34
+  level: 37
 translations:
   de:
     name: Logindwurm (Logi, Jötunn of Fire + Lindwurm)

@@ -36,10 +36,10 @@ spyder_campaign: N/A
 evolutions:
 - to: angesnow
   at_level: 14
-  time_of_day: night
+  time_of_day: day
 - to: demosnow
   at_level: 14
-  time_of_day: day
+  time_of_day: night
 techniques:
 - technique: Ice Claw
   level: 1

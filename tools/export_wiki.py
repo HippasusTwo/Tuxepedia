@@ -878,10 +878,7 @@ def convert_monster(title: str, wikitext: str) -> tuple[dict, str, list[str]]:
             })
         elif n in ("technique allocation", "technique_allocation") and tp.get("Has_Technique", tp.get("Has Technique")):
             tech = tp.get("Has_Technique") or tp.get("Has Technique")
-            fm["techniques"].append({
-                "technique": plain_text(tech),
-                "level": num(tp.get("Technique_Level", tp.get("Technique Level"))),
-            })
+            fm["techniques"].append(technique_entry(plain_text(tech), tp.get("Technique_Level", tp.get("Technique Level"))))
     fm["evolutions"] = merge_items(fm["evolutions"])
 
     # Any "TXMN_<LANG> <Field>" parameter, whatever languages/fields have been contributed.
@@ -1098,9 +1095,15 @@ def techniques_from(code) -> list[dict]:
             tp = params(t)
             tech = tp.get("Has_Technique") or tp.get("Has Technique")
             if tech:
-                out.append({"technique": plain_text(tech),
-                            "level": num(tp.get("Technique_Level", tp.get("Technique Level")))})
+                out.append(technique_entry(plain_text(tech), tp.get("Technique_Level", tp.get("Technique Level"))))
     return out
+
+
+def technique_entry(technique: str, level: str | None) -> dict:
+    """A level such as "Evolution" means it's learned when evolving into this monster."""
+    if "evol" in (level or "").lower():
+        return {"technique": technique, "on_evolution": True}
+    return {"technique": technique, "level": num(level)}
 
 
 def spec_converter(template: str, fields: list[tuple[str, str, str]],

@@ -18,7 +18,7 @@ stages:
 - Basic
 terrains:
 - Sea
-blurb: When threatened, it huddles together with other Fluoresfin to create a large blinding light to disorientate predators.
+blurb: When threatened, it huddles together with other FLUORESFIN to create a large blinding light to disorientate predators.
 height_cm: 80
 weight_kg: 11
 catch_rate: 100

@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Basic
-blurb: They travel from river to river in search of water to drink and store. The leafy ossicones on its head conceal movable points that act similar to a dowsing rod. Many creatures follow Baoby in droughts.
+blurb: They travel from river to river in search of water to drink and store. The leafy ossicones on its head conceal movable points that act similar to a dowsing rod. Many creatures follow BAOBY in droughts.
 height_cm: 54
 weight_kg: 23
 catch_rate: 100

@@ -55,4 +55,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Cobarett
+stages:
+- Stage1
 ---

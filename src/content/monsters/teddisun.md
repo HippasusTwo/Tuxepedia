@@ -19,7 +19,7 @@ stages:
 terrains:
 - Mountains
 - Ruins
-blurb: Teddisun worships the sun - they're always seen carrying their sun toy.
+blurb: TEDDISUN worships the sun - they're always seen carrying their sun toy.
 height_cm: 110
 weight_kg: 60
 catch_rate: 100

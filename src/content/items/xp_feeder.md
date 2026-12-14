@@ -2,7 +2,7 @@
 title: XP Feeder
 item_category:
 - Held Item
-description: A tuxemon that holds this item receives half of all XP gained by your party, regardless of whether it participated in battle. The remainder of the XP is split between monsters that did participate.
+description: "A tuxemon that holds this item receives half of all XP gained by your party, regardless of whether it participated in battle.\n The remainder of the XP is split between monsters that did participate."
 key_item: true
 spyder_campaign: Given by Mom on Route 6.
 sources:

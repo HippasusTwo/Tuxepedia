@@ -13,7 +13,7 @@ sexes:
 stages:
 - Standalone
 blurb: A hostile robot.
-height_cm: 0
+height_cm: 180
 weight_kg: 100
 catch_rate: 0
 fusion_first: Dark
@@ -22,31 +22,33 @@ sources:
 - Redshrike
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Rust Bomb
-  level: 8
+  level: 7
 - technique: Radiance
-  level: 12
+  level: 13
 - technique: Constrict
   level: 16
 - technique: Slice
-  level: 20
+  level: 19
 - technique: Bubble Trap
-  level: 24
+  level: 25
 - technique: Gold Digger
   level: 28
 - technique: Time Crisis
-  level: 32
+  level: 31
 - technique: Terror
-  level: 36
+  level: 37
 - technique: Undertaker
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Dark Robo
+sub_elements:
+- Metal
 ---

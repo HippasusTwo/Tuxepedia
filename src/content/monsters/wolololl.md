@@ -17,7 +17,7 @@ stages:
 - Stage1
 terrains:
 - Desert
-blurb: WOLOLOLL's sharp spines are tipped with a deadly venom
+blurb: WOLOLOLL's sharp spines are tipped with a deadly venom.
 height_cm: 130
 weight_kg: 40
 catch_rate: 70

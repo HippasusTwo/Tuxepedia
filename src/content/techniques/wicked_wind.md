@@ -18,6 +18,7 @@ family:
 speed: Fast
 accuracy: 0.85
 power: 2.4
+potency: 1.0
 recharge: 1
 target_condition:
 - Festering

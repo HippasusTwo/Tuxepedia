@@ -19,7 +19,7 @@ terrains:
 - Grassland
 - Jungle
 - Woodland
-blurb: Rosarin's love is incredible, he's only asking some affection.
+blurb: ROSARIN's love is incredible, he's only asking some affection.
 height_cm: 48
 weight_kg: 14
 catch_rate: 100

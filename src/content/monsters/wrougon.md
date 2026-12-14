@@ -18,7 +18,7 @@ stages:
 terrains:
 - Ruins
 - Underground
-blurb: Each Wrougon is born with a patch of rust larger than the patch of its parents.
+blurb: Each WROUGON is born with a patch of rust larger than the patch of its parents.
 height_cm: 120
 weight_kg: 96
 catch_rate: 100

@@ -12,7 +12,7 @@ sub_elements:
 - Water
 family:
 - Simple
-speed: Extremely Fast
+speed: Normal
 accuracy: 0.8
 power: 1
 effects:

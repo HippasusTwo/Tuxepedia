@@ -18,7 +18,7 @@ stages:
 terrains:
 - Ruins
 - Underground
-blurb: Once, the Ferricran were covered all over with adamantine scales, and had wings of mithril.
+blurb: Once, the FERRICRAN were covered all over with adamantine scales, and had wings of mithril.
 height_cm: 230
 weight_kg: 214
 catch_rate: 35

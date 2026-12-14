@@ -34,7 +34,7 @@ design_origin: It looks like a sleeping grub or snake crossed with a rock loving
 spyder_campaign: Used by a trainer in Side Route A.
 evolutions:
 - to: vigueur
-  at_level: 18
+  at_level: 20
 techniques:
 - technique: Hibernate
   level: 1

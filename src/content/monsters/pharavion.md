@@ -15,10 +15,10 @@ sexes:
 - Male
 - Female
 stages:
-- Stage2
+- Stage1
 terrains:
 - Jungle
-blurb: After great effort, a trainer may evolve a clumsy Pharfan calf into its adult form, which gracefully floats despite its huge size.
+blurb: After great effort, a trainer may evolve a clumsy PHARFAN calf into its adult form, which gracefully floats despite its huge size.
 height_cm: 300
 weight_kg: 2000
 catch_rate: 35
@@ -45,7 +45,7 @@ techniques:
 - technique: Goad
   level: 7
 - technique: Stampede
-  level: 16
+  level: 13
 - technique: Geyser
   level: 16
 - technique: Spit Poison

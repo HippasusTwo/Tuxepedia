@@ -73,6 +73,7 @@ const monsters = defineCollection({
     techniques: z.array(z.object({
       technique: z.string(),
       level: z.number().nullish(),
+      on_evolution: z.boolean().nullish(),   // learned when it evolves into this monster
     })).default([]),
     // language code -> field -> text; whatever has been contributed.
     translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),

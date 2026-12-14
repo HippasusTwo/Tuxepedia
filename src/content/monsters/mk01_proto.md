@@ -13,7 +13,7 @@ sexes:
 stages:
 - Basic
 blurb: A killer robot fused with a dragon. Don't ask us how.
-height_cm: 0
+height_cm: 150
 weight_kg: 100
 fusion_first: Mk01
 fusion_second: proto
@@ -22,20 +22,24 @@ sources:
 first_url: https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259
 evolutions:
 - to: mk01_alpha
+  at_level: 10
 - to: mk01_beta
+  at_level: 10
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Amnesia
-  level: 8
+  level: 7
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Mk01 Proto
+sub_elements:
+- Metal
 ---
 
 ### Sanglorian writes

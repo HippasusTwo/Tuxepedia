@@ -19,7 +19,7 @@ stages:
 terrains:
 - Ruins
 - Urban
-blurb: Imbrickcile shelter inside a single brick, emerging only to lift it to build their strength.
+blurb: IMBRICKCILE shelter inside a single brick, emerging only to lift it to build their strength.
 height_cm: 35
 weight_kg: 2
 catch_rate: 100

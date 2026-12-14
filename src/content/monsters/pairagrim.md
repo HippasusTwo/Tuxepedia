@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Stage1
-blurb: One of Pairagrim's heads is always searching for prey, while the other focuses on flying at great speed.
+blurb: One of PAIRAGRIM's heads is always searching for prey, while the other focuses on flying at great speed.
 height_cm: 110
 weight_kg: 10
 catch_rate: 70

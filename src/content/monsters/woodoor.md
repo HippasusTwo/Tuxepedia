@@ -38,7 +38,7 @@ design_origin: A wooden door
 spyder_campaign: Found in Flower City (Petshop). Used by trainers in Route 7.
 evolutions:
 - to: blasdoor
-  at_level: 25
+  at_level: 26
 techniques:
 - technique: Strike
   level: 1

@@ -37,7 +37,7 @@ name_origin: '*sap* + *dragon*'
 spyder_campaign: Used by a trainer in Dragon's Cave.
 evolutions:
 - to: dragarbor
-  at_level: 55
+  at_level: 54
 techniques:
 - technique: Ram
   level: 1

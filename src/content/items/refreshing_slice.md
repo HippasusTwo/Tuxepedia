@@ -9,7 +9,7 @@ target:
 usable_in:
 - world
 - combat
-description: Take a juicy bite and feel the fatigue melt away. Exhaustion doesn’t stand a chance against this revitalizing treat!
+description: Take a juicy bite and feel the fatigue melt away. Exhaustion doesn't stand a chance against this revitalizing treat!
 spyder_campaign: Given randomly by Eliane in Candy Town
 sources:
 - Sanglorian

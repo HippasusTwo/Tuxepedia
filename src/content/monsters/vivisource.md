@@ -48,12 +48,12 @@ techniques:
   level: 7
 - technique: Wallow
   level: 13
-- technique: Flood
-  level: 16
 - technique: Chill Mist
-  level: 19
+  level: 24
 - technique: Water Blast
   level: 25
+- technique: Flood
+  level: 28
 - technique: Depth Charge
   level: 31
 translations:

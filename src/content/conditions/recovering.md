@@ -1,5 +1,5 @@
 ---
-title: Recovering
+title: Recover
 txmn_id: 15
 positive_or_negative: Positive
 response_to_positive_condition: Replace

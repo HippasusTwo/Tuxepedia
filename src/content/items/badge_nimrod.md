@@ -13,6 +13,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: 'Badge: Nimrod'
+description: Tuxemon purchased from Nimrod require this badge to morph.
 ---
 
 No current use.

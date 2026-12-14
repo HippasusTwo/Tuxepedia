@@ -15,7 +15,7 @@ sexes:
 - Neuter
 stages:
 - Basic
-blurb: Potturmeist are spirits of the dead that take refuge in empty vessels. In ancient temples, acolytes must distract the monsters lest they interrupt important ceremonies.
+blurb: POTTURMEIST are spirits of the dead that take refuge in empty vessels. In ancient temples, acolytes must distract the monsters lest they interrupt important ceremonies.
 height_cm: 48
 weight_kg: 2.5
 catch_rate: 100

@@ -7,7 +7,7 @@ target:
 - player
 usable_in:
 - combat
-description: When a monster holding this lucky coin participates in a trainer battle, your earnings increase dramatically.
+description: Trainer doubles their winnings from any monster the holder helped defeat.
 sources:
 - Superpowers Asset Packs
 source_explanation: Sprite by Superpowers Asset Packs

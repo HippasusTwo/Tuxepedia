@@ -38,7 +38,7 @@ first_url: http://magic-purple-hermit.deviantart.com/art/Aardvark-Fakemon-155672
 spyder_campaign: Found in the wild in Route 1, Route 2 and Route 4. Trainers use Aardorn in Route 2, Route 3, City Park, Dojo of the Elements. Greenwash HQ has created an Aardorn/ant fusion called an Aardant.
 evolutions:
 - to: aardart
-  at_level: 20
+  at_level: 18
 techniques:
 - technique: Gnaw
   level: 1

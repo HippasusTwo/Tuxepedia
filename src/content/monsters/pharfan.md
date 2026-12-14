@@ -14,7 +14,7 @@ sexes:
 - Male
 - Female
 stages:
-- Standalone
+- Basic
 blurb: At the watering hole it keeps its friends RINOCEREED and HAMPOTAMOS well watered.
 height_cm: 200
 weight_kg: 500
@@ -43,7 +43,7 @@ techniques:
 - technique: Goad
   level: 7
 - technique: Stampede
-  level: 16
+  level: 13
 - technique: Geyser
   level: 16
 - technique: Spit Poison

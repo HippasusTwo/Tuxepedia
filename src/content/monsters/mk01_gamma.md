@@ -13,7 +13,7 @@ sexes:
 stages:
 - Stage2
 blurb: A killer robot fused with a dragon. Don't ask us how.
-height_cm: 0
+height_cm: 150
 weight_kg: 100
 fusion_first: Mk01
 fusion_second: gamma
@@ -23,31 +23,33 @@ first_url: https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259
 evolves_from: mk01_alpha
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Beam
-  level: 8
+  level: 7
 - technique: Blade
-  level: 12
+  level: 13
 - technique: Acid
   level: 16
 - technique: Platinum
-  level: 20
+  level: 19
 - technique: Crystal
-  level: 24
+  level: 25
 - technique: Lineage
   level: 28
 - technique: Terror
-  level: 32
+  level: 34
 - technique: Sunburst
-  level: 36
+  level: 37
 - technique: Gold Digger
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Mk01 Gamma
+sub_elements:
+- Metal
 ---

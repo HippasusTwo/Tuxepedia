@@ -45,10 +45,6 @@ techniques:
   level: 10
 - technique: Spit Poison
   level: 19
-- technique: Poisonous
-  level: 24
-- technique: Summon Water Spirits
-  level: 30
 contributors:
 - HippasusTwo
 - Jaskrendix

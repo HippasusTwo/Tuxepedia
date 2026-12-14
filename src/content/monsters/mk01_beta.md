@@ -13,7 +13,7 @@ sexes:
 stages:
 - Stage1
 blurb: A killer robot fused with a dragon. Don't ask us how.
-height_cm: 0
+height_cm: 150
 weight_kg: 100
 catch_rate: 0
 fusion_first: Mk01
@@ -29,25 +29,27 @@ evolutions:
   at_level: 32
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Amnesia
-  level: 8
+  level: 7
 - technique: Battery Discharge
-  level: 12
+  level: 13
 - technique: Strike
   level: 16
 - technique: Crystal
-  level: 20
+  level: 19
 - technique: Undertaker
-  level: 24
+  level: 25
 - technique: Lineage
   level: 28
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Mk01 Beta
+sub_elements:
+- Metal
 ---

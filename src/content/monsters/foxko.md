@@ -1,7 +1,7 @@
 ---
 title: Foxko
 txmn_id: 0
-species: Fusion
+species: Threat
 types:
 - Fire
 - Wood
@@ -21,33 +21,36 @@ fusion_first: Fox
 fusion_second: ko
 techniques:
 - technique: Gust
-  level: 2
+  level: 1
 - technique: Chameleon
-  level: 2
+  level: 1
 - technique: All In
-  level: 6
+  level: 4
 - technique: Pseudopod
-  level: 8
+  level: 7
 - technique: Sunburst
-  level: 12
+  level: 13
 - technique: Negation
   level: 16
 - technique: Salamander
-  level: 20
+  level: 19
 - technique: Berserk
-  level: 24
+  level: 25
 - technique: Shadow Boxing
   level: 28
 - technique: Conjurer
-  level: 32
+  level: 31
 - technique: Torch
-  level: 36
+  level: 37
 - technique: Supernova
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Foxko
+sub_elements:
+- Fire
+- Wood
 ---
 
 Fusion of <a href="Foxfire" class="wikilink" title="Foxfire">Foxfire</a> and <a href="Legko" class="wikilink" title="Legko">Legko</a>

@@ -33,7 +33,7 @@ design_origin: Inspired by lions and dandelions.
 spyder_campaign: Found in the wild on Route 6. Used by trainers in Route 7.
 evolutions:
 - to: dandylion
-  at_level: 20
+  at_level: 18
 techniques:
 - technique: Pollen Blast
   level: 1

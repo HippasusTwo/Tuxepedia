@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Standalone
-blurb: In some places KONUIT is called "drop bear" and believed to fall on unsuspecting heads below.
+blurb: In some places KONUIT is called 'drop bear' and believed to fall on unsuspecting heads below.
 height_cm: 65
 weight_kg: 14
 catch_rate: 100

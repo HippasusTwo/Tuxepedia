@@ -11,40 +11,42 @@ sexes:
 - Neuter
 stages:
 - Standalone
-height_cm: 0
+height_cm: 30
 weight_kg: 25
 sources:
 - Mircea Kitsune
 source_explanation: Based on Fruitera. Adapted by Mircea Kitsune.
 techniques:
 - technique: Fluff Up
-  level: 2
+  level: 1
 - technique: Sting
-  level: 2
+  level: 1
 - technique: Splinter
-  level: 6
+  level: 4
 - technique: Chameleon
-  level: 8
+  level: 7
 - technique: Spit Poison
-  level: 12
+  level: 13
 - technique: Shadow Boxing
   level: 16
 - technique: Stabilo
-  level: 20
+  level: 19
 - technique: Walls
-  level: 24
+  level: 25
 - technique: Pseudopod
   level: 28
 - technique: Air Chain
-  level: 32
+  level: 31
 - technique: Feline
-  level: 36
+  level: 37
 - technique: Blossom
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: F7u1t3ra
+sub_elements:
+- Wood
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>

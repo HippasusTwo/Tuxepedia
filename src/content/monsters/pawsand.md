@@ -17,7 +17,7 @@ stages:
 terrains:
 - Coastal
 - Desert
-blurb: PAWSAND inhabits sand castles and sand temples made by Bishosand and Rooksand, some of which are actually Rooksand itself.
+blurb: PAWSAND inhabits sand castles and sand temples made by BISHOSAND and ROOKSAND, some of which are actually ROOKSAND itself.
 height_cm: 90
 weight_kg: 20
 catch_rate: 100

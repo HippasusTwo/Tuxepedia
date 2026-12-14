@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Stage1
-blurb: Once Embra's flame becomes hot enough, it engulfs its entire body, essentially replacing it in the process.
+blurb: Once EMBRA's flame becomes hot enough, it engulfs its entire body, essentially replacing it in the process.
 height_cm: 169
 weight_kg: 16
 catch_rate: 70

@@ -48,6 +48,8 @@ techniques:
   level: 10
 - technique: Sunburst
   level: 19
+- technique: Roll
+  level: 22
 - technique: Supernova
   level: 40
 - technique: Tsunami

@@ -54,7 +54,10 @@ evolutions:
   at_level: 24
   gender: female
 - to: vividactil
-  note: When a Fossil is used on them
+  items:
+  - Petrified Dung
+  - Shammer Fossil
+  - Rhincus Fossil
 - to: vivocra
   note: To be defined
 - to: vivichrono

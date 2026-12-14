@@ -47,11 +47,11 @@ techniques:
 - technique: Wallow
   level: 13
 - technique: Rust Bomb
-  level: 16
-- technique: Constrict
-  level: 19
+  level: 24
 - technique: Perfect Cut
   level: 25
+- technique: Constrict
+  level: 28
 - technique: Crushing Bite
   level: 31
 - technique: Steel Jaws

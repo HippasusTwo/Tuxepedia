@@ -61,6 +61,7 @@ tags:
 - Steel
 - Summoner
 - Toxic
+- Universal
 - Weather
 - Water
 fusion_first: Asu

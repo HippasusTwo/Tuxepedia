@@ -15,7 +15,7 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 0.9
-potency: 1.0
+potency: 0.9
 recharge: 2
 user_condition:
 - Hard Shell

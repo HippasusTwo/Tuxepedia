@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Standalone
-blurb: Coproblight were attracted to piles of dung, especially those created by large prehistoric Tuxemon. They would dig in these piles to acquire more dung to build up their bodies and find useful defensive parts, like bone shards.
+blurb: Born from the feces of prehistoric Tuxemon, it used the shards of bone within itself for defense.
 height_cm: 45
 weight_kg: 8
 catch_rate: 100

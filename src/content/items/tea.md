@@ -4,7 +4,7 @@ item_category:
 - Out of Combat Consumable
 effects:
 - gain XP
-cost: 350
+cost: 300
 usable_in:
 - world
 description: Adds 500 to a monster's XP.

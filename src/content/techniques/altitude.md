@@ -14,7 +14,7 @@ sub_elements:
 - Sky
 family:
 - Special
-speed: Extremely Fast
+speed: Normal
 accuracy: 0.8
 power: 1
 effects:

@@ -11,40 +11,42 @@ sexes:
 - Neuter
 stages:
 - Standalone
-height_cm: 0
+height_cm: 55
 weight_kg: 25
 sources:
 - Mircea Kitsune
 source_explanation: Based on Rockitten. Adapted by Mircea Kitsune.
 techniques:
 - technique: Ram
-  level: 2
+  level: 1
 - technique: Boulder
-  level: 2
+  level: 1
 - technique: Thunderball
-  level: 6
+  level: 4
 - technique: Lust
-  level: 8
+  level: 7
 - technique: Thunderclap
-  level: 12
+  level: 13
 - technique: Fester
   level: 16
 - technique: Crystal
-  level: 20
+  level: 19
 - technique: Cavity
-  level: 24
+  level: 25
 - technique: Tsunami
   level: 28
 - technique: Meltdown
-  level: 32
+  level: 31
 - technique: Pit
-  level: 36
+  level: 37
 - technique: Avalanche
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: R0ck1tt3n
+sub_elements:
+- Earth
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>

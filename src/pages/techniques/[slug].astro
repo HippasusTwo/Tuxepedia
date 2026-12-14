@@ -59,7 +59,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <Fragment set:html={md(t.body)} />
 
   {users.length > 0 && <><h2>Monsters using this technique ({users.length})</h2>
-  <p>{users.map(({ monster: m, level }, i) => <>{i > 0 && <br />}<a href={monsterUrl(m.id)}>{m.data.title}</a>{level != null && <span class="muted"> (level {level})</span>}</>)}</p></>}
+  <p>{users.map(({ monster: m, level, onEvolution }, i) => <>{i > 0 && <br />}<a href={monsterUrl(m.id)}>{m.data.title}</a>{onEvolution ? <span class="muted"> (on evolution)</span> : level != null && <span class="muted"> (level {level})</span>}</>)}</p></>}
 
   {(d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Attribution</h2>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}

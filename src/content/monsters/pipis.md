@@ -34,7 +34,7 @@ name_origin: '*pipistrelle* (a type of bat)'
 spyder_campaign: Found in the wild in Tunnel B. Used by a trainer in Hospital.
 evolutions:
 - to: strella
-  at_level: 20
+  at_level: 18
 techniques:
 - technique: Rot
   level: 1

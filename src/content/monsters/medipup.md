@@ -59,6 +59,8 @@ techniques:
   level: 37
 - technique: Saber
   level: 40
+- technique: Needle
+  level: 49
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -22,7 +22,7 @@ stages:
 terrains:
 - Jungle
 - Mountains
-blurb: This tuxemon would enjoy diving into the ground and leaving marks. Sometimes, the tuxemon would misjudge the hit and land in trees, starting huge and dangerous forest fires.
+blurb: This Tuxemon would enjoy diving into the ground and leaving marks. Sometimes, the Tuxemon would misjudge the hit and land in trees, starting huge and dangerous forest fires.
 height_cm: 95
 weight_kg: 10
 catch_rate: 100
@@ -41,7 +41,7 @@ name_origin: '*meteor* + *dinosaur*'
 design_origin: Meteors.
 spyder_campaign: Found in the wild in Cotton Tunnel. Used by trainers in Route 7.
 evolutions:
-- to: quetzalrockilus
+- to: qetzlrokilus
   at_level: 40
 techniques:
 - technique: Peck

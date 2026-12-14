@@ -13,6 +13,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: 'Badge: Shaft'
+description: Tuxemon purchased from Shaft require this badge to morph.
 ---
 
 No current use.

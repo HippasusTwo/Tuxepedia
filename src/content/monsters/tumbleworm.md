@@ -32,6 +32,7 @@ first_url: https://forum.tuxemon.org/thread.php?id=120
 spyder_campaign: Used by trainers in Mansion, Route 4 and Side Route B.
 evolutions:
 - to: tumblebee
+  at_level: 18
 techniques:
 - technique: Strike
   level: 1

@@ -6,7 +6,8 @@ effects:
 - capture
 usable_in:
 - combat
-description: Captures Tuxemon and increases its level (+1) upon capture.
+description: Captures Tuxemon and increases its level by one upon capture.
+cost: 1000
 consumable: true
 sources:
 - Tamashihoshi

@@ -1,7 +1,7 @@
 ---
 title: Rocktot
 txmn_id: 0
-species: Fusion
+species: Threat
 types:
 - Earth
 completed:
@@ -20,33 +20,35 @@ fusion_first: Rock
 fusion_second: tot
 techniques:
 - technique: Stampede
-  level: 2
+  level: 1
 - technique: Ram
-  level: 2
+  level: 1
 - technique: Hammerhead
   level: 4
 - technique: Ants
-  level: 8
+  level: 7
 - technique: Sand Spray
-  level: 12
+  level: 13
 - technique: Fester
   level: 16
 - technique: Stonehenge
-  level: 20
+  level: 19
 - technique: Meltdown
-  level: 24
+  level: 25
 - technique: Evasion
   level: 28
 - technique: Greenstone
-  level: 32
+  level: 31
 - technique: Strangulation
-  level: 36
+  level: 37
 - technique: Lust
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Rocktot
+sub_elements:
+- Earth
 ---
 
 Fusion of <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> and <a href="Grintot" class="wikilink" title="Grintot">Grintot</a>

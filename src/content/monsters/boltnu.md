@@ -18,7 +18,7 @@ stages:
 terrains:
 - Ruins
 - Urban
-blurb: It spends most of its time digging burrows into the grounnd, it remains dizzy from the constant vibrations and movement caused by them digging into the soil.
+blurb: It spends most of its time digging burrows into the ground, it remains dizzy from the constant vibrations and movement caused by them digging into the soil.
 height_cm: 47
 weight_kg: 8
 catch_rate: 100

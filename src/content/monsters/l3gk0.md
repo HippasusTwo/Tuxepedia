@@ -11,40 +11,42 @@ sexes:
 - Neuter
 stages:
 - Standalone
-height_cm: 0
+height_cm: 123
 weight_kg: 25
 sources:
 - Mircea Kitsune
 source_explanation: Based on Legko. Adapted by Mircea Kitsune.
 techniques:
 - technique: Overgrowth
-  level: 2
+  level: 1
 - technique: Blossom
-  level: 2
+  level: 1
 - technique: Boulder
-  level: 6
+  level: 4
 - technique: All In
-  level: 8
+  level: 7
 - technique: Pseudopod
-  level: 12
+  level: 13
 - technique: Fester
   level: 16
 - technique: Splinter
-  level: 20
+  level: 19
 - technique: Feline
-  level: 24
+  level: 25
 - technique: Air Chain
   level: 28
 - technique: Radiance
-  level: 32
+  level: 31
 - technique: Orbs
-  level: 36
+  level: 37
 - technique: Chameleon
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: L3gk0
+sub_elements:
+- Wood
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>

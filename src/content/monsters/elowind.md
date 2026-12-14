@@ -38,7 +38,7 @@ evolves_from: elofly
 spyder_campaign: Used by trainers in Route 5 Scoop HQ and Omnichannel HQ.
 evolutions:
 - to: elostorm
-  at_level: 38
+  at_level: 42
 techniques:
 - technique: Goad
   level: 1

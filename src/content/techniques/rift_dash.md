@@ -13,7 +13,7 @@ sub_elements:
 - Cosmic
 family:
 - Simple
-speed: Extremely Fast
+speed: Normal
 accuracy: 0.8
 power: 1
 effects:

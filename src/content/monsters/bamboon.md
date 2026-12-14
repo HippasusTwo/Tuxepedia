@@ -41,6 +41,8 @@ evolves_from: budaye
 name_origin: '*bamboo* + *baboon*'
 spyder_campaign: Evolution of a starting monster. Used by a trainer in Walled Garden.
 techniques:
+- technique: Staff Smash
+  on_evolution: true
 - technique: Stick
   level: 1
 - technique: Clamp On
@@ -61,8 +63,6 @@ techniques:
   level: 31
 - technique: Give All
   level: 34
-- technique: Staff Smash
-  level: null
 translations:
   fr:
     name: Bambouin

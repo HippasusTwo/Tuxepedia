@@ -15,7 +15,7 @@ sexes:
 - Female
 stages:
 - Basic
-blurb: When a person rests their head on Jelillow, its jelly-like skin causes them to fall into a deep sleep. If someone is having sleeping problems, then this monster will be used to help them.
+blurb: When a person rests their head on JELILLOW, its jelly-like skin causes them to fall into a deep sleep. If someone is having sleeping problems, then this monster will be used to help them.
 height_cm: 66
 weight_kg: 10
 catch_rate: 100

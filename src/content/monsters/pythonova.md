@@ -53,4 +53,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Pythonova
+stages:
+- Stage2
 ---

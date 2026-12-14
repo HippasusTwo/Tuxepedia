@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Sky
 family:
-- Animal
+- Basic
 speed: Normal
 accuracy: 1.0
 power: 1.25

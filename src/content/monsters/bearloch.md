@@ -1,7 +1,7 @@
 ---
 title: Bearloch
 txmn_id: 0
-species: Fusion
+species: Threat
 types:
 - Metal
 - Wood
@@ -21,33 +21,36 @@ fusion_first: Bear
 fusion_second: loch
 techniques:
 - technique: Greenstone
-  level: 2
+  level: 1
 - technique: Beam
-  level: 2
+  level: 1
 - technique: Strike
-  level: 6
+  level: 4
 - technique: Meltdown
-  level: 8
+  level: 7
 - technique: Clairaudience
-  level: 12
+  level: 13
 - technique: Undertaker
   level: 16
 - technique: Overfeed
-  level: 20
+  level: 19
 - technique: Radiance
-  level: 24
+  level: 25
 - technique: Battery Discharge
   level: 28
 - technique: Sting
-  level: 32
+  level: 31
 - technique: Stabilo
-  level: 36
+  level: 37
 - technique: Arcane Eye
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Bearloch
+sub_elements:
+- Metal
+- Wood
 ---
 
 Fusion of <a href="Moloch" class="wikilink" title="Moloch">Moloch</a> and <a href="Rebarr" class="wikilink" title="Rebarr">Rebarr</a>

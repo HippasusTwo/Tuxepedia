@@ -48,7 +48,7 @@ techniques:
 - technique: Muck
   level: 7
 - technique: Sleep Bomb
-  level: 12
+  level: 13
 - technique: Staff Smash
   level: 19
 - technique: Shadow Boxing

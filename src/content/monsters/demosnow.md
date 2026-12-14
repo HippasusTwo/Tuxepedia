@@ -41,16 +41,16 @@ evolutions:
 - to: lucifice
   at_level: 32
 techniques:
-- technique: Frostbite
+- technique: Ice Claw
   level: 1
 - technique: Goad
   level: 1
-- technique: Torch
-  level: 4
 - technique: Orbs
   level: 7
+- technique: Torch
+  level: 14
 - technique: Muck
-  level: 13
+  level: 16
 - technique: Chill Mist
   level: 28
 - technique: Grinding

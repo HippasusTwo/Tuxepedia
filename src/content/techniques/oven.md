@@ -12,9 +12,9 @@ sub_elements:
 - Fire
 family:
 - Simple
-speed: Extremely Fast
+speed: Normal
 accuracy: 0.8
-power: 1
+power: 0
 effects:
 - Disappear Fireball
 potency: 1.0

@@ -137,17 +137,17 @@ export const techniqueUrl = (id: string) => url(`/techniques/${id}/`);
 
 /** Monsters that learn each technique, with level (the wiki's list has no levels). */
 export function learnedBy(ms: Monster[]) {
-  const map = new Map<string, { monster: Monster; level: number | null | undefined }[]>();
+  const map = new Map<string, { monster: Monster; level: number | null | undefined; onEvolution: boolean }[]>();
   for (const m of ms) {
     for (const t of m.data.techniques) {
       const id = slugify(t.technique);
       const list = map.get(id) ?? [];
-      list.push({ monster: m, level: t.level });
+      list.push({ monster: m, level: t.level, onEvolution: !!t.on_evolution });
       map.set(id, list);
     }
   }
   for (const list of map.values()) {
-    list.sort((a, b) => (a.level ?? 0) - (b.level ?? 0) || a.monster.data.title.localeCompare(b.monster.data.title));
+    list.sort((a, b) => (a.onEvolution ? -1 : a.level ?? 0) - (b.onEvolution ? -1 : b.level ?? 0) || a.monster.data.title.localeCompare(b.monster.data.title));
   }
   return (id: string) => map.get(id) ?? [];
 }

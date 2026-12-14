@@ -26,6 +26,7 @@ contributors:
 - HippasusTwo
 - Sanglorian
 wiki_title: Damage Division
+potency: 1
 ---
 
 Organisms like bacteria, fungi, plants, and even worms will sometimes survive splitting in half or even do it deliberately in response to damage.

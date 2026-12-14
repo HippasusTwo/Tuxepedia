@@ -9,6 +9,7 @@ target:
 usable_in:
 - world
 description: Deter wild encounters with this stinky spray.
+cost: 100
 consumable: true
 spyder_campaign: For sale in Cotton, Leather, Timber and Candy stores.
 sources:

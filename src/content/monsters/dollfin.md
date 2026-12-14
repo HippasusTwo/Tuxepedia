@@ -66,6 +66,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Dollfin
+stages:
+- Basic
 ---
 
 ## The Spyder in the Cathedral

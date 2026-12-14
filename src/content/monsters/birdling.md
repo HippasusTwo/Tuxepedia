@@ -35,6 +35,8 @@ source_explanation: Design and front sprite by tamashihoshi. Back and face sprit
 evolves_from: hatchling
 spyder_campaign: Used by trainers in Route 6 and Scoop HQ.
 techniques:
+- technique: Roll
+  level: 1
 - technique: Peck
   level: 1
 - technique: Whirlwind

@@ -8,13 +8,13 @@ types:
 completed:
 - Complete Threat
 body_shape:
-- Brute
+- Humanoid
 sexes:
 - Neuter
 stages:
 - Standalone
 blurb: A hostile robot.
-height_cm: 0
+height_cm: 175
 weight_kg: 100
 catch_rate: 0
 fusion_first: Xe
@@ -23,31 +23,33 @@ sources:
 - Redshrike
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Peregrine
-  level: 8
+  level: 7
 - technique: Shuriken
-  level: 12
+  level: 13
 - technique: Beam
   level: 16
 - technique: Ruby
-  level: 20
+  level: 19
 - technique: Amnesia
-  level: 24
+  level: 25
 - technique: Blade
   level: 28
 - technique: Bubble Trap
-  level: 32
+  level: 31
 - technique: Platinum
-  level: 36
+  level: 37
 - technique: Crystal
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Xeon-2
+sub_elements:
+- Metal
 ---

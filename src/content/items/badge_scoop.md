@@ -13,6 +13,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: 'Badge: Scoop'
+description: Tuxemon purchased from Scoop require this badge to morph.
 ---
 
 No current use.

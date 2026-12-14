@@ -14,7 +14,7 @@ sexes:
 - Neuter
 stages:
 - Basic
-blurb: Bumbulus is a flying being that produces a cloud of smoke to disguise itself as a cloud. No one has ever seen its true body.
+blurb: BUMBULUS is a flying being that produces a cloud of smoke to disguise itself as a cloud. No one has ever seen its true body.
 height_cm: 78
 weight_kg: 1
 catch_rate: 100

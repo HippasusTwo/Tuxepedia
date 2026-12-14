@@ -13,7 +13,7 @@ sexes:
 stages:
 - Standalone
 blurb: A hostile robot.
-height_cm: 0
+height_cm: 180
 weight_kg: 100
 catch_rate: 0
 fusion_first: Chrome
@@ -24,31 +24,33 @@ sources:
 source_explanation: Front sprite by Redshrike. Overland sprites by Catch Challenger.
 techniques:
 - technique: Electrical Storm
-  level: 2
+  level: 1
 - technique: Wall of Steel
-  level: 2
+  level: 1
 - technique: Shrapnel
-  level: 6
+  level: 4
 - technique: Strike
-  level: 8
+  level: 7
 - technique: Beam
-  level: 12
+  level: 13
 - technique: Rust Bomb
   level: 16
 - technique: Meltdown
-  level: 20
+  level: 19
 - technique: Blade
-  level: 24
+  level: 25
 - technique: Lightning Spheres
   level: 28
 - technique: Bullet
-  level: 32
+  level: 31
 - technique: Time Crisis
-  level: 36
+  level: 37
 - technique: Ruby
   level: 40
 contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Chrome Robo
+sub_elements:
+- Metal
 ---

@@ -14,7 +14,7 @@ sexes:
 - Male
 - Female
 stages:
-- Standalone
+- Basic
 blurb: FRUITERA is greedy for fruit, and carries as much as it can. When startled, it drops all its fruit, gathers it all up again, and only then runs away.
 height_cm: 30
 weight_kg: 2
