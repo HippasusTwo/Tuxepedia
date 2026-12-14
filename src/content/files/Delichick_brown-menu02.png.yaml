@@ -1,18 +1,18 @@
 file: /files/Delichick brown-menu02.png
 illustrates:
-- delichick
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - delichick
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: alternative
 variant: true
 credits:
 - Chairry-Art
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix. Sprited by Chairry-Art, based on a monster by Leo.
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Delichick" class="wikilink" title="Category:Delichick">Category:Delichick</a> <a href="Category:Chairry-Art" class="wikilink" title="Category:Chairry-Art">Category:Chairry-Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix. Sprited by Chairry-Art, based on a monster by Leo.
 mime: image/png
 bytes: 4854
 width: 24

@@ -1,17 +1,17 @@
 file: /files/Djinnbo.png
 illustrates:
-- djinnbo
-kind: Front Sprite
-size: 56px
+  monsters:
+  - djinnbo
+kinds:
+- Front Sprite
+sizes:
+- 56px
 status: main
 credits:
 - Rsg167
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the original sprite by rsg167.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Djinnbo" class="wikilink" title="Category:Djinnbo">Category:Djinnbo</a> <a href="Category:56px" class="wikilink" title="Category:56px">Category:56px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:rsg167" class="wikilink" title="Category:rsg167">Category:rsg167</a>'
+description: Recoloured by Sanglorian from the original sprite by rsg167.
 mime: image/png
 bytes: 1187
 width: 56

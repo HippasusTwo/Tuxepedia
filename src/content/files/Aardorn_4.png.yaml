@@ -1,12 +1,14 @@
 file: /files/Aardorn 4.png
 illustrates:
-- aardorn
-kind: Back Sprite
-size: 80px
+  monsters:
+  - aardorn
+kinds:
+- Back Sprite
+sizes:
+- 80px
 status: alternative
 variant: true
 license: CC-BY-SA-3.0
-description: <a href="Category:Magic-Purple-Hermit" class="wikilink" title="Category:Magic-Purple-Hermit">Category:Magic-Purple-Hermit</a> <a href="Category:Aardorn" class="wikilink" title="Category:Aardorn">Category:Aardorn</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:80px" class="wikilink" title="Category:80px">Category:80px</a> <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>
 other_categories:
 - Magic-Purple-Hermit
 mime: image/png

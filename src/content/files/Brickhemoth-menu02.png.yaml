@@ -1,17 +1,17 @@
 file: /files/Brickhemoth-menu02.png
 illustrates:
-- brickhemoth
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - brickhemoth
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/38-40-Imbrickcile-Bricgard-Brickhemoth-665604791)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Brickhemoth" class="wikilink" title="Category:Brickhemoth">Category:Brickhemoth</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/38-40-Imbrickcile-Bricgard-Brickhemoth-665604791)
 mime: image/png
 bytes: 9007
 width: 24

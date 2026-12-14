@@ -321,13 +321,14 @@ const files = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/files', generateId: ({ entry }) => entry.replace(/\.yaml$/, '') }),
   schema: z.object({
     file: z.string(),
-    illustrates: list,                 // pages this file depicts (any content type)
+    // Pages this file depicts, grouped by type ({ monsters: [...], items: [...] }); read as one list.
+    illustrates: z.union([z.record(z.string(), list), list]).nullish()
+      .transform((v) => (Array.isArray(v) ? v : Object.values(v ?? {}).flat())),
     role: z.string().nullish(),        // (older exports: a single slot)
-    kind: z.string().nullish(),        // Front Sprite, Back Sprite, Art, Call, Technique Animation, …
-    other_kinds: list,                 // further kinds it's tagged with (e.g. Art that is also a Front Sprite)
-    size: z.string().nullish(),        // 64px, 24px, …
+    kinds: list,                       // Front Sprite, Art, Call, …; several if it's e.g. Art and a Front Sprite
+    sizes: list,                       // 64px, 24px, …
     status: z.enum(['main', 'alternative']).nullish(),
-    variant: z.boolean().nullish(),    // a colour variant
+    variant: z.boolean().nullish(),    // Category:Variant: shows a variant of the monster (colouring, sub-species, form)
     credits: list,                     // contributor names
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
     description: z.string().nullish(),

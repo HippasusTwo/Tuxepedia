@@ -1,16 +1,16 @@
 file: /files/Constorch.png
 illustrates:
-- constorch
-kind: Front Sprite
-size: 64px
+  monsters:
+  - constorch
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/004-006-Constorch-Tophistone-Titannon-665961211)
-
-
-  <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Constorch" class="wikilink" title="Category:Constorch">Category:Constorch</a>'
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/004-006-Constorch-Tophistone-Titannon-665961211)'
 mime: image/png
 bytes: 1338
 width: 64

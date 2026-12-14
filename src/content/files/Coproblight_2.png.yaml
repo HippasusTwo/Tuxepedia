@@ -1,13 +1,15 @@
 file: /files/Coproblight 2.png
 illustrates:
-- coproblight
-kind: Front Sprite
-size: 64px
+  monsters:
+  - coproblight
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Tricoelacanth
 license: CC-BY-SA-3.0
-description: <a href="Category:Coproblight" class="wikilink" title="Category:Coproblight">Category:Coproblight</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Tricoelacanth" class="wikilink" title="Category:Tricoelacanth">Category:Tricoelacanth</a>
 mime: image/png
 bytes: 1260
 width: 64

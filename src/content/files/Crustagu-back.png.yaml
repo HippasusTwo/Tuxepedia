@@ -1,14 +1,16 @@
 file: /files/Crustagu-back.png
 illustrates:
-- crustagu
-kind: Back Sprite
-size: 64px
+  monsters:
+  - crustagu
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - BrasioPkmn
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: <a href="Category:Crustagu" class="wikilink" title="Category:Crustagu">Category:Crustagu</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:BrasioPkmn" class="wikilink" title="Category:BrasioPkmn">Category:BrasioPkmn</a>
 mime: image/png
 bytes: 840
 width: 64

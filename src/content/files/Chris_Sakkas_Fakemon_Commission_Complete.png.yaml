@@ -1,18 +1,17 @@
 file: /files/Chris Sakkas Fakemon Commission Complete.png
 illustrates:
-- budaye
-- lambert
-- memnomnom
-- miaownolith
-kind: Art
+  monsters:
+  - budaye
+  - lambert
+  - memnomnom
+  - miaownolith
+kinds:
+- Art
 status: alternative
 credits:
 - Bonny John
 license: CC-BY-SA-4.0
-description: 'Commissioned by Sanglorian, under a CC BY-SA 4.0 licence.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Budaye" class="wikilink" title="Category:Budaye">Category:Budaye</a> <a href="Category:Lambert" class="wikilink" title="Category:Lambert">Category:Lambert</a> <a href="Category:Memnomnom" class="wikilink" title="Category:Memnomnom">Category:Memnomnom</a> <a href="Category:Miaownolith" class="wikilink" title="Category:Miaownolith">Category:Miaownolith</a> <a href="Category:Bonny_John" class="wikilink" title="Category:Bonny John">Category:Bonny John</a>'
+description: Commissioned by Sanglorian, under a CC BY-SA 4.0 licence.
 mime: image/png
 bytes: 1222569
 width: 1080

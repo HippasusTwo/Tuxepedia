@@ -1,10 +1,8 @@
 file: /files/Explosion burst.gif
-kind: Technique Animation
+kinds:
+- Technique Animation
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/animated-explosions)
-
-
-  <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Ansimuz" class="wikilink" title="Category:Ansimuz">Category:Ansimuz</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/animated-explosions)'
 other_categories:
 - Ansimuz
 - Used Technique Animation

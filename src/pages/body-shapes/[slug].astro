@@ -1,0 +1,47 @@
+---
+// Body shape page (Template:Body Shape).
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import NeedsFixing from '../../components/NeedsFixing.astro';
+import FileImg from '../../components/FileImg.astro';
+import { sorted, url, slugify, monsterUrl, allMonsters, filesWhere } from '../../lib/wiki';
+import LastEdited from '../../components/LastEdited.astro';
+import { needsFixing } from '../../lib/slots';
+export async function getStaticPaths() {
+  const [bs, ms] = await Promise.all([sorted('body_shapes'), allMonsters()]);
+  return bs.map((b) => ({
+    params: { slug: b.id },
+    props: { b, members: ms.filter((m) => m.data.body_shape.some((s) => slugify(s) === b.id)) },
+  }));
+}
+const { b, members } = Astro.props;
+const d = b.data;
+const edit = url(`/admin/#/collections/body_shapes/entries/${b.id}`);
+const overland = (await filesWhere(b.id, ['Overland Sprite', '16px']))[0]?.src;
+---
+<Base title={d.title}>
+  <h1>{d.title}</h1>
+  <NeedsFixing items={needsFixing('body_shapes', b)} edit={edit} />
+  <p>{overland ? <FileImg class="px overland" src={overland} alt={`${d.title} overland sprite`} /> : <a class="missing" href={edit}>Missing</a>}</p>
+  <table class="wikitable">
+    <tr><th>Speed Multiplier</th><td>{d.speed_multiplier}</td></tr>
+    <tr><th>HP Multiplier</th><td>{d.hp_multiplier}</td></tr>
+    <tr><th>Melee Multiplier</th><td>{d.melee_multiplier}</td></tr>
+    <tr><th>Ranged Multiplier</th><td>{d.ranged_multiplier}</td></tr>
+    <tr><th>Armor Multiplier</th><td>{d.armour_multiplier}</td></tr>
+    <tr><th>Dodge Multiplier</th><td>{d.dodge_multiplier}</td></tr>
+    {Object.entries(d.other_fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
+    <tr><th>Tuxemon</th><td>{members.map((m, i) => <>{i > 0 && ', '}<a href={monsterUrl(m.id)}>{m.data.title}</a></>)}</td></tr>
+    <tr><th>Number of Tuxemon</th><td>{members.length}</td></tr>
+  </table>
+  <PageCategories body={b.body} />
+  <footer class="page-meta muted"><a href={edit}>Edit this page</a><div class="last-edited"><LastEdited file={b.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .overland { width:48px; height:48px; }
+  .missing { color:var(--red); }
+  .wikitable { width:auto; max-width:100%; border:1px solid var(--line); }
+  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); white-space:nowrap; }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+</style>

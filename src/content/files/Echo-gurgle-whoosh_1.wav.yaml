@@ -1,18 +1,17 @@
 file: /files/Echo-gurgle-whoosh 1.wav
 illustrates:
-- d0llf1n
-- flisces
-- shimmerain
-- taupypus
-- tigrock
-- yiinaang
-kind: Call
+  monsters:
+  - d0llf1n
+  - flisces
+  - shimmerain
+  - taupypus
+  - tigrock
+  - yiinaang
+kinds:
+- Call
 status: main
 license: CC-BY-SA-3.0
-description: '[CC BY-SA 3.0](https://opengameart.org/content/warp-sound-3)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Arthur" class="wikilink" title="Category:Arthur">Category:Arthur</a> <a href="Category:Yiinaang" class="wikilink" title="Category:Yiinaang">Category:Yiinaang</a> <a href="Category:Tigrock" class="wikilink" title="Category:Tigrock">Category:Tigrock</a> <a href="Category:D0llf1n" class="wikilink" title="Category:D0llf1n">Category:D0llf1n</a> <a href="Category:Flisces" class="wikilink" title="Category:Flisces">Category:Flisces</a> <a href="Category:Shimmerain" class="wikilink" title="Category:Shimmerain">Category:Shimmerain</a> <a href="Category:Taupypus" class="wikilink" title="Category:Taupypus">Category:Taupypus</a>'
+description: '[CC BY-SA 3.0](https://opengameart.org/content/warp-sound-3)'
 other_categories:
 - Arthur
 mime: audio/wav

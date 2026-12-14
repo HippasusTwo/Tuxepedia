@@ -1,15 +1,14 @@
 file: /files/Bugnin-alt.png
 illustrates:
-- bugnin
-kind: Art
+  monsters:
+  - bugnin
+kinds:
+- Art
 status: alternative
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: 'By tamashihoshi
-
-
-  <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:Bugnin" class="wikilink" title="Category:Bugnin">Category:Bugnin</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+description: By tamashihoshi
 mime: image/png
 bytes: 48261
 width: 222

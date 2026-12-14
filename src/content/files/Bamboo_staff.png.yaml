@@ -1,17 +1,17 @@
 file: /files/Bamboo staff.png
 illustrates:
-- lucky_bamboo
-kind: Main Sprite
-size: 24px
+  items:
+  - lucky_bamboo
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: main
 credits:
 - Henrique Lazarini
 - Sanglorian
 license: CC0-1.0
-description: 'Adapted by Sanglorian from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.
-
-
-  <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Henrique_Lazarini" class="wikilink" title="Category:Henrique Lazarini">Category:Henrique Lazarini</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Lucky_Bamboo" class="wikilink" title="Category:Lucky Bamboo">Category:Lucky Bamboo</a>'
+description: Adapted by Sanglorian from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.
 mime: image/png
 bytes: 372
 width: 24

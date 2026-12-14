@@ -1,8 +1,11 @@
 file: /files/Creepydoll violet.png
 illustrates:
-- creepy_doll
-kind: Front Sprite
-size: 64px
+  trainers:
+  - creepy_doll
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Diamonddmgirl
@@ -11,10 +14,7 @@ license: CC-BY-4.0
 description: 'Recolored by Jaskrendix. A sprite by diamonddmgirl on [OGA](https://opengameart.org/content/24x32-supernatural-creatures#comment-80898), CC BY.
 
 
-  License: Creative Commons Attribution 4.0 Made by diamonddmgirl. <https://opengameart.org/users/diamonddmgirl> <https://liberapay.com/diamonddmgirl/>
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Creepy_Doll" class="wikilink" title="Category:Creepy Doll">Category:Creepy Doll</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:diamonddmgirl" class="wikilink" title="Category:diamonddmgirl">Category:diamonddmgirl</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+  License: Creative Commons Attribution 4.0 Made by diamonddmgirl. <https://opengameart.org/users/diamonddmgirl> <https://liberapay.com/diamonddmgirl/>'
 mime: image/png
 bytes: 973
 width: 64

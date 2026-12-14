@@ -1,26 +1,24 @@
 file: /files/Fakemons for sale theme alice in pokeland by darkmilkyway1701-d74z5k4.png
 illustrates:
-- babysnitch
-- baddrscratch
-- countice
-- deedum
-- duchease
-- duchice
-- hookatoo
-- hubblefly
-- princicle
-- prinfect
-- snackernik
-kind: Art
+  monsters:
+  - babysnitch
+  - baddrscratch
+  - countice
+  - deedum
+  - duchease
+  - duchice
+  - hookatoo
+  - hubblefly
+  - princicle
+  - prinfect
+  - snackernik
+kinds:
+- Art
 status: alternative
 credits:
 - DarkMilkyWay1701
 license: CC-BY-SA-3.0
-description: '[Purchased by Sanglorian under a CC BY-SA licence.](https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860)
-
-
-  <a href="Category:DarkMilkyWay1701" class="wikilink" title="Category:DarkMilkyWay1701">Category:DarkMilkyWay1701</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Babysnitch" class="wikilink" title="Category:Babysnitch">Category:Babysnitch</a> <a href="Category:Baddrscratch" class="wikilink" title="Category:Baddrscratch">Category:Baddrscratch</a> <a href="Category:Countice" class="wikilink" title="Category:Countice">Category:Countice</a> <a href="Category:Deedum" class="wikilink" title="Category:Deedum">Category:Deedum</a> <a href="Category:Duchease" class="wikilink" title="Category:Duchease">Category:Duchease</a> <a href="Category:Duchice" class="wikilink" title="Category:Duchice">Category:Duchice</a> <a href="Category:Hookatoo" class="wikilink" title="Category:Hookatoo">Category:Hookatoo</a> <a href="Category:Hubblefly" class="wikilink"
-  title="Category:Hubblefly">Category:Hubblefly</a> <a href="Category:Princicle" class="wikilink" title="Category:Princicle">Category:Princicle</a> <a href="Category:Prinfect" class="wikilink" title="Category:Prinfect">Category:Prinfect</a> <a href="Category:Snackernik" class="wikilink" title="Category:Snackernik">Category:Snackernik</a>'
+description: '[Purchased by Sanglorian under a CC BY-SA licence.](https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860)'
 mime: image/png
 bytes: 747684
 width: 690

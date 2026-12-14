@@ -1,16 +1,16 @@
 file: /files/Drip blue.gif
 illustrates:
-- suck_poison
-kind: Technique Animation
-size: 64px
+  techniques:
+  - suck_poison
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0
-description: 'By josepharaoh99
-
-
-  <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Suck_Poison" class="wikilink" title="Category:Suck Poison">Category:Suck Poison</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: By josepharaoh99
 other_categories:
 - Used Technique Animation
 mime: image/gif

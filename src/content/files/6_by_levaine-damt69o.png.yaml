@@ -1,16 +1,16 @@
 file: /files/6 by levaine-damt69o.png
 illustrates:
-- fancair
-kind: Front Sprite
-size: 64px
+  monsters:
+  - fancair
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Levaine
 license: CC-BY-SA-3.0
-description: 'By Levaine, from an illustration by DevilDman.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Fancair" class="wikilink" title="Category:Fancair">Category:Fancair</a>'
+description: By Levaine, from an illustration by DevilDman.
 mime: image/png
 bytes: 16007
 width: 64

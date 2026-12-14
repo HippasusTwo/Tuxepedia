@@ -1,0 +1,67 @@
+---
+title: Pantherafira
+txmn_id: 245
+species: Mercury
+alternative_names:
+- Panthera fira (original name)
+types:
+- Fire
+sub_elements:
+- Fire
+- Normal
+completed:
+- Complete
+body_shape:
+- Hunter
+sexes:
+- Male
+- Female
+stages:
+- Basic
+terrains:
+- Desert
+- Grassland
+blurb: Each member of the pride lights their mane from a shared bonfire. As long as that fire burns, their strength is shared.
+height_cm: 90
+weight_kg: 25
+catch_rate: 100
+tags:
+- Flame
+- Bite
+- Light
+fusion_first: Panthera
+fusion_second: fira
+sources:
+- Catch Challenger
+- HippasusTwo
+- Sanglorian
+source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Face sprites tweaked by Sanglorian. Alternative sprites by HippasusTwo.
+spyder_campaign: Found in the wild on Route 7. Used by trainers in Side Route B.
+evolutions:
+- to: criniotherme
+  at_level: 18
+techniques:
+- technique: Stampede
+  level: 1
+- technique: Fire Claw
+  level: 1
+- technique: Salamander
+  level: 4
+- technique: Breathe Fire
+  level: 7
+- technique: All In
+  level: 13
+- technique: Eyebite
+  level: 25
+- technique: Glower
+  level: 28
+- technique: Flamethrower
+  level: 31
+contributors:
+- HippasusTwo
+- Jaskrendix
+- Sanglorian
+wiki_title: Pantherafira
+---
+
+Renamed from **Panthera fira** for the Tuxemon project because of our 12-character limit.

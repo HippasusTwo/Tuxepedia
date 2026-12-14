@@ -1,8 +1,8 @@
 file: /files/Faint.ogg
-kind: Call
+kinds:
+- Call
 status: main
 license: CC-BY-SA-3.0
-description: <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: application/ogg
 bytes: 43069
 width: 0

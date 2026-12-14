@@ -1,13 +1,15 @@
 file: /files/CpGI4M3.png
 illustrates:
-- allagon
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - allagon
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Chickenshowman
 license: CC-BY-SA-3.0
-description: <a href="Category:Allagon" class="wikilink" title="Category:Allagon">Category:Allagon</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Chickenshowman" class="wikilink" title="Category:Chickenshowman">Category:Chickenshowman</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 274
 width: 24

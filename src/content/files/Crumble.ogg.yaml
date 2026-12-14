@@ -1,20 +1,19 @@
 file: /files/Crumble.ogg
 illustrates:
-- boulder
-- burrow_blast
-- earthquake
-- grinding
-- petrify
-- pit
-kind: Call
+  techniques:
+  - boulder
+  - burrow_blast
+  - earthquake
+  - grinding
+  - petrify
+  - pit
+kinds:
+- Call
 status: main
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0
-description: 'From Kelvin Shadewing''s [Sound Pack 2.](http://www.kelvinshadewing.net/res/sounds)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a> <a href="Category:Boulder" class="wikilink" title="Category:Boulder">Category:Boulder</a> <a href="Category:Burrow_Blast" class="wikilink" title="Category:Burrow Blast">Category:Burrow Blast</a> <a href="Category:Earthquake" class="wikilink" title="Category:Earthquake">Category:Earthquake</a> <a href="Category:Grinding" class="wikilink" title="Category:Grinding">Category:Grinding</a> <a href="Category:Petrify" class="wikilink" title="Category:Petrify">Category:Petrify</a> <a href="Category:Pit" class="wikilink" title="Category:Pit">Category:Pit</a>'
+description: From Kelvin Shadewing's [Sound Pack 2.](http://www.kelvinshadewing.net/res/sounds)
 mime: application/ogg
 bytes: 9980
 width: 0

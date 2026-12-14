@@ -1,18 +1,18 @@
 file: /files/Disintegrate 83.gif
 illustrates:
-- battery_acid
-- battery_discharge
-- buzz
-- magnetic_body
-- static_field
-kind: Technique Animation
-size: 96px
+  techniques:
+  - battery_acid
+  - battery_discharge
+  - buzz
+  - magnetic_body
+  - static_field
+kinds:
+- Technique Animation
+sizes:
+- 96px
 status: main
 license: CC0-1.0
-description: '[CC0](http://opengameart.org/content/electrical-disintegration-animation), found by <a href="josepharaoh99" class="wikilink" title="josepharaoh99">josepharaoh99</a>
-
-
-  <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a> <a href="Category:superjoe" class="wikilink" title="Category:superjoe">Category:superjoe</a> <a href="Category:Magnetic_Body" class="wikilink" title="Category:Magnetic Body">Category:Magnetic Body</a> <a href="Category:Battery_Discharge" class="wikilink" title="Category:Battery Discharge">Category:Battery Discharge</a> <a href="Category:Battery_Acid" class="wikilink" title="Category:Battery Acid">Category:Battery Acid</a> <a href="Category:Static_Field" class="wikilink" title="Category:Static Field">Category:Static Field</a> <a href="Category:Buzz" class="wikilink" title="Category:Buzz">Category:Buzz</a>'
+description: '[CC0](http://opengameart.org/content/electrical-disintegration-animation), found by <a href="josepharaoh99" class="wikilink" title="josepharaoh99">josepharaoh99</a>'
 other_categories:
 - Superjoe
 mime: image/gif

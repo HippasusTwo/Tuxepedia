@@ -1,19 +1,18 @@
 file: /files/Bug 03.ogg
 illustrates:
-- lambert
-- legko
-- marvantis
-- sclairus
-- stonifly
-kind: Call
+  monsters:
+  - lambert
+  - legko
+  - marvantis
+  - sclairus
+  - stonifly
+kinds:
+- Call
 status: main
 credits:
 - Rubberduck
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/users/rubberduck)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Lambert" class="wikilink" title="Category:Lambert">Category:Lambert</a> <a href="Category:Legko" class="wikilink" title="Category:Legko">Category:Legko</a> <a href="Category:Sclairus" class="wikilink" title="Category:Sclairus">Category:Sclairus</a> <a href="Category:rubberduck" class="wikilink" title="Category:rubberduck">Category:rubberduck</a> <a href="Category:Marvantis" class="wikilink" title="Category:Marvantis">Category:Marvantis</a> <a href="Category:Stonifly" class="wikilink" title="Category:Stonifly">Category:Stonifly</a>'
+description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 22423
 width: 0

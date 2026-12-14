@@ -1,18 +1,18 @@
 file: /files/Eggcrack.gif
 illustrates:
-- diet
-- egg_smash
-- pouch
-kind: Technique Animation
-size: 64px
+  techniques:
+  - diet
+  - egg_smash
+  - pouch
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Pouch" class="wikilink" title="Category:Pouch">Category:Pouch</a> <a href="Category:Egg_Smash" class="wikilink" title="Category:Egg Smash">Category:Egg Smash</a> <a href="Category:Diet" class="wikilink" title="Category:Diet">Category:Diet</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: '## Summary'
 other_categories:
 - Used Technique Animation
 mime: image/gif

@@ -1,17 +1,17 @@
 file: /files/Cherubat face.png
 illustrates:
-- cherubat
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - cherubat
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Sanglorian
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from [Cherubat on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Cherubat" class="wikilink" title="Category:Cherubat">Category:Cherubat</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted by Sanglorian from [Cherubat on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)
 mime: image/png
 bytes: 741
 width: 24

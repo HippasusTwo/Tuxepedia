@@ -1,14 +1,13 @@
 file: /files/Car, Black by Isaiah658.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 status: main
 credits:
 - Isaiah658
 license: CC-BY-SA-3.0
-description: '[on OGA](http://opengameart.org/content/isaiah658s-pixel-pack-1)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:isaiah658" class="wikilink" title="Category:isaiah658">Category:isaiah658</a>'
+description: '[on OGA](http://opengameart.org/content/isaiah658s-pixel-pack-1)'
 mime: image/png
 bytes: 2502
 width: 96

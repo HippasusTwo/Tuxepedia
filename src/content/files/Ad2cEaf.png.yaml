@@ -1,13 +1,15 @@
 file: /files/Ad2cEaf.png
 illustrates:
-- chillimp
-kind: Front Sprite
-size: 64px
+  monsters:
+  - chillimp
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Chickenshowman
 license: CC-BY-SA-3.0
-description: <a href="Category:Chillimp" class="wikilink" title="Category:Chillimp">Category:Chillimp</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Chickenshowman" class="wikilink" title="Category:Chickenshowman">Category:Chickenshowman</a>
 mime: image/png
 bytes: 890
 width: 64

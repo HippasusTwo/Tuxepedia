@@ -1,15 +1,14 @@
 file: /files/Chest.png
 illustrates:
-- bank_app
-kind: Art
+  items:
+  - bank_app
+kinds:
+- Art
 status: main
 credits:
 - MELLE
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/fantasy-coin-set)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:MELLE" class="wikilink" title="Category:MELLE">Category:MELLE</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Bank_App" class="wikilink" title="Category:Bank App">Category:Bank App</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/fantasy-coin-set)'
 mime: image/png
 bytes: 76556
 width: 301

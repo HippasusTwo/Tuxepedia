@@ -1,12 +1,11 @@
 file: /files/Backpack.png
-kind: Main Sprite
-size: 64px
+kinds:
+- Main Sprite
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: '[CC BY-SA](http://opengameart.org/content/rpg-icons)
-
-
-  <a href="Category:DitzyDM" class="wikilink" title="Category:DitzyDM">Category:DitzyDM</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: '[CC BY-SA](http://opengameart.org/content/rpg-icons)'
 other_categories:
 - DitzyDM
 mime: image/png

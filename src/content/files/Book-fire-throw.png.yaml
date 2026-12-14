@@ -1,13 +1,11 @@
 file: /files/Book-fire-throw.png
-size: 24px
+sizes:
+- 24px
 status: alternative
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0
-description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Technical_Manual_(Water)" class="wikilink" title="Category:Technical Manual (Water)">Category:Technical Manual (Water)</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a>'
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 other_categories:
 - Technical Manual (Water)
 mime: image/png

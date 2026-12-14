@@ -1,16 +1,16 @@
 file: /files/Beaverbot front.gif
 illustrates:
-- b_ver1
-kind: Front Sprite
-size: 64px
+  monsters:
+  - b_ver1
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Traced from an illustration by Leo.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:B-ver.1" class="wikilink" title="Category:B-ver.1">Category:B-ver.1</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: Traced from an illustration by Leo.
 mime: image/gif
 bytes: 1427
 width: 64

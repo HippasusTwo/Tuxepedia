@@ -1,13 +1,11 @@
 file: /files/Bonny John Progression.gif
-kind: Art
+kinds:
+- Art
 status: alternative
 credits:
 - Bonny John
 license: CC-BY-SA-4.0
-description: 'Commissioned by Sanglorian, under a CC BY-SA 4.0 licence.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Bonny_John" class="wikilink" title="Category:Bonny John">Category:Bonny John</a>'
+description: Commissioned by Sanglorian, under a CC BY-SA 4.0 licence.
 mime: image/gif
 bytes: 5713902
 width: 600

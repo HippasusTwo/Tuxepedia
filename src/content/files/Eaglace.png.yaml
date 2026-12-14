@@ -1,13 +1,15 @@
 file: /files/Eaglace.png
 illustrates:
-- eaglace
-kind: Back Sprite
-size: 64px
+  monsters:
+  - eaglace
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Eaglace" class="wikilink" title="Category:Eaglace">Category:Eaglace</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 1385
 width: 64

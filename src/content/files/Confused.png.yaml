@@ -1,14 +1,14 @@
 file: /files/Confused.png
 illustrates:
-- confused
-kind: Main Sprite
-size: 16px
+  conditions:
+  - confused
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: main
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/pixel-icons-0)
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Confused" class="wikilink" title="Category:Confused">Category:Confused</a> <a href="Category:Sogomn" class="wikilink" title="Category:Sogomn">Category:Sogomn</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/pixel-icons-0)'
 other_categories:
 - Sogomn
 mime: image/png

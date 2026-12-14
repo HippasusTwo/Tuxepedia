@@ -1,7 +1,9 @@
 file: /files/Baobaraffe - Drawing.png
 illustrates:
-- baobaraffe
-kind: Art
+  monsters:
+  - baobaraffe
+kinds:
+- Art
 status: main
 credits:
 - Princess-phoenix
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baoby-890198113)
-
-
-  <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Baobaraffe" class="wikilink" title="Category:Baobaraffe">Category:Baobaraffe</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baoby-890198113)'
 mime: image/png
 bytes: 107836
 width: 467

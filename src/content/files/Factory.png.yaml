@@ -1,14 +1,13 @@
 file: /files/Factory.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 license: CC0-1.0
 description: '\]
 
 
-  [From OGA, CC0](https://opengameart.org/content/platformer-tileset-0)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:keith_karnage" class="wikilink" title="Category:keith karnage">Category:keith karnage</a>'
+  [From OGA, CC0](https://opengameart.org/content/platformer-tileset-0)'
 other_categories:
 - Keith karnage
 mime: image/png

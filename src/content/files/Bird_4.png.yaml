@@ -1,10 +1,8 @@
 file: /files/Bird 4.png
-kind: Art
+kinds:
+- Art
 license: CC-BY-SA-3.0
-description: '[CC BY on OGA](https://opengameart.org/content/monster-pack)
-
-
-  <a href="Category:Unidentified_Monster" class="wikilink" title="Category:Unidentified Monster">Category:Unidentified Monster</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Ironthunder" class="wikilink" title="Category:Ironthunder">Category:Ironthunder</a>'
+description: '[CC BY on OGA](https://opengameart.org/content/monster-pack)'
 other_categories:
 - Ironthunder
 - Unidentified Monster

@@ -1,20 +1,19 @@
 file: /files/Crustacean.gif
 illustrates:
-- botbot
-- dune_pincher
-- exapode
-kind: Overland Sprite
-other_kinds:
+  monsters:
+  - botbot
+  - dune_pincher
+  - exapode
+kinds:
+- Overland Sprite
 - Other Sprite
-size: 16px
+sizes:
+- 16px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: 'From the Superpowers Asset Packs.
-
-
-  <a href="Category:Other_Sprite" class="wikilink" title="Category:Other Sprite">Category:Other Sprite</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Dune_Pincher" class="wikilink" title="Category:Dune Pincher">Category:Dune Pincher</a> <a href="Category:Botbot" class="wikilink" title="Category:Botbot">Category:Botbot</a> <a href="Category:Exapode" class="wikilink" title="Category:Exapode">Category:Exapode</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: From the Superpowers Asset Packs.
 mime: image/gif
 bytes: 1964
 width: 16

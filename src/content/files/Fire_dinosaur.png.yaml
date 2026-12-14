@@ -1,12 +1,13 @@
 file: /files/Fire dinosaur.png
 illustrates:
-- agnigon
-kind: Art
+  monsters:
+  - agnigon
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Agnigon" class="wikilink" title="Category:Agnigon">Category:Agnigon</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>
 mime: image/png
 bytes: 89355
 width: 304

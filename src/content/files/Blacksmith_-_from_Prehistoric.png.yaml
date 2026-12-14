@@ -1,15 +1,14 @@
 file: /files/Blacksmith - from Prehistoric.png
-kind: Front Sprite
-size: 64px
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from a sprite from the Superpowers Asset Packs.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Blacksmith" class="wikilink" title="Category:Blacksmith">Category:Blacksmith</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted by Sanglorian from a sprite from the Superpowers Asset Packs.
 other_categories:
 - Blacksmith
 mime: image/png

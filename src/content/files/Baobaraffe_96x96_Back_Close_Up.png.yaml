@@ -1,8 +1,11 @@
 file: /files/Baobaraffe 96x96 Back Close Up.png
 illustrates:
-- baobaraffe
-kind: Back Sprite
-size: 96px
+  monsters:
+  - baobaraffe
+kinds:
+- Back Sprite
+sizes:
+- 96px
 status: alternative
 credits:
 - Princess-phoenix
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baobaraffe-890199408)
-
-
-  <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Baobaraffe" class="wikilink" title="Category:Baobaraffe">Category:Baobaraffe</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a>'
+  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baobaraffe-890199408)'
 mime: image/png
 bytes: 1301
 width: 96

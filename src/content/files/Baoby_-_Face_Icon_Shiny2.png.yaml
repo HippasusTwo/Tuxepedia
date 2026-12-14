@@ -1,7 +1,9 @@
 file: /files/Baoby - Face Icon Shiny2.png
 illustrates:
-- baoby
-size: 24px
+  monsters:
+  - baoby
+sizes:
+- 24px
 status: main
 credits:
 - Princess-phoenix
@@ -9,7 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Baoby" class="wikilink" title="Category:Baoby">Category:Baoby</a> <a href="Category:Front_Sprite_2" class="wikilink" title="Category:Front Sprite 2">Category:Front Sprite 2</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+  <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
 other_categories:
 - Front Sprite 2
 mime: image/png

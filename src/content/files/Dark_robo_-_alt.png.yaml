@@ -1,16 +1,16 @@
 file: /files/Dark robo - alt.png
 illustrates:
-- dark_robo
-kind: Front Sprite
-size: 64px
+  monsters:
+  - dark_robo
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Redshrike
 license: CC-BY-3.0
-description: '[CC BY 3.0 on OGA](https://opengameart.org/content/fighting-robot-for-ultimate-smash-friends)
-
-
-  <a href="Category:Dark_Robo" class="wikilink" title="Category:Dark Robo">Category:Dark Robo</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Redshrike" class="wikilink" title="Category:Redshrike">Category:Redshrike</a>'
+description: '[CC BY 3.0 on OGA](https://opengameart.org/content/fighting-robot-for-ultimate-smash-friends)'
 mime: image/png
 bytes: 2264
 width: 64

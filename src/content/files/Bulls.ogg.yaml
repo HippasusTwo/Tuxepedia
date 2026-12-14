@@ -1,13 +1,11 @@
 file: /files/Bulls.ogg
-kind: Call
+kinds:
+- Call
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
-description: 'CC0
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a>'
+description: CC0
 mime: application/ogg
 bytes: 11113
 width: 0

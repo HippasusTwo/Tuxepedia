@@ -1,16 +1,16 @@
 file: /files/Anu menu 1.png
 illustrates:
-- anu
-kind: Menu Sprite 1
-size: 32px
+  monsters:
+  - anu
+kinds:
+- Menu Sprite 1
+sizes:
+- 32px
 status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: 'princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence ([DeviantArt page](https://www.deviantart.com/princess-phoenix/art/Project-Freemon-Resprite-860625841)).
-
-
-  <a href="Category:Anu" class="wikilink" title="Category:Anu">Category:Anu</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Menu_Sprite_1" class="wikilink" title="Category:Menu Sprite 1">Category:Menu Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:32px" class="wikilink" title="Category:32px">Category:32px</a>'
+description: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence ([DeviantArt page](https://www.deviantart.com/princess-phoenix/art/Project-Freemon-Resprite-860625841)).
 mime: image/png
 bytes: 448
 width: 32

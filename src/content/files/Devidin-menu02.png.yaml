@@ -1,8 +1,11 @@
 file: /files/Devidin-menu02.png
 illustrates:
-- devidin
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - devidin
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Georg Eckert
@@ -20,10 +23,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
 
 
-  Adapted by Jaskrendix.
-
-
-  <a href="Category:Devidin" class="wikilink" title="Category:Devidin">Category:Devidin</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+  Adapted by Jaskrendix.'
 mime: image/png
 bytes: 735
 width: 24

@@ -1,17 +1,17 @@
 file: /files/Delichick dun3 - back.png
 illustrates:
-- blancron
-kind: Back Sprite
-size: 64px
+  monsters:
+  - blancron
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Chairry-Art
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Sprited by Chairry-Art, based on a monster by Leo.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Blancron" class="wikilink" title="Category:Blancron">Category:Blancron</a> <a href="Category:Chairry-Art" class="wikilink" title="Category:Chairry-Art">Category:Chairry-Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Sprited by Chairry-Art, based on a monster by Leo.
 mime: image/png
 bytes: 840
 width: 64

@@ -1,7 +1,9 @@
 file: /files/Comm Sanglorian Katacoon alt.png
 illustrates:
-- katacoon
-kind: Art
+  monsters:
+  - katacoon
+kinds:
+- Art
 status: alternative
 credits:
 - Adam Fegarido
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned by Sanglorian. Head tweaked.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Katacoon" class="wikilink" title="Category:Katacoon">Category:Katacoon</a> <a href="Category:Adam_Fegarido" class="wikilink" title="Category:Adam Fegarido">Category:Adam Fegarido</a>'
+  Commissioned by Sanglorian. Head tweaked.'
 mime: image/png
 bytes: 242655
 width: 988

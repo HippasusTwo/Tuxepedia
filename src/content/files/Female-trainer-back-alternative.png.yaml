@@ -1,16 +1,16 @@
 file: /files/Female-trainer-back-alternative.png
 illustrates:
-- heroine
-kind: Back Sprite
-size: 128px
+  trainers:
+  - heroine
+kinds:
+- Back Sprite
+sizes:
+- 128px
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Heroine" class="wikilink" title="Category:Heroine">Category:Heroine</a> <a href="Category:128px" class="wikilink" title="Category:128px">Category:128px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: By Leo.
 mime: image/png
 bytes: 2996
 width: 64

@@ -1,8 +1,11 @@
 file: /files/Erythroskyte-front.png
 illustrates:
-- erythroskyte
-kind: Front Sprite
-size: 64px
+  monsters:
+  - erythroskyte
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  My only request is that if you ever use it for profit on behalf of a company, pay your workers/contractors/interns/etc a living wage.
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Erythroskyte" class="wikilink" title="Category:Erythroskyte">Category:Erythroskyte</a>'
+  My only request is that if you ever use it for profit on behalf of a company, pay your workers/contractors/interns/etc a living wage.'
 mime: image/png
 bytes: 1665
 width: 58

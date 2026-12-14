@@ -1,15 +1,14 @@
 file: /files/483903908-4ec48dfa-71d4-4b66-993a-1ebe67d58408.png
 illustrates:
-- fashionista
-kind: Art
+  trainers:
+  - fashionista
+kinds:
+- Art
 status: main
 credits:
 - Ultidonki
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Fashionista" class="wikilink" title="Category:Fashionista">Category:Fashionista</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Ultidonki" class="wikilink" title="Category:Ultidonki">Category:Ultidonki</a>'
+description: '## Summary'
 mime: image/png
 bytes: 5472
 width: 240

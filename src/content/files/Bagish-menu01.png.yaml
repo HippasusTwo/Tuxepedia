@@ -1,8 +1,11 @@
 file: /files/Bagish-menu01.png
 illustrates:
-- bagish
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - bagish
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Georg Eckert
@@ -20,10 +23,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
 
 
-  Adapted by Jaskrendix.
-
-
-  <a href="Category:Bagish" class="wikilink" title="Category:Bagish">Category:Bagish</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+  Adapted by Jaskrendix.'
 mime: image/png
 bytes: 425
 width: 24

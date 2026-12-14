@@ -1,13 +1,15 @@
 file: /files/Cardiwing fakemon sprite by spalding004-d5ky0e ip.png
 illustrates:
-- cardiwing
-kind: Front Sprite
-size: 64px
+  monsters:
+  - cardiwing
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Spalding004
 license: CC-BY-SA-3.0
-description: <a href="Category:Cardiwing" class="wikilink" title="Category:Cardiwing">Category:Cardiwing</a> <a href="Category:Spalding004" class="wikilink" title="Category:Spalding004">Category:Spalding004</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>
 mime: image/png
 bytes: 1144
 width: 64

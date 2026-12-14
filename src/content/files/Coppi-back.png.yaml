@@ -1,18 +1,18 @@
 file: /files/Coppi-back.png
 illustrates:
-- coppi
-kind: Back Sprite
-size: 64px
+  monsters:
+  - coppi
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - FrozenFeather
 - Jaskrendix
 - Piacarrot
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix
-
-
-  <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Coppi" class="wikilink" title="Category:Coppi">Category:Coppi</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a> <a href="Category:FrozenFeather" class="wikilink" title="Category:FrozenFeather">Category:FrozenFeather</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix
 mime: image/png
 bytes: 938
 width: 64

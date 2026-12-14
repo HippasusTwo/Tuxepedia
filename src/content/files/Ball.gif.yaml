@@ -1,14 +1,14 @@
 file: /files/Ball.gif
 illustrates:
-- zunna
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - zunna
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/platformer-baddies)
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:GrafxKid" class="wikilink" title="Category:GrafxKid">Category:GrafxKid</a> <a href="Category:Zunna" class="wikilink" title="Category:Zunna">Category:Zunna</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/platformer-baddies)'
 other_categories:
 - GrafxKid
 mime: image/gif

@@ -1,16 +1,16 @@
 file: /files/Face 21.png
 illustrates:
-- enforcer_boss
-kind: Face Sprite
-size: 38px
+  trainers:
+  - enforcer_boss
+kinds:
+- Face Sprite
+sizes:
+- 38px
 status: alternative
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/content/superpowers-assets-characters)
-
-
-  <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Enforcer_Boss" class="wikilink" title="Category:Enforcer Boss">Category:Enforcer Boss</a> <a href="Category:Face_Sprite" class="wikilink" title="Category:Face Sprite">Category:Face Sprite</a> <a href="Category:38px" class="wikilink" title="Category:38px">Category:38px</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a>'
+description: '[CC0](https://opengameart.org/content/superpowers-assets-characters)'
 mime: image/png
 bytes: 3344
 width: 38

@@ -1,17 +1,17 @@
 file: /files/Dandylion-front.png
 illustrates:
-- dandylion
-kind: Front Sprite
-size: 64px
+  monsters:
+  - dandylion
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Josepharaoh99
 - Leo
 license: CC-BY-SA-3.0
-description: 'Changes by Leo. By josepharaoh99.
-
-
-  <a href="Category:Dandylion" class="wikilink" title="Category:Dandylion">Category:Dandylion</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a>'
+description: Changes by Leo. By josepharaoh99.
 mime: image/png
 bytes: 1716
 width: 64

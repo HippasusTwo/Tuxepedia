@@ -1,16 +1,16 @@
 file: /files/Cocrune.png
 illustrates:
-- cocrune
-kind: Front Sprite
-size: 64px
+  monsters:
+  - cocrune
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/58-60-Stonifly-Cocrune-Runesquito-666806337)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Cocrune" class="wikilink" title="Category:Cocrune">Category:Cocrune</a>'
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/58-60-Stonifly-Cocrune-Runesquito-666806337)'
 mime: image/png
 bytes: 937
 width: 64

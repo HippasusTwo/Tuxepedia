@@ -1,16 +1,16 @@
 file: /files/Baoby 64x64 Back.png
 illustrates:
-- baoby
-kind: Back Sprite
-size: 64px
+  monsters:
+  - baoby
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Baoby" class="wikilink" title="Category:Baoby">Category:Baoby</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: '## Summary'
 mime: image/png
 bytes: 745
 width: 64

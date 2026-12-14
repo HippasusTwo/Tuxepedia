@@ -1,16 +1,16 @@
 file: /files/D0llf1n-back.png
 illustrates:
-- d0llf1n
-kind: Back Sprite
-size: 64px
+  monsters:
+  - d0llf1n
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Mircea Kitsune
 license: CC-BY-SA-3.0
-description: 'Based on <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a>.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:D0llf1n" class="wikilink" title="Category:D0llf1n">Category:D0llf1n</a> <a href="Category:Mircea_Kitsune" class="wikilink" title="Category:Mircea Kitsune">Category:Mircea Kitsune</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>'
+description: Based on <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a>.
 other_categories:
 - Glitch
 mime: image/png

@@ -1,12 +1,13 @@
 file: /files/Banling main.png
 illustrates:
-- banling
-kind: Art
+  monsters:
+  - banling
+kinds:
+- Art
 status: main
 credits:
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Banling" class="wikilink" title="Category:Banling">Category:Banling</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a>
 mime: image/png
 bytes: 298405
 width: 856

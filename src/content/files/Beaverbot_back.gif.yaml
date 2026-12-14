@@ -1,13 +1,15 @@
 file: /files/Beaverbot back.gif
 illustrates:
-- b_ver1
-kind: Back Sprite
-size: 64px
+  monsters:
+  - b_ver1
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:B-ver.1" class="wikilink" title="Category:B-ver.1">Category:B-ver.1</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>
 mime: image/gif
 bytes: 1439
 width: 64

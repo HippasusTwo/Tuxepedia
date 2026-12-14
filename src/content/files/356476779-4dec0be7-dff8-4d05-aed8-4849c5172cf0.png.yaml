@@ -1,8 +1,11 @@
 file: /files/356476779-4dec0be7-dff8-4d05-aed8-4849c5172cf0.png
 illustrates:
-- witty
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - witty
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Georg Eckert
@@ -17,10 +20,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   **Attribution:** Includes Guardian Monsters Artwork by Georg Eckert / limbusdev
 
 
-  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
-
-
-  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Witty" class="wikilink" title="Category:Witty">Category:Witty</a>'
+  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.'
 mime: image/png
 bytes: 403
 width: 24

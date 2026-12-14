@@ -1,14 +1,13 @@
 file: /files/Dog.png
-kind: Face Sprite
-size: 38px
+kinds:
+- Face Sprite
+sizes:
+- 38px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/content/superpowers-assets-characters)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Face_Sprite" class="wikilink" title="Category:Face Sprite">Category:Face Sprite</a> <a href="Category:38px" class="wikilink" title="Category:38px">Category:38px</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a>'
+description: '[CC0](https://opengameart.org/content/superpowers-assets-characters)'
 mime: image/png
 bytes: 3136
 width: 38

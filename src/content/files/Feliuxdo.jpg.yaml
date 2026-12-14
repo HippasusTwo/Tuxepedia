@@ -1,15 +1,14 @@
 file: /files/Feliuxdo.jpg
 illustrates:
-- feliuxdo
-kind: Art
+  monsters:
+  - feliuxdo
+kinds:
+- Art
 status: main
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Feliuxdo-668207586)
-
-
-  <a href="Category:Feliuxdo" class="wikilink" title="Category:Feliuxdo">Category:Feliuxdo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Feliuxdo-668207586)
 mime: image/jpeg
 bytes: 84298
 width: 876

@@ -1,12 +1,10 @@
 file: /files/Bufflive.png
-size: 16px
+sizes:
+- 16px
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0
-description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:Status_Sprite" class="wikilink" title="Category:Status Sprite">Category:Status Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a>'
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 other_categories:
 - Status Sprite
 mime: image/png

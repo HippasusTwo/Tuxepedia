@@ -1,8 +1,11 @@
 file: /files/Conifrost-back.png
 illustrates:
-- conifrost
-kind: Back Sprite
-size: 64px
+  monsters:
+  - conifrost
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Treetrnk
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: 'Back sprite for Conifrost.
 
 
-  Created by treetrnk.
-
-
-  <a href="Category:_Conifrost" class="wikilink" title="Category: Conifrost">Category: Conifrost</a> <a href="Category:_Main" class="wikilink" title="Category: Main">Category: Main</a> <a href="Category:_64px" class="wikilink" title="Category: 64px">Category: 64px</a> <a href="Category:_treetrnk" class="wikilink" title="Category: treetrnk">Category: treetrnk</a> <a href="Category:_Back_Sprite" class="wikilink" title="Category: Back Sprite">Category: Back Sprite</a>'
+  Created by treetrnk.'
 mime: image/png
 bytes: 16639
 width: 64

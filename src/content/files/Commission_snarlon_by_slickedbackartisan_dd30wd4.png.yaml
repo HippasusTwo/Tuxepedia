@@ -1,15 +1,14 @@
 file: /files/Commission snarlon by slickedbackartisan dd30wd4.png
 illustrates:
-- snarlon
-kind: Art
+  monsters:
+  - snarlon
+kinds:
+- Art
 status: main
 credits:
 - SlickedbackArtisan
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Snarlon" class="wikilink" title="Category:Snarlon">Category:Snarlon</a> <a href="Category:slickedbackArtisan" class="wikilink" title="Category:slickedbackArtisan">Category:slickedbackArtisan</a>'
+description: Commissioned by Sanglorian.
 mime: image/png
 bytes: 1805486
 width: 3872

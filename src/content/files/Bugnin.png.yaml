@@ -1,15 +1,14 @@
 file: /files/Bugnin.png
 illustrates:
-- bugnin
-kind: Art
+  monsters:
+  - bugnin
+kinds:
+- Art
 status: main
 credits:
 - Adam Fegarido
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Bugnin" class="wikilink" title="Category:Bugnin">Category:Bugnin</a> <a href="Category:Adam_Fegarido" class="wikilink" title="Category:Adam Fegarido">Category:Adam Fegarido</a>'
+description: Commissioned by Sanglorian.
 mime: image/png
 bytes: 520041
 width: 1858

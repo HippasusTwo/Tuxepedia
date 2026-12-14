@@ -1,15 +1,14 @@
 file: /files/028 by crisfarias-dci3roo.png
 illustrates:
-- sparepple
-kind: Art
+  monsters:
+  - sparepple
+kinds:
+- Art
 status: main
 credits:
 - CrisFarias
 license: CC-BY-SA-3.0
-description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sparepple" class="wikilink" title="Category:Sparepple">Category:Sparepple</a> <a href="Category:CrisFarias" class="wikilink" title="Category:CrisFarias">Category:CrisFarias</a>'
+description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)'
 mime: image/png
 bytes: 520960
 width: 1368

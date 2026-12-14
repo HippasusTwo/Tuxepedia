@@ -1,13 +1,15 @@
 file: /files/2.png
 illustrates:
-- water
-kind: Main Sprite
-size: 12px
+  types:
+  - water
+kinds:
+- Main Sprite
+sizes:
+- 12px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: <a href="Category:12px" class="wikilink" title="Category:12px">Category:12px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Water" class="wikilink" title="Category:Water">Category:Water</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 556
 width: 12

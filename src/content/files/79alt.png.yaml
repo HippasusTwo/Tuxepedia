@@ -1,15 +1,14 @@
 file: /files/79alt.png
 illustrates:
-- sharpfin
-kind: Art
+  monsters:
+  - sharpfin
+kinds:
+- Art
 status: main
 credits:
 - Extyrannomon
 license: CC-BY-SA-3.0
-description: 'Commissioned by <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a> from extyrannomon, under CC BY-SA. From designs by <a href="Leo" class="wikilink" title="Leo">Leo</a>.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sharpfin" class="wikilink" title="Category:Sharpfin">Category:Sharpfin</a> <a href="Category:extyrannomon" class="wikilink" title="Category:extyrannomon">Category:extyrannomon</a>'
+description: Commissioned by <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a> from extyrannomon, under CC BY-SA. From designs by <a href="Leo" class="wikilink" title="Leo">Leo</a>.
 mime: image/png
 bytes: 284213
 width: 1106

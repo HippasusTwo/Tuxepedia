@@ -1,15 +1,14 @@
 file: /files/Artflow 20160802023828605.jpg
 illustrates:
-- cardiling
-kind: Art
+  monsters:
+  - cardiling
+kinds:
+- Art
 status: main
 credits:
 - Kyu
 license: CC-BY-SA-3.0
-description: 'Kyu created this independently of our Cardiling, but it matches well.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Cardiling" class="wikilink" title="Category:Cardiling">Category:Cardiling</a> <a href="Category:Kyu" class="wikilink" title="Category:Kyu">Category:Kyu</a>'
+description: Kyu created this independently of our Cardiling, but it matches well.
 mime: image/jpeg
 bytes: 14127
 width: 256

@@ -1,13 +1,15 @@
 file: /files/Araignee face 2.png
 illustrates:
-- araignee
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - araignee
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Chickenshowman
 license: CC-BY-SA-3.0
-description: <a href="Category:Araignee" class="wikilink" title="Category:Araignee">Category:Araignee</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Chickenshowman" class="wikilink" title="Category:Chickenshowman">Category:Chickenshowman</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 287
 width: 24

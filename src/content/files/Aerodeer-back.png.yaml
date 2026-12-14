@@ -1,17 +1,17 @@
 file: /files/Aerodeer-back.png
 illustrates:
-- aerodeer
-kind: Back Sprite
-size: 64px
+  monsters:
+  - aerodeer
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix, from [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Aerodeer" class="wikilink" title="Category:Aerodeer">Category:Aerodeer</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix, from [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
 mime: image/png
 bytes: 644
 width: 64

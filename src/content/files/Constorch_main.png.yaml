@@ -1,15 +1,14 @@
 file: /files/Constorch main.png
 illustrates:
-- constorch
-kind: Art
+  monsters:
+  - constorch
+kinds:
+- Art
 status: main
 credits:
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on Deviantart](https://www.deviantart.com/serpexnessie/art/Starters-671853723)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Constorch" class="wikilink" title="Category:Constorch">Category:Constorch</a>'
+description: '[CC BY-SA on Deviantart](https://www.deviantart.com/serpexnessie/art/Starters-671853723)'
 mime: image/png
 bytes: 46486
 width: 298

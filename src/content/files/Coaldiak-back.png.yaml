@@ -1,18 +1,18 @@
 file: /files/Coaldiak-back.png
 illustrates:
-- coaldiak
-kind: Back Sprite
-size: 64px
+  monsters:
+  - coaldiak
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
 - Jaskrendix
 - OPMon
 license: CC-BY-SA-3.0
-description: 'Old backsprite Adapted by Jaskrendix, from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/). New by HippasusTwo.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:OPMon" class="wikilink" title="Category:OPMon">Category:OPMon</a> <a href="Category:Coaldiak" class="wikilink" title="Category:Coaldiak">Category:Coaldiak</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: Old backsprite Adapted by Jaskrendix, from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/). New by HippasusTwo.
 mime: image/png
 bytes: 918
 width: 64

@@ -1,17 +1,17 @@
 file: /files/37707 female front.png
 illustrates:
-- 37707_female
-kind: Overland Sprite
-size: 16px
+  trainers:
+  - 37707_female
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Mircea Kitsune
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Adapted from [Sara](https://wiki.tuxemon.org/index.php?title=File:Sara.gif) by Sanglorian.
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:37707_Female" class="wikilink" title="Category:37707 Female">Category:37707 Female</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Mircea_Kitsune" class="wikilink" title="Category:Mircea Kitsune">Category:Mircea Kitsune</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted from [Sara](https://wiki.tuxemon.org/index.php?title=File:Sara.gif) by Sanglorian.
 mime: image/png
 bytes: 5495
 width: 16

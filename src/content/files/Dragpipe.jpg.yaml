@@ -1,12 +1,13 @@
 file: /files/Dragpipe.jpg
 illustrates:
-- dragpipe
-kind: Art
+  monsters:
+  - dragpipe
+kinds:
+- Art
 status: main
 credits:
 - SingingMagpie
 license: CC-BY-SA-3.0
-description: <a href="Category:Dragpipe" class="wikilink" title="Category:Dragpipe">Category:Dragpipe</a> <a href="Category:SingingMagpie" class="wikilink" title="Category:SingingMagpie">Category:SingingMagpie</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/jpeg
 bytes: 27846
 width: 220

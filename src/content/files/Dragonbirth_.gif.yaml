@@ -1,15 +1,15 @@
 file: /files/Dragonbirth .gif
 illustrates:
-- drokoro
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - drokoro
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Drokoro" class="wikilink" title="Category:Drokoro">Category:Drokoro</a>'
+description: '## Summary'
 mime: image/gif
 bytes: 11129
 width: 48

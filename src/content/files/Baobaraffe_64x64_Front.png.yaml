@@ -1,8 +1,11 @@
 file: /files/Baobaraffe 64x64 Front.png
 illustrates:
-- baobaraffe
-kind: Front Sprite
-size: 64px
+  monsters:
+  - baobaraffe
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Princess-phoenix
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baobaraffe-890199408)
-
-
-  <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Baobaraffe" class="wikilink" title="Category:Baobaraffe">Category:Baobaraffe</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+  [CC BY-SA on DeviantArt](https://www.deviantart.com/princess-phoenix/art/Baobaraffe-890199408)'
 mime: image/png
 bytes: 1082
 width: 64

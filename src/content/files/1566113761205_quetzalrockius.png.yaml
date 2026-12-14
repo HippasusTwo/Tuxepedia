@@ -1,16 +1,16 @@
 file: /files/1566113761205 quetzalrockius.png
 illustrates:
-- qetzlrokilus
-kind: Front Sprite
-size: 64px
+  monsters:
+  - qetzlrokilus
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Involuntary Twitch
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian from Involuntary Twitch. Watch making of <https://www.twitch.tv/videos/468127413#%23>
-
-
-  <a href="Category:Involuntary_Twitch" class="wikilink" title="Category:Involuntary Twitch">Category:Involuntary Twitch</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Qetzlrokilus" class="wikilink" title="Category:Qetzlrokilus">Category:Qetzlrokilus</a>'
+description: Commissioned by Sanglorian from Involuntary Twitch. Watch making of <https://www.twitch.tv/videos/468127413#%23>
 mime: image/png
 bytes: 1714
 width: 64

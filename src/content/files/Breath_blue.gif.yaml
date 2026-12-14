@@ -1,14 +1,14 @@
 file: /files/Breath blue.gif
 illustrates:
-- external_power
-kind: Technique Animation
-size: 160px
+  techniques:
+  - external_power
+kinds:
+- Technique Animation
+sizes:
+- 160px
 status: main
 license: CC-BY-SA-3.0
-description: '[CC BY](https://ansimuz.itch.io/gothicvania-patreon-collection)
-
-
-  <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a> <a href="Category:160px" class="wikilink" title="Category:160px">Category:160px</a> <a href="Category:Ansimuz" class="wikilink" title="Category:Ansimuz">Category:Ansimuz</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:External_Power" class="wikilink" title="Category:External Power">Category:External Power</a>'
+description: '[CC BY](https://ansimuz.itch.io/gothicvania-patreon-collection)'
 other_categories:
 - Ansimuz
 - Used Technique Animation

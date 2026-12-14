@@ -1,15 +1,14 @@
 file: /files/Die 04.ogg
 illustrates:
-- cowpignon
-kind: Call
+  monsters:
+  - cowpignon
+kinds:
+- Call
 status: main
 credits:
 - Rubberduck
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/users/rubberduck)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:rubberduck" class="wikilink" title="Category:rubberduck">Category:rubberduck</a> <a href="Category:Cowpignon" class="wikilink" title="Category:Cowpignon">Category:Cowpignon</a>'
+description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 45133
 width: 0

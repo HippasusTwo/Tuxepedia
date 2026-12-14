@@ -1,17 +1,17 @@
 file: /files/Ferricran back.png
 illustrates:
-- ferricran
-kind: Back Sprite
-size: 64px
+  monsters:
+  - ferricran
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 - Spalding004
 license: CC-BY-SA-3.0
-description: 'Modified from the front sprite by Sanglorian.
-
-
-  <a href="Category:Ferricran" class="wikilink" title="Category:Ferricran">Category:Ferricran</a> <a href="Category:Spalding004" class="wikilink" title="Category:Spalding004">Category:Spalding004</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Modified from the front sprite by Sanglorian.
 mime: image/png
 bytes: 1573
 width: 64

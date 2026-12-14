@@ -1,15 +1,14 @@
 file: /files/64 (2).png
 illustrates:
-- agnidon
-kind: Art
+  monsters:
+  - agnidon
+kinds:
+- Art
 status: main
 credits:
 - Extyrannomon
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian from Milo Moore, under CC BY-SA. (https://www.patreon.com/exty)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Agnidon" class="wikilink" title="Category:Agnidon">Category:Agnidon</a> <a href="Category:extyrannomon" class="wikilink" title="Category:extyrannomon">Category:extyrannomon</a>'
+description: Commissioned by Sanglorian from Milo Moore, under CC BY-SA. (https://www.patreon.com/exty)
 mime: image/png
 bytes: 561246
 width: 1046

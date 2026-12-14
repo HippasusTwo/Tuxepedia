@@ -1,15 +1,14 @@
 file: /files/70alt.png
 illustrates:
-- agnigon
-kind: Art
+  monsters:
+  - agnigon
+kinds:
+- Art
 status: alternative
 credits:
 - Extyrannomon
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian from Milo Moore, under CC BY-SA. (https://www.patreon.com/exty)
-
-
-  <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Agnigon" class="wikilink" title="Category:Agnigon">Category:Agnigon</a> <a href="Category:extyrannomon" class="wikilink" title="Category:extyrannomon">Category:extyrannomon</a>'
+description: Commissioned by Sanglorian from Milo Moore, under CC BY-SA. (https://www.patreon.com/exty)
 mime: image/png
 bytes: 433663
 width: 1504

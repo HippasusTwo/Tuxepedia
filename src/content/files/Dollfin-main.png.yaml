@@ -1,15 +1,14 @@
 file: /files/Dollfin-main.png
 illustrates:
-- dollfin
-kind: Art
+  monsters:
+  - dollfin
+kinds:
+- Art
 status: main
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Dollfin" class="wikilink" title="Category:Dollfin">Category:Dollfin</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: By Leo.
 mime: image/png
 bytes: 54442
 width: 260

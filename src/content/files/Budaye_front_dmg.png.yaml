@@ -1,8 +1,11 @@
 file: /files/Budaye front dmg.png
 illustrates:
-- budaye
-kind: Front Sprite
-size: 56px
+  monsters:
+  - budaye
+kinds:
+- Front Sprite
+sizes:
+- 56px
 status: alternative
 credits:
 - Levaine
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: 'Recoloured by Baŝto from the sprite by Levaine.
 
 
-  [CC BY-SA on OGA](https://opengameart.org/content/tuxemon-dmgcgb-demake)
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Budaye" class="wikilink" title="Category:Budaye">Category:Budaye</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a> <a href="Category:56px" class="wikilink" title="Category:56px">Category:56px</a> <a href="Category:Basxto" class="wikilink" title="Category:Basxto">Category:Basxto</a>'
+  [CC BY-SA on OGA](https://opengameart.org/content/tuxemon-dmgcgb-demake)'
 other_categories:
 - Basxto
 mime: image/png

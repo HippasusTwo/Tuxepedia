@@ -1,13 +1,15 @@
 file: /files/Dogeroid-menu02.png
 illustrates:
-- dogeroid
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - dogeroid
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Dogeroid" class="wikilink" title="Category:Dogeroid">Category:Dogeroid</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>
 mime: image/png
 bytes: 358
 width: 24

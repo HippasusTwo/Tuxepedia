@@ -1,15 +1,15 @@
 file: /files/Bee.gif
 illustrates:
-- breem
-- tumblebee
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - breem
+  - tumblebee
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Tumblebee" class="wikilink" title="Category:Tumblebee">Category:Tumblebee</a> <a href="Category:Breem" class="wikilink" title="Category:Breem">Category:Breem</a> <a href="Category:Bug" class="wikilink" title="Category:Bug">Category:Bug</a>'
+description: '## Summary'
 other_categories:
 - Bug
 mime: image/gif

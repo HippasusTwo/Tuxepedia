@@ -1,11 +1,12 @@
 file: /files/(alien).png
-kind: Front Sprite
-size: 64px
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Unidentified_Monster" class="wikilink" title="Category:Unidentified Monster">Category:Unidentified Monster</a>
 other_categories:
 - Unidentified Monster
 mime: image/png

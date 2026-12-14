@@ -1,17 +1,17 @@
 file: /files/Fashionista64 brown.png
 illustrates:
-- fashionista
-kind: Front Sprite
-size: 64px
+  trainers:
+  - fashionista
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Catch Challenger
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Recolored by Jaskrendix. A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Fashionista" class="wikilink" title="Category:Fashionista">Category:Fashionista</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: Recolored by Jaskrendix. A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 mime: image/png
 bytes: 1596
 width: 64

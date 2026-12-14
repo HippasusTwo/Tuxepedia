@@ -1,15 +1,14 @@
 file: /files/Caterpillard3.png
 illustrates:
-- caterpillard
-kind: Art
+  monsters:
+  - caterpillard
+kinds:
+- Art
 status: alternative
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Caterpillard-010-678010422)
-
-
-  <a href="Category:Caterpillard" class="wikilink" title="Category:Caterpillard">Category:Caterpillard</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Caterpillard-010-678010422)
 mime: image/png
 bytes: 655540
 width: 790

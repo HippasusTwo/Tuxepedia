@@ -1,15 +1,14 @@
 file: /files/Cowoad.png
 illustrates:
-- cowoad
-kind: Art
+  monsters:
+  - cowoad
+kinds:
+- Art
 status: main
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Cowoad-003-676065652)
-
-
-  <a href="Category:Cowoad" class="wikilink" title="Category:Cowoad">Category:Cowoad</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Cowoad-003-676065652)
 mime: image/png
 bytes: 1722312
 width: 1544

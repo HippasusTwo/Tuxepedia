@@ -1,16 +1,16 @@
 file: /files/Bolt-menu1.png
 illustrates:
-- bolt
-kind: Menu Sprite 1
-size: 24px
+  monsters:
+  - bolt
+kinds:
+- Menu Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - TacoBot
 license: CC-BY-SA-3.0
-description: 'By TacoBot.
-
-
-  <a href="Category:TacoBot" class="wikilink" title="Category:TacoBot">Category:TacoBot</a> <a href="Category:Bolt" class="wikilink" title="Category:Bolt">Category:Bolt</a> <a href="Category:Menu_Sprite_1" class="wikilink" title="Category:Menu Sprite 1">Category:Menu Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+description: By TacoBot.
 mime: image/png
 bytes: 380
 width: 24

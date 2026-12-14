@@ -1,16 +1,16 @@
 file: /files/Abesnaki-back2.png
 illustrates:
-- abesnaki
-kind: Back Sprite
-size: 64px
+  monsters:
+  - abesnaki
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Mysterynoodler
 license: CC-BY-SA-3.0
-description: 'By mysterynoodler
-
-
-  <a href="Category:Abesnaki" class="wikilink" title="Category:Abesnaki">Category:Abesnaki</a> <a href="Category:mysterynoodler" class="wikilink" title="Category:mysterynoodler">Category:mysterynoodler</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a>'
+description: By mysterynoodler
 mime: image/png
 bytes: 800
 width: 64

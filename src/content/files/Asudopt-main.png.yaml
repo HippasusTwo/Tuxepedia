@@ -1,15 +1,14 @@
 file: /files/Asudopt-main.png
 illustrates:
-- asudopt
-kind: Art
+  monsters:
+  - asudopt
+kinds:
+- Art
 status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: 'By tamashihoshi
-
-
-  <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:Asudopt" class="wikilink" title="Category:Asudopt">Category:Asudopt</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+description: By tamashihoshi
 mime: image/png
 bytes: 50674
 width: 415

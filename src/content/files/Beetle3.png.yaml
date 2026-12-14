@@ -1,11 +1,10 @@
 file: /files/Beetle3.png
-kind: Overland Sprite
-size: 16px
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/animated-walk-cycle-monsters-hijabi-from-eman-quest)
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Night_Blade" class="wikilink" title="Category:Night Blade">Category:Night Blade</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/animated-walk-cycle-monsters-hijabi-from-eman-quest)'
 other_categories:
 - Night Blade
 mime: image/png

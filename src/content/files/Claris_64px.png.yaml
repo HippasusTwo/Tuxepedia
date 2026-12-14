@@ -1,8 +1,11 @@
 file: /files/Claris 64px.png
 illustrates:
-- healer
-kind: Front Sprite
-size: 64px
+  trainers:
+  - healer
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Svetlana Kushnariova
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/24x32-characters-16x16-tiles)
 
 
-  credit me as Svetlana Kushnariova and give my email address, lana-chan@yandex.ru
-
-
-  <a href="Category:Svetlana_Kushnariova" class="wikilink" title="Category:Svetlana Kushnariova">Category:Svetlana Kushnariova</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Healer" class="wikilink" title="Category:Healer">Category:Healer</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  credit me as Svetlana Kushnariova and give my email address, lana-chan@yandex.ru'
 mime: image/png
 bytes: 1672
 width: 64

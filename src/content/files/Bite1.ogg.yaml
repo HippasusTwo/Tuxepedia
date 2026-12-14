@@ -1,23 +1,21 @@
 file: /files/Bite1.ogg
 illustrates:
-- crushing_bite
-- electric_multibite
-- eyebite
-- frostbite
-- gnaw
-- infectious_bite
-- invictus
-- tooth_for_tooth
-kind: Call
+  techniques:
+  - crushing_bite
+  - electric_multibite
+  - eyebite
+  - frostbite
+  - gnaw
+  - infectious_bite
+  - invictus
+  - tooth_for_tooth
+kinds:
+- Call
 status: main
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0
-description: 'From Kelvin Shadewing''s [Sound Pack 1.](http://www.kelvinshadewing.net/res/sounds)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a> <a href="Category:Crushing_Bite" class="wikilink" title="Category:Crushing Bite">Category:Crushing Bite</a> <a href="Category:Electric_Multibite" class="wikilink" title="Category:Electric Multibite">Category:Electric Multibite</a> <a href="Category:Eyebite" class="wikilink" title="Category:Eyebite">Category:Eyebite</a> <a href="Category:Frostbite" class="wikilink" title="Category:Frostbite">Category:Frostbite</a> <a href="Category:Gnaw" class="wikilink" title="Category:Gnaw">Category:Gnaw</a> <a href="Category:Infectious_Bite" class="wikilink" title="Category:Infectious Bite">Category:Infectious Bite</a> <a href="Category:Invictus" class="wikilink" title="Category:Invictus">Category:Invictus</a> <a href="Category:Spyderbite"
-  class="wikilink" title="Category:Spyderbite">Category:Spyderbite</a> <a href="Category:Tooth_for_Tooth" class="wikilink" title="Category:Tooth for Tooth">Category:Tooth for Tooth</a>'
+description: From Kelvin Shadewing's [Sound Pack 1.](http://www.kelvinshadewing.net/res/sounds)
 other_categories:
 - Spyderbite
 mime: application/ogg

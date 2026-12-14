@@ -1,12 +1,11 @@
 file: /files/Debian 240.gif
-kind: Technique Animation
-size: 240px
+kinds:
+- Technique Animation
+sizes:
+- 240px
 status: main
 license: CC-BY-SA-3.0
-description: 'by JaskRendix
-
-
-  <a href="Category:240px" class="wikilink" title="Category:240px">Category:240px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: by JaskRendix
 other_categories:
 - Used Technique Animation
 mime: image/gif

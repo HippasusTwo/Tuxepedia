@@ -1,16 +1,16 @@
 file: /files/Axylightl-back.png
 illustrates:
-- axolightl
-kind: Back Sprite
-size: 64px
+  monsters:
+  - axolightl
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Cavalcadeur
 license: CC-BY-SA-3.0
-description: 'By Cavalcadeur.
-
-
-  <a href="Category:Cavalcadeur" class="wikilink" title="Category:Cavalcadeur">Category:Cavalcadeur</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Axolightl" class="wikilink" title="Category:Axolightl">Category:Axolightl</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: By Cavalcadeur.
 mime: image/png
 bytes: 1920
 width: 64

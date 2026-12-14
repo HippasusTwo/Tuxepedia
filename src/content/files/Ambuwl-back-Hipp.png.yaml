@@ -1,8 +1,11 @@
 file: /files/Ambuwl-back-Hipp.png
 illustrates:
-- ambuwl
-kind: Back Sprite
-size: 64px
+  monsters:
+  - ambuwl
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
@@ -12,10 +15,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Adapted by Jaskrendix and HippasusTwo from the original sprite by Piacarrot.
-
-
-  <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Ambuwl" class="wikilink" title="Category:Ambuwl">Category:Ambuwl</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a>'
+  Adapted by Jaskrendix and HippasusTwo from the original sprite by Piacarrot.'
 mime: image/png
 bytes: 392
 width: 64

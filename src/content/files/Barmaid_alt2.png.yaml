@@ -1,18 +1,18 @@
 file: /files/Barmaid alt2.png
 illustrates:
-- barmaid
-kind: Front Sprite
-size: 64px
+  trainers:
+  - barmaid
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Jaskrendix
 - Superpowers Asset Packs
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: 'Recolored by Jaskrendix [Based on the Superpowers Barmaid](https://wiki.tuxemon.org/index.php?title=File:15.png)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Barmaid" class="wikilink" title="Category:Barmaid">Category:Barmaid</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Tamashihoshi" class="wikilink" title="Category:Tamashihoshi">Category:Tamashihoshi</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: Recolored by Jaskrendix [Based on the Superpowers Barmaid](https://wiki.tuxemon.org/index.php?title=File:15.png)
 mime: image/png
 bytes: 1532
 width: 64

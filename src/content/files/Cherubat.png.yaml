@@ -1,16 +1,16 @@
 file: /files/Cherubat.png
 illustrates:
-- cherubat
-kind: Front Sprite
-size: 64px
+  monsters:
+  - cherubat
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Cherubat" class="wikilink" title="Category:Cherubat">Category:Cherubat</a>'
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)'
 mime: image/png
 bytes: 1859
 width: 64

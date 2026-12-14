@@ -1,8 +1,11 @@
 file: /files/Bennie.png
 illustrates:
-- winger
-kind: Front Sprite
-size: 64px
+  trainers:
+  - winger
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - David Revoy
@@ -11,10 +14,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned from tnguyn606 by Sanglorian from [CC BY art by David Revoy](https://wiki.tuxemon.org/index.php?title=File:Handball-characters.png).
-
-
-  <a href="Category:tnguyn606" class="wikilink" title="Category:tnguyn606">Category:tnguyn606</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Winger" class="wikilink" title="Category:Winger">Category:Winger</a> <a href="Category:David_Revoy" class="wikilink" title="Category:David Revoy">Category:David Revoy</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+  Commissioned from tnguyn606 by Sanglorian from [CC BY art by David Revoy](https://wiki.tuxemon.org/index.php?title=File:Handball-characters.png).'
 mime: image/png
 bytes: 2030
 width: 64

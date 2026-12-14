@@ -850,49 +850,158 @@ collections:
       widget: file
     - name: illustrates
       label: Illustrates
-      hint: 'Monsters this file depicts. (Other pages: edit the list on GitHub for now.)'
-      widget: relation
-      collection: monsters
-      value_field: '{{slug}}'
-      search_fields:
-      - title
-      display_fields:
-      - title
-      multiple: true
+      hint: The pages this file shows. Pick from any of the lists below.
+      widget: object
       required: false
-    - name: kind
+      fields:
+      - name: monsters
+        label: Monsters
+        widget: relation
+        collection: monsters
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: items
+        label: Items
+        widget: relation
+        collection: items
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: techniques
+        label: Techniques
+        widget: relation
+        collection: techniques
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: trainers
+        label: Trainers
+        widget: relation
+        collection: trainers
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: characters
+        label: Characters
+        widget: relation
+        collection: characters
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: conditions
+        label: Conditions
+        widget: relation
+        collection: conditions
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: types
+        label: Types
+        widget: relation
+        collection: types
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: body_shapes
+        label: Body shapes
+        widget: relation
+        collection: body_shapes
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+      - name: environments
+        label: Environments
+        widget: relation
+        collection: environments
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
+    - name: kinds
       label: Kind
+      hint: Pick every kind that applies, e.g. both Art and Front Sprite.
       widget: select
+      multiple: true
       required: false
       options:
       - Front Sprite
       - Back Sprite
+      - Art
+      - Main Sprite
       - Face Sprite 1
       - Face Sprite 2
+      - Face Sprite
+      - Overland Sprite
       - Menu Sprite 1
       - Menu Sprite 2
       - Menu Sprite
-      - Face Sprite
-      - Overland Sprite
       - Other Sprite
-      - Main Sprite
-      - Art
       - Call
       - Technique Animation
       - Fusion Blank
       - Front Island
       - Back Island
       - Tilesheet
-    - name: other_kinds
-      label: Also counts as
-      hint: Further kinds, e.g. Art that is also a Front Sprite
-      widget: list
-      required: false
-    - name: size
+    - name: sizes
       label: Size
-      hint: e.g. 64px
-      widget: string
+      hint: Pick every size it's tagged with. Leave empty for art, calls and animations.
+      widget: select
+      multiple: true
       required: false
+      options:
+      - 7px
+      - 9px
+      - 12px
+      - 16px
+      - 18px
+      - 24px
+      - 32px
+      - 38px
+      - 48px
+      - 56px
+      - 64px
+      - 80px
+      - 96px
+      - 112px
+      - 128px
+      - 160px
+      - 240px
     - name: status
       label: Status
       hint: Main fills the slot on the page; Alternative goes under Variations
@@ -902,7 +1011,8 @@ collections:
       - main
       - alternative
     - name: variant
-      label: Colour variant
+      label: Variant
+      hint: Shows a variant of the monster (a regional colouring, sub-species, alternate form or shiny). Lists it on the Variant page (Category:Variant).
       widget: boolean
       required: false
     - name: credits

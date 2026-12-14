@@ -1,16 +1,16 @@
 file: /files/2-0 80px1.png
 illustrates:
-- toxiris
-kind: Back Sprite
-size: 80px
+  monsters:
+  - toxiris
+kinds:
+- Back Sprite
+sizes:
+- 80px
 status: main
 credits:
 - OPMon
 license: CC-BY-SA-3.0
-description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
-
-
-  <a href="Category:OPMon" class="wikilink" title="Category:OPMon">Category:OPMon</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:80px" class="wikilink" title="Category:80px">Category:80px</a> <a href="Category:Toxiris" class="wikilink" title="Category:Toxiris">Category:Toxiris</a>'
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
 mime: image/png
 bytes: 3119
 width: 80

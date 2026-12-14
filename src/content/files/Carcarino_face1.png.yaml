@@ -1,14 +1,14 @@
 file: /files/Carcarino face1.png
 illustrates:
-- carcarino
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - carcarino
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian. Based on the artwork by BrasioPkmn.
-
-
-  <a href="Category:Theedgeofart" class="wikilink" title="Category:Theedgeofart">Category:Theedgeofart</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Carcarino" class="wikilink" title="Category:Carcarino">Category:Carcarino</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+description: Commissioned by Sanglorian. Based on the artwork by BrasioPkmn.
 other_categories:
 - Theedgeofart
 mime: image/png

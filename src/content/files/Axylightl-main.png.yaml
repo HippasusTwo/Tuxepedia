@@ -1,15 +1,14 @@
 file: /files/Axylightl-main.png
 illustrates:
-- axolightl
-kind: Art
+  monsters:
+  - axolightl
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Axolightl" class="wikilink" title="Category:Axolightl">Category:Axolightl</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: By Leo.
 mime: image/png
 bytes: 102341
 width: 322

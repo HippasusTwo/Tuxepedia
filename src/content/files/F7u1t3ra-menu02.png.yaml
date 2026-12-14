@@ -1,16 +1,16 @@
 file: /files/F7u1t3ra-menu02.png
 illustrates:
-- f7u1t3ra
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - f7u1t3ra
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Mircea Kitsune
 license: CC-BY-SA-3.0
-description: 'Based on <a href="Fruitera" class="wikilink" title="Fruitera">Fruitera</a>.
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:F7u1t3ra" class="wikilink" title="Category:F7u1t3ra">Category:F7u1t3ra</a> <a href="Category:Mircea_Kitsune" class="wikilink" title="Category:Mircea Kitsune">Category:Mircea Kitsune</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>'
+description: Based on <a href="Fruitera" class="wikilink" title="Fruitera">Fruitera</a>.
 other_categories:
 - Glitch
 mime: image/png

@@ -1,12 +1,11 @@
 file: /files/Boxfont.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 status: main
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/boxfont)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:mold" class="wikilink" title="Category:mold">Category:mold</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/boxfont)'
 other_categories:
 - Mold
 mime: image/png

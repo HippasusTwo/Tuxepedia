@@ -1,13 +1,11 @@
 file: /files/Crest Fossil.png
-kind: Art
+kinds:
+- Art
 status: main
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Metesaur-and-Quetzalrockilus-659421858)
-
-
-  <a href="Category:Crest_Fossil" class="wikilink" title="Category:Crest Fossil">Category:Crest Fossil</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Metesaur-and-Quetzalrockilus-659421858)
 other_categories:
 - Crest Fossil
 mime: image/png

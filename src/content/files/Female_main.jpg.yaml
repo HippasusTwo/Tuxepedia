@@ -1,12 +1,13 @@
 file: /files/Female main.jpg
 illustrates:
-- desert_trainer
-kind: Art
+  trainers:
+  - desert_trainer
+kinds:
+- Art
 status: main
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Desert_Trainer" class="wikilink" title="Category:Desert Trainer">Category:Desert Trainer</a>
 mime: image/jpeg
 bytes: 64599
 width: 536

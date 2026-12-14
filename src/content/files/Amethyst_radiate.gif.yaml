@@ -1,15 +1,15 @@
 file: /files/Amethyst radiate.gif
 illustrates:
-- suplex
-- vorpal
-kind: Technique Animation
-size: 64px
+  techniques:
+  - suplex
+  - vorpal
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: 'by JaskRendix
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Vorpal" class="wikilink" title="Category:Vorpal">Category:Vorpal</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a> <a href="Category:Suplex" class="wikilink" title="Category:Suplex">Category:Suplex</a>'
+description: by JaskRendix
 other_categories:
 - Used Technique Animation
 mime: image/gif

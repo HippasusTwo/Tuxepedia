@@ -1,8 +1,11 @@
 file: /files/Cocrune back 64.png
 illustrates:
-- cocrune
-kind: Back Sprite
-size: 64px
+  monsters:
+  - cocrune
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Serpexnessie
@@ -13,10 +16,7 @@ description: '## Summary
   Adapted from the 80px sprite by Sanglorian
 
 
-  [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/58-60-Stonifly-Cocrune-Runesquito-666806337)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Cocrune" class="wikilink" title="Category:Cocrune">Category:Cocrune</a>'
+  [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/58-60-Stonifly-Cocrune-Runesquito-666806337)'
 mime: image/png
 bytes: 1539
 width: 64

@@ -1,17 +1,17 @@
 file: /files/Burrlock-menu01.png
 illustrates:
-- burrlock
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - burrlock
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Isaiah658
 - Jaskrendix
 license: CC0-1.0
-description: 'Adapted by Jaskrendix from [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:isaiah658" class="wikilink" title="Category:isaiah658">Category:isaiah658</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Burrlock" class="wikilink" title="Category:Burrlock">Category:Burrlock</a>'
+description: Adapted by Jaskrendix from [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
 mime: image/png
 bytes: 330
 width: 24

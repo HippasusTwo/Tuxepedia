@@ -1,13 +1,15 @@
 file: /files/43cd5a1630.png
 illustrates:
-- squabbit
-kind: Front Sprite
-size: 64px
+  monsters:
+  - squabbit
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - NikitaKurylev
 license: CC-BY-SA-3.0
-description: <a href="Category:NikitaKurylev" class="wikilink" title="Category:NikitaKurylev">Category:NikitaKurylev</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Squabbit" class="wikilink" title="Category:Squabbit">Category:Squabbit</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a>
 mime: image/png
 bytes: 1122
 width: 64

@@ -1,16 +1,16 @@
 file: /files/Cacaburr.png
 illustrates:
-- cacaburr
-kind: Front Sprite
-size: 64px
+  monsters:
+  - cacaburr
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Isaiah658
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:isaiah658" class="wikilink" title="Category:isaiah658">Category:isaiah658</a> <a href="Category:Cacaburr" class="wikilink" title="Category:Cacaburr">Category:Cacaburr</a>'
+description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)'
 mime: image/png
 bytes: 709
 width: 64

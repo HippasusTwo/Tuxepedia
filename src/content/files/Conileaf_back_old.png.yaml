@@ -1,16 +1,16 @@
 file: /files/Conileaf back old.png
 illustrates:
-- conileaf
-kind: Back Sprite
-size: 64px
+  monsters:
+  - conileaf
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0
-description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Conileaf" class="wikilink" title="Category:Conileaf">Category:Conileaf</a>'
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 mime: image/png
 bytes: 604
 width: 64

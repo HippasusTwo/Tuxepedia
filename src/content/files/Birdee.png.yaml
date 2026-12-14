@@ -1,16 +1,16 @@
 file: /files/Birdee.png
 illustrates:
-- birdee
-kind: Front Sprite
-size: 64px
+  monsters:
+  - birdee
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Isaiah658
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:isaiah658" class="wikilink" title="Category:isaiah658">Category:isaiah658</a> <a href="Category:Birdee" class="wikilink" title="Category:Birdee">Category:Birdee</a>'
+description: '[CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)'
 mime: image/png
 bytes: 600
 width: 64

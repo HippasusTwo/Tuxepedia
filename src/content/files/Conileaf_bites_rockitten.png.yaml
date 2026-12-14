@@ -1,16 +1,15 @@
 file: /files/Conileaf bites rockitten.png
 illustrates:
-- conileaf
-- rockitten
-kind: Art
+  monsters:
+  - conileaf
+  - rockitten
+kinds:
+- Art
 status: alternative
 credits:
 - Ultidonki
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Conileaf" class="wikilink" title="Category:Conileaf">Category:Conileaf</a> <a href="Category:Rockitten" class="wikilink" title="Category:Rockitten">Category:Rockitten</a> <a href="Category:Ultidonki" class="wikilink" title="Category:Ultidonki">Category:Ultidonki</a>'
+description: '## Summary'
 mime: image/png
 bytes: 926762
 width: 1000

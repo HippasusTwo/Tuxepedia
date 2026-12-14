@@ -1,15 +1,17 @@
 file: /files/Beluby-menu02.png
 illustrates:
-- beluby
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - beluby
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Caos-cepi
 - Jaskrendix
 - Piacarrot
 license: CC-BY-SA-3.0
-description: <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Beluby" class="wikilink" title="Category:Beluby">Category:Beluby</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Caos-cepi" class="wikilink" title="Category:Caos-cepi">Category:Caos-cepi</a>
 mime: image/png
 bytes: 535
 width: 24

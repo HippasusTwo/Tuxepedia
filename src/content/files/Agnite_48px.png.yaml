@@ -1,16 +1,16 @@
 file: /files/Agnite 48px.png
 illustrates:
-- agnite
-kind: Front Sprite
-size: 48px
+  monsters:
+  - agnite
+kinds:
+- Front Sprite
+sizes:
+- 48px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the sprite by Aviculor.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Agnite" class="wikilink" title="Category:Agnite">Category:Agnite</a> <a href="Category:48px" class="wikilink" title="Category:48px">Category:48px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Recoloured by Sanglorian from the sprite by Aviculor.
 mime: image/png
 bytes: 1033
 width: 48

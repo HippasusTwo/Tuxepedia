@@ -1,13 +1,15 @@
 file: /files/8UiX0Wa.png
 illustrates:
-- allagon
-kind: Back Sprite
-size: 64px
+  monsters:
+  - allagon
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Chickenshowman
 license: CC-BY-SA-3.0
-description: <a href="Category:Allagon" class="wikilink" title="Category:Allagon">Category:Allagon</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Chickenshowman" class="wikilink" title="Category:Chickenshowman">Category:Chickenshowman</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 519
 width: 64

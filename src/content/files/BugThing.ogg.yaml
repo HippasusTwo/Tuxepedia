@@ -1,15 +1,14 @@
 file: /files/BugThing.ogg
 illustrates:
-- boxorox
-- galnec
-- rooksand
-kind: Call
+  monsters:
+  - boxorox
+  - galnec
+  - rooksand
+kinds:
+- Call
 status: main
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Boxorox" class="wikilink" title="Category:Boxorox">Category:Boxorox</a> <a href="Category:Galnec" class="wikilink" title="Category:Galnec">Category:Galnec</a> <a href="Category:Rooksand" class="wikilink" title="Category:Rooksand">Category:Rooksand</a>'
+description: '## Summary'
 mime: application/ogg
 bytes: 18551
 width: 0

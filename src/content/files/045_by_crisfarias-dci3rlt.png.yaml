@@ -1,15 +1,14 @@
 file: /files/045 by crisfarias-dci3rlt.png
 illustrates:
-- apeoro
-kind: Art
+  monsters:
+  - apeoro
+kinds:
+- Art
 status: main
 credits:
 - CrisFarias
 license: CC-BY-SA-3.0
-description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Apeoro" class="wikilink" title="Category:Apeoro">Category:Apeoro</a> <a href="Category:CrisFarias" class="wikilink" title="Category:CrisFarias">Category:CrisFarias</a>'
+description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)'
 mime: image/png
 bytes: 828053
 width: 1392

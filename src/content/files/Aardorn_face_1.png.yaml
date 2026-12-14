@@ -1,17 +1,17 @@
 file: /files/Aardorn face 1.png
 illustrates:
-- aardorn
-- aardpill
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - aardorn
+  - aardpill
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Tweaked by Sanglorian from front sprite by Magic-Purple-Hermit.
-
-
-  <a href="Category:Aardorn" class="wikilink" title="Category:Aardorn">Category:Aardorn</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Magic-Purple-Hermit" class="wikilink" title="Category:Magic-Purple-Hermit">Category:Magic-Purple-Hermit</a> <a href="Category:Aardpill" class="wikilink" title="Category:Aardpill">Category:Aardpill</a>'
+description: Tweaked by Sanglorian from front sprite by Magic-Purple-Hermit.
 other_categories:
 - Magic-Purple-Hermit
 mime: image/png

@@ -1,15 +1,15 @@
 file: /files/Chicken white v1 0 by diarandor-dbunq9g.gif
 illustrates:
-- birdling
-- hatchling
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - birdling
+  - hatchling
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 license: CC-BY-SA-4.0
-description: '[CC BY-SA 4.0 on OGA](https://opengameart.org/content/solarus-chicken)
-
-
-  <a href="Category:Diarandor" class="wikilink" title="Category:Diarandor">Category:Diarandor</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Birdling" class="wikilink" title="Category:Birdling">Category:Birdling</a> <a href="Category:Hatchling" class="wikilink" title="Category:Hatchling">Category:Hatchling</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC BY-SA 4.0 on OGA](https://opengameart.org/content/solarus-chicken)'
 other_categories:
 - Diarandor
 mime: image/gif

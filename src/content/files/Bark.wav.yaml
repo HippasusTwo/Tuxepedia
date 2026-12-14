@@ -1,21 +1,20 @@
 file: /files/Bark.wav
 illustrates:
-- anu
-- eskipup
-- houndice
-- ned
-- ruffalo
-- shammer
-- wolffsky
-kind: Call
+  monsters:
+  - anu
+  - eskipup
+  - houndice
+  - ned
+  - ruffalo
+  - shammer
+  - wolffsky
+kinds:
+- Call
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
-description: 'CC0
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Shammer" class="wikilink" title="Category:Shammer">Category:Shammer</a> <a href="Category:Anu" class="wikilink" title="Category:Anu">Category:Anu</a> <a href="Category:Houndice" class="wikilink" title="Category:Houndice">Category:Houndice</a> <a href="Category:Eskipup" class="wikilink" title="Category:Eskipup">Category:Eskipup</a> <a href="Category:Ned" class="wikilink" title="Category:Ned">Category:Ned</a> <a href="Category:Ruffalo" class="wikilink" title="Category:Ruffalo">Category:Ruffalo</a> <a href="Category:Wolffsky" class="wikilink" title="Category:Wolffsky">Category:Wolffsky</a>'
+description: CC0
 mime: audio/wav
 bytes: 61804
 width: 0

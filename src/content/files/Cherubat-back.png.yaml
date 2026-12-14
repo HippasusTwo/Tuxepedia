@@ -1,17 +1,17 @@
 file: /files/Cherubat-back.png
 illustrates:
-- cherubat
-kind: Back Sprite
-size: 64px
+  monsters:
+  - cherubat
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Cherubat" class="wikilink" title="Category:Cherubat">Category:Cherubat</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/49-Cherubat-666023537)
 mime: image/png
 bytes: 1293
 width: 64

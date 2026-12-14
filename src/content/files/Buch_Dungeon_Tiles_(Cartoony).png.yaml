@@ -1,11 +1,10 @@
 file: /files/Buch Dungeon Tiles (Cartoony).png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 license: CC-BY-3.0
-description: '[CC BY 3.0 on OGA](http://opengameart.org/content/a-cute-dungeon)
-
-
-  <a href="Category:Buch" class="wikilink" title="Category:Buch">Category:Buch</a> <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a>'
+description: '[CC BY 3.0 on OGA](http://opengameart.org/content/a-cute-dungeon)'
 other_categories:
 - Buch
 mime: image/png

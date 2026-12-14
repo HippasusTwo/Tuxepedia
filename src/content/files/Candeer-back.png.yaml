@@ -1,18 +1,18 @@
 file: /files/Candeer-back.png
 illustrates:
-- candeer
-kind: Back Sprite
-size: 64px
+  monsters:
+  - candeer
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - JustinNuggets
 - Piacarrot
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot.
-
-
-  <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:JustinNuggets" class="wikilink" title="Category:JustinNuggets">Category:JustinNuggets</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Candeer" class="wikilink" title="Category:Candeer">Category:Candeer</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a>'
+description: Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot.
 mime: image/png
 bytes: 708
 width: 64

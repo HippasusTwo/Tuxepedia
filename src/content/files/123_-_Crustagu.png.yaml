@@ -1,15 +1,14 @@
 file: /files/123 - Crustagu.png
 illustrates:
-- crustagu
-kind: Art
+  monsters:
+  - crustagu
+kinds:
+- Art
 status: main
 credits:
 - BrasioPkmn
 license: CC-BY-SA-4.0
-description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)
-
-
-  <a href="Category:Crustagu" class="wikilink" title="Category:Crustagu">Category:Crustagu</a> <a href="Category:BrasioPkmn" class="wikilink" title="Category:BrasioPkmn">Category:BrasioPkmn</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)'
 mime: image/png
 bytes: 1637296
 width: 3000

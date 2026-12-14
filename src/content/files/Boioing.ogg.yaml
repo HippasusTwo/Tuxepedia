@@ -1,13 +1,11 @@
 file: /files/Boioing.ogg
-kind: Call
+kinds:
+- Call
 status: main
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0
-description: 'From Kelvin Shadewing''s [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a>'
+description: From Kelvin Shadewing's [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
 mime: application/ogg
 bytes: 12457
 width: 0

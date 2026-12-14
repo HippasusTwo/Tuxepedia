@@ -1,10 +1,12 @@
 file: /files/10 2.png
 illustrates:
-- sphake
-kind: Art
-other_kinds:
+  monsters:
+  - sphake
+kinds:
+- Art
 - Front Sprite
-size: 128px
+sizes:
+- 128px
 status: main
 credits:
 - Georg Eckert
@@ -30,10 +32,7 @@ description: 'This work is published under Creative-Commons-BY-SA-4.0
   `to do is allowed, just contact me ;)`
 
 
-  If redistributing, you must always include this document and add the link, given above.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Sphake" class="wikilink" title="Category:Sphake">Category:Sphake</a> <a href="Category:128px" class="wikilink" title="Category:128px">Category:128px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+  If redistributing, you must always include this document and add the link, given above.'
 mime: image/png
 bytes: 2035
 width: 128

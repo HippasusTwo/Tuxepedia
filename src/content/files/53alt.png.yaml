@@ -1,15 +1,14 @@
 file: /files/53alt.png
 illustrates:
-- moloch
-kind: Art
+  monsters:
+  - moloch
+kinds:
+- Art
 status: alternative
 credits:
 - Extyrannomon
 license: CC-BY-SA-3.0
-description: 'Art by milo moore, from designs by <a href="Leo" class="wikilink" title="Leo">Leo</a> and <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a>. Under CC BY-SA.
-
-
-  <a href="Category:extyrannomon" class="wikilink" title="Category:extyrannomon">Category:extyrannomon</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Moloch" class="wikilink" title="Category:Moloch">Category:Moloch</a>'
+description: Art by milo moore, from designs by <a href="Leo" class="wikilink" title="Leo">Leo</a> and <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a>. Under CC BY-SA.
 mime: image/png
 bytes: 267742
 width: 715

@@ -1,15 +1,14 @@
 file: /files/Ddzhosm-5acbfd0a-58b0-4124-af54-f50a7293f038.png
 illustrates:
-- saurchin
-kind: Art
+  monsters:
+  - saurchin
+kinds:
+- Art
 status: main
 credits:
 - PandiRocks-17
 license: CC-BY-SA-3.0
-description: '[Commissioned by Sanglorian](https://www.deviantart.com/pandirocks-17/art/Commission-Poinchin-and-Saurchin-845672734)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:PandiRocks-17" class="wikilink" title="Category:PandiRocks-17">Category:PandiRocks-17</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Saurchin" class="wikilink" title="Category:Saurchin">Category:Saurchin</a>'
+description: '[Commissioned by Sanglorian](https://www.deviantart.com/pandirocks-17/art/Commission-Poinchin-and-Saurchin-845672734)'
 mime: image/png
 bytes: 229634
 width: 1000

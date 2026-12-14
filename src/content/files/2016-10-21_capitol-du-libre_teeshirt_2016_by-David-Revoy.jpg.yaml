@@ -1,7 +1,9 @@
 file: /files/2016-10-21 capitol-du-libre teeshirt 2016 by-David-Revoy.jpg
 illustrates:
-- tux
-kind: Art
+  monsters:
+  - tux
+kinds:
+- Art
 status: main
 credits:
 - David Revoy
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: 'CC BY, by David Revoy for the Capitol du Libre conference. [Source](http://www.peppercarrot.com/en/static6/sources&page=other)
 
 
-  Konqi \[KDE\], by Tyson Tan Suzanne \[Blender\] by SLiD3 Tux \[Linux\] by Larry Ewing Carrot \[Pepper & Carrot\] by David Revoy
-
-
-  <a href="Category:Unidentified_Monster" class="wikilink" title="Category:Unidentified Monster">Category:Unidentified Monster</a> <a href="Category:Tux" class="wikilink" title="Category:Tux">Category:Tux</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:David_Revoy" class="wikilink" title="Category:David Revoy">Category:David Revoy</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Based_on_open_source_mascots" class="wikilink" title="Category:Based on open source mascots">Category:Based on open source mascots</a>'
+  Konqi \[KDE\], by Tyson Tan Suzanne \[Blender\] by SLiD3 Tux \[Linux\] by Larry Ewing Carrot \[Pepper & Carrot\] by David Revoy'
 other_categories:
 - Based on open source mascots
 - Unidentified Monster

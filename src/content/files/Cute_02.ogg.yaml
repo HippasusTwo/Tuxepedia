@@ -1,15 +1,14 @@
 file: /files/Cute 02.ogg
 illustrates:
-- pharfan
-kind: Call
+  monsters:
+  - pharfan
+kinds:
+- Call
 status: main
 credits:
 - Rubberduck
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/users/rubberduck)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:rubberduck" class="wikilink" title="Category:rubberduck">Category:rubberduck</a> <a href="Category:Pharfan" class="wikilink" title="Category:Pharfan">Category:Pharfan</a>'
+description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 21644
 width: 0

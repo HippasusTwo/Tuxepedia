@@ -1,18 +1,18 @@
 file: /files/Carcharock-menu01.png
 illustrates:
-- carcharock
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - carcharock
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Jaskrendix
 - JustinNuggets
 - Piacarrot
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot. Adapted by Jaskrendix.
-
-
-  <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:JustinNuggets" class="wikilink" title="Category:JustinNuggets">Category:JustinNuggets</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Carcharock" class="wikilink" title="Category:Carcharock">Category:Carcharock</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a>'
+description: Recoloured by Sanglorian from the original sprite by JustinNuggets and Piacarrot. Adapted by Jaskrendix.
 mime: image/png
 bytes: 584
 width: 24

@@ -1,0 +1,79 @@
+---
+// Item page (Template:Item).
+import { markdown, wikiHref } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import StatsBox from '../../components/StatsBox.astro';
+import FileGallery from '../../components/FileGallery.astro';
+import LangTable from '../../components/LangTable.astro';
+import NeedsFixing from '../../components/NeedsFixing.astro';
+import { allItems, mainSprite, mainArt, url, linker, contributorUrl, slugify, filesWhere } from '../../lib/wiki';
+import FilesFor from '../../components/FilesFor.astro';
+import { getCollection } from 'astro:content';
+import LastEdited from '../../components/LastEdited.astro';
+import { needsFixing } from '../../lib/slots';
+
+export async function getStaticPaths() {
+  const is = await allItems();
+  return is.map((it) => ({ params: { slug: it.id }, props: { it } }));
+}
+const { it } = Astro.props;
+const d = it.data;
+const md = await markdown();
+const spyderHref = await wikiHref('The Spyder in the Cathedral');
+const effect = await linker('effects');
+const people = new Set((await getCollection('contributors')).map((c) => c.id));
+const yesno = (v?: boolean | null) => (v == null ? '' : v ? 'yes' : 'no');
+const edit = url(`/admin/#/collections/items/entries/${it.id}`);
+const otherArt = await filesWhere(it.id, ['Art', 'Alternative']);
+const altSprites = await filesWhere(it.id, ['Main Sprite', 'Alternative']);
+// A section's heading is shown only when the section has something in it.
+const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+
+---
+<Base title={d.title} description={d.description ?? undefined} image={mainArt(it) ?? mainSprite(it)}>
+  <h1>{d.title}</h1>
+  <NeedsFixing items={needsFixing('items', it)} edit={edit} />
+
+  <StatsBox title={d.title}
+    images={[{ src: mainSprite(it), alt: `${d.title} sprite` }, { src: mainArt(it), alt: `${d.title} art` }]}
+    rows={[
+      ['ID', d.txmn_id],
+      ['Item Category', d.item_category.map((c) => ({ title: c, href: url(`/items/#${c.toLowerCase().replace(/[^a-z]+/g, '-')}`) }))],
+      ['Effects', d.effects.map((e) => ({ title: e, href: effect(e)?.href }))],
+      ['Target', d.target.join(', ')],
+      ['Standard Retail Price', d.cost],
+      ['Type', d.type],
+      ['Requirements', d.requirements],
+      ['Usable In', d.usable_in.join(', ')],
+      ['Description', d.description],
+      ['Consumable?', yesno(d.consumable)],
+      ['Key Item?', yesno(d.key_item)],
+      ['Sources', d.sources.map((s) => ({ title: s, href: people.has(slugify(s)) ? contributorUrl(slugify(s)) : undefined }))],
+      ['Source Explanation', d.source_explanation ? { html: md.inline(d.source_explanation) } : ''],
+      ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
+    ]} />
+
+  <Fragment set:html={md(it.body)} />
+
+  {nonEmpty(d.spyder_campaign) && <><h2>In Game</h2>
+  <h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>
+  <Fragment set:html={md(d.spyder_campaign)} /></>}
+
+  {otherArt.length + altSprites.length > 0 && <h2>Variations</h2>}
+  <FileGallery files={otherArt} intro="Other art" />
+  <FileGallery files={altSprites} intro="Alternative sprites" format="list" />
+
+  <LangTable translations={d.translations} languages={[['es', 'Spanish']]} columns={[['name', 'Name'], ['description', 'Description']]} />
+
+  <PageCategories body={it.body} />
+  <footer class="page-meta muted">
+    <FilesFor id={it.id} title={d.title} />
+    {d.contributors.length > 0 && <> · Edited on the old wiki by {d.contributors.join(', ')}</>}
+    · <a href={edit}>Edit this page</a>
+  <div class="last-edited"><LastEdited file={it.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
+</style>

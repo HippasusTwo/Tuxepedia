@@ -1,17 +1,17 @@
 file: /files/Blasdoor-menu01.png
 illustrates:
-- blasdoor
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - blasdoor
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/47-48-Woodoor-Blasdoor-666023229)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Blasdoor" class="wikilink" title="Category:Blasdoor">Category:Blasdoor</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/47-48-Woodoor-Blasdoor-666023229)
 mime: image/png
 bytes: 13446
 width: 24

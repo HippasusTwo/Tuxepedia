@@ -1,15 +1,17 @@
 file: /files/Brewdin front 64.png
 illustrates:
-- brewdin
-kind: Front Sprite
-size: 64px
+  monsters:
+  - brewdin
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Kyu
 - Lejun
 - Sanglorian
 license: CC-BY-SA-3.0
-description: <a href="Category:Brewdin" class="wikilink" title="Category:Brewdin">Category:Brewdin</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Lejun" class="wikilink" title="Category:Lejun">Category:Lejun</a> <a href="Category:Kyu" class="wikilink" title="Category:Kyu">Category:Kyu</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>
 mime: image/png
 bytes: 759
 width: 64

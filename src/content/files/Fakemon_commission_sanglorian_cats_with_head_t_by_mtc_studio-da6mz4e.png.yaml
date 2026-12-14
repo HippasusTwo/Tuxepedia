@@ -1,8 +1,10 @@
 file: /files/Fakemon commission sanglorian cats with head t by mtc studio-da6mz4e.png
 illustrates:
-- memnomnom
-- miaownolith
-kind: Art
+  monsters:
+  - memnomnom
+  - miaownolith
+kinds:
+- Art
 status: alternative
 credits:
 - MTC-Studio
@@ -10,10 +12,7 @@ license: CC-BY-SA-3.0
 description: 'Commissioned by Sanglorian from MTC-Studio under CC BY-SA.
 
 
-  <http://mtc-studio.deviantart.com/art/Commission-sanglorian-1-615811406>
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Memnomnom" class="wikilink" title="Category:Memnomnom">Category:Memnomnom</a> <a href="Category:Miaownolith" class="wikilink" title="Category:Miaownolith">Category:Miaownolith</a> <a href="Category:MTC-Studio" class="wikilink" title="Category:MTC-Studio">Category:MTC-Studio</a>'
+  <http://mtc-studio.deviantart.com/art/Commission-sanglorian-1-615811406>'
 mime: image/png
 bytes: 338548
 width: 1556

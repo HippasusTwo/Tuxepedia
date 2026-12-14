@@ -1,17 +1,17 @@
 file: /files/Conileaf-front.png
 illustrates:
-- conileaf
-kind: Front Sprite
-size: 64px
+  monsters:
+  - conileaf
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Catch Challenger
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Redone by Sanglorian, I believe?
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Conileaf" class="wikilink" title="Category:Conileaf">Category:Conileaf</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Redone by Sanglorian, I believe?
 mime: image/png
 bytes: 815
 width: 64

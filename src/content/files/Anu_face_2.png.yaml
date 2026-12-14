@@ -1,17 +1,17 @@
 file: /files/Anu face 2.png
 illustrates:
-- anu
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - anu
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Princess-phoenix
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from a sprite by princess-phoenix.
-
-
-  <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Anu" class="wikilink" title="Category:Anu">Category:Anu</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a>'
+description: Adapted by Sanglorian from a sprite by princess-phoenix.
 mime: image/png
 bytes: 9495
 width: 24

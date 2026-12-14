@@ -1,17 +1,17 @@
 file: /files/Beenstalker-back.png
 illustrates:
-- beenstalker
-kind: Back Sprite
-size: 64px
+  monsters:
+  - beenstalker
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Levaine
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Sprited by Sanglorian from the front sprite by Levaine.
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Beenstalker" class="wikilink" title="Category:Beenstalker">Category:Beenstalker</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Sprited by Sanglorian from the front sprite by Levaine.
 mime: image/png
 bytes: 3088
 width: 64

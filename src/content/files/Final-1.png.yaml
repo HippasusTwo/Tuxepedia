@@ -1,10 +1,10 @@
 file: /files/Final-1.png
-kind: Art
+kinds:
+- Art
 status: alternative
 credits:
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Unidentified_Monster" class="wikilink" title="Category:Unidentified Monster">Category:Unidentified Monster</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a>
 other_categories:
 - Unidentified Monster
 mime: image/png

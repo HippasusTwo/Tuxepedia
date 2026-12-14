@@ -1,13 +1,12 @@
 file: /files/Cairfrey art.png
 illustrates:
-- cairfrey
-kind: Art
+  monsters:
+  - cairfrey
+kinds:
+- Art
 status: main
 license: CC-BY-SA-3.0
-description: 'Commissioned from TheOwl724 by Sanglorian
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Cairfrey" class="wikilink" title="Category:Cairfrey">Category:Cairfrey</a> <a href="Category:TheOwl724" class="wikilink" title="Category:TheOwl724">Category:TheOwl724</a>'
+description: Commissioned from TheOwl724 by Sanglorian
 other_categories:
 - TheOwl724
 mime: image/png

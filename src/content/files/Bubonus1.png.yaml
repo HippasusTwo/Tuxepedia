@@ -1,15 +1,14 @@
 file: /files/Bubonus1.png
 illustrates:
-- bubonus
-kind: Art
+  monsters:
+  - bubonus
+kinds:
+- Art
 status: main
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Bubonus-676276633)
-
-
-  <a href="Category:Bubonus" class="wikilink" title="Category:Bubonus">Category:Bubonus</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Bubonus-676276633)
 mime: image/png
 bytes: 1123255
 width: 1304

@@ -1,16 +1,16 @@
 file: /files/Altie-face2.png
 illustrates:
-- altie
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - altie
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: alternative
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from a sprite by tamashihoshi
-
-
-  <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Altie" class="wikilink" title="Category:Altie">Category:Altie</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+description: Adapted by Sanglorian from a sprite by tamashihoshi
 mime: image/png
 bytes: 409
 width: 24

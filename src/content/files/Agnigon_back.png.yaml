@@ -1,16 +1,16 @@
 file: /files/Agnigon back.png
 illustrates:
-- agnigon
-kind: Back Sprite
-size: 64px
+  monsters:
+  - agnigon
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Based on the front sprite by Levaine.
-
-
-  <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Agnigon" class="wikilink" title="Category:Agnigon">Category:Agnigon</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: Based on the front sprite by Levaine.
 mime: image/png
 bytes: 1939
 width: 64

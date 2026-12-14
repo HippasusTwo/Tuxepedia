@@ -1,15 +1,14 @@
 file: /files/Commission dandycub by slickedbackartisan dd3w1v3.png
 illustrates:
-- dandicub
-kind: Art
+  monsters:
+  - dandicub
+kinds:
+- Art
 status: alternative
 credits:
 - SlickedbackArtisan
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Dandicub" class="wikilink" title="Category:Dandicub">Category:Dandicub</a> <a href="Category:slickedbackArtisan" class="wikilink" title="Category:slickedbackArtisan">Category:slickedbackArtisan</a>'
+description: Commissioned by Sanglorian.
 mime: image/png
 bytes: 488963
 width: 2104

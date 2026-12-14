@@ -1,14 +1,14 @@
 file: /files/Bubbleattack.gif
 illustrates:
-- bubbles
-kind: Technique Animation
-size: 64px
+  techniques:
+  - bubbles
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Bubbles" class="wikilink" title="Category:Bubbles">Category:Bubbles</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '## Summary'
 mime: image/gif
 bytes: 1638
 width: 64

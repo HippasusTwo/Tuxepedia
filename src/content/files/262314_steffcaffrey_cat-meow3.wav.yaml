@@ -1,18 +1,17 @@
 file: /files/262314 steffcaffrey cat-meow3.wav
 illustrates:
-- cateye
-- dandicub
-- memnomnom
-- pantherafira
-- propellercat
-- rockitten
-kind: Call
+  monsters:
+  - cateye
+  - dandicub
+  - memnomnom
+  - pantherafira
+  - propellercat
+  - rockitten
+kinds:
+- Call
 status: main
 license: CC0-1.0
-description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262314/)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:steffcaffrey" class="wikilink" title="Category:steffcaffrey">Category:steffcaffrey</a> <a href="Category:Cateye" class="wikilink" title="Category:Cateye">Category:Cateye</a> <a href="Category:Rockitten" class="wikilink" title="Category:Rockitten">Category:Rockitten</a> <a href="Category:Propellercat" class="wikilink" title="Category:Propellercat">Category:Propellercat</a> <a href="Category:Memnomnom" class="wikilink" title="Category:Memnomnom">Category:Memnomnom</a> <a href="Category:Dandicub" class="wikilink" title="Category:Dandicub">Category:Dandicub</a> <a href="Category:Pantherafira" class="wikilink" title="Category:Pantherafira">Category:Pantherafira</a>'
+description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262314/)'
 other_categories:
 - Steffcaffrey
 mime: audio/wav

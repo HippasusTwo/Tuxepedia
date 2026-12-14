@@ -1,8 +1,11 @@
 file: /files/Cobarett 96x96 Front.png
 illustrates:
-- cobarett
-kind: Front Sprite
-size: 96px
+  monsters:
+  - cobarett
+kinds:
+- Front Sprite
+sizes:
+- 96px
 status: alternative
 credits:
 - Princess-phoenix
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Cobarett" class="wikilink" title="Category:Cobarett">Category:Cobarett</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a>'
+  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)'
 mime: image/png
 bytes: 1232
 width: 96

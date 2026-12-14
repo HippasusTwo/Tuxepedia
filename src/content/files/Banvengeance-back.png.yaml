@@ -1,18 +1,18 @@
 file: /files/Banvengeance-back.png
 illustrates:
-- banvengeance
-kind: Back Sprite
-size: 64px
+  monsters:
+  - banvengeance
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
 - Jaskrendix
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix originally, then HippasusTwo.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a> <a href="Category:Banvengeance" class="wikilink" title="Category:Banvengeance">Category:Banvengeance</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: Adapted by Jaskrendix originally, then HippasusTwo.
 mime: image/png
 bytes: 1023
 width: 64

@@ -1,9 +1,9 @@
 file: /files/360443 josepharaoh99 robotic-bird.mp3
-kind: Call
+kinds:
+- Call
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0
-description: <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a>
 mime: audio/mpeg
 bytes: 16717
 width: 0

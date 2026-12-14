@@ -1,16 +1,16 @@
 file: /files/20241104075002Shammer-back.png
 illustrates:
-- shammer
-kind: Back Sprite
-size: 64px
+  monsters:
+  - shammer
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Shammer" class="wikilink" title="Category:Shammer">Category:Shammer</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: '## Summary'
 mime: image/png
 bytes: 934
 width: 64

@@ -1,8 +1,11 @@
 file: /files/Buttereye-front.png
 illustrates:
-- buttereye
-kind: Front Sprite
-size: 64px
+  monsters:
+  - buttereye
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
@@ -52,10 +55,7 @@ description: '**Original**
   [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
 
 
-  Adapted by Jaskrendix.
-
-
-  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Buttereye" class="wikilink" title="Category:Buttereye">Category:Buttereye</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+  Adapted by Jaskrendix.'
 mime: image/png
 bytes: 5950
 width: 64

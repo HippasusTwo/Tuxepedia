@@ -1,14 +1,14 @@
 file: /files/Diehard 2.png
 illustrates:
-- diehard
-kind: Main Sprite
-size: 16px
+  conditions:
+  - diehard
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: main
 license: CC-BY-SA-3.0
-description: '[CC BY on OGA](https://opengameart.org/content/2d-static-spritesicons)
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Diehard" class="wikilink" title="Category:Diehard">Category:Diehard</a> <a href="Category:Angrymeteor" class="wikilink" title="Category:Angrymeteor">Category:Angrymeteor</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC BY on OGA](https://opengameart.org/content/2d-static-spritesicons)'
 other_categories:
 - Angrymeteor
 mime: image/png

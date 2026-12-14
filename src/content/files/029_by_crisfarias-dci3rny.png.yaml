@@ -1,15 +1,14 @@
 file: /files/029 by crisfarias-dci3rny.png
 illustrates:
-- samurepple
-kind: Art
+  monsters:
+  - samurepple
+kinds:
+- Art
 status: main
 credits:
 - CrisFarias
 license: CC-BY-SA-3.0
-description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Samurepple" class="wikilink" title="Category:Samurepple">Category:Samurepple</a> <a href="Category:CrisFarias" class="wikilink" title="Category:CrisFarias">Category:CrisFarias</a>'
+description: '[Purchased by Sanglorian](https://www.deviantart.com/crisfarias/art/Fakemon-Auction-749152782)'
 mime: image/png
 bytes: 631886
 width: 1776

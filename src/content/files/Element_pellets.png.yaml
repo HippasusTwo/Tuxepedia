@@ -1,8 +1,11 @@
 file: /files/Element pellets.png
 illustrates:
-- element_pellet
-kind: Main Sprite
-size: 24px
+  items:
+  - element_pellet
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: main
 credits:
 - Sanglorian
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Adapted by Sanglorian from [CC BY](https://opengameart.org/content/oceans-icons)
-
-
-  <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Ocean" class="wikilink" title="Category:Ocean">Category:Ocean</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Element_Pellet" class="wikilink" title="Category:Element Pellet">Category:Element Pellet</a>'
+  Adapted by Sanglorian from [CC BY](https://opengameart.org/content/oceans-icons)'
 other_categories:
 - Ocean
 mime: image/png

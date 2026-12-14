@@ -1,15 +1,14 @@
 file: /files/Diamond.png
 illustrates:
-- raise_armor
-kind: Art
+  items:
+  - raise_armor
+kinds:
+- Art
 status: main
 credits:
 - MELLE
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/fantasy-crystal-set)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:MELLE" class="wikilink" title="Category:MELLE">Category:MELLE</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Raise_Armor" class="wikilink" title="Category:Raise Armor">Category:Raise Armor</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/fantasy-crystal-set)'
 mime: image/png
 bytes: 63501
 width: 293

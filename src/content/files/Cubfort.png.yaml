@@ -1,15 +1,14 @@
 file: /files/Cubfort.png
 illustrates:
-- cubfort
-kind: Art
+  monsters:
+  - cubfort
+kinds:
+- Art
 status: main
 credits:
 - Fauxlens
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian from [fauxlens'' sale](http://fauxlens.deviantart.com/art/Fauxlens-Fakemon-Sale-I-ALL-SOLD-628429321). Licensed under Creative Commons Attribution-ShareAlike 4.0 (Unported). Please credit fauxlens and link to their deviantart page.
-
-
-  <a href="Category:Cubfort" class="wikilink" title="Category:Cubfort">Category:Cubfort</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:fauxlens" class="wikilink" title="Category:fauxlens">Category:fauxlens</a>'
+description: Purchased by Sanglorian from [fauxlens' sale](http://fauxlens.deviantart.com/art/Fauxlens-Fakemon-Sale-I-ALL-SOLD-628429321). Licensed under Creative Commons Attribution-ShareAlike 4.0 (Unported). Please credit fauxlens and link to their deviantart page.
 mime: image/png
 bytes: 242643
 width: 748

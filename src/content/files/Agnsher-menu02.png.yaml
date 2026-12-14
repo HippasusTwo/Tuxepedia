@@ -1,8 +1,11 @@
 file: /files/Agnsher-menu02.png
 illustrates:
-- agnsher
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - agnsher
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Aviculor
@@ -11,10 +14,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Adapted by HippasusTwo from a sprite by <a href="aviculor" class="wikilink" title="aviculor">aviculor</a>
-
-
-  <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Agnsher" class="wikilink" title="Category:Agnsher">Category:Agnsher</a> <a href="Category:Aviculor" class="wikilink" title="Category:Aviculor">Category:Aviculor</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  Adapted by HippasusTwo from a sprite by <a href="aviculor" class="wikilink" title="aviculor">aviculor</a>'
 mime: image/png
 bytes: 415
 width: 24

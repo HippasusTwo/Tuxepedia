@@ -1,15 +1,14 @@
 file: /files/Cultist red.gif
-kind: Overland Sprite
-size: 16px
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Jaskrendix
 - Svetlana Kushnariova
 license: CC-BY-SA-3.0
-description: 'resized by Jaskrendix(cultist) [CC BY on OGA](https://opengameart.org/content/24x32-characters-16x16-tiles) credit me as Svetlana Kushnariova and give my email address, lana-chan@yandex.ru
-
-
-  <a href="Category:Svetlana_Kushnariova" class="wikilink" title="Category:Svetlana Kushnariova">Category:Svetlana Kushnariova</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: resized by Jaskrendix(cultist) [CC BY on OGA](https://opengameart.org/content/24x32-characters-16x16-tiles) credit me as Svetlana Kushnariova and give my email address, lana-chan@yandex.ru
 mime: image/gif
 bytes: 2719
 width: 16

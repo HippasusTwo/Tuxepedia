@@ -1,16 +1,16 @@
 file: /files/Festering.png
 illustrates:
-- festering
-kind: Main Sprite
-size: 16px
+  conditions:
+  - festering
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Sanglorian
 license: CC0-1.0
-description: 'Adapted by Sanglorian from [CC0 on OGA](https://opengameart.org/content/various-icons)
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Festering" class="wikilink" title="Category:Festering">Category:Festering</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:qubodup" class="wikilink" title="Category:qubodup">Category:qubodup</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted by Sanglorian from [CC0 on OGA](https://opengameart.org/content/various-icons)
 other_categories:
 - Qubodup
 mime: image/png

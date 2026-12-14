@@ -1,16 +1,15 @@
 file: /files/Bug 05.ogg
 illustrates:
-- marvillar
-- spighter
-kind: Call
+  monsters:
+  - marvillar
+  - spighter
+kinds:
+- Call
 status: main
 credits:
 - Rubberduck
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/users/rubberduck)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:rubberduck" class="wikilink" title="Category:rubberduck">Category:rubberduck</a> <a href="Category:Spighter" class="wikilink" title="Category:Spighter">Category:Spighter</a> <a href="Category:Marvillar" class="wikilink" title="Category:Marvillar">Category:Marvillar</a>'
+description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 17856
 width: 0

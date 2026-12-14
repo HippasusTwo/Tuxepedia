@@ -1,8 +1,11 @@
 file: /files/Cairfrey walking-Sheet.gif
 illustrates:
-- cairfrey
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - cairfrey
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Lanea Zimmerman
@@ -11,10 +14,7 @@ license: CC-BY-3.0
 description: 'Adapted by Sanglorian from a sprite by Lanea Zimmerman.
 
 
-  [CC BY 3.0](http://opengameart.org/content/tiny-16-basic)
-
-
-  <a href="Category:Lanea_Zimmerman" class="wikilink" title="Category:Lanea Zimmerman">Category:Lanea Zimmerman</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Cairfrey" class="wikilink" title="Category:Cairfrey">Category:Cairfrey</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+  [CC BY 3.0](http://opengameart.org/content/tiny-16-basic)'
 mime: image/gif
 bytes: 1937
 width: 16

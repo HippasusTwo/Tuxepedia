@@ -1,17 +1,17 @@
 file: /files/Dried mud back island.png
 illustrates:
-- mud
-kind: Back Island
-size: 96px
+  environments:
+  - mud
+kinds:
+- Back Island
+sizes:
+- 96px
 status: main
 credits:
 - Jaskrendix
 - Pixel32
 license: CC0-1.0
-description: 'Resized from pixel32''s [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack). Edited and resized by Jaskrendix.
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Back_Island" class="wikilink" title="Category:Back Island">Category:Back Island</a> <a href="Category:Mud" class="wikilink" title="Category:Mud">Category:Mud</a> <a href="Category:pixel32" class="wikilink" title="Category:pixel32">Category:pixel32</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Resized from pixel32's [CC0 on OGA sprites](https://opengameart.org/content/pixel-farm-and-shack). Edited and resized by Jaskrendix.
 mime: image/png
 bytes: 20387
 width: 96

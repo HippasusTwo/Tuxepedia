@@ -1,12 +1,11 @@
 file: /files/Confuse.png
-kind: Main Sprite
-size: 16px
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: main
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)
-
-
-  <a href="Category:OwlishMedia" class="wikilink" title="Category:OwlishMedia">Category:OwlishMedia</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
 other_categories:
 - OwlishMedia
 mime: image/png

@@ -1,13 +1,12 @@
 file: /files/Fancy House.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0
-description: '<https://forum.tuxemon.org/thread.php?pid=1365#p1365>
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a>'
+description: <https://forum.tuxemon.org/thread.php?pid=1365#p1365>
 mime: image/png
 bytes: 1992
 width: 176

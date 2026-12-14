@@ -1,16 +1,15 @@
 file: /files/Bug 09.ogg
 illustrates:
-- dune_pincher
-- runesquito
-kind: Call
+  monsters:
+  - dune_pincher
+  - runesquito
+kinds:
+- Call
 status: main
 credits:
 - Rubberduck
 license: CC0-1.0
-description: '[CC0](https://opengameart.org/users/rubberduck)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:rubberduck" class="wikilink" title="Category:rubberduck">Category:rubberduck</a> <a href="Category:Dune_Pincher" class="wikilink" title="Category:Dune Pincher">Category:Dune Pincher</a> <a href="Category:Runesquito" class="wikilink" title="Category:Runesquito">Category:Runesquito</a>'
+description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 16891
 width: 0

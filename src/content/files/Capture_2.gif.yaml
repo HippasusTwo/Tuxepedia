@@ -1,14 +1,13 @@
 file: /files/Capture 2.gif
-kind: Technique Animation
-size: 96px
+kinds:
+- Technique Animation
+sizes:
+- 96px
 status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: 'Animation by Tamashihoshi and created for the Tuxemon project.
-
-
-  <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:96px" class="wikilink" title="Category:96px">Category:96px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a>'
+description: Animation by Tamashihoshi and created for the Tuxemon project.
 mime: image/gif
 bytes: 6575
 width: 96

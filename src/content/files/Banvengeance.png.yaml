@@ -1,12 +1,13 @@
 file: /files/Banvengeance.png
 illustrates:
-- banvengeance
-kind: Art
+  monsters:
+  - banvengeance
+kinds:
+- Art
 status: main
 credits:
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Banvengeance" class="wikilink" title="Category:Banvengeance">Category:Banvengeance</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a>
 mime: image/png
 bytes: 946557
 width: 2240

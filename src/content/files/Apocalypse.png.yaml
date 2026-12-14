@@ -1,11 +1,10 @@
 file: /files/Apocalypse.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on OGA](https://opengameart.org/content/post-apocalyptic-16x16-tileset-update1)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:CobraLad" class="wikilink" title="Category:CobraLad">Category:CobraLad</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a>'
+description: '[CC BY-SA on OGA](https://opengameart.org/content/post-apocalyptic-16x16-tileset-update1)'
 other_categories:
 - CobraLad
 mime: image/png

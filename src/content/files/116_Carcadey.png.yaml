@@ -1,15 +1,14 @@
 file: /files/116 Carcadey.png
 illustrates:
-- carcadey
-kind: Art
+  monsters:
+  - carcadey
+kinds:
+- Art
 status: main
 credits:
 - BrasioPkmn
 license: CC-BY-SA-4.0
-description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)
-
-
-  <a href="Category:Carcadey" class="wikilink" title="Category:Carcadey">Category:Carcadey</a> <a href="Category:BrasioPkmn" class="wikilink" title="Category:BrasioPkmn">Category:BrasioPkmn</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)'
 mime: image/png
 bytes: 1136781
 width: 2800

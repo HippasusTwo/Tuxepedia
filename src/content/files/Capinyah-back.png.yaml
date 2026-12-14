@@ -1,17 +1,17 @@
 file: /files/Capinyah-back.png
 illustrates:
-- capinyah
-kind: Back Sprite
-size: 64px
+  monsters:
+  - capinyah
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Catch Challenger
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix, from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Capinyah" class="wikilink" title="Category:Capinyah">Category:Capinyah</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix, from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 mime: image/png
 bytes: 8420
 width: 64

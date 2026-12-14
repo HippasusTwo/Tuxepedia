@@ -1,15 +1,14 @@
 file: /files/Arthrobolt-main.png
 illustrates:
-- arthrobolt
-kind: Art
+  monsters:
+  - arthrobolt
+kinds:
+- Art
 status: main
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Arthrobolt" class="wikilink" title="Category:Arthrobolt">Category:Arthrobolt</a>'
+description: By Leo.
 mime: image/png
 bytes: 43352
 width: 220

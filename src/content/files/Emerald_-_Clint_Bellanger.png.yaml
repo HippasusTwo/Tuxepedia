@@ -1,16 +1,16 @@
 file: /files/Emerald - Clint Bellanger.png
 illustrates:
-- raise_ranged
-kind: Main Sprite
-size: 24px
+  items:
+  - raise_ranged
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: main
 credits:
 - Clint Bellanger
 license: CC-BY-SA-3.0
-description: '[CC BY-SA 3.0, on OpenGameArt](http://opengameart.org/content/gem-icons)
-
-
-  <a href="Category:Clint_Bellanger" class="wikilink" title="Category:Clint Bellanger">Category:Clint Bellanger</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Raise_Ranged" class="wikilink" title="Category:Raise Ranged">Category:Raise Ranged</a>'
+description: '[CC BY-SA 3.0, on OpenGameArt](http://opengameart.org/content/gem-icons)'
 mime: image/png
 bytes: 479
 width: 24

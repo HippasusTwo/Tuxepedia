@@ -1,17 +1,17 @@
 file: /files/Angesnow-menu02.png
 illustrates:
-- angesnow
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - angesnow
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/61-65-Waysprite-Line-667561410)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Angesnow" class="wikilink" title="Category:Angesnow">Category:Angesnow</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/61-65-Waysprite-Line-667561410)'
 mime: image/png
 bytes: 14524
 width: 24

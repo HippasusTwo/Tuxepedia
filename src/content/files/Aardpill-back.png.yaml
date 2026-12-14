@@ -1,13 +1,15 @@
 file: /files/Aardpill-back.png
 illustrates:
-- aardpill
-kind: Back Sprite
-size: 64px
+  monsters:
+  - aardpill
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Fusion" class="wikilink" title="Category:Fusion">Category:Fusion</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Aardpill" class="wikilink" title="Category:Aardpill">Category:Aardpill</a>
 other_categories:
 - Fusion
 mime: image/png

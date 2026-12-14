@@ -1,16 +1,16 @@
 file: /files/Drashimi back 64.png
 illustrates:
-- drashimi
-kind: Back Sprite
-size: 64px
+  monsters:
+  - drashimi
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: '[princess-phoenix has released the Drashimi line under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.](https://www.deviantart.com/princess-phoenix/art/Sushi-Fakemon-862163087)
-
-
-  <a href="Category:Drashimi" class="wikilink" title="Category:Drashimi">Category:Drashimi</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: '[princess-phoenix has released the Drashimi line under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.](https://www.deviantart.com/princess-phoenix/art/Sushi-Fakemon-862163087)'
 mime: image/png
 bytes: 963
 width: 64

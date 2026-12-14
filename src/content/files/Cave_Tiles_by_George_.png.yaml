@@ -1,11 +1,10 @@
 file: /files/Cave Tiles by George .png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 license: CC-BY-3.0
-description: '[CC BY 3.0 at OpenGameArt](http://opengameart.org/content/16x16-game-assets)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:George" class="wikilink" title="Category:George_">Category:George_</a>'
+description: '[CC BY 3.0 at OpenGameArt](http://opengameart.org/content/16x16-game-assets)'
 other_categories:
 - George
 mime: image/png

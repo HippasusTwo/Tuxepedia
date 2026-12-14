@@ -1,18 +1,18 @@
 file: /files/Dabbadoo-back.png
 illustrates:
-- dabbadoo
-kind: Back Sprite
-size: 64px
+  monsters:
+  - dabbadoo
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Bigbadarmadillo
 - JaskRendix
 - Piacarrot
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the original sprite by bigbadarmadillo and Piacarrot.
-
-
-  <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:bigbadarmadillo" class="wikilink" title="Category:bigbadarmadillo">Category:bigbadarmadillo</a> <a href="Category:Dabbadoo" class="wikilink" title="Category:Dabbadoo">Category:Dabbadoo</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a> <a href="Category:JaskRendix" class="wikilink" title="Category:JaskRendix">Category:JaskRendix</a>'
+description: Recoloured by Sanglorian from the original sprite by bigbadarmadillo and Piacarrot.
 mime: image/png
 bytes: 783
 width: 64

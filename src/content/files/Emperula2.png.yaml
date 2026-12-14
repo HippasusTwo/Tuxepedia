@@ -1,15 +1,14 @@
 file: /files/Emperula2.png
 illustrates:
-- emperula
-kind: Art
+  monsters:
+  - emperula
+kinds:
+- Art
 status: alternative
 credits:
 - TheBritanniaRegion
 license: CC-BY-SA-4.0
-description: 'Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Emperula-008-677599524)
-
-
-  <a href="Category:Emperula" class="wikilink" title="Category:Emperula">Category:Emperula</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:TheBritanniaRegion" class="wikilink" title="Category:TheBritanniaRegion">Category:TheBritanniaRegion</a>'
+description: Purchased by Sanglorian under CC BY-SA 4.0 from [TheBritanniaRegion](https://thebritanniaregion.deviantart.com/art/Emperula-008-677599524)
 mime: image/png
 bytes: 1576409
 width: 1052

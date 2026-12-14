@@ -1,8 +1,11 @@
 file: /files/3 1 64x64.png
 illustrates:
-- weastoat
-kind: Front Sprite
-size: 64px
+  monsters:
+  - weastoat
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
@@ -32,10 +35,7 @@ description: 'This work is published under Creative-Commons-BY-SA-4.0
   If redistributing, you must always include this document and add the link, given above.
 
 
-  (Sprite edited by Sanglorian to be 64px)
-
-
-  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Weastoat" class="wikilink" title="Category:Weastoat">Category:Weastoat</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  (Sprite edited by Sanglorian to be 64px)'
 mime: image/png
 bytes: 1528
 width: 64

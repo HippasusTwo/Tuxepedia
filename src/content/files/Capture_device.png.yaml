@@ -1,11 +1,13 @@
 file: /files/Capture device.png
 illustrates:
-- tuxeball
-kind: Main Sprite
-size: 24px
+  items:
+  - tuxeball
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: alternative
 license: CC-BY-SA-3.0
-description: <a href="Category:Source_Unknown" class="wikilink" title="Category:Source Unknown">Category:Source Unknown</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Tuxeball" class="wikilink" title="Category:Tuxeball">Category:Tuxeball</a>
 other_categories:
 - Source Unknown
 mime: image/png

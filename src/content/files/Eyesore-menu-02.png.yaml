@@ -1,16 +1,16 @@
 file: /files/Eyesore-menu-02.png
 illustrates:
-- eyesore
-kind: Menu Sprite 2
-size: 24px
+  monsters:
+  - eyesore
+kinds:
+- Menu Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0
-description: 'By josepharaoh99.
-
-
-  <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a> <a href="Category:Menu_Sprite_2" class="wikilink" title="Category:Menu Sprite 2">Category:Menu Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Eyesore" class="wikilink" title="Category:Eyesore">Category:Eyesore</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+description: By josepharaoh99.
 mime: image/png
 bytes: 783
 width: 24

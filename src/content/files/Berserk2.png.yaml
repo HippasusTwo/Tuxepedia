@@ -1,14 +1,14 @@
 file: /files/Berserk2.png
 illustrates:
-- enraged
-kind: Main Sprite
-size: 16px
+  conditions:
+  - enraged
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: main
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)
-
-
-  <a href="Category:OwlishMedia" class="wikilink" title="Category:OwlishMedia">Category:OwlishMedia</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Enraged" class="wikilink" title="Category:Enraged">Category:Enraged</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
 other_categories:
 - OwlishMedia
 mime: image/png

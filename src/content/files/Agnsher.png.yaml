@@ -1,16 +1,16 @@
 file: /files/Agnsher.png
 illustrates:
-- agnsher
-kind: Front Sprite
-size: 64px
+  monsters:
+  - agnsher
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Manual fusion by Sanglorian from the original front sprites.
-
-
-  <a href="Category:Fusion" class="wikilink" title="Category:Fusion">Category:Fusion</a> <a href="Category:Agnsher" class="wikilink" title="Category:Agnsher">Category:Agnsher</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: Manual fusion by Sanglorian from the original front sprites.
 other_categories:
 - Fusion
 mime: image/png

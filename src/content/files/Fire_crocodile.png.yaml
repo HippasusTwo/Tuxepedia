@@ -1,12 +1,13 @@
 file: /files/Fire crocodile.png
 illustrates:
-- agnidon
-kind: Art
+  monsters:
+  - agnidon
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Agnidon" class="wikilink" title="Category:Agnidon">Category:Agnidon</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>
 mime: image/png
 bytes: 62936
 width: 246

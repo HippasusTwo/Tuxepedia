@@ -1,15 +1,14 @@
 file: /files/Enforcer headshot.jpg
 illustrates:
-- enforcer_boss
-kind: Art
+  trainers:
+  - enforcer_boss
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo from Tuxemon Design Document.
-
-
-  <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Enforcer_Boss" class="wikilink" title="Category:Enforcer Boss">Category:Enforcer Boss</a>'
+description: By Leo from Tuxemon Design Document.
 mime: image/jpeg
 bytes: 87935
 width: 840

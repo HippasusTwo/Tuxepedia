@@ -1,15 +1,14 @@
 file: /files/55.png
 illustrates:
-- bigfin
-kind: Art
+  monsters:
+  - bigfin
+kinds:
+- Art
 status: alternative
 credits:
 - Extyrannomon
 license: CC-BY-SA-3.0
-description: 'Commissioned by <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a> from extyrannomon, under CC BY-SA. From designs by <a href="Leo" class="wikilink" title="Leo">Leo</a> and <a href="Cavalcadeur" class="wikilink" title="Cavalcadeur">Cavalcadeur</a>.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Bigfin" class="wikilink" title="Category:Bigfin">Category:Bigfin</a> <a href="Category:extyrannomon" class="wikilink" title="Category:extyrannomon">Category:extyrannomon</a>'
+description: Commissioned by <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a> from extyrannomon, under CC BY-SA. From designs by <a href="Leo" class="wikilink" title="Leo">Leo</a> and <a href="Cavalcadeur" class="wikilink" title="Cavalcadeur">Cavalcadeur</a>.
 mime: image/png
 bytes: 1117863
 width: 952

@@ -1,8 +1,11 @@
 file: /files/1 0 back 64.png
 illustrates:
-- fordin
-kind: Back Sprite
-size: 64px
+  monsters:
+  - fordin
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - Georg Eckert
@@ -16,10 +19,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   **Attribution:** Includes Guardian Monsters Artwork by Georg Eckert / limbusdev
 
 
-  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
-
-
-  <a href="Category:Fordin" class="wikilink" title="Category:Fordin">Category:Fordin</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a>'
+  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.'
 mime: image/png
 bytes: 1362
 width: 64

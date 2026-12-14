@@ -1,17 +1,17 @@
 file: /files/Cosmic2.png
 illustrates:
-- cosmic
-kind: Main Sprite
-size: 12px
+  types:
+  - cosmic
+kinds:
+- Main Sprite
+sizes:
+- 12px
 status: main
 license: CC0-1.0
 description: '## Summary
 
 
-  CC0 from <https://opengameart.org/content/gems-2>
-
-
-  <a href="Category:12px" class="wikilink" title="Category:12px">Category:12px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Cosmic" class="wikilink" title="Category:Cosmic">Category:Cosmic</a> <a href="Category:Winternaut" class="wikilink" title="Category:Winternaut">Category:Winternaut</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  CC0 from <https://opengameart.org/content/gems-2>'
 other_categories:
 - Winternaut
 mime: image/png

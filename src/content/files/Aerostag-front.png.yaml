@@ -1,17 +1,17 @@
 file: /files/Aerostag-front.png
 illustrates:
-- aerostag
-kind: Front Sprite
-size: 64px
+  monsters:
+  - aerostag
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix, from [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Aerostag" class="wikilink" title="Category:Aerostag">Category:Aerostag</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix, from [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
 mime: image/png
 bytes: 2037
 width: 64

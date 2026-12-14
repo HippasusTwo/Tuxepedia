@@ -1,13 +1,15 @@
 file: /files/7a3U3S8.png
 illustrates:
-- foofle
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - foofle
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Foofle" class="wikilink" title="Category:Foofle">Category:Foofle</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>
 mime: image/png
 bytes: 463
 width: 24

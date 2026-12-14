@@ -1,6 +1,8 @@
 file: /files/Carrot.gif
-kind: Overland Sprite
-size: 16px
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Catch Challenger
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: 'A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 
 
-  Colours tweaked by Sanglorian.
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+  Colours tweaked by Sanglorian.'
 mime: image/gif
 bytes: 725
 width: 16

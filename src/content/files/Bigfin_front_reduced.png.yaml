@@ -1,16 +1,16 @@
 file: /files/Bigfin front reduced.png
 illustrates:
-- bigfin
-kind: Front Sprite
-size: 64px
+  monsters:
+  - bigfin
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Levaine
 license: CC-BY-SA-3.0
-description: 'Color reduced version of ![](/files/10%20by%20levaine-dabti5x.png "10_by_levaine-dabti5x.png")
-
-
-  <a href="Category:Bigfin" class="wikilink" title="Category:Bigfin">Category:Bigfin</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:basxto" class="wikilink" title="Category:basxto">Category:basxto</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a>'
+description: Color reduced version of ![](/files/10%20by%20levaine-dabti5x.png "10_by_levaine-dabti5x.png")
 other_categories:
 - Basxto
 mime: image/png

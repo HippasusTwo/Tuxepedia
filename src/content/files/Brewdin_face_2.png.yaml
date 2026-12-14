@@ -1,15 +1,17 @@
 file: /files/Brewdin face 2.png
 illustrates:
-- brewdin
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - brewdin
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Kyu
 - Lejun
 - Sanglorian
 license: CC-BY-SA-3.0
-description: <a href="Category:Brewdin" class="wikilink" title="Category:Brewdin">Category:Brewdin</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Lejun" class="wikilink" title="Category:Lejun">Category:Lejun</a> <a href="Category:Kyu" class="wikilink" title="Category:Kyu">Category:Kyu</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>
 mime: image/png
 bytes: 989
 width: 24

@@ -1,17 +1,17 @@
 file: /files/Carcadey-front.png
 illustrates:
-- carcadey
-kind: Front Sprite
-size: 64px
+  monsters:
+  - carcadey
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - BrasioPkmn
 - Jaskrendix
 license: CC-BY-SA-4.0
-description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)
-
-
-  <a href="Category:Carcadey" class="wikilink" title="Category:Carcadey">Category:Carcadey</a> <a href="Category:BrasioPkmn" class="wikilink" title="Category:BrasioPkmn">Category:BrasioPkmn</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: '[Purchased by Sanglorian from BrasioPkmn, under a CC BY-SA 4.0 licence.](http://brasiopkmn.deviantart.com/art/BrasioPkmn-s-Adotable-Fakemon-638460326)'
 mime: image/png
 bytes: 890
 width: 64

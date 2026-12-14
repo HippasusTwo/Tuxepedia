@@ -1,16 +1,16 @@
 file: /files/Djinnbo-menu-alt.png
 illustrates:
-- djinnbo
-kind: Menu Sprite 1
-size: 24px
+  monsters:
+  - djinnbo
+kinds:
+- Menu Sprite 1
+sizes:
+- 24px
 status: alternative
 credits:
 - Cavalcadeur
 license: CC-BY-SA-3.0
-description: 'By Cavalcadeur
-
-
-  <a href="Category:Menu_Sprite_1" class="wikilink" title="Category:Menu Sprite 1">Category:Menu Sprite 1</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Djinnbo" class="wikilink" title="Category:Djinnbo">Category:Djinnbo</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Cavalcadeur" class="wikilink" title="Category:Cavalcadeur">Category:Cavalcadeur</a>'
+description: By Cavalcadeur
 mime: image/png
 bytes: 593
 width: 24

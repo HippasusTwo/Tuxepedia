@@ -1,15 +1,14 @@
 file: /files/Fire iguana main.png
 illustrates:
-- agnite
-kind: Art
+  monsters:
+  - agnite
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo
-
-
-  <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Agnite" class="wikilink" title="Category:Agnite">Category:Agnite</a>'
+description: By Leo
 mime: image/png
 bytes: 62971
 width: 184

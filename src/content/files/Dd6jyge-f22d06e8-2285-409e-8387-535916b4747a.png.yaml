@@ -1,16 +1,16 @@
 file: /files/Dd6jyge-f22d06e8-2285-409e-8387-535916b4747a.png
 illustrates:
-- sparepple
-kind: Front Sprite
-size: 64px
+  monsters:
+  - sparepple
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Infinipede
 license: CC-BY-SA-3.0
-description: 'Sprited by infinipede from the art by CrisFarias, commissioned by Sanglorian.
-
-
-  <a href="Category:Sparepple" class="wikilink" title="Category:Sparepple">Category:Sparepple</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:infinipede" class="wikilink" title="Category:infinipede">Category:infinipede</a>'
+description: Sprited by infinipede from the art by CrisFarias, commissioned by Sanglorian.
 mime: image/png
 bytes: 988
 width: 64

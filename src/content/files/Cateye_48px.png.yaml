@@ -1,17 +1,17 @@
 file: /files/Cateye 48px.png
 illustrates:
-- cateye
-kind: Front Sprite
-size: 48px
+  monsters:
+  - cateye
+kinds:
+- Front Sprite
+sizes:
+- 48px
 status: main
 credits:
 - Cavalcadeur
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Recoloured by Sanglorian from the original sprite by Cavalcadeur.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Cavalcadeur" class="wikilink" title="Category:Cavalcadeur">Category:Cavalcadeur</a> <a href="Category:48px" class="wikilink" title="Category:48px">Category:48px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Cateye" class="wikilink" title="Category:Cateye">Category:Cateye</a>'
+description: Recoloured by Sanglorian from the original sprite by Cavalcadeur.
 mime: image/png
 bytes: 916
 width: 48

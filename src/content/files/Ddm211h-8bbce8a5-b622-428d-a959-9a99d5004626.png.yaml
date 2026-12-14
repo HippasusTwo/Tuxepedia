@@ -1,16 +1,16 @@
 file: /files/Ddm211h-8bbce8a5-b622-428d-a959-9a99d5004626.png
 illustrates:
-- pythock
-kind: Front Sprite
-size: 64px
+  monsters:
+  - pythock
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Involuntary Twitch
 license: CC-BY-SA-3.0
-description: 'Commissioned by Sanglorian from Involuntary Twitch. Watch making of <https://www.twitch.tv/videos/519763363>
-
-
-  <a href="Category:Involuntary_Twitch" class="wikilink" title="Category:Involuntary Twitch">Category:Involuntary Twitch</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Pythock" class="wikilink" title="Category:Pythock">Category:Pythock</a>'
+description: Commissioned by Sanglorian from Involuntary Twitch. Watch making of <https://www.twitch.tv/videos/519763363>
 mime: image/png
 bytes: 2156
 width: 64

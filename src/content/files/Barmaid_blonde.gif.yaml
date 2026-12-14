@@ -1,18 +1,18 @@
 file: /files/Barmaid blonde.gif
 illustrates:
-- barmaid
-kind: Overland Sprite
-size: 16px
+  trainers:
+  - barmaid
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: alternative
 credits:
 - Catch Challenger
 - Jaskrendix
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Recolored by Jaskrendix. Adapted from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Barmaid" class="wikilink" title="Category:Barmaid">Category:Barmaid</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: Recolored by Jaskrendix. Adapted from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 mime: image/gif
 bytes: 3439
 width: 16

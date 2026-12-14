@@ -1,13 +1,15 @@
 file: /files/Chromeye back fakemon by serpexnessie-davwttz.png
 illustrates:
-- chromeye
-kind: Back Sprite
-size: 64px
+  monsters:
+  - chromeye
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Chromeye" class="wikilink" title="Category:Chromeye">Category:Chromeye</a>
 mime: image/png
 bytes: 1871
 width: 64

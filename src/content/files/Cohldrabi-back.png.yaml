@@ -1,17 +1,17 @@
 file: /files/Cohldrabi-back.png
 illustrates:
-- cohldrabi
-kind: Back Sprite
-size: 64px
+  monsters:
+  - cohldrabi
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://www.deviantart.com/serpexnessie/art/001-003-Coldrabi-Lettice-Frostuce-721251106)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Cohldrabi" class="wikilink" title="Category:Cohldrabi">Category:Cohldrabi</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: '[CC BY-SA on DeviantArt](https://www.deviantart.com/serpexnessie/art/001-003-Coldrabi-Lettice-Frostuce-721251106)'
 mime: image/png
 bytes: 1077
 width: 64

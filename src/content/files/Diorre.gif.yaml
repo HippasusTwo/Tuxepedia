@@ -1,14 +1,13 @@
 file: /files/Diorre.gif
-kind: Front Sprite
-size: 64px
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Guido Bos
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/frogatto-friends-npc-pack)
-
-
-  <a href="Category:Guido_Bos" class="wikilink" title="Category:Guido Bos">Category:Guido Bos</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Unidentified_Monster" class="wikilink" title="Category:Unidentified Monster">Category:Unidentified Monster</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/frogatto-friends-npc-pack)'
 other_categories:
 - Unidentified Monster
 mime: image/gif

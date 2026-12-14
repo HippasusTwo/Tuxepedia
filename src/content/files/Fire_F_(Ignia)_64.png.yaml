@@ -1,8 +1,11 @@
 file: /files/Fire F (Ignia) 64.png
 illustrates:
-- fire_nymph
-kind: Front Sprite
-size: 64px
+  trainers:
+  - fire_nymph
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
@@ -14,10 +17,7 @@ description: '[CC BY on OGA](https://opengameart.org/content/24x32-characters-16
   credit me as Svetlana Kushnariova and give my email address, lana-chan@yandex.ru
 
 
-  Resized by Sanglorian.
-
-
-  <a href="Category:Svetlana_Kushnariova" class="wikilink" title="Category:Svetlana Kushnariova">Category:Svetlana Kushnariova</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Fire_Nymph" class="wikilink" title="Category:Fire Nymph">Category:Fire Nymph</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+  Resized by Sanglorian.'
 mime: image/png
 bytes: 1737
 width: 64

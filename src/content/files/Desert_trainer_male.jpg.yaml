@@ -1,15 +1,14 @@
 file: /files/Desert trainer male.jpg
 illustrates:
-- desert_trainer_male
-kind: Art
+  trainers:
+  - desert_trainer_male
+kinds:
+- Art
 status: main
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo from Tuxemon Design Document.
-
-
-  <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Desert_Trainer_-_Male" class="wikilink" title="Category:Desert Trainer - Male">Category:Desert Trainer - Male</a>'
+description: By Leo from Tuxemon Design Document.
 mime: image/jpeg
 bytes: 153623
 width: 600

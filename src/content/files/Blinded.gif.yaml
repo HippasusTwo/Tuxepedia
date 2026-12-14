@@ -1,14 +1,14 @@
 file: /files/Blinded.gif
 illustrates:
-- blinded
-kind: Main Sprite
-size: 16px
+  conditions:
+  - blinded
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: alternative
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/pixel-icons-0). Combined by Sanglorian.
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Blinded" class="wikilink" title="Category:Blinded">Category:Blinded</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Sogomn" class="wikilink" title="Category:Sogomn">Category:Sogomn</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/pixel-icons-0). Combined by Sanglorian.'
 other_categories:
 - Sogomn
 mime: image/gif

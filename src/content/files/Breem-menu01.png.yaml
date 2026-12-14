@@ -1,8 +1,11 @@
 file: /files/Breem-menu01.png
 illustrates:
-- breem
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - breem
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Georg Eckert
@@ -49,10 +52,7 @@ description: '**Original**
   - otherwise do whatever you want
 
 
-  [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
-
-
-  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Breem" class="wikilink" title="Category:Breem">Category:Breem</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+  [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)'
 mime: image/png
 bytes: 281
 width: 24

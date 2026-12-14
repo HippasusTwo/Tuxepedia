@@ -1,13 +1,11 @@
 file: /files/Fireball 114.gif
-kind: Technique Animation
+kinds:
+- Technique Animation
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: 'From the Superpowers Asset Packs.
-
-
-  <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: From the Superpowers Asset Packs.
 other_categories:
 - Used Technique Animation
 mime: image/gif

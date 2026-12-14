@@ -1,12 +1,10 @@
 file: /files/Basic Buch Tiles (Teal Palette).png
-kind: Tilesheet
+kinds:
+- Tilesheet
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0
-description: 'Palette changed by josepharaoh99; tilesheet by [Buch](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83.
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:Buch" class="wikilink" title="Category:Buch">Category:Buch</a> <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a>'
+description: Palette changed by josepharaoh99; tilesheet by [Buch](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83.
 other_categories:
 - Buch
 mime: image/png

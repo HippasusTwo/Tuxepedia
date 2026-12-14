@@ -1,15 +1,14 @@
 file: /files/483904021-bb84ca24-6c6b-432b-9c65-c13f4e21b41d.png
 illustrates:
-- shop_assistant
-kind: Art
+  trainers:
+  - shop_assistant
+kinds:
+- Art
 status: main
 credits:
 - Ultidonki
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Shop_Assistant" class="wikilink" title="Category:Shop Assistant">Category:Shop Assistant</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Ultidonki" class="wikilink" title="Category:Ultidonki">Category:Ultidonki</a>'
+description: '## Summary'
 mime: image/png
 bytes: 5149
 width: 240

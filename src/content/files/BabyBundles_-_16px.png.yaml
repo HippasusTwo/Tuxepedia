@@ -1,14 +1,13 @@
 file: /files/BabyBundles - 16px.png
-kind: Overland Sprite
-size: 16px
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: '[OGA CC BY-SA 3.0](http://opengameart.org/content/tuxemon-babies-chibi)
-
-
-  <a href="Category:ElizaWy" class="wikilink" title="Category:ElizaWy">Category:ElizaWy</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Baby" class="wikilink" title="Category:Baby">Category:Baby</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a>'
+description: '[OGA CC BY-SA 3.0](http://opengameart.org/content/tuxemon-babies-chibi)'
 other_categories:
 - Baby
 - ElizaWy

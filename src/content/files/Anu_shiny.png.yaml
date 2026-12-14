@@ -1,16 +1,17 @@
 file: /files/Anu shiny.png
 illustrates:
-- anu
-kind: Front Sprite
-size: 64px
+  monsters:
+  - anu
+kinds:
+- Front Sprite
+sizes:
+- 64px
+- 80px
 status: alternative
 variant: true
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: <a href="Category:Anu" class="wikilink" title="Category:Anu">Category:Anu</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:80px" class="wikilink" title="Category:80px">Category:80px</a> <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>
-other_categories:
-- 80px
 mime: image/png
 bytes: 1213
 width: 64

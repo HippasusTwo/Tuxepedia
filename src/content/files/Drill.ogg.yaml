@@ -1,15 +1,14 @@
 file: /files/Drill.ogg
 illustrates:
-- steel_jaws
-kind: Call
+  techniques:
+  - steel_jaws
+kinds:
+- Call
 status: main
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0
-description: 'From Kelvin Shadewing''s [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a> <a href="Category:Steel_Jaws" class="wikilink" title="Category:Steel Jaws">Category:Steel Jaws</a>'
+description: From Kelvin Shadewing's [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
 mime: application/ogg
 bytes: 13174
 width: 0

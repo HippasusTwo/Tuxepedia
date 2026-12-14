@@ -1,7 +1,9 @@
 file: /files/07.png
 illustrates:
-- angesnow
-kind: Art
+  monsters:
+  - angesnow
+kinds:
+- Art
 status: main
 credits:
 - Giovani rubio
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned by Sanglorian from [giovani_rubio](https://www.fiverr.com/giovani_rubio/)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:giovani_rubio" class="wikilink" title="Category:giovani_rubio">Category:giovani_rubio</a> <a href="Category:Angesnow" class="wikilink" title="Category:Angesnow">Category:Angesnow</a>'
+  Commissioned by Sanglorian from [giovani_rubio](https://www.fiverr.com/giovani_rubio/)'
 mime: image/png
 bytes: 223920
 width: 593

@@ -1,12 +1,10 @@
 file: /files/3-final.png
-kind: Art
+kinds:
+- Art
 credits:
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: 'Split into two images.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a>'
+description: Split into two images.
 mime: image/png
 bytes: 1310323
 width: 2975

@@ -1,8 +1,11 @@
 file: /files/Earth-charge.gif
 illustrates:
-- earth_charge
-kind: Technique Animation
-size: 64px
+  techniques:
+  - earth_charge
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 credits:
 - Kelvin Shadewing
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  by Kelvin Shadewing Charge effect from <https://opengameart.org/content/elemental-charge-effects> spacing/padding added but otherwise unaltered.
-
-
-  <a href="Category:Kelvin_Shadewing" class="wikilink" title="Category:Kelvin Shadewing">Category:Kelvin Shadewing</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a> <a href="Category:Earth_Charge" class="wikilink" title="Category:Earth Charge">Category:Earth Charge</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  by Kelvin Shadewing Charge effect from <https://opengameart.org/content/elemental-charge-effects> spacing/padding added but otherwise unaltered.'
 other_categories:
 - Used Technique Animation
 mime: image/gif

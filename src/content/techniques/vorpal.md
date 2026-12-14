@@ -1,0 +1,36 @@
+---
+title: Vorpal
+txmn_id: 155
+blurb: The user unleashes a devastating, precision strike that inflicts severe damage and fills the opponent with a burning desire for revenge.
+completed:
+- Complete
+category:
+- Melee
+type_1:
+- Metal
+sub_elements:
+- Metal
+family:
+- Reserved
+speed: Fast
+accuracy: 0.95
+power: 3
+potency: 1.0
+recharge: 3
+target_condition:
+- revenge
+animation_target: Target
+tags:
+- Reserved
+sources:
+- Jaskrendix
+contributors:
+- HippasusTwo
+- Jaskrendix
+- Sanglorian
+wiki_title: Vorpal
+---
+
+<a href="Reserved_technique" class="wikilink" title="Reserved technique">Reserved technique</a> for <a href="Bugnin" class="wikilink" title="Bugnin">Bugnin</a>.
+
+<a href="Category:Reserved_technique" class="wikilink" title="Category:Reserved technique">Category:Reserved technique</a>

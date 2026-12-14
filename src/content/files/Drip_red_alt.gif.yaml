@@ -1,14 +1,14 @@
 file: /files/Drip red alt.gif
 illustrates:
-- poison_courtship
-kind: Technique Animation
-size: 64px
+  techniques:
+  - poison_courtship
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-4.0
-description: 'adapted by JaskRendix (Drip Animations) is licensed under \[CC-BY-SA 4.0\](https://creativecommons.org/licenses/by-sa/4.0/)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Poison_Courtship" class="wikilink" title="Category:Poison Courtship">Category:Poison Courtship</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: adapted by JaskRendix (Drip Animations) is licensed under \[CC-BY-SA 4.0\](https://creativecommons.org/licenses/by-sa/4.0/)
 other_categories:
 - Used Technique Animation
 mime: image/gif

@@ -1,22 +1,21 @@
 file: /files/Disembodied eye.gif
 illustrates:
-- angrito
-- chromeye
-- happito
-- neutrito
-- sadito
-kind: Overland Sprite
-other_kinds:
+  monsters:
+  - angrito
+  - chromeye
+  - happito
+  - neutrito
+  - sadito
+kinds:
+- Overland Sprite
 - Other Sprite
-size: 16px
+sizes:
+- 16px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: 'From the Superpowers Asset Packs.
-
-
-  <a href="Category:Other_Sprite" class="wikilink" title="Category:Other Sprite">Category:Other Sprite</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Chromeye" class="wikilink" title="Category:Chromeye">Category:Chromeye</a> <a href="Category:Angrito" class="wikilink" title="Category:Angrito">Category:Angrito</a> <a href="Category:Neutrito" class="wikilink" title="Category:Neutrito">Category:Neutrito</a> <a href="Category:Sadito" class="wikilink" title="Category:Sadito">Category:Sadito</a> <a href="Category:Happito" class="wikilink" title="Category:Happito">Category:Happito</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: From the Superpowers Asset Packs.
 mime: image/gif
 bytes: 2001
 width: 16

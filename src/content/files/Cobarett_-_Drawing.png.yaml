@@ -1,7 +1,9 @@
 file: /files/Cobarett - Drawing.png
 illustrates:
-- cobarett
-kind: Art
+  monsters:
+  - cobarett
+kinds:
+- Art
 status: main
 credits:
 - Princess-phoenix
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Cobarett" class="wikilink" title="Category:Cobarett">Category:Cobarett</a>'
+  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)'
 mime: image/png
 bytes: 76119
 width: 500

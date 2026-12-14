@@ -1,7 +1,9 @@
 file: /files/Askylpaws-main.png
 illustrates:
-- askylpaws
-kind: Art
+  monsters:
+  - askylpaws
+kinds:
+- Art
 status: main
 credits:
 - HippasusTwo
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Concept art.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Askylpaws" class="wikilink" title="Category:Askylpaws">Category:Askylpaws</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+  Concept art.'
 mime: image/png
 bytes: 54854
 width: 768

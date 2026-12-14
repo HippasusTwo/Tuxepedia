@@ -1,0 +1,57 @@
+---
+// Every unresolved migration problem across the site, as one to-do list.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { monsterUrl, techniqueUrl, itemUrl, conditionUrl, trainerUrl, characterUrl, typeUrl, bodyShapeUrl, environmentUrl, url, filePageFor } from '../lib/wiki';
+import { needsFixing } from '../lib/slots';
+
+const sources = [
+  { kind: 'Monster', col: 'monsters', href: monsterUrl },
+  { kind: 'Technique', col: 'techniques', href: techniqueUrl },
+  { kind: 'Item', col: 'items', href: itemUrl },
+  { kind: 'Condition', col: 'conditions', href: conditionUrl },
+  { kind: 'Trainer', col: 'trainers', href: trainerUrl },
+  { kind: 'Character', col: 'characters', href: characterUrl },
+  { kind: 'Type', col: 'types', href: typeUrl },
+  { kind: 'Body shape', col: 'body_shapes', href: bodyShapeUrl },
+  { kind: 'Environment', col: 'environments', href: environmentUrl },
+] as const;
+const rows: { kind: string; title: string; href: string; issue: string; file?: string | null; conflicts?: string | null }[] = [];
+for (const s of sources) {
+  for (const e of await getCollection(s.col)) {
+    for (const n of needsFixing(s.col, e)) {
+      rows.push({ kind: s.kind, title: e.data.title, href: s.href(e.id), issue: n.issue, file: n.file, conflicts: n.conflicts_with });
+    }
+  }
+}
+rows.sort((a, b) => a.kind.localeCompare(b.kind) || a.title.localeCompare(b.title));
+const pageOf = new Map(await Promise.all(rows.flatMap((r) => [r.file, r.conflicts]).filter(Boolean).map(async (p) => [p!, (await filePageFor(p!)) ?? url(p!)] as const)));
+const name = (p?: string | null) => (p ? decodeURIComponent(p.split('/').pop() ?? p) : '');
+const pages = new Set(rows.map((r) => r.href)).size;
+---
+<Base title="Needs fixing">
+  <h1>Needs fixing</h1>
+  {rows.length === 0
+    ? <p>Nothing outstanding.</p>
+    : <p><strong>{rows.length} problem{rows.length === 1 ? '' : 's'} on {pages} page{pages === 1 ? '' : 's'}.</strong>{' '}
+        These were found while migrating from the old wiki. Each page shows the details and how to fix it.</p>}
+  {rows.length > 0 && (
+    <table class="cards">
+      <thead><tr><th>Page</th><th>Kind</th><th>Problem</th><th>In the slot</th><th>Not shown</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><a href={r.href}>{r.title}</a></td>
+            <td class="muted">{r.kind}</td>
+            <td>{r.issue}</td>
+            <td>{r.conflicts && <a href={pageOf.get(r.conflicts)}>{name(r.conflicts)}</a>}</td>
+            <td>{r.file && <a href={pageOf.get(r.file)}>{name(r.file)}</a>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+</Base>
+<style>
+  td { font-size:.9rem; }
+</style>

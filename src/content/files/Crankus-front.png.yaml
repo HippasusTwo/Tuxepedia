@@ -1,16 +1,16 @@
 file: /files/Crankus-front.png
 illustrates:
-- crankus
-kind: Front Sprite
-size: 64px
+  monsters:
+  - crankus
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 license: CC-BY-SA-3.0
-description: 'Purchased by Sanglorian from WaterTrainer.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Crankus" class="wikilink" title="Category:Crankus">Category:Crankus</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:WaterTrainer" class="wikilink" title="Category:WaterTrainer">Category:WaterTrainer</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Purchased by Sanglorian from WaterTrainer.
 other_categories:
 - WaterTrainer
 mime: image/png

@@ -1,15 +1,15 @@
 file: /files/Enforcer face.png
 illustrates:
-- enforcer_agent
-- enforcer_rookie
-kind: Other Sprite
-size: 38px
+  trainers:
+  - enforcer_agent
+  - enforcer_rookie
+kinds:
+- Other Sprite
+sizes:
+- 38px
 status: alternative
 license: CC-BY-SA-3.0
-description: 'From the Superpowers Asset Packs.
-
-
-  <a href="Category:Other_Sprite" class="wikilink" title="Category:Other Sprite">Category:Other Sprite</a> <a href="Category:Dialogue_Sprite" class="wikilink" title="Category:Dialogue Sprite">Category:Dialogue Sprite</a> <a href="Category:38px" class="wikilink" title="Category:38px">Category:38px</a> <a href="Category:Enforcer_Rookie" class="wikilink" title="Category:Enforcer Rookie">Category:Enforcer Rookie</a> <a href="Category:Enforcer_Agent" class="wikilink" title="Category:Enforcer Agent">Category:Enforcer Agent</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: From the Superpowers Asset Packs.
 other_categories:
 - Dialogue Sprite
 mime: image/png

@@ -1,14 +1,14 @@
 file: /files/Aardorn 3 64px.png
 illustrates:
-- aardorn
-kind: Back Sprite
-size: 64px
+  monsters:
+  - aardorn
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: 'Modified by Sanglorian to fit in to 64x64px.
-
-
-  <a href="Category:Magic-Purple-Hermit" class="wikilink" title="Category:Magic-Purple-Hermit">Category:Magic-Purple-Hermit</a> <a href="Category:Aardorn" class="wikilink" title="Category:Aardorn">Category:Aardorn</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: Modified by Sanglorian to fit in to 64x64px.
 other_categories:
 - Magic-Purple-Hermit
 mime: image/png

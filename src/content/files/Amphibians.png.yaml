@@ -1,18 +1,17 @@
 file: /files/Amphibians.png
 illustrates:
-- neonewt
-- salamender
-- skymander
-- toadsaur
-kind: Art
+  monsters:
+  - neonewt
+  - salamender
+  - skymander
+  - toadsaur
+kinds:
+- Art
 status: main
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Skymander" class="wikilink" title="Category:Skymander">Category:Skymander</a> <a href="Category:Salamender" class="wikilink" title="Category:Salamender">Category:Salamender</a> <a href="Category:Toadsaur" class="wikilink" title="Category:Toadsaur">Category:Toadsaur</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Neonewt" class="wikilink" title="Category:Neonewt">Category:Neonewt</a>'
+description: '## Summary'
 mime: image/png
 bytes: 57678
 width: 1000

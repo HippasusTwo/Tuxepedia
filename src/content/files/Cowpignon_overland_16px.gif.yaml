@@ -1,17 +1,17 @@
 file: /files/Cowpignon overland 16px.gif
 illustrates:
-- cowpignon
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - cowpignon
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Redshrike
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from [CC BY on OGA](https://opengameart.org/content/underworld-load-comprehensive-top-view-rpg-tileset-32x32-some-16x24-16x16) Adaptation is CC BY-SA licensed.
-
-
-  <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Cowpignon" class="wikilink" title="Category:Cowpignon">Category:Cowpignon</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:poikilos" class="wikilink" title="Category:poikilos">Category:poikilos</a> <a href="Category:Redshrike" class="wikilink" title="Category:Redshrike">Category:Redshrike</a>'
+description: Adapted by Sanglorian from [CC BY on OGA](https://opengameart.org/content/underworld-load-comprehensive-top-view-rpg-tileset-32x32-some-16x24-16x16) Adaptation is CC BY-SA licensed.
 other_categories:
 - Poikilos
 mime: image/gif

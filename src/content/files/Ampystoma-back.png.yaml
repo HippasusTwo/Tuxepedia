@@ -1,17 +1,17 @@
 file: /files/Ampystoma-back.png
 illustrates:
-- ampystoma
-kind: Back Sprite
-size: 64px
+  monsters:
+  - ampystoma
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - DevilDman
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: 'Adapted by HippasusTwo, from the sprite by DevilDman.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:DevilDman" class="wikilink" title="Category:DevilDman">Category:DevilDman</a> <a href="Category:Ampystoma" class="wikilink" title="Category:Ampystoma">Category:Ampystoma</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: Adapted by HippasusTwo, from the sprite by DevilDman.
 mime: image/png
 bytes: 1065
 width: 64

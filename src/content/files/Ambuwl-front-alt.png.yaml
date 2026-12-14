@@ -1,8 +1,11 @@
 file: /files/Ambuwl-front-alt.png
 illustrates:
-- ambuwl
-kind: Front Sprite
-size: 64px
+  monsters:
+  - ambuwl
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
@@ -12,10 +15,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Adapted by HippasusTwo and recoloured by Sanglorian from the original sprite by Piacarrot.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Ambuwl" class="wikilink" title="Category:Ambuwl">Category:Ambuwl</a> <a href="Category:Piacarrot" class="wikilink" title="Category:Piacarrot">Category:Piacarrot</a>'
+  Adapted by HippasusTwo and recoloured by Sanglorian from the original sprite by Piacarrot.'
 mime: image/png
 bytes: 693
 width: 64

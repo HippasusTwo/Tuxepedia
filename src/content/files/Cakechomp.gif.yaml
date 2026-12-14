@@ -1,12 +1,15 @@
 file: /files/Cakechomp.gif
 illustrates:
-- gourmet
-- heavenly_desserts
-- overfeed
-- piece_of_cake
-- potluck
-kind: Technique Animation
-size: 64px
+  techniques:
+  - gourmet
+  - heavenly_desserts
+  - overfeed
+  - piece_of_cake
+  - potluck
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 credits:
 - Catch Challenger
@@ -15,11 +18,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Modified from a sprite by [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Animated by HippasusTwo for the purpose of food themed moves.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Gourmet" class="wikilink" title="Category:Gourmet">Category:Gourmet</a> <a href="Category:Potluck" class="wikilink" title="Category:Potluck">Category:Potluck</a> <a href="Category:Overfeed" class="wikilink" title="Category:Overfeed">Category:Overfeed</a> <a href="Category:Piece_of_Cake" class="wikilink" title="Category:Piece of Cake">Category:Piece of Cake</a> <a href="Category:Heavenly_Desserts" class="wikilink" title="Category:Heavenly Desserts">Category:Heavenly Desserts</a>
-  <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+  Modified from a sprite by [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule. Animated by HippasusTwo for the purpose of food themed moves.'
 other_categories:
 - Used Technique Animation
 mime: image/gif

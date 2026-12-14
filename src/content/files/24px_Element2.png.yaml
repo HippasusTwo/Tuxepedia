@@ -1,16 +1,16 @@
 file: /files/24px Element2.png
 illustrates:
-- water
-kind: Main Sprite
-size: 24px
+  types:
+  - water
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: main
 credits:
 - Thekingphoenix
 license: CC0-1.0
-description: '[CC0 on OGA](https://opengameart.org/content/icons-items-1)
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Water" class="wikilink" title="Category:Water">Category:Water</a> <a href="Category:thekingphoenix" class="wikilink" title="Category:thekingphoenix">Category:thekingphoenix</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '[CC0 on OGA](https://opengameart.org/content/icons-items-1)'
 mime: image/png
 bytes: 489
 width: 24

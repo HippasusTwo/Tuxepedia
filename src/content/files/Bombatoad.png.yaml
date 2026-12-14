@@ -1,13 +1,12 @@
 file: /files/Bombatoad.png
 illustrates:
-- bombatoad
-kind: Art
+  monsters:
+  - bombatoad
+kinds:
+- Art
 status: main
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Bombatoad" class="wikilink" title="Category:Bombatoad">Category:Bombatoad</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: '## Summary'
 mime: image/png
 bytes: 12900
 width: 459

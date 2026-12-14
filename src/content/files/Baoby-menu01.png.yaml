@@ -1,13 +1,15 @@
 file: /files/Baoby-menu01.png
 illustrates:
-- baoby
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - baoby
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Baoby" class="wikilink" title="Category:Baoby">Category:Baoby</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>
 mime: image/png
 bytes: 12840
 width: 24

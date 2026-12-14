@@ -1,17 +1,17 @@
 file: /files/Battle pair.gif
 illustrates:
-- battle_pair
-kind: Front Sprite
-size: 64px
+  trainers:
+  - battle_pair
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Catch Challenger
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Dragonrider adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-
-
-  <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Battle_Pair" class="wikilink" title="Category:Battle Pair">Category:Battle Pair</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Catch_Challenger" class="wikilink" title="Category:Catch Challenger">Category:Catch Challenger</a> <a href="Category:Duo" class="wikilink" title="Category:Duo">Category:Duo</a>'
+description: Dragonrider adapted by Sanglorian from a sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 other_categories:
 - Duo
 mime: image/gif

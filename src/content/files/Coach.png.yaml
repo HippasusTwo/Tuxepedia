@@ -1,7 +1,9 @@
 file: /files/Coach.png
 illustrates:
-- coach
-kind: Art
+  trainers:
+  - coach
+kinds:
+- Art
 status: main
 credits:
 - David Revoy
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  [CC BY](https://opengameart.org/content/sport-players)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:David_Revoy" class="wikilink" title="Category:David Revoy">Category:David Revoy</a> <a href="Category:Coach" class="wikilink" title="Category:Coach">Category:Coach</a>'
+  [CC BY](https://opengameart.org/content/sport-players)'
 mime: image/png
 bytes: 26097
 width: 132

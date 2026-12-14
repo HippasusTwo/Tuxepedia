@@ -1,14 +1,14 @@
 file: /files/Agnite-fusion.png
 illustrates:
-- agnite
-kind: Fusion Blank
-size: 64px
+  monsters:
+  - agnite
+kinds:
+- Fusion Blank
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: 'Assembled by Sanglorian from the original sprite.
-
-
-  <a href="Category:Agnite" class="wikilink" title="Category:Agnite">Category:Agnite</a> <a href="Category:Fusion_Blank" class="wikilink" title="Category:Fusion Blank">Category:Fusion Blank</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: Assembled by Sanglorian from the original sprite.
 mime: image/png
 bytes: 1926
 width: 128

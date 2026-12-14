@@ -1,17 +1,17 @@
 file: /files/Drokoro face 1.png
 illustrates:
-- drokoro
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - drokoro
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: main
 credits:
 - Moritz gunz
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian, from the sprite by moritz_gunz
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:moritz_gunz" class="wikilink" title="Category:moritz_gunz">Category:moritz_gunz</a> <a href="Category:Drokoro" class="wikilink" title="Category:Drokoro">Category:Drokoro</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted by Sanglorian, from the sprite by moritz_gunz
 mime: image/png
 bytes: 354
 width: 24

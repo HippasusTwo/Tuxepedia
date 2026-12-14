@@ -1,13 +1,15 @@
 file: /files/37707 male front.png
 illustrates:
-- 37707_male
-kind: Overland Sprite
-size: 16px
+  trainers:
+  - 37707_male
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Mircea Kitsune
 license: CC-BY-SA-3.0
-description: <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:37707_Male" class="wikilink" title="Category:37707 Male">Category:37707 Male</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Mircea_Kitsune" class="wikilink" title="Category:Mircea Kitsune">Category:Mircea Kitsune</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a>
 mime: image/png
 bytes: 4880
 width: 16

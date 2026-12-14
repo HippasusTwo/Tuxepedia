@@ -17,8 +17,10 @@ Saving commits straight to the repository; the site rebuilds within a few minute
 If maintainers turn on review mode, saves become pull requests instead.
 
 Images are added under **Files**, not on the page. Upload the file there and fill in
-what it illustrates, its kind (Front Sprite, Art…), size and status: **main** puts it in
-its slot on the page, **alternative** puts it under Variations. Add the credit and licence
+the pages it illustrates (monsters, items, techniques and so on), its kinds (Front Sprite,
+Art…), sizes and status: **main** puts it in its slot on the page, **alternative** puts it
+under Variations. A file can have several kinds and sizes, and fills a slot for each.
+You don't need category links in the description: the fields replace them. Add the credit and licence
 (CC BY-SA compatible, or a fair use note) too; the build checks for this. If two main
 files compete for one slot, the page and the Needs fixing list say so.
 

@@ -1,17 +1,17 @@
 file: /files/Chloragon back.png
 illustrates:
-- chloragon
-kind: Back Sprite
-size: 64px
+  monsters:
+  - chloragon
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Sanglorian
 - Spalding004
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian, from the sprite by Spalding004.
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Spalding004" class="wikilink" title="Category:Spalding004">Category:Spalding004</a> <a href="Category:Chloragon" class="wikilink" title="Category:Chloragon">Category:Chloragon</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: Adapted by Sanglorian, from the sprite by Spalding004.
 mime: image/png
 bytes: 925
 width: 64

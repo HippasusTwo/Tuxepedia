@@ -1,17 +1,17 @@
 file: /files/Delfeco-menu02.png
 illustrates:
-- delfeco
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - delfeco
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Chairry-Art
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: 'Adapted by HippasusTwo. Sprited by Chairry-Art, based on monsters by Leo and Cavalcadeur.
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Delfeco" class="wikilink" title="Category:Delfeco">Category:Delfeco</a> <a href="Category:Chairry-Art" class="wikilink" title="Category:Chairry-Art">Category:Chairry-Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: Adapted by HippasusTwo. Sprited by Chairry-Art, based on monsters by Leo and Cavalcadeur.
 mime: image/png
 bytes: 281
 width: 24

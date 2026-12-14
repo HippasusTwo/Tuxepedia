@@ -1,17 +1,17 @@
 file: /files/Doctsky-back.png
 illustrates:
-- doctsky
-kind: Back Sprite
-size: 64px
+  monsters:
+  - doctsky
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - Serpexnessie
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/52-53-Medipup-Doctsky-666806015)
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Serpexnessie" class="wikilink" title="Category:Serpexnessie">Category:Serpexnessie</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Doctsky" class="wikilink" title="Category:Doctsky">Category:Doctsky</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/52-53-Medipup-Doctsky-666806015)'
 mime: image/png
 bytes: 1018
 width: 64

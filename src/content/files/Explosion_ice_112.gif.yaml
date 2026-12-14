@@ -1,16 +1,15 @@
 file: /files/Explosion ice 112.gif
 illustrates:
-- biting_winds
-- snowstorm
-kind: Technique Animation
+  techniques:
+  - biting_winds
+  - snowstorm
+kinds:
+- Technique Animation
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: 'From the Superpowers Asset Packs.
-
-
-  <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Snowstorm" class="wikilink" title="Category:Snowstorm">Category:Snowstorm</a> <a href="Category:Biting_Winds" class="wikilink" title="Category:Biting Winds">Category:Biting Winds</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: From the Superpowers Asset Packs.
 other_categories:
 - Used Technique Animation
 mime: image/gif

@@ -1,11 +1,12 @@
 file: /files/Cop.png
-kind: Front Sprite
-size: 64px
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Cop" class="wikilink" title="Category:Cop">Category:Cop</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 other_categories:
 - Cop
 mime: image/png

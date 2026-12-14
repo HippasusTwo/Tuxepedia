@@ -1,6 +1,8 @@
 file: /files/Egg menu 2.png
-kind: Menu Sprite 2
-size: 16px
+kinds:
+- Menu Sprite 2
+sizes:
+- 16px
 status: main
 credits:
 - Georg Eckert
@@ -14,10 +16,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   **Attribution:** Includes Guardian Monsters Artwork by Georg Eckert / limbusdev
 
 
-  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
-
-
-  <a href="Category:Egg" class="wikilink" title="Category:Egg">Category:Egg</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Menu_Sprite_2" class="wikilink" title="Category:Menu Sprite 2">Category:Menu Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a>'
+  You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.'
 other_categories:
 - Egg
 mime: image/png

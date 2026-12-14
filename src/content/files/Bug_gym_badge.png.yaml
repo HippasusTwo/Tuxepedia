@@ -1,17 +1,17 @@
 file: /files/Bug gym badge.png
 illustrates:
-- badge_greenwash
-kind: Main Sprite
-size: 24px
+  items:
+  - badge_greenwash
+kinds:
+- Main Sprite
+sizes:
+- 24px
 status: main
 credits:
 - Icycatelf
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Sprited by Sanglorian from a design by icycatelf.
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Badge:_Greenwash" class="wikilink" title="Category:Badge: Greenwash">Category:Badge: Greenwash</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:icycatelf" class="wikilink" title="Category:icycatelf">Category:icycatelf</a> <a href="Category:Badge" class="wikilink" title="Category:Badge">Category:Badge</a>'
+description: Sprited by Sanglorian from a design by icycatelf.
 other_categories:
 - Badge
 mime: image/png

@@ -1,8 +1,11 @@
 file: /files/Babysnitch-front.png
 illustrates:
-- babysnitch
-kind: Front Sprite
-size: 64px
+  monsters:
+  - babysnitch
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - DarkMilkyWay1701
@@ -12,10 +15,7 @@ license: CC-BY-SA-3.0
 description: '[Purchased by Sanglorian under a CC BY-SA licence.](https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860)
 
 
-  Coloured by Sanglorian.
-
-
-  <a href="Category:DarkMilkyWay1701" class="wikilink" title="Category:DarkMilkyWay1701">Category:DarkMilkyWay1701</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Babysnitch" class="wikilink" title="Category:Babysnitch">Category:Babysnitch</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+  Coloured by Sanglorian.'
 mime: image/png
 bytes: 734
 width: 64

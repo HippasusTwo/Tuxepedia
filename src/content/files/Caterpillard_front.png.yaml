@@ -1,14 +1,14 @@
 file: /files/Caterpillard front.png
 illustrates:
-- caterpillard
-kind: Front Sprite
-size: 64px
+  monsters:
+  - caterpillard
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Caterpillard" class="wikilink" title="Category:Caterpillard">Category:Caterpillard</a> <a href="Category:sachsenschnitzel" class="wikilink" title="Category:sachsenschnitzel">Category:sachsenschnitzel</a>'
+description: '## Summary'
 other_categories:
 - Sachsenschnitzel
 mime: image/png

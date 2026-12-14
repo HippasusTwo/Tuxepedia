@@ -1,29 +1,27 @@
 file: /files/Cat-purr-twit5.wav
 illustrates:
-- aardart
-- aardorn
-- budaye
-- capinyah
-- capiti
-- cochini
-- foxfire
-- frondly
-- grimachin
-- hampotamos
-- lapinou
-- nuenflu
-- rabbitosaur
-- squabbit
-- toufigel
-- volcoli
-kind: Call
+  monsters:
+  - aardart
+  - aardorn
+  - budaye
+  - capinyah
+  - capiti
+  - cochini
+  - foxfire
+  - frondly
+  - grimachin
+  - hampotamos
+  - lapinou
+  - nuenflu
+  - rabbitosaur
+  - squabbit
+  - toufigel
+  - volcoli
+kinds:
+- Call
 status: main
 license: CC0-1.0
-description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262310/)
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:steffcaffrey" class="wikilink" title="Category:steffcaffrey">Category:steffcaffrey</a> <a href="Category:Volcoli" class="wikilink" title="Category:Volcoli">Category:Volcoli</a> <a href="Category:Toufigel" class="wikilink" title="Category:Toufigel">Category:Toufigel</a> <a href="Category:Grimachin" class="wikilink" title="Category:Grimachin">Category:Grimachin</a> <a href="Category:Rabbitosaur" class="wikilink" title="Category:Rabbitosaur">Category:Rabbitosaur</a> <a href="Category:Squabbit" class="wikilink" title="Category:Squabbit">Category:Squabbit</a> <a href="Category:Nuenflu" class="wikilink" title="Category:Nuenflu">Category:Nuenflu</a> <a href="Category:Lapinou" class="wikilink" title="Category:Lapinou">Category:Lapinou</a> <a href="Category:Hampotamos" class="wikilink" title="Category:Hampotamos">Category:Hampotamos</a>
-  <a href="Category:Frondly" class="wikilink" title="Category:Frondly">Category:Frondly</a> <a href="Category:Foxfire" class="wikilink" title="Category:Foxfire">Category:Foxfire</a> <a href="Category:Cochini" class="wikilink" title="Category:Cochini">Category:Cochini</a> <a href="Category:Capiti" class="wikilink" title="Category:Capiti">Category:Capiti</a> <a href="Category:Budaye" class="wikilink" title="Category:Budaye">Category:Budaye</a> <a href="Category:Aardorn" class="wikilink" title="Category:Aardorn">Category:Aardorn</a> <a href="Category:Aardart" class="wikilink" title="Category:Aardart">Category:Aardart</a> <a href="Category:Capinyah" class="wikilink" title="Category:Capinyah">Category:Capinyah</a>'
+description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262310/)'
 other_categories:
 - Steffcaffrey
 mime: audio/wav

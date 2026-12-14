@@ -1,14 +1,13 @@
 file: /files/Angel 80px.gif
-kind: Front Sprite
-size: 80px
+kinds:
+- Front Sprite
+sizes:
+- 80px
 status: main
 credits:
 - JosephSeraph
 license: CC-BY-SA-3.0
-description: '[OGA CC BY](http://opengameart.org/content/js-monster-set-elementals-ii)
-
-
-  <a href="Category:Angel" class="wikilink" title="Category:Angel">Category:Angel</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:80px" class="wikilink" title="Category:80px">Category:80px</a> <a href="Category:JosephSeraph" class="wikilink" title="Category:JosephSeraph">Category:JosephSeraph</a>'
+description: '[OGA CC BY](http://opengameart.org/content/js-monster-set-elementals-ii)'
 other_categories:
 - Angel
 mime: image/gif

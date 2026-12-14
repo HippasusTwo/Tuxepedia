@@ -1,14 +1,14 @@
 file: /files/Bomb.png
 illustrates:
-- bomb
-kind: Main Sprite
-size: 16px
+  techniques:
+  - bomb
+kinds:
+- Main Sprite
+sizes:
+- 16px
 status: alternative
 license: CC-BY-SA-3.0
-description: 'From: <http://opengameart.org/content/pixel-bear-infinite-jumper-app-game>
-
-
-  <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Bomb" class="wikilink" title="Category:Bomb">Category:Bomb</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:StormtrooperJon" class="wikilink" title="Category:StormtrooperJon">Category:StormtrooperJon</a>'
+description: 'From: <http://opengameart.org/content/pixel-bear-infinite-jumper-app-game>'
 other_categories:
 - StormtrooperJon
 mime: image/png

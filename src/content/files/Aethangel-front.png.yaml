@@ -1,8 +1,11 @@
 file: /files/Aethangel-front.png
 illustrates:
-- aethangel
-kind: Front Sprite
-size: 64px
+  monsters:
+  - aethangel
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
@@ -20,10 +23,7 @@ description: '[Licence and source](https://github.com/limbusdev/guardian_monster
   You are allowed to use the monsters in any way you want. But you must use the given names, to keep them consistent everywhere.
 
 
-  Adapted by Jaskrendix.
-
-
-  <a href="Category:Aethangel" class="wikilink" title="Category:Aethangel">Category:Aethangel</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a>'
+  Adapted by Jaskrendix.'
 mime: image/png
 bytes: 1714
 width: 64

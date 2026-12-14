@@ -1,15 +1,15 @@
 file: /files/Amethyst absorb.gif
 illustrates:
-- revenge_stance
-- stabilo
-kind: Technique Animation
-size: 64px
+  techniques:
+  - revenge_stance
+  - stabilo
+kinds:
+- Technique Animation
+sizes:
+- 64px
 status: main
 license: CC-BY-SA-3.0
-description: 'by JaskRendix
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Technique_Animation" class="wikilink" title="Category:Technique Animation">Category:Technique Animation</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Stabilo" class="wikilink" title="Category:Stabilo">Category:Stabilo</a> <a href="Category:Revenge_Stance" class="wikilink" title="Category:Revenge Stance">Category:Revenge Stance</a> <a href="Category:Used_Technique_Animation" class="wikilink" title="Category:Used Technique Animation">Category:Used Technique Animation</a>'
+description: by JaskRendix
 other_categories:
 - Used Technique Animation
 mime: image/gif

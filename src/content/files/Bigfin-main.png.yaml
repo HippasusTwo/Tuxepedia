@@ -1,15 +1,14 @@
 file: /files/Bigfin-main.png
 illustrates:
-- bigfin
-kind: Art
+  monsters:
+  - bigfin
+kinds:
+- Art
 status: alternative
 credits:
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Bigfin" class="wikilink" title="Category:Bigfin">Category:Bigfin</a> <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a>'
+description: By Leo.
 mime: image/png
 bytes: 138845
 width: 422

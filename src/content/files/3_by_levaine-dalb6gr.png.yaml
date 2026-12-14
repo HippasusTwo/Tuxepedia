@@ -1,16 +1,16 @@
 file: /files/3 by levaine-dalb6gr.png
 illustrates:
-- agnigon
-kind: Front Sprite
-size: 64px
+  monsters:
+  - agnigon
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Levaine
 license: CC-BY-SA-4.0
-description: 'Commissioned by Sanglorian from Levaine (CC BY-SA 4.0), working off of an artwork by exty.
-
-
-  <a href="Category:Agnigon" class="wikilink" title="Category:Agnigon">Category:Agnigon</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+description: Commissioned by Sanglorian from Levaine (CC BY-SA 4.0), working off of an artwork by exty.
 mime: image/png
 bytes: 2525
 width: 64

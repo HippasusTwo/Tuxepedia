@@ -1,11 +1,12 @@
 file: /files/8.png
-kind: Main Sprite
-size: 12px
+kinds:
+- Main Sprite
+sizes:
+- 12px
 status: main
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
-description: <a href="Category:12px" class="wikilink" title="Category:12px">Category:12px</a> <a href="Category:Main_Sprite" class="wikilink" title="Category:Main Sprite">Category:Main Sprite</a> <a href="Category:Psychic" class="wikilink" title="Category:Psychic">Category:Psychic</a> <a href="Category:Superpowers_Asset_Packs" class="wikilink" title="Category:Superpowers Asset Packs">Category:Superpowers Asset Packs</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 other_categories:
 - Psychic
 mime: image/png

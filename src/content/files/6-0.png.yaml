@@ -1,16 +1,16 @@
 file: /files/6-0.png
 illustrates:
-- coaldiak
-kind: Back Sprite
-size: 112px
+  monsters:
+  - coaldiak
+kinds:
+- Back Sprite
+sizes:
+- 112px
 status: alternative
 credits:
 - OPMon
 license: CC-BY-SA-3.0
-description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
-
-
-  <a href="Category:OPMon" class="wikilink" title="Category:OPMon">Category:OPMon</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:112px" class="wikilink" title="Category:112px">Category:112px</a> <a href="Category:Coaldiak" class="wikilink" title="Category:Coaldiak">Category:Coaldiak</a>'
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
 mime: image/png
 bytes: 20528
 width: 100

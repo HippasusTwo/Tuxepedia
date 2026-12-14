@@ -1,16 +1,16 @@
 file: /files/Eyenemy-back.png
 illustrates:
-- eyenemy
-kind: Back Sprite
-size: 64px
+  monsters:
+  - eyenemy
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Cavalcadeur
 license: CC-BY-SA-3.0
-description: 'Changes by Cavalcadeur. By Cavalcadeur.
-
-
-  <a href="Category:Cavalcadeur" class="wikilink" title="Category:Cavalcadeur">Category:Cavalcadeur</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Eyenemy" class="wikilink" title="Category:Eyenemy">Category:Eyenemy</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: Changes by Cavalcadeur. By Cavalcadeur.
 mime: image/png
 bytes: 861
 width: 64

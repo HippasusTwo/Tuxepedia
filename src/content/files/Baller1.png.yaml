@@ -1,17 +1,17 @@
 file: /files/Baller1.png
 illustrates:
-- baller
-kind: Front Sprite
-size: 64px
+  trainers:
+  - baller
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - David Revoy
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Created by Sanglorian from [CC BY art by David Revoy](https://wiki.tuxemon.org/index.php?title=File:Handball-characters.png).
-
-
-  <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Baller" class="wikilink" title="Category:Baller">Category:Baller</a> <a href="Category:David_Revoy" class="wikilink" title="Category:David Revoy">Category:David Revoy</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a>'
+description: Created by Sanglorian from [CC BY art by David Revoy](https://wiki.tuxemon.org/index.php?title=File:Handball-characters.png).
 mime: image/png
 bytes: 1946
 width: 64

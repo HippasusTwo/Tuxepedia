@@ -1,17 +1,17 @@
 file: /files/Bat.gif
 illustrates:
-- pipis
-- strella
-kind: Overland Sprite
-size: 16px
+  monsters:
+  - pipis
+  - strella
+kinds:
+- Overland Sprite
+sizes:
+- 16px
 status: main
 credits:
 - Lanea Zimmerman
 license: CC-BY-3.0
-description: '[CC BY 3.0](http://opengameart.org/content/tiny-16-basic)
-
-
-  <a href="Category:Lanea_Zimmerman" class="wikilink" title="Category:Lanea Zimmerman">Category:Lanea Zimmerman</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:Strella" class="wikilink" title="Category:Strella">Category:Strella</a> <a href="Category:Pipis" class="wikilink" title="Category:Pipis">Category:Pipis</a>'
+description: '[CC BY 3.0](http://opengameart.org/content/tiny-16-basic)'
 mime: image/gif
 bytes: 1086
 width: 16

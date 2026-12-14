@@ -1,8 +1,11 @@
 file: /files/13 1 64x64.png
 illustrates:
-- eggatch
-kind: Front Sprite
-size: 64px
+  monsters:
+  - eggatch
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Georg Eckert
@@ -32,10 +35,7 @@ description: 'This work is published under Creative-Commons-BY-SA-4.0
   If redistributing, you must always include this document and add the link, given above.
 
 
-  (Modified to fit 64px by Sanglorian)
-
-
-  <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Eggatch" class="wikilink" title="Category:Eggatch">Category:Eggatch</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>'
+  (Modified to fit 64px by Sanglorian)'
 mime: image/png
 bytes: 1145
 width: 64

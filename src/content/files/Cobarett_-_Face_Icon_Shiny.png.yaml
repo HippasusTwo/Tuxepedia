@@ -1,8 +1,11 @@
 file: /files/Cobarett - Face Icon Shiny.png
 illustrates:
-- cobarett
-kind: Face Sprite 1
-size: 24px
+  monsters:
+  - cobarett
+kinds:
+- Face Sprite 1
+sizes:
+- 24px
 status: alternative
 credits:
 - Princess-phoenix
@@ -10,10 +13,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)
-
-
-  <a href="Category:Face_Sprite_1" class="wikilink" title="Category:Face Sprite 1">Category:Face Sprite 1</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:princess-phoenix" class="wikilink" title="Category:princess-phoenix">Category:princess-phoenix</a> <a href="Category:Cobarett" class="wikilink" title="Category:Cobarett">Category:Cobarett</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a>'
+  Creative Commons Attribution licensed by [princess-phoenix](https://www.deviantart.com/princess-phoenix/art/Cobarett-892198611)'
 mime: image/png
 bytes: 582
 width: 48

@@ -1,9 +1,9 @@
 file: /files/Byo sample.gif
-kind: Overland Sprite
+kinds:
+- Overland Sprite
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Overland_Sprite" class="wikilink" title="Category:Overland Sprite">Category:Overland Sprite</a>
 mime: image/gif
 bytes: 7242
 width: 256

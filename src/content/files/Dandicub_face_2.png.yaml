@@ -1,16 +1,16 @@
 file: /files/Dandicub face 2.png
 illustrates:
-- dandicub
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - dandicub
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'By Sanglorian
-
-
-  <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Dandicub" class="wikilink" title="Category:Dandicub">Category:Dandicub</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a>'
+description: By Sanglorian
 mime: image/png
 bytes: 1046
 width: 24

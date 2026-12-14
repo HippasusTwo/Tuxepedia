@@ -1,17 +1,17 @@
 file: /files/Eskipup.png
 illustrates:
-- eskipup
-kind: Front Sprite
-size: 64px
+  monsters:
+  - eskipup
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - HippasusTwo
 - Spalding004
 license: CC-BY-4.0
-description: 'Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
-
-
-  <a href="Category:Eskipup" class="wikilink" title="Category:Eskipup">Category:Eskipup</a> <a href="Category:Spalding004" class="wikilink" title="Category:Spalding004">Category:Spalding004</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
 mime: image/png
 bytes: 489
 width: 64

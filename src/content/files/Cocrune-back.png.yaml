@@ -1,16 +1,16 @@
 file: /files/Cocrune-back.png
 illustrates:
-- cocrune
-kind: Back Sprite
-size: 64px
+  monsters:
+  - cocrune
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0
-description: '## Summary
-
-
-  <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Cocrune" class="wikilink" title="Category:Cocrune">Category:Cocrune</a> <a href="Category:HippasusTwo" class="wikilink" title="Category:HippasusTwo">Category:HippasusTwo</a>'
+description: '## Summary'
 mime: image/png
 bytes: 573
 width: 64

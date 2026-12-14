@@ -1,11 +1,10 @@
 file: /files/7DRL-Tiles2.png
-kind: Tilesheet
-size: 16px
+kinds:
+- Tilesheet
+sizes:
+- 16px
 license: CC-BY-SA-3.0
-description: '[CC BY-SA on OGA](https://opengameart.org/content/post-apocalyptic-expansion)
-
-
-  <a href="Category:Tilesheet" class="wikilink" title="Category:Tilesheet">Category:Tilesheet</a> <a href="Category:CobraLad" class="wikilink" title="Category:CobraLad">Category:CobraLad</a> <a href="Category:16px" class="wikilink" title="Category:16px">Category:16px</a> <a href="Category:keith_karnage" class="wikilink" title="Category:keith karnage">Category:keith karnage</a>'
+description: '[CC BY-SA on OGA](https://opengameart.org/content/post-apocalyptic-expansion)'
 other_categories:
 - CobraLad
 - Keith karnage

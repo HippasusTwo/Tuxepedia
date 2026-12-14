@@ -1,17 +1,17 @@
 file: /files/Fancair face2.png
 illustrates:
-- fancair
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - fancair
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Levaine
 - Sanglorian
 license: CC-BY-SA-3.0
-description: 'Adapted by Sanglorian from the front sprite by Levaine.
-
-
-  <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Levaine" class="wikilink" title="Category:Levaine">Category:Levaine</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Sanglorian" class="wikilink" title="Category:Sanglorian">Category:Sanglorian</a> <a href="Category:Fancair" class="wikilink" title="Category:Fancair">Category:Fancair</a>'
+description: Adapted by Sanglorian from the front sprite by Levaine.
 mime: image/png
 bytes: 615
 width: 24

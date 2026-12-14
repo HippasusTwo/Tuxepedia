@@ -1,13 +1,15 @@
 file: /files/EIrKq2Y.png
 illustrates:
-- flambear
-kind: Face Sprite 2
-size: 24px
+  monsters:
+  - flambear
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
 status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: <a href="Category:Face_Sprite_2" class="wikilink" title="Category:Face Sprite 2">Category:Face Sprite 2</a> <a href="Category:Flambear" class="wikilink" title="Category:Flambear">Category:Flambear</a> <a href="Category:tamashihoshi" class="wikilink" title="Category:tamashihoshi">Category:tamashihoshi</a> <a href="Category:24px" class="wikilink" title="Category:24px">Category:24px</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a>
 mime: image/png
 bytes: 564
 width: 24

@@ -1,7 +1,9 @@
 file: /files/03.png
 illustrates:
-- pantern
-kind: Art
+  monsters:
+  - pantern
+kinds:
+- Art
 status: main
 credits:
 - Giovani rubio
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned by Sanglorian from [giovani_rubio](https://www.fiverr.com/giovani_rubio/)
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:giovani_rubio" class="wikilink" title="Category:giovani_rubio">Category:giovani_rubio</a> <a href="Category:Pantern" class="wikilink" title="Category:Pantern">Category:Pantern</a>'
+  Commissioned by Sanglorian from [giovani_rubio](https://www.fiverr.com/giovani_rubio/)'
 mime: image/png
 bytes: 236222
 width: 629

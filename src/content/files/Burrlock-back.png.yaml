@@ -1,17 +1,17 @@
 file: /files/Burrlock-back.png
 illustrates:
-- burrlock
-kind: Back Sprite
-size: 64px
+  monsters:
+  - burrlock
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Isaiah658
 - Jaskrendix
 license: CC0-1.0
-description: 'Adapted by Jaskrendix from [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:isaiah658" class="wikilink" title="Category:isaiah658">Category:isaiah658</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a> <a href="Category:Burrlock" class="wikilink" title="Category:Burrlock">Category:Burrlock</a>'
+description: Adapted by Jaskrendix from [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
 mime: image/png
 bytes: 517
 width: 64

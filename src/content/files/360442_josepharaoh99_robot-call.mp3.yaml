@@ -1,15 +1,13 @@
 file: /files/360442 josepharaoh99 robot-call.mp3
-kind: Call
+kinds:
+- Call
 credits:
 - Josepharaoh99
 license: CC0-1.0
 description: 'A VERY basic generated call for some robot for Tuxemon. Enjoy!
 
 
-  CC0
-
-
-  <a href="Category:Call" class="wikilink" title="Category:Call">Category:Call</a> <a href="Category:josepharaoh99" class="wikilink" title="Category:josepharaoh99">Category:josepharaoh99</a>'
+  CC0'
 mime: audio/mpeg
 bytes: 38660
 width: 0

@@ -1,16 +1,16 @@
 file: /files/3-0.png
 illustrates:
-- ninjasmine
-kind: Back Sprite
-size: 112px
+  monsters:
+  - ninjasmine
+kinds:
+- Back Sprite
+sizes:
+- 112px
 status: main
 credits:
 - OPMon
 license: CC-BY-SA-3.0
-description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
-
-
-  <a href="Category:OPMon" class="wikilink" title="Category:OPMon">Category:OPMon</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:112px" class="wikilink" title="Category:112px">Category:112px</a> <a href="Category:Ninjasmine" class="wikilink" title="Category:Ninjasmine">Category:Ninjasmine</a>'
+description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
 mime: image/png
 bytes: 2584
 width: 100

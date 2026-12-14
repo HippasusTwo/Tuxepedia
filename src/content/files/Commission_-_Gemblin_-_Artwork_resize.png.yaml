@@ -1,7 +1,9 @@
 file: /files/Commission - Gemblin - Artwork resize.png
 illustrates:
-- gemblin
-kind: Art
+  monsters:
+  - gemblin
+kinds:
+- Art
 status: alternative
 credits:
 - Nikai Region
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned by Sanglorian from Nikai Region, based on art by TheBritanniaRegion.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:Gemblin" class="wikilink" title="Category:Gemblin">Category:Gemblin</a> <a href="Category:Nikai_Region" class="wikilink" title="Category:Nikai Region">Category:Nikai Region</a>'
+  Commissioned by Sanglorian from Nikai Region, based on art by TheBritanniaRegion.'
 mime: image/png
 bytes: 914108
 width: 1500

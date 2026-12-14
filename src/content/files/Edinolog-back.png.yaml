@@ -1,17 +1,17 @@
 file: /files/Edinolog-back.png
 illustrates:
-- edinolog
-kind: Back Sprite
-size: 64px
+  monsters:
+  - edinolog
+kinds:
+- Back Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - Leo
 license: CC-BY-SA-3.0
-description: 'By Leo.
-
-
-  <a href="Category:Leo" class="wikilink" title="Category:Leo">Category:Leo</a> <a href="Category:Edinolog" class="wikilink" title="Category:Edinolog">Category:Edinolog</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Back_Sprite" class="wikilink" title="Category:Back Sprite">Category:Back Sprite</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: By Leo.
 mime: image/png
 bytes: 713
 width: 64

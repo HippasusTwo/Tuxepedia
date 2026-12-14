@@ -1,0 +1,298 @@
+---
+// Monster page (Template:Monster).
+import { markdown, wikiHref } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import StatsBox from '../../components/StatsBox.astro';
+import FileGallery from '../../components/FileGallery.astro';
+import LangTable from '../../components/LangTable.astro';
+import Credits from '../../components/Credits.astro';
+import NeedsFixing from '../../components/NeedsFixing.astro';
+import FileImg from '../../components/FileImg.astro';
+import {
+  allMonsters, allTechniques, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
+  call, linker, filesWhere, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
+import FilesFor from '../../components/FilesFor.astro';
+import { getCollection } from 'astro:content';
+import LastEdited from '../../components/LastEdited.astro';
+import { galleryOf, needsFixing } from '../../lib/slots';
+
+export async function getStaticPaths() {
+  const [ms, ts] = await Promise.all([allMonsters(), allTechniques()]);
+  const techIds = new Set(ts.map((t) => t.id));
+  const techById = new Map(ts.map((t) => [t.id, t]));
+  return ms.map((m) => ({ params: { slug: m.id }, props: { m, all: ms, techIds, techById } }));
+}
+
+const { m, all, techIds, techById } = Astro.props;
+const set = setOf(m);
+const d = m.data;
+const md = await markdown();
+const spyderHref = await wikiHref('The Spyder in the Cathedral');
+const byId = new Map(all.map((x) => [x.id, x]));
+// An ID of 0 means the monster hasn't been given one yet.
+const byNum = new Map(all.filter((x) => (x.data.txmn_id ?? 0) > 0).map((x) => [x.data.txmn_id!, x]));
+const [typePage, shapePage] = await Promise.all([linker('types'), linker('body_shapes')]);
+const edit = url(`/admin/#/collections/monsters/entries/${m.id}`);
+
+// "Default64px": the 64px front sprite, or the main art if there isn't one.
+const default64 = (x: Monster) => sprite(x, 'front-sprite-64px') ?? sprite(x, 'art-main');
+// Top-right image: the main art, or the 64px front sprite if there's no art (as on the wiki).
+const mainImage = sprite(m, 'art-main') ?? sprite(m, 'front-sprite-64px');
+const mainCall = call(m);
+
+// Infobox values link where the wiki links them.
+const valuePage = (v: string) => url(`/monsters/values/${slugify(v)}/`);
+const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
+// Types and elements show their icon, as in the game.
+const typeIcons = new Map((await getCollection('types')).map((t) => [t.id, sprite(t, 'main-sprite-24px') ?? sprite(t, 'main-sprite-12px')]));
+const typeLinks = (vals: string[], f: (v: string) => string | undefined) =>
+  links(vals, f).map((l) => ({ ...l, icon: typeIcons.get(slugify(l.title)) }));
+
+// Evolution: up to two steps back and forward.
+const g = evolutionGraph(all);
+const parents = g.from(m.id);
+const grandparents = [...new Set(parents.flatMap((p) => g.from(p)))];
+const children = g.into(m.id).map((e) => e.to);
+const grandchildren = [...new Set(children.flatMap((c) => g.into(c).map((e) => e.to)))];
+const chain = [grandparents, parents, [m.id], children, grandchildren].filter((step) => step.length);
+// How it evolves, in words (see describeEvolution).
+const how = (e?: Evolution) => (e ? describeEvolution(e, nameOf) : '');
+const nameOf = (sid: string) => byId.get(sid)?.data.title ?? sid;
+const evolvesInto = g.into(m.id);
+const evolvesFrom = parents.map((p) => ({ from: p, evo: g.into(p).find((e) => e.to === m.id) }));
+
+// Sprite slots. Only the core four are flagged "Missing" (the rest show a dash).
+const CORE = new Set(['front-sprite-64px', 'back-sprite-64px', 'face-sprite-1-24px', 'face-sprite-2-24px']);
+const slot = (role: string) => ({ role, src: sprite(m, role), core: CORE.has(role) });
+// The 64px and Face Sprite rows always show (they hold the core four); optional
+// rows only show when there's at least one sprite in them.
+const filled = (r: { cells: { src?: string }[] }) => r.cells.some((c) => c.src);
+const standard = [
+  { label: '64px', cells: [slot('front-sprite-64px'), slot('back-sprite-64px')] },
+  { label: 'Face Sprites', cells: [slot('face-sprite-1-24px'), slot('face-sprite-2-24px')] },
+  ...[{ label: 'Overland Sprites', cells: [slot('overland-sprite-16px'), slot('overland-sprite-32px')] }].filter(filled),
+];
+const others = [
+  { label: '48px', cells: [slot('front-sprite-48px'), slot('back-sprite-48px')] },
+  { label: '56px', cells: [slot('front-sprite-56px'), slot('back-sprite-56px')] },
+  { label: '80px', cells: [slot('front-sprite-80px'), slot('back-sprite-80px')] },
+  { label: 'Menu Sprites (32px)', cells: [slot('menu-sprite-1-32px'), slot('menu-sprite-2-32px')] },
+  { label: 'Menu Sprites (24px)', cells: [slot('menu-sprite-1-24px'), slot('menu-sprite-2-24px')] },
+  { label: 'Menu Sprites (16px)', cells: [slot('menu-sprite-1-16px'), slot('menu-sprite-2-16px')] },
+].filter(filled);
+const fusionBlank = sprite(m, 'fusion-blank-64px');
+
+// Variations: the two category queries, plus anything added to the gallery by hand since.
+const otherArt = await filesWhere(m.id, ['Art', 'Alternative']);
+const altSprites = await filesWhere(m.id, ['Alternative'], SPRITE_KINDS_ALT);
+const queried = new Set([...otherArt, ...altSprites].map((f) => f.path));
+const extraGallery = await Promise.all(galleryOf(m).filter((p) => !queried.has(p)).map(async (p) => ({
+  id: p, path: p, src: url(p), page: (await filePageFor(p)) ?? url(p), name: decodeURIComponent(p.split('/').pop() ?? p), categories: [],
+})));
+
+// "a Fire-element monster", "an Earth- and Sky-element monster"; just "a monster" with none.
+const els = d.sub_elements;
+const elementText = els.length
+  ? `${/^[aeiou]/i.test(els[0]) ? 'an' : 'a'} ${els.map((e, i) => (i < els.length - 1 ? `${e}-` : `${e}-element`)).join(els.length > 2 ? ', ' : ' and ').replace(/, ([^,]*)$/, ' and $1')}`
+  : 'a';
+const face1 = sprite(m, 'face-sprite-1-24px');
+const face2 = sprite(m, 'face-sprite-2-24px');
+const id = d.txmn_id && d.txmn_id > 0 ? d.txmn_id : undefined;
+const numLink = (n: number) => (byNum.get(n) ? monsterUrl(byNum.get(n)!.id) : undefined);
+// A section's heading is shown only when the section has something in it.
+const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+
+---
+<Base title={d.title} description={d.blurb ?? undefined} image={mainImage}>
+  <h1>{d.title}</h1>
+  <NeedsFixing items={needsFixing('monsters', m)} edit={edit} />
+
+  <StatsBox title="Stats" images={[{ src: mainImage, alt: d.title }]} rows={[
+    ['Type(s)', typeLinks(d.types, (v) => typePage(v)?.href ?? valuePage(v))],
+    ['Element(s)', typeLinks(d.sub_elements, (v) => typePage(v)?.href)],
+    ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
+    ['Completed', d.completed.join(', ')],
+    ['Body Shape', links(d.body_shape, (v) => shapePage(v)?.href)],
+    ['ID', id],
+    ['Blurb', d.blurb],
+    ['Height/Length (centimetres)', d.height_cm],
+    ['Weight (kilograms)', d.weight_kg],
+    ['Catch Rate', d.catch_rate],
+    ['Terrain(s)', links(d.terrains, valuePage)],
+    ['Sex(es)', links(d.sexes, valuePage)],
+    ['Evolution Stage', links(d.stages, valuePage)],
+    ['Tags', [...d.tags, 'Universal'].join(', ')],
+    ['Fusion Name First Part', d.fusion_first],
+    ['Fusion Name Second Part', d.fusion_second ? `-${d.fusion_second}` : ''],
+    ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
+  ]} />
+
+  <p class="sets"><a href={url('/sets/1/')}>Set 1</a> • <a href={url('/sets/2/')}>Set 2</a> • <a href={url('/sets/3/')}>Set 3</a> • <a href={url('/progress/')}>Creature Progress Tracker</a></p>
+
+  <table class="idline invisitable">
+    <tr>
+      {id != null && id > 1 && <td>{numLink(id - 1) ? <a href={numLink(id - 1)}>{id - 1}</a> : id - 1} ←</td>}
+      <td><strong>{id} {(face1 || face2) && (
+        <span class:list={['faces', { animated: face1 && face2 }]}>
+          {face1 && <img class="px" src={face1} alt="" />}{face2 && <img class="px second" src={face2} alt="" />}
+        </span>
+      )} {d.title}</strong></td>
+      {id != null && <td>→ {numLink(id + 1) ? <a href={numLink(id + 1)}>{id + 1}</a> : id + 1}</td>}
+      <td>{set ? <a class="chip" href={url(`/sets/${set}/`)}>Set {set}</a>
+        : isThreat(m) ? <a class="chip" href={url('/threats/')}>Threat</a>
+        : !isComplete(m) && <a class="chip warn" href={url('/progress/')}>Unfinished</a>}</td>
+    </tr>
+  </table>
+
+  <p><strong>{d.title}</strong>{d.species && <>, the {d.species} tuxemon,</>} is {elementText} monster.</p>
+
+  <Fragment set:html={md(m.body)} />
+
+  {(nonEmpty(d.name_origin) || nonEmpty(d.design_origin)) && <h3>Trivia</h3>}
+  {nonEmpty(d.name_origin) && <p><strong>Name Origin:</strong> <Fragment set:html={md.inline(d.name_origin)} /></p>}
+  {nonEmpty(d.design_origin) && <><h4>Design Origin</h4>
+  <Fragment set:html={md(d.design_origin)} /></>}
+
+  {nonEmpty(d.spyder_campaign) && <><h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>
+  <Fragment set:html={md(d.spyder_campaign)} /></>}
+
+  {chain.length > 1 && <><h3>Evolution</h3>
+  <table class="evo invisitable">
+    <tr>
+      {chain.map((step, i) => (
+        <>
+          {i > 0 && <td><strong>→</strong></td>}
+          <td>{step.map((sid) => { const x = byId.get(sid); const img = x && default64(x);
+            return img ? <img class="px e64" src={img} alt="" /> : <span class="e64 empty"></span>; })}</td>
+        </>
+      ))}
+    </tr>
+    <tr>
+      {chain.map((step, i) => (
+        <>
+          {i > 0 && <td></td>}
+          <td>{step.map((sid, j) => { const x = byId.get(sid);
+            const name = x ? x.data.title : sid;
+            return <>{j > 0 && ', '}{sid === m.id ? <b>{name}</b> : x ? <a href={monsterUrl(sid)}>{name}</a> : name}</>; })}</td>
+        </>
+      ))}
+    </tr>
+  </table>
+  {evolvesFrom.map((e) => (
+    <p class="evo-how">Evolves from {byId.has(e.from) ? <a href={monsterUrl(e.from)}>{nameOf(e.from)}</a> : e.from}{how(e.evo)}.</p>
+  ))}
+  {evolvesInto.length === 1 && (
+    <p class="evo-how">{d.title} evolves into {byId.has(evolvesInto[0].to) ? <a href={monsterUrl(evolvesInto[0].to)}>{nameOf(evolvesInto[0].to)}</a> : evolvesInto[0].to}{how(evolvesInto[0])}.</p>
+  )}
+  {evolvesInto.length > 1 && (
+    <>
+      <p class="evo-how">{d.title} can evolve into:</p>
+      <ul class="evo-how">
+        {evolvesInto.map((e) => <li>{byId.has(e.to) ? <a href={monsterUrl(e.to)}>{nameOf(e.to)}</a> : e.to}{how(e)}</li>)}
+      </ul>
+    </>
+  )}
+  </>}
+
+  <h2>Sprites</h2>
+  {[{ title: 'Tuxemon Standard', rows: standard }, { title: 'Other Standards', rows: others }].filter((b) => b.rows.length).map((block) => (
+    <>
+      <h3>{block.title}</h3>
+      <table class="wikitable sprites">
+        {block.rows.map((r) => (
+          <tr>
+            <th>{r.label}</th>
+            {r.cells.map((c) => (
+              <td>{c.src ? <FileImg src={c.src} alt={`${d.title} ${c.role}`} loading="lazy" />
+                : c.core ? <a class="missing" href={edit}>Missing</a> : <span class="muted">—</span>}</td>
+            ))}
+          </tr>
+        ))}
+      </table>
+    </>
+  ))}
+  {fusionBlank && <p><FileImg class="px fusion" src={fusionBlank} alt={`${d.title} fusion blank`} /></p>}
+
+  {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
+  {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
+  {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
+  <Fragment set:html={md(d.source_explanation)} />
+
+  {(d.alternative_names.length > 0 || otherArt.length + extraGallery.length + altSprites.length > 0) && <h2>Variations</h2>}
+  {d.alternative_names.length > 0 && <p><strong>Alternative Names:</strong> {d.alternative_names.join(', ')}</p>}
+  <FileGallery files={[...otherArt, ...extraGallery]} intro="Other art" />
+  <FileGallery files={altSprites} intro="Alternative sprites" format="tiles" />
+
+  <LangTable translations={d.translations}
+    languages={[['es', 'Spanish'], ['de', 'German'], ['fr', 'French'], ['pt', 'Portuguese']]}
+    columns={[['name', 'Name'], ['species', 'Category'], ['blurb', 'Blurb']]} />
+
+  {d.techniques.length > 0 && (
+    <section class="extra">
+      <h2>Techniques</h2>
+      <table class="cards" data-title-col="1">
+        <thead><tr><th>Level</th><th>Technique</th><th>Type</th><th>Category</th><th>Power</th><th>Accuracy</th></tr></thead>
+        <tbody>
+          {[...d.techniques].sort((a, b) => (a.level ?? 0) - (b.level ?? 0)).map((t) => {
+            const tid = slugify(t.technique);
+            const x = techById.get(tid);
+            return (
+              <tr>
+                <td>{t.level ?? '—'}</td>
+                <td>{x ? <a href={techniqueUrl(tid)}>{x.data.title}</a> : <span class="missing" title="No page yet">{t.technique}</span>}</td>
+                <td>{x ? [...x.data.type_1, ...x.data.type_2].join(' / ') : ''}</td>
+                <td>{x?.data.category.join(', ')}</td>
+                <td>{x?.data.power ?? ''}</td>
+                <td>{pct(x?.data.accuracy)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  {id != null && (numLink(id - 1) || numLink(id + 1)) && (
+    <nav class="prevnext">
+      {numLink(id - 1) ? <a href={numLink(id - 1)}>← {id - 1} {byNum.get(id - 1)!.data.title}</a> : <span></span>}
+      {numLink(id + 1) && <a href={numLink(id + 1)}>{id + 1} {byNum.get(id + 1)!.data.title} →</a>}
+    </nav>
+  )}
+
+  <PageCategories body={m.body} />
+  <footer class="page-meta muted">
+    <FilesFor id={m.id} title={d.title} />
+    {d.contributors.length > 0 && <> · Edited on the old wiki by {d.contributors.join(', ')}{d.anonymous_edits ? ` and ${d.anonymous_edits} anonymous edit(s)` : ''}</>}
+    · <a href={edit}>Edit this page</a>
+  <div class="last-edited"><LastEdited file={m.filePath} /></div></footer>
+</Base>
+
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .sets { margin-top:0; }
+  .prevnext { clear:both; display:flex; justify-content:space-between; gap:1rem; margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--line); }
+  .invisitable, .invisitable td { border:0; width:auto; padding:.2rem .5rem .2rem 0; }
+  .faces { position:relative; display:inline-block; vertical-align:middle; line-height:0; }
+  .faces img { display:block; }
+  /* Two face sprites alternate, as on the wiki. */
+  .faces.animated .second { position:absolute; inset:0; animation:faceswap 1s steps(1, end) infinite; }
+  @keyframes faceswap { 0% { opacity:0; } 50% { opacity:1; } }
+  .evo td { text-align:center; vertical-align:middle; }
+  .evo-how { margin:.3rem 0; }
+  ul.evo-how { padding-left:1.4rem; }
+  .e64 { width:64px; height:64px; display:inline-block; object-fit:contain; margin:0 .2rem; }
+  .wikitable { width:auto; border:1px solid var(--line); margin-bottom:1rem; }
+  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
+  .wikitable td { text-align:center; min-width:5rem; }
+  /* A faint checkerboard behind sprites shows their transparent pixels. */
+  .sprites td:has(img) { background:repeating-conic-gradient(color-mix(in srgb, var(--line) 45%, transparent) 0 25%, transparent 0 50%) 0 0 / 16px 16px; }
+  .sprites img { max-width:96px; max-height:96px; }
+  .missing { color:var(--red); }
+  .chip.warn { border-color:var(--red); color:var(--red); }
+  .extra { clear:both; margin-top:2rem; }
+  .fusion { width:128px; height:auto; }
+  .alloc { margin:.25rem 0; }
+  .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
+  h2 { clear:none; }
+</style>

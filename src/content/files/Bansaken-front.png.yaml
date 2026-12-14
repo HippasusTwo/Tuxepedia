@@ -1,17 +1,17 @@
 file: /files/Bansaken-front.png
 illustrates:
-- bansaken
-kind: Front Sprite
-size: 64px
+  monsters:
+  - bansaken
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: main
 credits:
 - Jaskrendix
 - WDFA-Final
 license: CC-BY-SA-3.0
-description: 'Adapted by Jaskrendix
-
-
-  <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:WDFA-Final" class="wikilink" title="Category:WDFA-Final">Category:WDFA-Final</a> <a href="Category:Bansaken" class="wikilink" title="Category:Bansaken">Category:Bansaken</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Jaskrendix" class="wikilink" title="Category:Jaskrendix">Category:Jaskrendix</a>'
+description: Adapted by Jaskrendix
 mime: image/png
 bytes: 950
 width: 64

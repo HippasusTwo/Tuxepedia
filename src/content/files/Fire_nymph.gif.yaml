@@ -1,16 +1,16 @@
 file: /files/Fire nymph.gif
 illustrates:
-- fire_nymph
-kind: Front Sprite
-size: 64px
+  trainers:
+  - fire_nymph
+kinds:
+- Front Sprite
+sizes:
+- 64px
 status: alternative
 credits:
 - JosephSeraph
 license: CC-BY-SA-3.0
-description: '[OGA CC BY](http://opengameart.org/content/js-monster-set-elementals)
-
-
-  <a href="Category:Fire_Nymph" class="wikilink" title="Category:Fire Nymph">Category:Fire Nymph</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Alternative" class="wikilink" title="Category:Alternative">Category:Alternative</a> <a href="Category:64px" class="wikilink" title="Category:64px">Category:64px</a> <a href="Category:JosephSeraph" class="wikilink" title="Category:JosephSeraph">Category:JosephSeraph</a>'
+description: '[OGA CC BY](http://opengameart.org/content/js-monster-set-elementals)'
 mime: image/gif
 bytes: 1752
 width: 64

@@ -1,10 +1,12 @@
 file: /files/1 0.png
 illustrates:
-- fordin
-kind: Art
-other_kinds:
+  monsters:
+  - fordin
+kinds:
+- Art
 - Front Sprite
-size: 128px
+sizes:
+- 128px
 status: main
 credits:
 - Georg Eckert
@@ -23,10 +25,7 @@ description: 'The monsters and sprites listed here are under Creative Commons 4.
   - otherwise do whatever you want
 
 
-  [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)
-
-
-  <a href="Category:Georg_Eckert" class="wikilink" title="Category:Georg Eckert">Category:Georg Eckert</a> <a href="Category:Fordin" class="wikilink" title="Category:Fordin">Category:Fordin</a> <a href="Category:128px" class="wikilink" title="Category:128px">Category:128px</a> <a href="Category:Front_Sprite" class="wikilink" title="Category:Front Sprite">Category:Front Sprite</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a>'
+  [Source](https://bitbucket.org/gemlion/monsterworld/src/67ca8714256bb522b02d5f900fc579a3cdb44dbb/Wiki/Guardians.md)'
 mime: image/png
 bytes: 2497
 width: 128

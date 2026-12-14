@@ -1,7 +1,9 @@
 file: /files/Commission - Scoop Lady - Artwork.png
 illustrates:
-- scoop_lady
-kind: Art
+  trainers:
+  - scoop_lady
+kinds:
+- Art
 status: main
 credits:
 - Nikai Region
@@ -9,10 +11,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Commissioned by Sanglorian from Nikai Region.
-
-
-  <a href="Category:Art" class="wikilink" title="Category:Art">Category:Art</a> <a href="Category:Main" class="wikilink" title="Category:Main">Category:Main</a> <a href="Category:Scoop_Lady" class="wikilink" title="Category:Scoop Lady">Category:Scoop Lady</a> <a href="Category:Nikai_Region" class="wikilink" title="Category:Nikai Region">Category:Nikai Region</a>'
+  Commissioned by Sanglorian from Nikai Region.'
 mime: image/png
 bytes: 763297
 width: 1000
