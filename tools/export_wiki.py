@@ -675,7 +675,9 @@ def drop_known_categories(description: str, meta: dict) -> str:
         return description
     out = re.sub(r"[ \t]+", " ", out)
     out = re.sub(r" *\n *", "\n", out)
-    return re.sub(r"\n{3,}", "\n\n", out).strip()
+    out = re.sub(r"\n{3,}", "\n\n", out).strip()
+    # Nothing left but headings such as "## Summary": drop them too.
+    return "" if all(l.startswith("#") for l in out.splitlines() if l.strip()) else out
 
 
 def sprite_roles(categories: list[str]) -> list[str]:

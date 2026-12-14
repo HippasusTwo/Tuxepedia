@@ -2,15 +2,14 @@ file: /files/Baoby - Face Icon1.png
 illustrates:
   monsters:
   - baoby
+kinds:
+- Face Sprite 1
 sizes:
 - 24px
-status: main
+status: alternative
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
-description: '## Summary'
-other_categories:
-- Front Sprite 1
 mime: image/png
 bytes: 665
 width: 24
