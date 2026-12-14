@@ -7,6 +7,7 @@ kinds:
 sizes:
 - 24px
 status: alternative
+variant: true
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
