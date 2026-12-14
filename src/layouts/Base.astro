@@ -108,6 +108,11 @@ const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
     .chip { display:inline-block; padding:.05rem .5rem; border:1px solid var(--line); border-radius:999px; font-size:.82rem; margin:0 .25rem .25rem 0; text-decoration:none; }
     .muted { color:var(--muted); }
     .last-edited { margin-top:.3rem; }
+    th button.sort { all:unset; cursor:pointer; font:inherit; color:inherit; white-space:nowrap; }
+    th button.sort:hover, th button.sort:focus-visible { color:var(--fg); text-decoration:underline; }
+    th button.sort::after { content:'↕'; opacity:.35; margin-left:.25rem; }
+    th[aria-sort=ascending] button.sort::after { content:'▲'; opacity:.8; }
+    th[aria-sort=descending] button.sort::after { content:'▼'; opacity:.8; }
     /* Results of <x-ask> queries in page text (src/lib/ask.ts). */
     .ask-gallery { display:flex; flex-wrap:wrap; gap:.6rem; margin:.6rem 0 1rem; }
     .ask-card { flex:0 0 7.5rem; min-height:7rem; display:flex; flex-direction:column; align-items:center; gap:.25rem; padding:.45rem;
@@ -274,6 +279,41 @@ const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
         else if (!td.textContent.trim() && !td.querySelector('img, audio, video')) td.classList.add('card-empty');
       });
     });
+    // Click a column heading to sort by it (A–Z, again for Z–A). Empty cells go last.
+    (() => {
+      const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+      const num = (s) => (/^-?\d+(\.\d+)?%?$/.test(s) ? parseFloat(s) : NaN);
+      const cmp = (a, b) => {
+        const x = num(a), y = num(b);
+        return Number.isNaN(x) || Number.isNaN(y) ? collator.compare(a, b) : x - y;
+      };
+      document.querySelectorAll('table.cards').forEach((t) => {
+        const ths = [...(t.tHead?.rows[0]?.cells ?? [])];
+        const body = t.tBodies[0];
+        if (!body || body.rows.length < 2) return;
+        const text = (tr, i) => (tr.cells[i]?.textContent ?? '').trim().replace(/^—$/, '');
+        ths.forEach((th, i) => {
+          if (![...body.rows].some((tr) => text(tr, i))) return;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sort';
+          btn.textContent = th.textContent.trim() || 'Name';
+          th.replaceChildren(btn);
+          btn.addEventListener('click', () => {
+            const dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+            ths.forEach((h) => h.removeAttribute('aria-sort'));
+            th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+            const rows = [...body.rows];
+            rows.sort((r1, r2) => {
+              const a = text(r1, i), b = text(r2, i);
+              if (!a || !b) return (a ? 0 : 1) - (b ? 0 : 1);
+              return dir * cmp(a, b);
+            });
+            body.append(...rows);
+          });
+        });
+      });
+    })();
   </script>
   <script is:inline define:vars={{ pf: url('/pagefind/pagefind-ui.js') }}>
     const s = document.createElement('script');
