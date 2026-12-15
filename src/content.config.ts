@@ -5,6 +5,11 @@ import { glob } from 'astro/loaders';
 import { SECTION_KEYS } from './lib/sections';
 
 const list = z.array(z.string()).default([]);
+// The CMS saves an empty select as '' and an empty object as null: read both as "not set".
+const choice = <T extends readonly [string, ...string[]]>(values: T) =>
+  z.preprocess((v) => (v === '' ? null : v), z.enum(values).nullish());
+const translations = z.preprocess((v) => v ?? {},
+  z.record(z.string(), z.record(z.string(), z.string())));
 
 // Values from Form:Monster. TODO: z.enum once the data is clean.
 export const MONSTER_OPTIONS = {
@@ -52,9 +57,9 @@ const monsters = defineCollection({
       to: z.string(),
       at_level: z.number().int().nullish(),
       items: z.array(z.string()).nullish(),
-      gender: z.enum(['male', 'female']).nullish(),
-      time_of_day: z.enum(['day', 'night']).nullish(),
-      season: z.enum(['spring', 'summer', 'autumn', 'winter']).nullish(),
+      gender: choice(['male', 'female']),
+      time_of_day: choice(['day', 'night']),
+      season: choice(['spring', 'summer', 'autumn', 'winter']),
       min_bond: z.number().int().nullish(),
       party_monster: z.string().nullish(),
       party_count: z.number().int().nullish(),
@@ -76,7 +81,7 @@ const monsters = defineCollection({
       on_evolution: z.boolean().nullish(),   // learned when it evolves into this monster
     })).default([]),
     // language code -> field -> text; whatever has been contributed.
-    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    translations,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -119,7 +124,7 @@ const techniques = defineCollection({
     tags: list,
     sources: list,
     source_explanation: z.string().nullish(),
-    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    translations,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -183,7 +188,7 @@ const conditions = defineCollection({
     ranged_multiplier: z.number().nullish(),
     armour_multiplier: z.number().nullish(),
     dodge_multiplier: z.number().nullish(),
-    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    translations,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -235,7 +240,7 @@ const items = defineCollection({
     spyder_campaign: z.string().nullish(),
     sources: list,
     source_explanation: z.string().nullish(),
-    translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+    translations,
     contributors: list,
     anonymous_edits: z.number().nullish(),
     wiki_title: z.string().nullish(),
@@ -253,7 +258,7 @@ const items = defineCollection({
 // Fields every migrated page type shares.
 const common = {
   title: z.string(),
-  translations: z.record(z.string(), z.record(z.string(), z.string())).default({}),
+  translations,
   contributors: list,
   anonymous_edits: z.number().nullish(),
   wiki_title: z.string().nullish(),
