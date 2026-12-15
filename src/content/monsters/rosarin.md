@@ -41,7 +41,7 @@ fusion_first: Rosa
 fusion_second: rin
 evolutions:
   - to: toxiris
-    at_level: 32
+    at_level: 18
     items: []
     gender: ''
     time_of_day: ''
