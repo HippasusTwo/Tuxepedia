@@ -1,73 +1,105 @@
 ---
 title: Rosarin
-txmn_id: 204
+alternative_names: []
+first_url: https://opmon-game.ga/
+sources:
+  - OPMon
+  - Sanglorian
+source_explanation: From the open source game OPMon. Face sprites resized by Sanglorian from the front sprite.
 species: Every Thorn
+evolves_from: ''
+name_origin: '*rose*'
+design_origin: ''
+spyder_campaign: Used by a trainer in the Mansion.
 types:
-- Wood
+  - Wood
 sub_elements:
-- Wood
+  - Wood
 completed:
-- Complete
+  - Complete
 body_shape:
-- Humanoid
-sexes:
-- Male
-- Female
-stages:
-- Basic
-terrains:
-- Grassland
-- Jungle
-- Woodland
+  - Humanoid
+txmn_id: 204
 blurb: ROSARIN's love is incredible, he's only asking some affection.
 height_cm: 48
 weight_kg: 14
 catch_rate: 100
+sexes:
+  - Male
+  - Female
+stages:
+  - Basic
+terrains:
+  - Grassland
+  - Jungle
+  - Woodland
 tags:
-- Love
-- Plant
-- Toxic
+  - Love
+  - Plant
+  - Toxic
 fusion_first: Rosa
 fusion_second: rin
-sources:
-- OPMon
-- Sanglorian
-source_explanation: From the open source game OPMon. Face sprites resized by Sanglorian from the front sprite.
-first_url: https://opmon-game.ga/
-name_origin: '*rose*'
-spyder_campaign: Used by a trainer in the Mansion.
 evolutions:
-- to: toxiris
-  at_level: 16
+  - to: toxiris
+    at_level: 18
+    items: []
+    gender: ''
+    time_of_day: ''
+    season: ''
+    min_bond: null
+    party_monster: ''
+    party_count: null
+    party_element: ''
+    technique: ''
+    inside: false
+    taste: ''
+    stats: null
+    steps: null
+    note: ''
 techniques:
-- technique: Solar Synthesis
-  level: 1
-- technique: Sting
-  level: 1
-- technique: Splinter
-  level: 4
-- technique: Assault
-  level: 7
-- technique: Blossom
-  level: 13
-- technique: Stabilo
-  level: 16
-- technique: Clairaudience
-  level: 19
-- technique: Fester
-  level: 22
-- technique: Radiance
-  level: 28
-- technique: Poison Courtship
-  level: 31
-- technique: One-Two
-  level: 37
-- technique: Flower Bloom
-  level: 40
+  - technique: Solar Synthesis
+    level: 1
+    on_evolution: false
+  - technique: Sting
+    level: 1
+    on_evolution: false
+  - technique: Splinter
+    level: 4
+    on_evolution: false
+  - technique: Assault
+    level: 7
+    on_evolution: false
+  - technique: Blossom
+    level: 13
+    on_evolution: false
+  - technique: Stabilo
+    level: 16
+    on_evolution: false
+  - technique: Clairaudience
+    level: 19
+    on_evolution: false
+  - technique: Fester
+    level: 22
+    on_evolution: false
+  - technique: Radiance
+    level: 28
+    on_evolution: false
+  - technique: Poison Courtship
+    level: 31
+    on_evolution: false
+  - technique: One-Two
+    level: 37
+    on_evolution: false
+  - technique: Flower Bloom
+    level: 40
+    on_evolution: false
+translations: null
+needs_fixing: []
 contributors:
-- HippasusTwo
-- Jaskrendix
-- Sanglorian
+  - HippasusTwo
+  - Jaskrendix
+  - Sanglorian
+anonymous_edits: null
 wiki_title: Rosarin
 ---
 

@@ -1,61 +1,90 @@
 ---
 title: Poinchin
-txmn_id: 348
+alternative_names: []
+first_url: https://serpexnessie.deviantart.com/art/50-51-Poinchin-Saurchin-666805809
+sources:
+  - PandiRocks-17
+  - Sanglorian
+  - Serpexnessie
+source_explanation: Design and front sprite by Serpexnessie. Back sprite and face sprites by Sanglorian. Art by PandiRocks-17.
 species: Spiny
+evolves_from: ''
+name_origin: perhaps _pointy_ + _urchin_
+design_origin: ''
+spyder_campaign: N/A
 types:
-- Water
+  - Water
 sub_elements:
-- Venom
+  - Venom
 completed:
-- Complete
+  - Complete
 body_shape:
-- Grub
-sexes:
-- Male
-- Female
-terrains:
-- Coastal
+  - Grub
+txmn_id: 348
 blurb: POINCHIN make nests in the coral and can be tempted out by bread and milk.
 height_cm: 30
 weight_kg: 6
 catch_rate: 100
+sexes:
+  - Male
+  - Female
+stages:
+  - Basic
+terrains:
+  - Coastal
 tags:
-- Sharp
-- Toxic
+  - Sharp
+  - Toxic
 fusion_first: Poin
 fusion_second: chin
-sources:
-- PandiRocks-17
-- Sanglorian
-- Serpexnessie
-source_explanation: Design and front sprite by Serpexnessie. Back sprite and face sprites by Sanglorian. Art by PandiRocks-17.
-first_url: https://serpexnessie.deviantart.com/art/50-51-Poinchin-Saurchin-666805809
-spyder_campaign: N/A
 evolutions:
-- to: saurchin
-  at_level: 25
+  - to: saurchin
+    at_level: 18
+    items: []
+    gender: ''
+    time_of_day: ''
+    season: ''
+    min_bond: null
+    party_monster: ''
+    party_count: null
+    party_element: ''
+    technique: ''
+    inside: false
+    taste: ''
+    stats: null
+    steps: null
+    note: ''
 techniques:
-- technique: Flood
-  level: 1
-- technique: Flow
-  level: 1
-- technique: Goad
-  level: 4
-- technique: Muck
-  level: 7
-- technique: Font
-  level: 13
-- technique: Midnight Mantle
-  level: 22
-- technique: Needle
-  level: 25
-- technique: Chill Mist
-  level: 28
+  - technique: Flood
+    level: 1
+    on_evolution: false
+  - technique: Flow
+    level: 1
+    on_evolution: false
+  - technique: Goad
+    level: 4
+    on_evolution: false
+  - technique: Muck
+    level: 7
+    on_evolution: false
+  - technique: Font
+    level: 13
+    on_evolution: false
+  - technique: Midnight Mantle
+    level: 22
+    on_evolution: false
+  - technique: Needle
+    level: 25
+    on_evolution: false
+  - technique: Chill Mist
+    level: 28
+    on_evolution: false
+translations: null
+needs_fixing: []
 contributors:
-- HippasusTwo
-- Jaskrendix
-- Sanglorian
+  - HippasusTwo
+  - Jaskrendix
+  - Sanglorian
+anonymous_edits: null
 wiki_title: Poinchin
-stages:
-- Basic
 ---
