@@ -1,18 +1,6 @@
 file: /files/Insekt001.ogg
-illustrates:
-  monsters:
-  - araignee
-  - cataspike
-  - chenipode
-  - coleorus
-  - exapode
-  - katacoon
-  - katapill
-  - puparmor
-  - weavifly
 kinds:
 - Call
-status: alternative
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)
 

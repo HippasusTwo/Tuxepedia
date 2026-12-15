@@ -1,10 +1,6 @@
 file: /files/Misc 10.ogg
-illustrates:
-  monsters:
-  - grintot
 kinds:
 - Call
-status: alternative
 sound_effect_slugs:
 - sound_misc_10
 credits:
