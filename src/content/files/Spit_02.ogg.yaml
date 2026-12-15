@@ -15,6 +15,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_spit_02
 credits:
 - Rubberduck
 license: CC0-1.0

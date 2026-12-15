@@ -29,6 +29,7 @@ tags:
 - Love
 - Mental
 - Food
+- Spore
 fusion_first: Psilo
 fusion_second: Pignon
 sources:

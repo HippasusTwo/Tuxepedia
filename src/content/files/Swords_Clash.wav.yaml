@@ -8,6 +8,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_swords_clash
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0

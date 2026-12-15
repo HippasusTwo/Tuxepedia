@@ -10,6 +10,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_yehehe
 license: Public-Domain
 description: '## Summary
 

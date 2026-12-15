@@ -26,6 +26,7 @@ tags:
 - Ground
 - Toxic
 - Mental
+- Spore
 fusion_first: Glom
 fusion_second: broc
 sources:

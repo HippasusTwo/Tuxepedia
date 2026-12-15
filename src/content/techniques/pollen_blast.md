@@ -22,6 +22,7 @@ target_condition:
 animation_target: Target
 tags:
 - Plant
+- Spore
 sources:
 - HippasusTwo
 - Jaskrendix

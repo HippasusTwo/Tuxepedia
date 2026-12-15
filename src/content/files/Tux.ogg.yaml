@@ -5,6 +5,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_tux
 credits:
 - Hyperdriveguy
 license: CC-BY-SA-3.0

@@ -25,6 +25,7 @@ tags:
 - Plant
 - Fists
 - Rock
+- Spore
 fusion_first: Vi
 fusion_second: gueur
 sources:

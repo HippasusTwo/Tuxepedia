@@ -2,6 +2,8 @@ file: /files/Faint.ogg
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sfx_faint
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 43069

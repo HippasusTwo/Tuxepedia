@@ -7,6 +7,9 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_bugthing
+- sound_earth_call
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 18551

@@ -85,6 +85,7 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
     <tr><th>Kind</th><td>{d.kinds.map((k, i) => <>{i > 0 && ', '}<a href={cat(k!)}>{k}</a></>)}</td></tr>
     <tr><th>Size</th><td>{d.sizes.map((s, i) => <>{i > 0 && ', '}<a href={cat(s)}>{s}</a></>)}</td></tr>
     <tr><th>Status</th><td>{d.status === 'main' ? <a href={cat('Main')}>Main</a> : d.status === 'alternative' ? <a href={cat('Alternative')}>Alternative</a> : ''}</td></tr>
+    {d.sound_effect_slugs.length > 0 && <tr><th>Sound effect slugs</th><td>{d.sound_effect_slugs.map((s, i) => <>{i > 0 && ', '}<code>{s}</code></>)}</td></tr>}
     <tr><th>Variant</th><td>{d.variant ? <a href={cat('Variant')}>Yes</a> : ''}</td></tr>
     {d.wiki_name && <tr><th>Name on the wiki</th><td>{d.wiki_name} <span class="muted">(saved under a new name: another file differs only in capitals)</span></td></tr>}
     <tr><th>Uploaded</th><td>{d.uploader}{d.uploaded && <span class="muted"> · {d.uploaded.slice(0, 10)}</span>}</td></tr>

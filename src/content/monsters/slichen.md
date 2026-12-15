@@ -26,6 +26,7 @@ tags:
 - Rock
 - Ground
 - Toxic
+- Spore
 fusion_first: Sli
 fusion_second: chen
 sources:

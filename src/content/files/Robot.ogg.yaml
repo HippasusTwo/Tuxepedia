@@ -9,6 +9,9 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_robot1
+- sound_metal_call
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 14552

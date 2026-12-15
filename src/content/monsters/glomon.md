@@ -28,6 +28,7 @@ tags:
 - Gaze
 - Water
 - Rock
+- Spore
 fusion_first: Glo
 fusion_second: mon
 sources:

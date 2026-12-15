@@ -38,6 +38,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sfx_kick
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

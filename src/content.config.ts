@@ -329,6 +329,7 @@ const files = defineCollection({
     kinds: list,                       // Front Sprite, Art, Call, …; several if it's e.g. Art and a Front Sprite
     sizes: list,                       // 64px, 24px, …
     status: z.enum(['main', 'alternative']).nullish(),
+    sound_effect_slugs: list,          // audio: the game's slugs for this sound (mods/tuxemon/db/sounds), most specific first
     variant: z.boolean().nullish(),    // Category:Variant: shows a variant of the monster (colouring, sub-species, form)
     credits: list,                     // contributor names
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise

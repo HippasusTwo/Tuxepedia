@@ -12,9 +12,12 @@ illustrates:
   - weavifly
 kinds:
 - Call
-status: main
+status: alternative
 license: CC-BY-3.0
-description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)'
+description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)
+
+
+  Full-length original. The game uses [Insekt001 clipped.ogg](/files/Insekt001%20clipped.ogg).'
 other_categories:
 - Tim Mortimer
 mime: application/ogg

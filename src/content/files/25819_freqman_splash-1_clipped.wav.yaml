@@ -1,0 +1,28 @@
+file: /files/25819 freqman splash-1 clipped.wav
+illustrates:
+  monsters:
+  - jeluna
+  - kroki
+  - nostray
+  - nudiflot_female
+  - nudiflot_male
+  - nudikill
+  - nudimind
+  - rhinocarpe
+  - weedsea
+kinds:
+- Call
+status: main
+sound_effect_slugs:
+- sound_splash_1
+license: CC-BY-3.0
+description: '[CC BY 3.0](https://www.freesound.org/people/FreqMan/sounds/25819/)
+
+
+  The version used in the game: [25819 freqman splash-1.wav](/files/25819%20freqman%20splash-1.wav) shortened to 1.5 seconds by cutting the quiet tail.'
+other_categories:
+- FreqMan
+mime: audio/wav
+bytes: 283556
+width: 0
+height: 0

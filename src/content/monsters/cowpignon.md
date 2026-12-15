@@ -29,6 +29,7 @@ tags:
 - Love
 - Mental
 - Food
+- Spore
 fusion_first: Cowpi
 fusion_second: pignon
 sources:

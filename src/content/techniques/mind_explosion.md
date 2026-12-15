@@ -27,6 +27,7 @@ target_condition:
 animation_target: Target
 tags:
 - Mental
+- Spore
 contributors:
 - HippasusTwo
 - Jaskrendix

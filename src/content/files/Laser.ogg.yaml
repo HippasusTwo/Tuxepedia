@@ -5,6 +5,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sfx_laser_beam
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

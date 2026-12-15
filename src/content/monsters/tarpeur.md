@@ -23,6 +23,7 @@ tags:
 - Bite
 - Plant
 - Rock
+- Spore
 fusion_first: Tar
 fusion_second: peur
 sources:

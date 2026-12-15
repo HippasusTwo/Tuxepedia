@@ -1,11 +1,11 @@
 ---
 import ListCategoryText from '../../components/ListCategoryText.astro';
-// All monsters, with Category:Monster's columns and filters.
+// All monsters except Threats (listed on /threats/), with Category:Monster's columns and filters.
 import Base from '../../layouts/Base.astro';
 import SectionGuide from '../../components/SectionGuide.astro';
-import { allMonsters, sprite, url, setOf, FACETS, type Facet } from '../../lib/wiki';
+import { allMonsters, isThreat, sprite, url, setOf, FACETS, type Facet } from '../../lib/wiki';
 
-const ms = await allMonsters();
+const ms = (await allMonsters()).filter((m) => !isThreat(m));
 const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[]).map((f) => ({
   key: f,
   label: FACETS[f],

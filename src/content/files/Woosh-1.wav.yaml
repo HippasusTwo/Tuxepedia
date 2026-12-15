@@ -14,6 +14,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_woosh_1
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0

@@ -30,6 +30,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_weird_09
 credits:
 - Rubberduck
 license: CC0-1.0

@@ -9,6 +9,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_ghost_1
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/scary-ghost-1)'
 other_categories:

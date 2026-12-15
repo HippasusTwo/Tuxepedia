@@ -1,0 +1,25 @@
+file: /files/Echo-gurgle-whoosh 1 clipped.wav
+illustrates:
+  monsters:
+  - d0llf1n
+  - flisces
+  - shimmerain
+  - taupypus
+  - tigrock
+  - yiinaang
+kinds:
+- Call
+status: main
+sound_effect_slugs:
+- sound_echo_gurgle_whoosh_1
+license: CC-BY-SA-3.0
+description: '[CC BY-SA 3.0](https://opengameart.org/content/warp-sound-3)
+
+
+  The version used in the game: [Echo-gurgle-whoosh 1.wav](/files/Echo-gurgle-whoosh%201.wav) shortened to 2.2 seconds, with the first 0.9 seconds silenced.'
+other_categories:
+- Arthur
+mime: audio/wav
+bytes: 380844
+width: 0
+height: 0

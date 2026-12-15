@@ -21,6 +21,7 @@ recharge: 3
 animation_target: Target
 tags:
 - Bug
+- Spore
 sources:
 - Sanglorian
 - J-Robot

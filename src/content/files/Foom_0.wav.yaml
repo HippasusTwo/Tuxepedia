@@ -9,6 +9,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_foom_0
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/spell-4-fire)'
 other_categories:

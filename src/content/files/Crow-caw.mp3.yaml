@@ -6,6 +6,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_crow_caw
 credits:
 - Josepharaoh99
 license: CC0-1.0

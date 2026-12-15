@@ -9,9 +9,12 @@ illustrates:
   - yiinaang
 kinds:
 - Call
-status: main
+status: alternative
 license: CC-BY-SA-3.0
-description: '[CC BY-SA 3.0](https://opengameart.org/content/warp-sound-3)'
+description: '[CC BY-SA 3.0](https://opengameart.org/content/warp-sound-3)
+
+
+  Full-length original. The game uses [Echo-gurgle-whoosh 1 clipped.wav](/files/Echo-gurgle-whoosh%201%20clipped.wav).'
 other_categories:
 - Arthur
 mime: audio/wav

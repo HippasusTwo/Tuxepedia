@@ -12,6 +12,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_ice
 license: CC0-1.0
 description: '[CC0](https://opengameart.org/content/ice-spells)'
 other_categories:

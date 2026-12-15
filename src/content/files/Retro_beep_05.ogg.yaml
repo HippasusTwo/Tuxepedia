@@ -12,6 +12,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_retro_beep_05
 credits:
 - Rubberduck
 license: CC0-1.0

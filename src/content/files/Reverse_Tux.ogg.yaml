@@ -9,6 +9,9 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_reverse_tux
+- sound_tux_faint
 credits:
 - Hyperdriveguy
 license: CC-BY-SA-3.0

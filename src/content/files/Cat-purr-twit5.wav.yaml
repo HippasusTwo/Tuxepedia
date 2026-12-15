@@ -20,6 +20,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_cat_purr_twit5
 license: CC0-1.0
 description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262310/)'
 other_categories:

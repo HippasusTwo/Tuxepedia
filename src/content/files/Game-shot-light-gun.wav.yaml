@@ -10,6 +10,8 @@ illustrates:
 kinds:
 - Call
 status: main
+sound_effect_slugs:
+- sound_game_shot_light_gun
 credits:
 - Josepharaoh99
 license: CC0-1.0

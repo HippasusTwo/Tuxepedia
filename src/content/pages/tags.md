@@ -370,6 +370,16 @@ Tags determine which techniques a monster can learn via <a href="Technical_Manua
 
 <x-ask query="techniques" tag="Speed"></x-ask>
 
+## Spore
+
+**Monsters:**
+
+<x-ask query="monsters" tag="Spore"></x-ask>
+
+**Techniques:**
+
+<x-ask query="techniques" tag="Spore"></x-ask>
+
 ## Staff
 
 **Monsters:**
