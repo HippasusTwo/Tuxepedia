@@ -27,6 +27,7 @@ catch_rate: 70
 tags:
 - Flame
 - Bird
+- Sound
 - Bomber
 fusion_first: Cardi
 fusion_second: wing

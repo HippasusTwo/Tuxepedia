@@ -31,6 +31,7 @@ tags:
 - Bite
 - Love
 - Steel
+- Tail
 fusion_first: Erythro
 fusion_second: skyte
 sources:

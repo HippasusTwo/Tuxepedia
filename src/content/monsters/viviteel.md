@@ -26,6 +26,7 @@ catch_rate: 70
 tags:
 - Shapeshifter
 - Bite
+- Shielded
 - Steel
 fusion_first: Vivi
 fusion_second: teel

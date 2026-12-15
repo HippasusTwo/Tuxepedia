@@ -25,6 +25,8 @@ target_condition:
 tags:
 - Celestial
 - Calamity
+- Gaze
+- Light
 sources:
 - HippasusTwo
 contributors:

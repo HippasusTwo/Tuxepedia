@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Toxic
 - Bite
+- Mental
 fusion_first: Sno
 fusion_second: kari
 sources:

@@ -21,6 +21,7 @@ recharge: 1
 animation_target: Middle of the screen
 tags:
 - Gadgets
+- Bomber
 sources:
 - HippasusTwo
 contributors:

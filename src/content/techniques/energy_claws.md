@@ -22,6 +22,7 @@ user_condition:
 animation_target: Middle of the screen
 tags:
 - Claws
+- Electricity
 sources:
 - Sanglorian
 - Superpowers Asset Packs

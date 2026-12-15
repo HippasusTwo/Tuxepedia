@@ -360,6 +360,16 @@ Tags determine which techniques a monster can learn via <a href="Technical_Manua
 
 <x-ask query="techniques" tag="Soldier"></x-ask>
 
+## Sound
+
+**Monsters:**
+
+<x-ask query="monsters" tag="Sound"></x-ask>
+
+**Techniques:**
+
+<x-ask query="techniques" tag="Sound"></x-ask>
+
 ## Speed
 
 **Monsters:**
@@ -449,6 +459,16 @@ Tags determine which techniques a monster can learn via <a href="Technical_Manua
 **Techniques:**
 
 <x-ask query="techniques" tag="Universal"></x-ask>
+
+## Weak
+
+**Monsters:**
+
+<x-ask query="monsters" tag="Weak"></x-ask>
+
+**Techniques:**
+
+<x-ask query="techniques" tag="Weak"></x-ask>
 
 ## Weather
 

@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Food
 - Love
+- Mental
 fusion_first: Co
 fusion_second: chini
 sources:

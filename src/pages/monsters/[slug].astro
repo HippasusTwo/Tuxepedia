@@ -16,6 +16,7 @@ import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { galleryOf, needsFixing } from '../../lib/slots';
+import { tagHref } from '../../lib/url';
 
 export async function getStaticPaths() {
   const [ms, ts] = await Promise.all([allMonsters(), allTechniques()]);
@@ -122,7 +123,7 @@ const nameParts = await wikiHref('Name Parts');
     ['Terrain(s)', links(d.terrains, valuePage)],
     ['Sex(es)', links(d.sexes, valuePage)],
     ['Evolution Stage', links(d.stages, valuePage)],
-    ['Tags', [...d.tags, 'Universal'].join(', ')],
+    ['Tags', links([...new Set([...d.tags, 'Universal'])], tagHref)],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

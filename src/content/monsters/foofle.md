@@ -21,6 +21,7 @@ weight_kg: 8
 catch_rate: 100
 tags:
 - Love
+- Sound
 fusion_first: Foo
 fusion_second: fle
 sources:

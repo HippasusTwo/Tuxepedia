@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Machine
 - Steel
+- Shapeshifter
 fusion_first: Vir
 fusion_second: Ware
 sources:

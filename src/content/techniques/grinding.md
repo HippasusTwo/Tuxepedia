@@ -21,6 +21,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Rock
+- Steel
 sources:
 - Jaskrendix
 contributors:

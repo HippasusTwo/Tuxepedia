@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Plant
 - Flame
+- Sound
 - Summoner
 fusion_first: Ti
 fusion_second: koal

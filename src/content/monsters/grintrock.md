@@ -25,6 +25,7 @@ tags:
 - Rock
 - Ground
 - Fists
+- Sound
 - Electricity
 - Gemstone
 - Weather

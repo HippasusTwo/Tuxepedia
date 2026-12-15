@@ -22,6 +22,8 @@ weight_kg: 8
 catch_rate: 70
 tags:
 - Darkness
+- Tail
+- Sound
 fusion_first: Strel
 fusion_second: la
 sources:

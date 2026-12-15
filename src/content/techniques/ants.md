@@ -21,6 +21,7 @@ recharge: 4
 animation_target: Target
 tags:
 - Shapeshifter
+- Summoner
 - Bug
 sources:
 - Jaskrendix

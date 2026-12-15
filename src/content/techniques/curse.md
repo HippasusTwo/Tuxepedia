@@ -21,6 +21,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Staff
+- Darkness
 sources:
 - HippasusTwo
 contributors:

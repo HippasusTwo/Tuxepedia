@@ -23,6 +23,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Bird
+- Speed
 sources:
 - Jaskrendix
 contributors:

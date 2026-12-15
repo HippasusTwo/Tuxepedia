@@ -22,6 +22,7 @@ weight_kg: 30
 catch_rate: 70
 tags:
 - Bug
+- Flame
 - Bite
 - Bird
 fusion_first: Firo

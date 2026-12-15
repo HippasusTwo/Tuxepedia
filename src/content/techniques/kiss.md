@@ -20,6 +20,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Tongue
+- Love
 sources:
 - HippasusTwo
 contributors:

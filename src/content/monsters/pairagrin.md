@@ -23,6 +23,7 @@ weight_kg: 4
 catch_rate: 100
 tags:
 - Bird
+- Speed
 fusion_first: Paira
 fusion_second: grin
 sources:

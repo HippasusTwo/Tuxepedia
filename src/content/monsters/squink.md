@@ -21,6 +21,7 @@ weight_kg: 24
 catch_rate: 100
 tags:
 - Water
+- Pseudopod
 fusion_first: Squ
 fusion_second: ink
 sources:

@@ -22,6 +22,8 @@ user_condition:
 animation_target: User
 tags:
 - Summoner
+- Shielded
+- Steel
 sources:
 - Sanglorian
 - Catch Challenger

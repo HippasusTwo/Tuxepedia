@@ -23,6 +23,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Mental
+- Toxic
 fusion_first: Nudi
 fusion_second: flot
 sources:

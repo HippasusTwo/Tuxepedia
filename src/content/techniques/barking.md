@@ -22,6 +22,7 @@ animation_target: Target
 tags:
 - Shapeshifter
 - Fury
+- Sound
 sources:
 - Jaskrendix
 contributors:

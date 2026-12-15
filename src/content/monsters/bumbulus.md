@@ -21,6 +21,7 @@ catch_rate: 100
 tags:
 - Water
 - Weather
+- Shapeshifter
 - Light
 fusion_first: Bum
 fusion_second: bulus

@@ -26,6 +26,7 @@ weight_kg: 7
 catch_rate: 70
 tags:
 - Flame
+- Light
 - Water
 fusion_first: Gup
 fusion_second: phire

@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Water
 - Light
+- Megafauna
 - Bite
 fusion_first: Incandes
 fusion_second: fin

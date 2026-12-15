@@ -24,6 +24,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Flame
+- Tail
 - Toxic
 fusion_first: Hissi
 fusion_second: orite

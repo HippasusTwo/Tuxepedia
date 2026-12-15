@@ -21,6 +21,7 @@ target_condition:
 tags:
 - Fury
 - Mental
+- Sound
 - Weak
 sources:
 - Sanglorian

@@ -24,6 +24,7 @@ target_condition:
 animation_target: Target
 tags:
 - Electricity
+- Sound
 - Bug
 sources:
 - Sanglorian

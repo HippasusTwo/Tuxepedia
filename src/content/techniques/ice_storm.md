@@ -21,6 +21,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Weather
+- Ice
 sources:
 - Jaskrendix
 contributors:

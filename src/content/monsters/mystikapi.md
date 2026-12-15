@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Mental
 - Light
+- Tongue
 - Megafauna
 fusion_first: Mysti
 fusion_second: kapi

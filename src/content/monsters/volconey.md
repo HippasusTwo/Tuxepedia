@@ -26,6 +26,7 @@ weight_kg: 32
 catch_rate: 70
 tags:
 - Flame
+- Sound
 - Ground
 - Calamity
 fusion_first: Volco

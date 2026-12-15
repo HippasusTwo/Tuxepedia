@@ -22,6 +22,7 @@ animation_target: Target
 is_area: 'True'
 tags:
 - Weather
+- Ice
 sources:
 - Sanglorian
 - Tamashihoshi

@@ -25,6 +25,8 @@ weight_kg: 45
 catch_rate: 35
 tags:
 - Pseudopod
+- Claws
+- Toxic
 - Water
 - Shielded
 - Sharp

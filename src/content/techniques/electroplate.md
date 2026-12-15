@@ -22,6 +22,8 @@ animation_target: Target
 tags:
 - Machine
 - Shielded
+- Electricity
+- Steel
 sources:
 - Jaskrendix
 contributors:

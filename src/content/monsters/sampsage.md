@@ -23,6 +23,7 @@ weight_kg: 122
 catch_rate: 100
 tags:
 - Mental
+- Shapeshifter
 fusion_first: Samp
 fusion_second: sage
 sources:

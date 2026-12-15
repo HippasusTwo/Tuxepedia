@@ -23,6 +23,7 @@ catch_rate: 70
 tags:
 - Ice
 - Ghost
+- Sound
 fusion_first: Frib
 fusion_second: bit
 sources:

@@ -19,6 +19,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Sharp
+- Steel
 sources:
 - Jaskrendix
 contributors:

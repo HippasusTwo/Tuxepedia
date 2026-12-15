@@ -22,6 +22,7 @@ user_condition:
 animation_target: Both
 tags:
 - Flame
+- Fury
 sources:
 - Sanglorian
 - Josepharaoh99

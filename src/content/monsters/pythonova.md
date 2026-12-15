@@ -23,6 +23,8 @@ catch_rate: 35
 tags:
 - Flame
 - Toxic
+- Tail
+- Fury
 - Calamity
 fusion_first: Pytho
 fusion_second: nova

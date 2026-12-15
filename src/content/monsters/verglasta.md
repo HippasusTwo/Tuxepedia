@@ -25,7 +25,7 @@ weight_kg: 120
 catch_rate: 35
 tags:
 - Ice
-- Metal
+- Steel
 - Megafauna
 - Water
 fusion_first: Ver

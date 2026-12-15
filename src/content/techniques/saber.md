@@ -20,6 +20,7 @@ animation_target: Target
 tags:
 - Sharp
 - Steel
+- Soldier
 sources:
 - Jaskrendix
 contributors:

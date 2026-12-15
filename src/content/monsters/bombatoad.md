@@ -21,7 +21,7 @@ tags:
 - Amphibian
 - Tongue
 - Flame
-- Metal
+- Steel
 - Bomber
 sources:
 - HippasusTwo

@@ -23,6 +23,7 @@ tags:
 - Ground
 - Soldier
 - Staff
+- Gadgets
 fusion_first: Pil
 fusion_second: thropus
 sources:

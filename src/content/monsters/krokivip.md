@@ -26,6 +26,7 @@ catch_rate: 35
 tags:
 - Bite
 - Water
+- Toxic
 - Amphibian
 - Fury
 fusion_first: Kroki

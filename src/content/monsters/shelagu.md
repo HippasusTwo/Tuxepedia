@@ -27,6 +27,7 @@ tags:
 - Pseudopod
 - Water
 - Shielded
+- Toxic
 - Sharp
 fusion_first: Shel
 fusion_second: agu

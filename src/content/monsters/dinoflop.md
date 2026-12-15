@@ -21,6 +21,7 @@ weight_kg: 120
 catch_rate: 100
 tags:
 - Sharp
+- Rock
 - Shielded
 fusion_first: Dino
 fusion_second: flop

@@ -23,6 +23,7 @@ weight_kg: 0
 catch_rate: 70
 tags:
 - Machine
+- Shapeshifter
 - Steel
 fusion_first: Troj
 fusion_second: Error

@@ -23,6 +23,7 @@ animation_target: Target
 tags:
 - Machine
 - Electricity
+- Light
 sources:
 - HippasusTwo
 contributors:

@@ -22,6 +22,7 @@ recharge: 4
 animation_target: User
 tags:
 - Amphibian
+- Bomber
 - Water
 sources:
 - Jaskrendix

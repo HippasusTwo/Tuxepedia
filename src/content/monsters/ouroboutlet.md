@@ -24,6 +24,7 @@ weight_kg: 4
 catch_rate: 70
 tags:
 - Electricity
+- Machine
 fusion_first: Ourobout
 fusion_second: let
 sources:

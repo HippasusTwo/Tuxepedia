@@ -24,8 +24,8 @@ weight_kg: 20
 catch_rate: 100
 tags:
 - Claws
-- Earth
-- Shadow
+- Ground
+- Darkness
 fusion_first: Grun
 fusion_second: sel
 sources:

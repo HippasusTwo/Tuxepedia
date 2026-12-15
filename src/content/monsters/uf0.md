@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Steel
 - Gadgets
+- Sound
 - Shielded
 - Summoner
 - Shapeshifter

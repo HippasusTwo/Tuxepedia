@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Mental
 - Summoner
+- Love
 - Tail
 fusion_first: An
 fusion_second: nu

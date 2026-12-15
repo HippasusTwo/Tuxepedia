@@ -25,6 +25,7 @@ catch_rate: 35
 tags:
 - Ice
 - Water
+- Megafauna
 - Bite
 - Toxic
 - Fury

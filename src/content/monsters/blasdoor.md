@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Bite
 - Ghost
+- Shielded
 - Steel
 fusion_first: Blas
 fusion_second: sdoor

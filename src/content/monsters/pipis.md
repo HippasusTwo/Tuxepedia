@@ -22,6 +22,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Darkness
+- Sound
 fusion_first: Pi
 fusion_second: pis
 sources:

@@ -22,6 +22,7 @@ target_condition:
 animation_target: Both
 tags:
 - Light
+- Gaze
 sources:
 - Superpowers Asset Packs
 source_explanation: Animation by Superpowers Asset Packs.

@@ -27,6 +27,8 @@ catch_rate: 100
 tags:
 - Flame
 - Ground
+- Fists
+- Sound
 fusion_first: Thum
 fusion_second: purn
 sources:

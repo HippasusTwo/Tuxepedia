@@ -24,7 +24,7 @@ animation_target: Target
 tags:
 - Mental
 - Celestial
-- Earth
+- Ground
 sources:
 - HippasusTwo
 contributors:

@@ -22,6 +22,7 @@ animation_target: Target
 is_area: 'True'
 tags:
 - Water
+- Summoner
 sources:
 - Sanglorian
 - Tamashihoshi

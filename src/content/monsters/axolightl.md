@@ -27,6 +27,7 @@ weight_kg: 15
 catch_rate: 100
 tags:
 - Light
+- Tail
 - Amphibian
 fusion_first: Axy
 fusion_second: lightl

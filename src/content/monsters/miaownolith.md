@@ -26,6 +26,7 @@ tags:
 - Claws
 - Summoner
 - Ghost
+- Sound
 - Rock
 fusion_first: Miaow
 fusion_second: nolith

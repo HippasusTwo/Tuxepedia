@@ -123,7 +123,12 @@ export async function markdown() {
     html = html.replace(/<x-ask\b([^>]*)>(?:<\/x-ask>)?/g, (_, attrs: string) => runAsk(ctx, attrs));
     return resolveWikiLinks(resolveOldWikiUrls(html, resolve), resolve);
   };
-  const md = (s?: string | null) => (s ? finish(marked.parse(s) as string) : '');
+  // Headings get MediaWiki-style ids (Tags#Sound), unless they have one.
+  const anchors = (html: string) => html.replace(/<h([2-4])>(.*?)<\/h\1>/g, (all, n: string, inner: string) => {
+    const text = decodeEntities(inner.replace(/<[^>]+>/g, '')).trim();
+    return text ? `<h${n} id="${esc(text.replace(/ /g, '_'))}">${inner}</h${n}>` : all;
+  });
+  const md = (s?: string | null) => (s ? finish(anchors(marked.parse(s) as string)) : '');
   md.inline = (s?: string | null) => (s ? finish(marked.parseInline(s) as string) : '');
   return md;
 }

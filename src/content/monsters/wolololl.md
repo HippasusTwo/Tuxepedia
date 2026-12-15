@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Sharp
 - Plant
+- Toxic
 - Staff
 fusion_first: Wolo
 fusion_second: loll

@@ -24,6 +24,9 @@ weight_kg: 2.5
 catch_rate: 100
 tags:
 - Bird
+- Sound
+- Mental
+- Celestial
 fusion_first: Ho
 fusion_second: owl
 sources:

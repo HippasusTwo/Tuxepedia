@@ -57,13 +57,19 @@ tags:
 - Sharp
 - Shielded
 - Soldier
+- Sound
 - Speed
+- Spore
+- Staff
 - Steel
 - Summoner
+- Tail
+- Tongue
 - Toxic
 - Universal
-- Weather
 - Water
+- Weak
+- Weather
 fusion_first: Asu
 fusion_second: dopt
 sources:

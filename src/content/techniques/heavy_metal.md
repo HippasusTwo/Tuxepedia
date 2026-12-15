@@ -20,7 +20,7 @@ effects:
 recharge: 1
 animation_target: User
 tags:
-- Metal
+- Steel
 - Gadgets
 sources:
 - HippasusTwo

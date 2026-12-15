@@ -26,7 +26,7 @@ weight_kg: 3.5
 catch_rate: 100
 tags:
 - Water
-- Metal
+- Steel
 fusion_first: Xylo
 fusion_second: carp
 sources:

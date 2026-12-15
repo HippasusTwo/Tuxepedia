@@ -24,6 +24,7 @@ tags:
 - Amphibian
 - Flame
 - Toxic
+- Bite
 sources:
 - Sanglorian
 - Ansimuz

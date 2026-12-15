@@ -27,6 +27,7 @@ tags:
 - Ground
 - Water
 - Sharp
+- Soldier
 fusion_first: Knight
 fusion_second: sand
 sources:

@@ -22,6 +22,7 @@ weight_kg: 12
 catch_rate: 70
 tags:
 - Flame
+- Tail
 - Toxic
 fusion_first: Cob
 fusion_second: arett

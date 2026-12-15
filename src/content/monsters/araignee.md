@@ -27,6 +27,7 @@ weight_kg: 7
 catch_rate: 100
 tags:
 - Toxic
+- Bug
 fusion_first: Araig
 fusion_second: nee
 sources:

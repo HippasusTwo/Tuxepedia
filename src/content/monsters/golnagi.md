@@ -25,6 +25,7 @@ weight_kg: 16
 catch_rate: 35
 tags:
 - Flame
+- Light
 - Water
 fusion_first: Gol
 fusion_second: nagi

@@ -23,6 +23,7 @@ catch_rate: 70
 tags:
 - Plant
 - Rock
+- Shielded
 - Ground
 - Toxic
 - Mental

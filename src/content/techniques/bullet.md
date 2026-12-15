@@ -19,6 +19,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Soldier
+- Steel
 sources:
 - Sanglorian
 - Clint Bellanger

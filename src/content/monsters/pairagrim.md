@@ -21,6 +21,7 @@ weight_kg: 10
 catch_rate: 70
 tags:
 - Bird
+- Speed
 fusion_first: Paira
 fusion_second: grim
 sources:

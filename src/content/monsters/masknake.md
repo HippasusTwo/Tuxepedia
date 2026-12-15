@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Light
 - Mental
+- Tail
 fusion_first: Mask
 fusion_second: nake
 sources:

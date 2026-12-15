@@ -23,6 +23,7 @@ target_condition:
 animation_target: Target
 tags:
 - Spore
+- Mental
 sources:
 - HippasusTwo
 - Jaskrendix

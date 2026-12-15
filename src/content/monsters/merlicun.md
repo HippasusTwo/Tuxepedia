@@ -22,6 +22,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Bug
+- Flame
 fusion_first: Merl
 fusion_second: icun
 sources:

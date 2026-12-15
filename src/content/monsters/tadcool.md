@@ -22,6 +22,7 @@ weight_kg: 1
 catch_rate: 100
 tags:
 - Ice
+- Sound
 fusion_first: Tad
 fusion_second: cool
 sources:

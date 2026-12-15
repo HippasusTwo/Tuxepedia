@@ -21,6 +21,7 @@ weight_kg: 18
 catch_rate: 5
 tags:
 - Plant
+- Ghost
 - Shapeshifter
 fusion_first: Vol
 fusion_second: coli

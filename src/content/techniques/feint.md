@@ -24,6 +24,7 @@ user_condition:
 animation_target: Middle of the screen
 tags:
 - Sharp
+- Speed
 sources:
 - Sanglorian
 - Superpowers Asset Packs

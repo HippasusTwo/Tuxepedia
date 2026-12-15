@@ -25,6 +25,7 @@ weight_kg: 34
 catch_rate: 70
 tags:
 - Mental
+- Toxic
 fusion_first: Nudi
 fusion_second: mind
 sources:

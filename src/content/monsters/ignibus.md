@@ -28,6 +28,7 @@ weight_kg: 27
 catch_rate: 100
 tags:
 - Flame
+- Shielded
 - Rock
 - Bite
 - Bomber

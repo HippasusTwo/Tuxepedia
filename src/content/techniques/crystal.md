@@ -21,6 +21,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Gemstone
+- Sharp
 sources:
 - Jaskrendix
 contributors:

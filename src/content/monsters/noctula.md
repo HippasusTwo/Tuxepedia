@@ -22,6 +22,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Darkness
+- Food
 fusion_first: Noct
 fusion_second: tula
 sources:

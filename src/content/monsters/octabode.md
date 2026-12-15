@@ -22,6 +22,7 @@ weight_kg: 19
 catch_rate: 70
 tags:
 - Pseudopod
+- Mental
 - Shielded
 fusion_first: Octa
 fusion_second: bode

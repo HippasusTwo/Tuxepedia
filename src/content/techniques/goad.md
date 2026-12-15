@@ -23,6 +23,7 @@ animation_target: Target
 tags:
 - Speed
 - Shielded
+- Fury
 sources:
 - Sanglorian
 - Henrique Lazarini

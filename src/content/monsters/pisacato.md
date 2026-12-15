@@ -26,7 +26,7 @@ weight_kg: 43
 catch_rate: 70
 tags:
 - Water
-- Metal
+- Steel
 fusion_first: Pisa
 fusion_second: cato
 sources:

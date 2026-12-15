@@ -27,6 +27,7 @@ catch_rate: 70
 tags:
 - Mental
 - Gadgets
+- Machine
 - Tail
 fusion_first: Apeo
 fusion_second: oro

@@ -33,6 +33,7 @@ tags:
 - Flame
 - Bite
 - Rock
+- Shielded
 - Bomber
 - Calamity
 fusion_first: Erupti

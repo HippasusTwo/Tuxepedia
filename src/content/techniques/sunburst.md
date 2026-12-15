@@ -24,6 +24,7 @@ target_condition:
 animation_target: Target
 tags:
 - Celestial
+- Light
 - Flame
 sources:
 - Jaskrendix

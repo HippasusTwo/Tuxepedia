@@ -21,6 +21,7 @@ target_condition:
 animation_target: Target
 tags:
 - Love
+- Sound
 - Leadership
 sources:
 - Jaskrendix

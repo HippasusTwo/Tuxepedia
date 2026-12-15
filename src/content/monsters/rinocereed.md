@@ -26,6 +26,7 @@ tags:
 - Plant
 - Megafauna
 - Bite
+- Food
 fusion_first: Rinoce
 fusion_second: reed
 sources:

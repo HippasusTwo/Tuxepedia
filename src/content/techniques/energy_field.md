@@ -23,6 +23,7 @@ target_condition:
 animation_target: Middle of the screen
 tags:
 - Machine
+- Electricity
 sources:
 - Sanglorian
 - Catch Challenger

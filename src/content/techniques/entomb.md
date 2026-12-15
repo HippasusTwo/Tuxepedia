@@ -21,7 +21,7 @@ power: 3
 recharge: 3
 animation_target: Target
 tags:
-- Earth
+- Ground
 - Darkness
 sources:
 - HippasusTwo

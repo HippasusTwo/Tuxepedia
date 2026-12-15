@@ -27,6 +27,7 @@ weight_kg: 6
 catch_rate: 100
 tags:
 - Bird
+- Machine
 - Sharp
 fusion_first: Propeller
 fusion_second: cat

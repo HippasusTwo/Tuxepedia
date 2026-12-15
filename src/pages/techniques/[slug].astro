@@ -1,6 +1,7 @@
 ---
 // Technique page (Template:Technique).
 import { markdown } from '../../lib/render';
+import { tagHref } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import StatsBox from '../../components/StatsBox.astro';
@@ -42,7 +43,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
     ['Element(s)', ln(d.sub_elements, typePage)],
     ['Call', callSrc ? { html: `<audio controls preload="none" src="${callSrc}"></audio>` } : ''],
     ['Technique Family', d.family.join(', ')],
-    ['Tags', d.tags.join(', ')],
+    ['Tags', d.tags.map((t) => ({ title: t, href: tagHref(t) }))],
     ['Is fast?', d.speed],
     ['Accuracy', pct(d.accuracy)],
     ['Power', d.power],

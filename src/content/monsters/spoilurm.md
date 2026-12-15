@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Bug
 - Toxic
+- Shapeshifter
 fusion_first: Spoi
 fusion_second: lurm
 sources:

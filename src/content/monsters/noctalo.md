@@ -22,6 +22,7 @@ weight_kg: 12
 catch_rate: 70
 tags:
 - Darkness
+- Food
 fusion_first: Noct
 fusion_second: talo
 sources:
