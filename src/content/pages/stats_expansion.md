@@ -1,7 +1,7 @@
 ---
 title: Stats Expansion
 section: monsters
-subsection: design
+subsection: properties
 categories:
 - Proposed content
 contributors:

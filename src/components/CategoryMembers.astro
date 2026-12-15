@@ -12,6 +12,12 @@ const all = await categoryIndex();
 const name = (s: string) => all.get(s)?.label ?? s;
 const pages = skipPages ? [] : c.articles;
 const any = c.children.length + pages.length + c.files.length > 0;
+// Categories whose files are shown in two groups: those not yet linked to any page, then the rest.
+const SPLIT_BY_ASSIGNED = new Set(['main_sprite']);
+const fileGroups = SPLIT_BY_ASSIGNED.has(c.slug)
+  ? [{ title: 'Not assigned', note: 'Files that illustrate nothing yet.', files: c.files.filter((f) => !f.assigned) },
+     { title: 'Assigned', note: 'Files that illustrate a page.', files: c.files.filter((f) => f.assigned) }].filter((g) => g.files.length > 0)
+  : undefined;
 ---
 {any && heading && <h2>{heading}</h2>}
 {c.children.length > 0 && (
@@ -26,7 +32,13 @@ const any = c.children.length + pages.length + c.files.length > 0;
     <ul class="cols">{pages.map((a) => <li><a href={a.href}>{a.title}</a></li>)}</ul>
   </>
 )}
-{c.files.length > 0 && (
+{fileGroups ? fileGroups.map((g) => (
+  <>
+    <h3>{g.title}</h3>
+    <p>{g.note} {g.files.length} file{g.files.length === 1 ? '' : 's'}. <input class="cq" type="search" placeholder="Filter by name" /></p>
+    <div class="gal"><FileGallery files={g.files} /></div>
+  </>
+)) : c.files.length > 0 && (
   <>
     {(pages.length > 0 || c.children.length > 0) && <h3>Files</h3>}
     <p>{c.files.length} file{c.files.length === 1 ? '' : 's'}. <input class="cq" type="search" placeholder="Filter by name" /></p>

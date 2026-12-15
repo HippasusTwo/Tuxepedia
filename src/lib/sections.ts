@@ -2,7 +2,8 @@
 // generated lists are placed here with `links`.
 import { url } from './url';
 
-export type Link = { title: string; href: string; depth?: number };
+// menu: false keeps a link out of the section's menu (it lives in another section).
+export type Link = { title: string; href: string; depth?: number; menu?: boolean };
 export type Subsection = { key: string; title: string; intro?: string; links?: Link[] };
 export type Section = {
   key: string;
@@ -20,24 +21,38 @@ export const SECTIONS: Section[] = [
   {
     key: 'monsters', title: 'Monsters', home: '/monsters/', homeTitle: 'All monsters',
     subsections: [
-      { key: 'browse', title: 'Browse', links: [
-        { title: 'Body shapes', href: '/body-shapes/' },
-        { title: 'Threats', href: '/threats/' },
+      { key: 'sets', title: 'Sets', links: [
         { title: 'Completed tuxemon', href: '/completed/' },
-        { title: 'Creature Progress Tracker', href: '/progress/' },
+        { title: 'Set 1', href: '/sets/1/', depth: 1 },
+        { title: 'Set 2', href: '/sets/2/', depth: 1 },
+        { title: 'Set 3', href: '/sets/3/', depth: 1 },
+        { title: 'Threats', href: '/threats/' },
+        { title: 'Incomplete', href: '/progress/' },
       ] },
-      { key: 'biology', title: 'Biology and growth' },
-      { key: 'design', title: 'Names and design' },
+      { key: 'properties', title: 'Properties', links: [
+        { title: 'Elements', href: '/types/', menu: false },
+        { title: 'Body shapes', href: '/body-shapes/' },
+        { title: 'Monster Maths', href: '/pages/monster_maths/', menu: false },
+      ] },
+      { key: 'groups', title: 'Groups', links: [
+        { title: 'Dragons', href: '/pages/dragons/', menu: false },
+        { title: 'Unidentified', href: '/category/unidentified_monster/', menu: false },
+      ] },
+      { key: 'other', title: 'Other', links: [
+        { title: 'Tuxemon in different languages', href: '/pages/tuxemon_in_different_languages/', menu: false },
+      ] },
     ],
   },
   {
     key: 'techniques', title: 'Techniques', home: '/techniques/', homeTitle: 'All techniques',
     subsections: [
-      { key: 'browse', title: 'Browse', links: [
+      { key: 'mechanics', title: 'How techniques work', links: [
         { title: 'Effects', href: '/effects/' },
         { title: 'Conditions', href: '/conditions/', depth: 1 },
       ] },
-      { key: 'mechanics', title: 'How techniques work' },
+      { key: 'properties', title: 'Properties', links: [
+        { title: 'Elements', href: '/types/', menu: false },
+      ] },
       { key: 'categories', title: 'Attack categories' },
     ],
   },
@@ -50,7 +65,11 @@ export const SECTIONS: Section[] = [
   {
     key: 'trainers', title: 'Trainers', home: '/trainers/', homeTitle: 'All trainers',
     subsections: [
-      { key: 'teams', title: 'Teams and tactics' },
+      { key: 'details', title: 'Details' },
+      { key: 'groups', title: 'Groups', links: [
+        { title: 'Duo', href: '/category/duo/', menu: false },
+        { title: 'Handballers', href: '/category/handballers/', menu: false },
+      ] },
     ],
   },
   {
@@ -119,14 +138,15 @@ export function crumbsFor(section?: string | null, subsection?: string | null): 
 // Generated lists: where each sits in the hierarchy, as [section, subsection, list title].
 // A list nested under another (conditions under effects) names its parent's path.
 const LISTS: [prefix: string, section: string, subsection: string, title: string, parent?: string, listHref?: string][] = [
-  ['/body-shapes/', 'monsters', 'browse', 'Body shapes'],
-  ['/threats/', 'monsters', 'browse', 'Threats'],
-  ['/completed/', 'monsters', 'browse', 'Completed tuxemon'],
-  ['/progress/', 'monsters', 'browse', 'Creature Progress Tracker'],
+  ['/body-shapes/', 'monsters', 'properties', 'Body shapes'],
+  ['/threats/', 'monsters', 'sets', 'Threats'],
+  ['/completed/', 'monsters', 'sets', 'Completed tuxemon'],
+  ['/sets/', 'monsters', 'sets', 'Completed tuxemon', undefined, '/completed/'],
+  ['/progress/', 'monsters', 'sets', 'Creature Progress Tracker'],
   ['/monsters/', 'monsters', 'browse', 'All monsters'],
   ['/techniques/', 'techniques', 'browse', 'All techniques'],
-  ['/effects/', 'techniques', 'browse', 'Effects'],
-  ['/conditions/', 'techniques', 'browse', 'Conditions', '/effects/'],
+  ['/effects/', 'techniques', 'mechanics', 'Effects'],
+  ['/conditions/', 'techniques', 'mechanics', 'Conditions', '/effects/'],
   ['/items/', 'items', 'browse', 'All items'],
   ['/trainers/', 'trainers', 'browse', 'All trainers'],
   ['/environments/', 'world', 'environments', 'Environments'],

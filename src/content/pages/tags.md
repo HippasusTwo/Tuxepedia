@@ -1,7 +1,7 @@
 ---
 title: Tags
 section: monsters
-subsection: design
+subsection: properties
 contributors:
 - Jaskrendix
 - Sanglorian

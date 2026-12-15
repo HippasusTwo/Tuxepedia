@@ -1,7 +1,7 @@
 ---
 title: Reserved technique
 section: techniques
-subsection: mechanics
+subsection: properties
 category: Reserved technique
 wiki_title: Category:Reserved technique
 ---

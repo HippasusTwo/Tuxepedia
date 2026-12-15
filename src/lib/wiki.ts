@@ -375,7 +375,8 @@ export async function taggedPages() {
 // ------------------------------------------------- files by page + categories
 // catsOf() turns a file's fields back into wiki categories, so lookups read like the old queries.
 export type FileEntry = CollectionEntry<'files'>;
-export type FileInfo = { id: string; path: string; src: string; page: string; name: string; categories: string[] };
+// assigned: the file illustrates at least one page (a monster, item…).
+export type FileInfo = { id: string; path: string; src: string; page: string; name: string; categories: string[]; assigned: boolean };
 
 export const filePageUrl = (id: string) => url(`/file/${encodeURIComponent(id)}/`);
 
@@ -391,6 +392,7 @@ export function catsOf(d: FileEntry['data']): string[] {
 export const fileInfo = (f: FileEntry): FileInfo => ({
   id: f.id, path: f.data.file, src: url(f.data.file), page: filePageUrl(f.id),
   name: decodeURIComponent(f.data.file.split('/').pop() ?? ''), categories: catsOf(f.data),
+  assigned: f.data.illustrates.length > 0,
 });
 
 let _files: { byPage: Map<string, FileInfo[]>; byPath: Map<string, FileInfo>; all: FileInfo[] } | undefined;

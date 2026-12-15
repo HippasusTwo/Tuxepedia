@@ -1,7 +1,7 @@
 ---
 title: Enforcer
 section: trainers
-subsection: teams
+subsection: groups
 contributors:
 - Sanglorian
 wiki_title: Enforcer

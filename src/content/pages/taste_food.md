@@ -1,7 +1,7 @@
 ---
 title: Taste Food
 section: monsters
-subsection: biology
+subsection: properties
 categories:
 - Proposed content
 contributors:

@@ -1,7 +1,8 @@
 ---
 // "In other languages": the given languages plus any others present; hidden if empty.
+// heading: false leaves the heading to the page (which may put more above the table).
 interface Props {
-  heading?: string;
+  heading?: string | false;
   translations: Record<string, Record<string, string>>;
   languages: [code: string, label: string][];
   columns: [key: string, label: string][];
@@ -13,7 +14,7 @@ const extra = Object.keys(translations).filter((c) => !languages.some(([l]) => l
 const rows = [...languages, ...extra].filter(([code]) => has(code));
 ---
 {rows.length > 0 && <>
-<h2>{heading}</h2>
+{heading && <h2>{heading}</h2>}
 <table class="formtable">
   <thead><tr><th>Language</th>{columns.map(([, l]) => <th>{l}</th>)}</tr></thead>
   <tbody>

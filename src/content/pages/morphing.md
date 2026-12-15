@@ -1,7 +1,7 @@
 ---
 title: Morphing
 section: monsters
-subsection: biology
+subsection: other
 contributors:
 - HippasusTwo
 - Jaskrendix

@@ -1,7 +1,7 @@
 ---
 title: Breeding
 section: monsters
-subsection: biology
+subsection: other
 contributors:
 - Jaskrendix
 wiki_title: Breeding

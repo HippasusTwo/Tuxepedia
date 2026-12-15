@@ -1,7 +1,7 @@
 ---
 title: Classes by Genre
 section: trainers
-subsection: teams
+subsection: details
 contributors:
 - Sanglorian
 wiki_title: Classes by Genre

@@ -1,7 +1,7 @@
 ---
 title: Monster Sources
 section: monsters
-subsection: design
+subsection: groups
 contributors:
 - Sanglorian
 wiki_title: Monster Sources

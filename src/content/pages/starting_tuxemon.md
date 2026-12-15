@@ -1,7 +1,7 @@
 ---
 title: Starting Tuxemon
 section: monsters
-subsection: design
+subsection: groups
 category: Starting Tuxemon
 wiki_title: Category:Starting Tuxemon
 ---

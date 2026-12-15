@@ -1,7 +1,7 @@
 ---
 title: Gijinka
 section: trainers
-subsection: teams
+subsection: groups
 category: Gijinka
 categories:
 - Story

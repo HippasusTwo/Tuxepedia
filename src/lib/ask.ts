@@ -43,8 +43,11 @@ const anyOf = (values: string[], wanted: string[]) =>
   wanted.length === 0 || values.some((v) => wanted.some((w) => slugify(v) === slugify(w)));
 const byTitle = <T extends { data: { title: string } }>(a: T, b: T) => a.data.title.localeCompare(b.data.title);
 
-function card(href: string, title: string, img?: string, sub?: string) {
-  return `<a class="ask-card" href="${esc(href)}">${img ? `<img class="px" src="${esc(img)}" alt="" loading="lazy" />` : '<span class="ask-noimg"></span>'}`
+// img: one picture, or several shown side by side (a trainer's battle and overland sprites).
+function card(href: string, title: string, img?: string | (string | undefined)[], sub?: string) {
+  const imgs = (Array.isArray(img) ? img : [img]).filter((x): x is string => !!x);
+  const pics = imgs.map((i) => `<img class="px" src="${esc(i)}" alt="" loading="lazy" />`).join('');
+  return `<a class="ask-card" href="${esc(href)}">${imgs.length > 1 ? `<span class="ask-imgs">${pics}</span>` : pics || '<span class="ask-noimg"></span>'}`
     + `<span>${esc(title)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
 }
 const gallery = (cards: string[]) => cards.length ? `<div class="ask-gallery">${cards.join('')}</div>` : none();
@@ -151,7 +154,7 @@ function showTrainers(ctx: AskContext, a: Record<string, string>) {
   if (format === 'count') return String(ts.length);
   if (format === 'list') return ul(ts.map((t: any) => link(trainerUrl(t.id), t.data.title)));
   return gallery(ts.map((t: any) => card(trainerUrl(t.id), t.data.title,
-    sprite(t, 'front-sprite-64px') ?? pick(t, 'front-sprite', 'overland-sprite', 'art'))));
+    [sprite(t, 'front-sprite-64px') ?? pick(t, 'front-sprite', 'art'), pick(t, 'overland-sprite')])));
 }
 
 function showConditions(ctx: AskContext, a: Record<string, string>) {

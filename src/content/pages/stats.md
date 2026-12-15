@@ -1,7 +1,7 @@
 ---
 title: Stats
 section: monsters
-subsection: biology
+subsection: properties
 contributors:
 - Jaskrendix
 - Sanglorian

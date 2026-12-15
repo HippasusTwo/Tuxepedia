@@ -1,7 +1,7 @@
 ---
 title: Stage
 section: monsters
-subsection: biology
+subsection: properties
 category: Stage
 wiki_title: Category:Stage
 ---

@@ -1,7 +1,7 @@
 ---
 title: Mature themes
 section: monsters
-subsection: design
+subsection: groups
 category: Mature themes
 categories:
 - Monster

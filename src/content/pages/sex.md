@@ -1,7 +1,7 @@
 ---
 title: Sex
 section: monsters
-subsection: biology
+subsection: properties
 category: Sex
 wiki_title: Category:Sex
 ---

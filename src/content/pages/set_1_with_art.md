@@ -1,7 +1,7 @@
 ---
 title: Set 1 with art
 section: monsters
-subsection: design
+subsection: sets
 contributors:
 - Sanglorian
 wiki_title: Set 1 with art

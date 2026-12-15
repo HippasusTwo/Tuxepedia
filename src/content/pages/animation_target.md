@@ -1,7 +1,7 @@
 ---
 title: Animation Target
 section: techniques
-subsection: mechanics
+subsection: properties
 contributors:
 - Sanglorian
 wiki_title: Animation Target

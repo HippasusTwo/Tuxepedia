@@ -1,7 +1,7 @@
 ---
 title: Creature
 section: monsters
-subsection: biology
+subsection: other
 contributors:
 - Sanglorian
 anonymous_edits: 1

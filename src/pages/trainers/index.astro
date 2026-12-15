@@ -7,7 +7,7 @@ const ts = await sorted('trainers');
 const vals = (f: (t: any) => string[]) => [...new Set(ts.flatMap(f))].sort();
 ---
 <SimpleList title="Trainers"
-  columns={['Trainer', 'Art', '64px', 'Genre', 'Combat type', 'Sources', 'Explanation']}
+  columns={['Trainer', 'Art', '64px', 'Overland', 'Genre', 'Combat type', 'Sources', 'Explanation']}
   filters={[{ key: 'genre', label: 'Genre', values: vals((t) => t.data.genre) },
             { key: 'combat', label: 'Combat type', values: vals((t) => t.data.combat_type) }]}
   rows={ts.map((t) => ({
@@ -17,6 +17,7 @@ const vals = (f: (t: any) => string[]) => [...new Set(ts.flatMap(f))].sort();
       { text: t.data.title, href: trainerUrl(t.id) },
       { img: pick(t, 'art-main', 'art') },
       { img: sprite(t, 'front-sprite-64px'), text: sprite(t, 'front-sprite-64px') ? '' : 'Missing' },
+      { img: pick(t, 'overland-sprite') },
       { text: t.data.genre.join(', ') },
       { text: t.data.combat_type.join(', ') },
       { text: t.data.sources.join(', '), small: true },

@@ -1,7 +1,7 @@
 ---
 title: Experience
 section: monsters
-subsection: biology
+subsection: other
 contributors:
 - Jaskrendix
 - Sanglorian

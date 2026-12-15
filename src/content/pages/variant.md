@@ -1,7 +1,7 @@
 ---
 title: Variant
 section: monsters
-subsection: biology
+subsection: groups
 category: Variant
 categories:
 - Monster

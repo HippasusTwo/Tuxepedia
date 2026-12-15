@@ -1,7 +1,7 @@
 ---
 title: Bonding
 section: monsters
-subsection: biology
+subsection: other
 contributors:
 - Sanglorian
 wiki_title: Bonding

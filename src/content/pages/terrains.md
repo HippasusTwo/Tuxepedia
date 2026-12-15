@@ -1,7 +1,7 @@
 ---
 title: Terrains
 section: monsters
-subsection: biology
+subsection: properties
 category: Terrains
 wiki_title: Category:Terrains
 ---

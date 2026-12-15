@@ -1,7 +1,7 @@
 ---
 title: Based on open source mascots
 section: monsters
-subsection: design
+subsection: groups
 category: Based on open source mascots
 wiki_title: Category:Based on open source mascots
 ---

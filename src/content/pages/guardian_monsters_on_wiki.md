@@ -1,7 +1,7 @@
 ---
 title: Guardian Monsters on wiki
 section: monsters
-subsection: design
+subsection: groups
 contributors:
 - Sanglorian
 wiki_title: Guardian Monsters on wiki

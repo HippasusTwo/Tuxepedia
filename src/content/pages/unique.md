@@ -1,7 +1,7 @@
 ---
 title: Unique
-section: rules
-subsection: capturing
+section: monsters
+subsection: groups
 category: Unique
 wiki_title: Category:Unique
 ---

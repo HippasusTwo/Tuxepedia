@@ -12,7 +12,7 @@ const crumbs = Astro.props.crumbs ?? crumbsForPath(Astro.url.pathname);
 // Each section's menu: its overview and its lists.
 const menuItems = (s: (typeof SECTIONS)[number], home = s.homeTitle ?? 'Overview') => [
   { title: home, href: url(s.home), depth: 0 },
-  ...s.subsections.flatMap((sub) => (sub.links ?? []).map((l) => ({ ...l, href: url(l.href), depth: l.depth ?? 0 }))),
+  ...s.subsections.flatMap((sub) => (sub.links ?? []).filter((l) => l.menu !== false).map((l) => ({ ...l, href: url(l.href), depth: l.depth ?? 0 }))),
 ];
 // About and Contributing share one menu, under About.
 const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
@@ -119,6 +119,8 @@ const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
       background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; text-align:center; }
     .ask-card img { margin:auto 0; max-width:100%; max-height:6rem; object-fit:contain; }
     .ask-card span { font-size:.78rem; word-break:break-word; }
+    .ask-card .ask-imgs { margin:auto 0; display:flex; align-items:flex-end; justify-content:center; gap:.35rem; }
+    .ask-card .ask-imgs img { margin:0; min-width:0; }
     .ask-card small { font-size:.7rem; color:var(--muted); }
     .ask-card audio { width:100%; }
     .ask-noimg { flex:1; }

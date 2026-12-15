@@ -1,7 +1,7 @@
 ---
 title: Fusions
 section: monsters
-subsection: biology
+subsection: groups
 categories:
 - Fusion
 contributors:

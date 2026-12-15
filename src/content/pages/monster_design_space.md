@@ -1,7 +1,7 @@
 ---
 title: Monster design space
 section: monsters
-subsection: design
+subsection: other
 categories:
 - Proposed content
 contributors:

@@ -1,7 +1,7 @@
 ---
 title: Nudiflot
 section: monsters
-subsection: biology
+subsection: groups
 contributors:
 - Sanglorian
 wiki_title: Nudiflot

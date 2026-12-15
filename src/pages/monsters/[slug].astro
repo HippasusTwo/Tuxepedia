@@ -102,6 +102,8 @@ const id = d.txmn_id && d.txmn_id > 0 ? d.txmn_id : undefined;
 const numLink = (n: number) => (byNum.get(n) ? monsterUrl(byNum.get(n)!.id) : undefined);
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+const hasTranslations = Object.values(d.translations).some((t) => Object.values(t ?? {}).some((v) => v && String(v).trim()));
+const nameParts = await wikiHref('Name Parts');
 
 ---
 <Base title={d.title} description={d.blurb ?? undefined} image={mainImage}>
@@ -109,12 +111,10 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <NeedsFixing items={needsFixing('monsters', m)} edit={edit} />
 
   <StatsBox title="Stats" images={[{ src: mainImage, alt: d.title }]} rows={[
-    ['Type(s)', typeLinks(d.types, (v) => typePage(v)?.href ?? valuePage(v))],
     ['Element(s)', typeLinks(d.sub_elements, (v) => typePage(v)?.href)],
     ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
     ['Body Shape', links(d.body_shape, (v) => shapePage(v)?.href)],
-    ['ID', id],
     ['Blurb', d.blurb],
     ['Height/Length (centimetres)', d.height_cm],
     ['Weight (kilograms)', d.weight_kg],
@@ -123,8 +123,6 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
     ['Sex(es)', links(d.sexes, valuePage)],
     ['Evolution Stage', links(d.stages, valuePage)],
     ['Tags', [...d.tags, 'Universal'].join(', ')],
-    ['Fusion Name First Part', d.fusion_first],
-    ['Fusion Name Second Part', d.fusion_second ? `-${d.fusion_second}` : ''],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 
@@ -149,9 +147,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 
   <Fragment set:html={md(m.body)} />
 
-  {(nonEmpty(d.name_origin) || nonEmpty(d.design_origin)) && <h3>Trivia</h3>}
-  {nonEmpty(d.name_origin) && <p><strong>Name Origin:</strong> <Fragment set:html={md.inline(d.name_origin)} /></p>}
-  {nonEmpty(d.design_origin) && <><h4>Design Origin</h4>
+  {nonEmpty(d.design_origin) && <><h3>Design Origin</h3>
   <Fragment set:html={md(d.design_origin)} /></>}
 
   {nonEmpty(d.spyder_campaign) && <><h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>
@@ -224,7 +220,11 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <FileGallery files={[...otherArt, ...extraGallery]} intro="Other art" />
   <FileGallery files={altSprites} intro="Alternative sprites" format="tiles" />
 
-  <LangTable translations={d.translations}
+  {(nonEmpty(d.name_origin) || nonEmpty(d.fusion_first) || nonEmpty(d.fusion_second) || hasTranslations) && <h2>Languages</h2>}
+  {nonEmpty(d.name_origin) && <p><strong>Name Origin:</strong> <Fragment set:html={md.inline(d.name_origin)} /></p>}
+  {nonEmpty(d.fusion_first) && <p><strong><a href={nameParts}>Name Prefix</a>:</strong> {d.fusion_first}-</p>}
+  {nonEmpty(d.fusion_second) && <p><strong><a href={nameParts}>Name Suffix</a>:</strong> -{d.fusion_second}</p>}
+  <LangTable heading={false} translations={d.translations}
     languages={[['es', 'Spanish'], ['de', 'German'], ['fr', 'French'], ['pt', 'Portuguese']]}
     columns={[['name', 'Name'], ['species', 'Category'], ['blurb', 'Blurb']]} />
 

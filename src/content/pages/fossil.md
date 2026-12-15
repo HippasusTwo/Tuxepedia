@@ -1,7 +1,7 @@
 ---
 title: Fossil
 section: monsters
-subsection: biology
+subsection: groups
 category: Fossil
 wiki_title: Category:Fossil
 ---

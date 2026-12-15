@@ -714,7 +714,7 @@ collections:
       options: [monsters, techniques, items, trainers, world, rules, contributing, about]
     - name: subsection
       label: Subsection
-      hint: 'Monsters: biology, design. Techniques: mechanics, categories. Items: using. Trainers: teams. World: regions, settlements, routes, places, environments, factions, story. Rules: mechanics, battle, capturing, activities, design. Contributing: start, creating, art, code. About: project, community.'
+      hint: 'Monsters: sets, properties, groups, other. Techniques: mechanics, properties, categories. Items: using. Trainers: details, groups. World: regions, settlements, routes, places, environments, factions, story. Rules: mechanics, battle, capturing, activities, design. Contributing: start, creating, art, code. About: project, community.'
       widget: string
       required: false
     - name: categories

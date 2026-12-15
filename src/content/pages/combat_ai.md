@@ -1,7 +1,7 @@
 ---
 title: Combat AI
 section: trainers
-subsection: teams
+subsection: details
 contributors:
 - Sanglorian
 wiki_title: Combat AI

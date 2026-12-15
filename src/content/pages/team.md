@@ -1,7 +1,7 @@
 ---
 title: Team
 section: trainers
-subsection: teams
+subsection: details
 contributors:
 - Sanglorian
 wiki_title: Team

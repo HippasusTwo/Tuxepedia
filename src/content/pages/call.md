@@ -1,7 +1,7 @@
 ---
 title: Call
 section: monsters
-subsection: design
+subsection: properties
 category: Call
 wiki_title: Category:Call
 ---

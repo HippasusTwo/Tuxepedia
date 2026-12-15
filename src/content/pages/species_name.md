@@ -1,7 +1,7 @@
 ---
 title: Species Name
 section: monsters
-subsection: design
+subsection: properties
 contributors:
 - Sanglorian
 wiki_title: Species Name

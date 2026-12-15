@@ -1,7 +1,7 @@
 ---
 title: Food Preference
 section: monsters
-subsection: biology
+subsection: properties
 contributors:
 - Jaskrendix
 wiki_title: Food Preference
