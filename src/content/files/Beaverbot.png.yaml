@@ -1,7 +1,7 @@
 file: /files/Beaverbot.png
 illustrates:
   monsters:
-  - b_ver1
+  - b_ver_1
 kinds:
 - Art
 status: main

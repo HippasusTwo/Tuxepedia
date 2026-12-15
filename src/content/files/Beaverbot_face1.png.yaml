@@ -1,7 +1,7 @@
 file: /files/Beaverbot face1.png
 illustrates:
   monsters:
-  - b_ver1
+  - b_ver_1
 kinds:
 - Face Sprite 1
 sizes:

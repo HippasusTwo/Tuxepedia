@@ -33,7 +33,7 @@ evolutions:
 - to: k9
   items:
   - Booster Tech
-- to: b_ver1
+- to: b_ver_1
   items:
   - Booster Tech
 - to: picc
