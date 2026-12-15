@@ -14,6 +14,7 @@ stages:
 blurb: A killer robot fused with a dragon. Don't ask us how.
 height_cm: 150
 weight_kg: 100
+catch_rate: 0
 fusion_first: Mk01
 fusion_second: omega
 sources:

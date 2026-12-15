@@ -14,7 +14,7 @@ family:
 - Simple
 speed: Normal
 accuracy: 1.0
-power: 0.9
+power: 1
 potency: 0.9
 recharge: 2
 user_condition:

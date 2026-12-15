@@ -13,6 +13,7 @@ stages:
 - Standalone
 height_cm: 55
 weight_kg: 25
+catch_rate: 0
 sources:
 - Mircea Kitsune
 source_explanation: Based on Rockitten. Adapted by Mircea Kitsune.
@@ -47,6 +48,7 @@ contributors:
 wiki_title: R0ck1tt3n
 sub_elements:
 - Earth
+txmn_id: 0
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>

@@ -13,6 +13,7 @@ stages:
 - Standalone
 height_cm: 250
 weight_kg: 25
+catch_rate: 0
 sources:
 - Mircea Kitsune
 source_explanation: Based on Dollfin. Adapted by Mircea Kitsune.
@@ -47,6 +48,7 @@ contributors:
 wiki_title: D0llf1n
 sub_elements:
 - Water
+txmn_id: 0
 ---
 
 <a href="Category:Glitch" class="wikilink" title="Category:Glitch">Category:Glitch</a>
