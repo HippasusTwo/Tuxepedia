@@ -1,65 +1,92 @@
 ---
 title: Babysnitch
-txmn_id: 350
+alternative_names: []
+first_url: https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860 DarkMilkyWay1701
+sources:
+  - DarkMilkyWay1701
+  - HippasusTwo
+  - Sanglorian
+source_explanation: Art by DarkMilkyWay1701. Coloured by Sanglorian.
 species: Fuminous
+evolves_from: ''
+name_origin: '*baby* + *bandersnatch* + *snitch*'
+design_origin: The bandersnatch in Alice in Wonderland. The body appears somewhat akin to a badger or wolverine.
+spyder_campaign: ''
 types:
-- Earth
+  - Earth
 sub_elements:
-- Normal
-- Shadow
+  - Normal
+  - Shadow
 completed:
-- Complete
+  - Complete
 body_shape:
-- Hunter
-sexes:
-- Male
-- Female
-stages:
-- Basic
-terrains:
-- Boreal/Snow
-- Grassland
-- Underground
+  - Hunter
+txmn_id: 350
 blurb: 'The fuming BABYSNITCH will throw itself into the attack, usually with little effect. But beware: if you laugh at its efforts, it will hunt you once it grows into a BADDRSCRATCH.'
 height_cm: 35
 weight_kg: 10
 catch_rate: 100
+sexes:
+  - Male
+  - Female
+stages:
+  - Basic
+terrains:
+  - Boreal/Snow
+  - Underground
+  - Mountains
 tags:
-- Bite
-- Claws
-- Fury
-- Ground
+  - Bite
+  - Claws
+  - Fury
+  - Ground
 fusion_first: Baby
 fusion_second: snitch
-sources:
-- DarkMilkyWay1701
-- HippasusTwo
-- Sanglorian
-source_explanation: Art by DarkMilkyWay1701. Coloured by Sanglorian.
-first_url: https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860 DarkMilkyWay1701
-name_origin: '*baby* + *bandersnatch* + *snitch*'
-design_origin: The bandersnatch in Alice in Wonderland. The body appears somewhat akin to a badger or wolverine.
 evolutions:
-- to: baddrscratch
-  at_level: 20
+  - to: baddrscratch
+    at_level: 20
+    items: []
+    gender: ''
+    time_of_day: ''
+    season: ''
+    min_bond: null
+    party_monster: ''
+    party_count: null
+    party_element: ''
+    technique: ''
+    inside: false
+    taste: ''
+    stats: null
+    steps: null
+    note: ''
 techniques:
-- technique: Assault
-  level: 1
-- technique: Invictus
-  level: 1
-- technique: Canine
-  level: 4
-- technique: Rock
-  level: 7
-- technique: Energy Claws
-  level: 10
-- technique: Berserk
-  level: 19
-- technique: Earthquake
-  level: 40
+  - technique: Assault
+    level: 1
+    on_evolution: false
+  - technique: Invictus
+    level: 1
+    on_evolution: false
+  - technique: Canine
+    level: 4
+    on_evolution: false
+  - technique: Rock
+    level: 7
+    on_evolution: false
+  - technique: Energy Claws
+    level: 10
+    on_evolution: false
+  - technique: Berserk
+    level: 19
+    on_evolution: false
+  - technique: Earthquake
+    level: 40
+    on_evolution: false
+translations: null
+needs_fixing: []
 contributors:
-- HippasusTwo
-- Jaskrendix
-- Sanglorian
+  - HippasusTwo
+  - Jaskrendix
+  - Sanglorian
+anonymous_edits: null
 wiki_title: Babysnitch
 ---
