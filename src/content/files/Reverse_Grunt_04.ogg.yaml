@@ -1,0 +1,14 @@
+file: /files/Reverse Grunt 04.ogg
+kinds:
+- Call
+reverse_of: /files/Grunt 04.ogg
+sound_effect_slugs:
+- sound_grunt_04_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Grunt 04.ogg](/files/Grunt%2004.ogg) played backwards: the fainting sound of monsters whose call is Grunt 04.ogg. Made for Tuxepedia in the same format as the game''s reverses. The game has the slug but still plays a stand-in.'
+mime: application/ogg
+bytes: 12639
+width: 0
+height: 0
