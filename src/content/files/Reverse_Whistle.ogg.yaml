@@ -1,0 +1,13 @@
+file: /files/Reverse Whistle.ogg
+kinds:
+- Call
+reverse_of: /files/Whistle.ogg
+sound_effect_slugs:
+- sound_whistle_faint
+- sound_reverse_whistle
+license: CC-BY-SA-3.0
+description: '[Whistle.ogg](/files/Whistle.ogg) played backwards: the fainting sound of monsters whose call is Whistle.ogg, as in the game.'
+mime: application/ogg
+bytes: 6890
+width: 0
+height: 0

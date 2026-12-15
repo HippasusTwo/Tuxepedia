@@ -1,0 +1,14 @@
+file: /files/Reverse Weird 09.ogg
+kinds:
+- Call
+reverse_of: /files/Weird 09.ogg
+sound_effect_slugs:
+- sound_weird_09_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Weird 09.ogg](/files/Weird%2009.ogg) played backwards: the fainting sound of monsters whose call is Weird 09.ogg, as in the game.'
+mime: application/ogg
+bytes: 8508
+width: 0
+height: 0

@@ -1,0 +1,14 @@
+file: /files/Reverse Growl1.ogg
+kinds:
+- Call
+reverse_of: /files/Growl1.wav
+sound_effect_slugs:
+- sound_growl1_faint
+license: CC-BY-SA-3.0
+description: '[Growl1.wav](/files/Growl1.wav) played backwards: the fainting sound of monsters whose call is Growl1.wav, as in the game.'
+other_categories:
+- Bart
+mime: application/ogg
+bytes: 40930
+width: 0
+height: 0

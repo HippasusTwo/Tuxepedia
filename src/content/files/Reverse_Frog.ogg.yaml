@@ -1,0 +1,13 @@
+file: /files/Reverse Frog.ogg
+kinds:
+- Call
+reverse_of: /files/Frog.ogg
+sound_effect_slugs:
+- sound_frog_faint
+- sound_water_faint
+license: CC-BY-SA-3.0
+description: '[Frog.ogg](/files/Frog.ogg) played backwards: the fainting sound of monsters whose call is Frog.ogg, as in the game.'
+mime: application/ogg
+bytes: 7263
+width: 0
+height: 0

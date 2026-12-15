@@ -1,0 +1,13 @@
+file: /files/Reverse BugThing.ogg
+kinds:
+- Call
+reverse_of: /files/BugThing.ogg
+sound_effect_slugs:
+- sound_bugthing_faint
+- sound_earth_faint
+license: CC-BY-SA-3.0
+description: '[BugThing.ogg](/files/BugThing.ogg) played backwards: the fainting sound of monsters whose call is BugThing.ogg, as in the game.'
+mime: application/ogg
+bytes: 9875
+width: 0
+height: 0

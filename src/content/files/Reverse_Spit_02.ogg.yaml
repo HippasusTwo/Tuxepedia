@@ -1,0 +1,14 @@
+file: /files/Reverse Spit 02.ogg
+kinds:
+- Call
+reverse_of: /files/Spit 02.ogg
+sound_effect_slugs:
+- sound_spit_02_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Spit 02.ogg](/files/Spit%2002.ogg) played backwards: the fainting sound of monsters whose call is Spit 02.ogg, as in the game.'
+mime: application/ogg
+bytes: 15513
+width: 0
+height: 0

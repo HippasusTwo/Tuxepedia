@@ -1,0 +1,14 @@
+file: /files/Reverse Misc 06 wood and metal.ogg
+kinds:
+- Call
+reverse_of: /files/Misc 06 wood and metal.ogg
+sound_effect_slugs:
+- sound_misc_06_wood_and_metal_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Misc 06 wood and metal.ogg](/files/Misc%2006%20wood%20and%20metal.ogg) played backwards: the fainting sound of monsters whose call is Misc 06 wood and metal.ogg, as in the game.'
+mime: application/ogg
+bytes: 12877
+width: 0
+height: 0

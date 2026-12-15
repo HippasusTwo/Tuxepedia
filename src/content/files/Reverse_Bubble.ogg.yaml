@@ -1,0 +1,14 @@
+file: /files/Reverse Bubble.ogg
+kinds:
+- Call
+reverse_of: /files/Bubble.ogg
+sound_effect_slugs:
+- sfx_bubbles_faint
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: '[Bubble.ogg](/files/Bubble.ogg) played backwards: the fainting sound of monsters whose call is Bubble.ogg, as in the game.'
+mime: application/ogg
+bytes: 9651
+width: 0
+height: 0

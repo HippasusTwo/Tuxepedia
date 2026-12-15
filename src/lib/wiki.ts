@@ -93,6 +93,27 @@ export const otherSprites = (m: Monster) =>
 
 export const call = (m: Monster) => sprite(m, 'call-main', 'call');
 
+// Reverse calls: each names the call it reverses (reverse_of). Built once.
+let _reverses: { of: Map<string, string>; by: Map<string, string> } | undefined;
+async function reverseTables() {
+  if (_reverses) return _reverses;
+  const of = new Map<string, string>(), by = new Map<string, string>();
+  for (const f of await getCollection('files')) {
+    if (!f.data.reverse_of) continue;
+    of.set(f.data.file, f.data.reverse_of);  // reverse -> forward
+    by.set(f.data.reverse_of, f.data.file);  // forward -> reverse
+  }
+  return (_reverses = { of, by });
+}
+/** The fainting sound: the reverse of the main call; if the main call is itself a reverse, the call it reverses. */
+export async function faintCall(m: Monster): Promise<string | undefined> {
+  const main = spritesOf(m)['call-main'] ?? spritesOf(m)['call'];
+  if (!main) return undefined;
+  const { of, by } = await reverseTables();
+  const p = of.get(main) ?? by.get(main);
+  return p ? url(p) : undefined;
+}
+
 export const isComplete = (m: Monster) => m.data.completed.includes('Complete');
 
 /** Threats are monster pages whose Completed is "Complete Threat" (no Threat pages exist). */

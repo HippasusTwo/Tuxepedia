@@ -1,0 +1,14 @@
+file: /files/Reverse Game-shot-light-gun.ogg
+kinds:
+- Call
+reverse_of: /files/Game-shot-light-gun.wav
+sound_effect_slugs:
+- sound_game_shot_light_gun_faint
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[Game-shot-light-gun.wav](/files/Game-shot-light-gun.wav) played backwards: the fainting sound of monsters whose call is Game-shot-light-gun.wav, as in the game.'
+mime: application/ogg
+bytes: 7924
+width: 0
+height: 0

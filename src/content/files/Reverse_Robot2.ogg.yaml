@@ -1,0 +1,12 @@
+file: /files/Reverse Robot2.ogg
+kinds:
+- Call
+reverse_of: /files/Robot2.ogg
+sound_effect_slugs:
+- sound_robot2_faint
+license: CC-BY-SA-3.0
+description: '[Robot2.ogg](/files/Robot2.ogg) played backwards: the fainting sound of monsters whose call is Robot2.ogg, as in the game.'
+mime: application/ogg
+bytes: 8866
+width: 0
+height: 0

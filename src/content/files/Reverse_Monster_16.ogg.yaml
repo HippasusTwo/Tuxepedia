@@ -1,0 +1,14 @@
+file: /files/Reverse Monster 16.ogg
+kinds:
+- Call
+reverse_of: /files/Monster 16.ogg
+sound_effect_slugs:
+- sound_monster_16_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Monster 16.ogg](/files/Monster%2016.ogg) played backwards: the fainting sound of monsters whose call is Monster 16.ogg, as in the game.'
+mime: application/ogg
+bytes: 13416
+width: 0
+height: 0

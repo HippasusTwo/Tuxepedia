@@ -1,0 +1,14 @@
+file: /files/Reverse Misc 10.ogg
+kinds:
+- Call
+reverse_of: /files/Misc 10.ogg
+sound_effect_slugs:
+- sound_misc_10_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Misc 10.ogg](/files/Misc%2010.ogg) played backwards: the fainting sound of monsters whose call is Misc 10.ogg, as in the game.'
+mime: application/ogg
+bytes: 14358
+width: 0
+height: 0

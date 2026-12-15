@@ -1,0 +1,12 @@
+file: /files/Reverse BirdSad.ogg
+kinds:
+- Call
+reverse_of: /files/BirdSad.ogg
+sound_effect_slugs:
+- sound_wood_faint
+license: CC-BY-SA-3.0
+description: '[BirdSad.ogg](/files/BirdSad.ogg) played backwards: the fainting sound of monsters whose call is BirdSad.ogg, as in the game.'
+mime: application/ogg
+bytes: 6267
+width: 0
+height: 0

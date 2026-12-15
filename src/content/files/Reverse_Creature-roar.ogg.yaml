@@ -1,0 +1,14 @@
+file: /files/Reverse Creature-roar.ogg
+kinds:
+- Call
+reverse_of: /files/Creature-roar.mp3
+sound_effect_slugs:
+- sound_creature_roar_faint
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[Creature-roar.mp3](/files/Creature-roar.mp3) played backwards: the fainting sound of monsters whose call is Creature-roar.mp3, as in the game.'
+mime: application/ogg
+bytes: 44772
+width: 0
+height: 0

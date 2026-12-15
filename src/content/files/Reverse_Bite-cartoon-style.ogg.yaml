@@ -1,0 +1,14 @@
+file: /files/Reverse Bite-cartoon-style.ogg
+kinds:
+- Call
+reverse_of: /files/Bite-cartoon-style.mp3
+sound_effect_slugs:
+- sound_bite_cartoon_style_faint
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[Bite-cartoon-style.mp3](/files/Bite-cartoon-style.mp3) played backwards: the fainting sound of monsters whose call is Bite-cartoon-style.mp3, as in the game.'
+mime: application/ogg
+bytes: 8849
+width: 0
+height: 0

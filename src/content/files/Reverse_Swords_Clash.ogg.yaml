@@ -1,0 +1,14 @@
+file: /files/Reverse Swords Clash.ogg
+kinds:
+- Call
+reverse_of: /files/Swords Clash.wav
+sound_effect_slugs:
+- sound_swords_clash_faint
+credits:
+- Superpowers Asset Packs
+license: CC0-1.0
+description: '[Swords Clash.wav](/files/Swords%20Clash.wav) played backwards: the fainting sound of monsters whose call is Swords Clash.wav, as in the game.'
+mime: application/ogg
+bytes: 16681
+width: 0
+height: 0

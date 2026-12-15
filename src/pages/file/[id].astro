@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
-import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, contributorUrl, filePageUrl, categoryIndex, categoryUrl } from '../../lib/wiki';
+import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
 import LastEdited from '../../components/LastEdited.astro';
 import { spritesOf, galleryOf, slotConflicts } from '../../lib/slots';
 
@@ -27,6 +27,10 @@ export async function getStaticPaths() {
 
 const { f, uses, byPath } = Astro.props;
 const d = f.data;
+// A reverse call links to the call it reverses, and that call back to its reverse.
+const reverseOf = d.reverse_of ? { page: await filePageFor(d.reverse_of), name: d.reverse_of.split('/').pop() } : undefined;
+const reversedBy = (await getCollection('files')).find((x) => x.data.reverse_of && x.data.reverse_of === d.file);
+const reversedByPage = reversedBy ? { page: await filePageFor(reversedBy.data.file), name: reversedBy.data.file.split('/').pop() } : undefined;
 const name = decodeURIComponent(d.file.split('/').pop() ?? '');
 const src = url(d.file);
 const pages = await pageIndex();
@@ -86,6 +90,8 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
     <tr><th>Size</th><td>{d.sizes.map((s, i) => <>{i > 0 && ', '}<a href={cat(s)}>{s}</a></>)}</td></tr>
     <tr><th>Status</th><td>{d.status === 'main' ? <a href={cat('Main')}>Main</a> : d.status === 'alternative' ? <a href={cat('Alternative')}>Alternative</a> : ''}</td></tr>
     {d.sound_effect_slugs.length > 0 && <tr><th>Sound effect slugs</th><td>{d.sound_effect_slugs.map((s, i) => <>{i > 0 && ', '}<code>{s}</code></>)}</td></tr>}
+    {reverseOf && <tr><th>Reverse of</th><td><a href={reverseOf.page}>{reverseOf.name}</a></td></tr>}
+    {reversedByPage && <tr><th>Reverse</th><td><a href={reversedByPage.page}>{reversedByPage.name}</a></td></tr>}
     <tr><th>Variant</th><td>{d.variant ? <a href={cat('Variant')}>Yes</a> : ''}</td></tr>
     {d.wiki_name && <tr><th>Name on the wiki</th><td>{d.wiki_name} <span class="muted">(saved under a new name: another file differs only in capitals)</span></td></tr>}
     <tr><th>Uploaded</th><td>{d.uploader}{d.uploaded && <span class="muted"> · {d.uploaded.slice(0, 10)}</span>}</td></tr>

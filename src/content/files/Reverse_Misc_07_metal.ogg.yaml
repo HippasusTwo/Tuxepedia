@@ -1,0 +1,14 @@
+file: /files/Reverse Misc 07 metal.ogg
+kinds:
+- Call
+reverse_of: /files/Misc 07 metal.ogg
+sound_effect_slugs:
+- sound_misc_07_metal_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Misc 07 metal.ogg](/files/Misc%2007%20metal.ogg) played backwards: the fainting sound of monsters whose call is Misc 07 metal.ogg, as in the game.'
+mime: application/ogg
+bytes: 15756
+width: 0
+height: 0

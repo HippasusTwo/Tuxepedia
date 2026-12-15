@@ -9,6 +9,7 @@ illustrates:
 kinds:
 - Call
 status: main
+reverse_of: /files/Tux.ogg
 sound_effect_slugs:
 - sound_reverse_tux
 - sound_tux_faint

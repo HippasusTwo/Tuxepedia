@@ -1,0 +1,14 @@
+file: /files/Reverse Eat 01.ogg
+kinds:
+- Call
+reverse_of: /files/Eat 01.ogg
+sound_effect_slugs:
+- sound_eat_01_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Eat 01.ogg](/files/Eat%2001.ogg) played backwards: the fainting sound of monsters whose call is Eat 01.ogg, as in the game.'
+mime: application/ogg
+bytes: 13926
+width: 0
+height: 0

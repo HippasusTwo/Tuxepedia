@@ -1,0 +1,14 @@
+file: /files/Reverse 25819 freqman splash-1 clipped.ogg
+kinds:
+- Call
+reverse_of: /files/25819 freqman splash-1 clipped.wav
+sound_effect_slugs:
+- sound_splash_1_faint
+license: CC-BY-3.0
+description: '[25819 freqman splash-1 clipped.wav](/files/25819%20freqman%20splash-1%20clipped.wav) played backwards: the fainting sound of monsters whose call is 25819 freqman splash-1 clipped.wav, as in the game.'
+other_categories:
+- FreqMan
+mime: application/ogg
+bytes: 33013
+width: 0
+height: 0

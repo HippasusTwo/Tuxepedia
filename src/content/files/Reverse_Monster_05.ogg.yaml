@@ -1,0 +1,14 @@
+file: /files/Reverse Monster 05.ogg
+kinds:
+- Call
+reverse_of: /files/Monster 05.ogg
+sound_effect_slugs:
+- sound_monster_05_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Monster 05.ogg](/files/Monster%2005.ogg) played backwards: the fainting sound of monsters whose call is Monster 05.ogg, as in the game.'
+mime: application/ogg
+bytes: 10291
+width: 0
+height: 0

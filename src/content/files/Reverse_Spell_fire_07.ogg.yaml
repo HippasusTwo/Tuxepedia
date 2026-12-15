@@ -1,0 +1,14 @@
+file: /files/Reverse Spell fire 07.ogg
+kinds:
+- Call
+reverse_of: /files/Spell fire 07.ogg
+sound_effect_slugs:
+- sound_spell_fire_07_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Spell fire 07.ogg](/files/Spell%20fire%2007.ogg) played backwards: the fainting sound of monsters whose call is Spell fire 07.ogg, as in the game.'
+mime: application/ogg
+bytes: 10566
+width: 0
+height: 0

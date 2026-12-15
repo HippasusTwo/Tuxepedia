@@ -1,0 +1,14 @@
+file: /files/Reverse Retro beep 06.ogg
+kinds:
+- Call
+reverse_of: /files/Retro beep 06.ogg
+sound_effect_slugs:
+- sound_retro_beep_06_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Retro beep 06.ogg](/files/Retro%20beep%2006.ogg) played backwards: the fainting sound of monsters whose call is Retro beep 06.ogg, as in the game.'
+mime: application/ogg
+bytes: 19042
+width: 0
+height: 0

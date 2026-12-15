@@ -1,0 +1,14 @@
+file: /files/Reverse Roar 05.ogg
+kinds:
+- Call
+reverse_of: /files/Roar 05.ogg
+sound_effect_slugs:
+- sound_roar_05_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Roar 05.ogg](/files/Roar%2005.ogg) played backwards: the fainting sound of monsters whose call is Roar 05.ogg, as in the game.'
+mime: application/ogg
+bytes: 20566
+width: 0
+height: 0

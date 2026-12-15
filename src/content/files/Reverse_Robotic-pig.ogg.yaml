@@ -1,0 +1,14 @@
+file: /files/Reverse Robotic-pig.ogg
+kinds:
+- Call
+reverse_of: /files/Robotic-pig.mp3
+sound_effect_slugs:
+- sound_robotic_pig_faint
+credits:
+- Josepharaoh99
+license: CC0-1.0
+description: '[Robotic-pig.mp3](/files/Robotic-pig.mp3) played backwards: the fainting sound of monsters whose call is Robotic-pig.mp3, as in the game.'
+mime: application/ogg
+bytes: 18317
+width: 0
+height: 0

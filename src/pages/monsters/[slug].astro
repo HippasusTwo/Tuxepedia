@@ -11,7 +11,7 @@ import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
 import {
   allMonsters, allTechniques, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
-  call, linker, filesWhere, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
+  call, faintCall, linker, filesWhere, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
@@ -41,6 +41,7 @@ const default64 = (x: Monster) => sprite(x, 'front-sprite-64px') ?? sprite(x, 'a
 // Top-right image: the main art, or the 64px front sprite if there's no art (as on the wiki).
 const mainImage = sprite(m, 'art-main') ?? sprite(m, 'front-sprite-64px');
 const mainCall = call(m);
+const faint = await faintCall(m);
 
 // Infobox values link where the wiki links them.
 const valuePage = (v: string) => url(`/monsters/values/${slugify(v)}/`);
@@ -114,6 +115,7 @@ const nameParts = await wikiHref('Name Parts');
   <StatsBox title="Stats" images={[{ src: mainImage, alt: d.title }]} rows={[
     ['Element(s)', typeLinks(d.sub_elements, (v) => typePage(v)?.href)],
     ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
+    ['Faint call', faint ? { html: `<audio controls preload="none" src="${faint}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
     ['Body Shape', links(d.body_shape, (v) => shapePage(v)?.href)],
     ['Blurb', d.blurb],

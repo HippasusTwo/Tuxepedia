@@ -1,0 +1,14 @@
+file: /files/Reverse Die 04.ogg
+kinds:
+- Call
+reverse_of: /files/Die 04.ogg
+sound_effect_slugs:
+- sound_die_04_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Die 04.ogg](/files/Die%2004.ogg) played backwards: the fainting sound of monsters whose call is Die 04.ogg, as in the game.'
+mime: application/ogg
+bytes: 19290
+width: 0
+height: 0

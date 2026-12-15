@@ -1,0 +1,14 @@
+file: /files/Reverse Stones 04.ogg
+kinds:
+- Call
+reverse_of: /files/Stones 04.ogg
+sound_effect_slugs:
+- sound_stones_04_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Stones 04.ogg](/files/Stones%2004.ogg) played backwards: the fainting sound of monsters whose call is Stones 04.ogg, as in the game.'
+mime: application/ogg
+bytes: 10671
+width: 0
+height: 0

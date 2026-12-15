@@ -1,0 +1,14 @@
+file: /files/Reverse Burp 02.ogg
+kinds:
+- Call
+reverse_of: /files/Burp 02.ogg
+sound_effect_slugs:
+- sound_burp_02_faint
+credits:
+- Rubberduck
+license: CC0-1.0
+description: '[Burp 02.ogg](/files/Burp%2002.ogg) played backwards: the fainting sound of monsters whose call is Burp 02.ogg, as in the game.'
+mime: application/ogg
+bytes: 15193
+width: 0
+height: 0
