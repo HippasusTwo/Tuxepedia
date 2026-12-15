@@ -1,7 +1,10 @@
 file: /files/Cute 02.ogg
 illustrates:
   monsters:
+  - konuit
   - pharfan
+  - stegofor
+  - tarpeur
 kinds:
 - Call
 status: main

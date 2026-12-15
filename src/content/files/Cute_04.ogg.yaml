@@ -2,6 +2,7 @@ file: /files/Cute 04.ogg
 illustrates:
   monsters:
   - narcileaf
+  - waysprite
 kinds:
 - Call
 status: main
