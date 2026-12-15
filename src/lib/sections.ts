@@ -3,6 +3,7 @@
 import { url } from './url';
 
 // menu: false keeps a link out of the section's menu (it lives in another section).
+// The menus mirror this: each subsection is a heading there, with its menu links beneath.
 export type Link = { title: string; href: string; depth?: number; menu?: boolean };
 export type Subsection = { key: string; title: string; intro?: string; links?: Link[] };
 export type Section = {
@@ -30,7 +31,7 @@ export const SECTIONS: Section[] = [
         { title: 'Incomplete', href: '/progress/' },
       ] },
       { key: 'properties', title: 'Properties', links: [
-        { title: 'Elements', href: '/types/', menu: false },
+        { title: 'Elements', href: '/types/' },
         { title: 'Body shapes', href: '/body-shapes/' },
         { title: 'Monster Maths', href: '/pages/monster_maths/', menu: false },
       ] },
@@ -51,15 +52,17 @@ export const SECTIONS: Section[] = [
         { title: 'Conditions', href: '/conditions/', depth: 1 },
       ] },
       { key: 'properties', title: 'Properties', links: [
-        { title: 'Elements', href: '/types/', menu: false },
+        { title: 'Elements', href: '/types/' },
       ] },
       { key: 'categories', title: 'Attack categories' },
+      { key: 'art', title: 'Art', links: [{ title: 'Unused technique animations', href: '/unused/technique-animations/' }] },
     ],
   },
   {
     key: 'items', title: 'Items', home: '/items/', homeTitle: 'All items',
     subsections: [
       { key: 'using', title: 'Using and buying items' },
+      { key: 'art', title: 'Art', links: [{ title: 'Unused main sprites', href: '/unused/main-sprites/' }] },
     ],
   },
   {
@@ -70,6 +73,7 @@ export const SECTIONS: Section[] = [
         { title: 'Duo', href: '/category/duo/', menu: false },
         { title: 'Handballers', href: '/category/handballers/', menu: false },
       ] },
+      { key: 'art', title: 'Art', links: [{ title: 'Unused overland sprites', href: '/unused/overland-sprites/' }] },
     ],
   },
   {
@@ -87,7 +91,7 @@ export const SECTIONS: Section[] = [
   {
     key: 'rules', title: 'Rules', home: '/rules/',
     subsections: [
-      { key: 'mechanics', title: 'Mechanics', links: [{ title: 'Types', href: '/types/' }] },
+      { key: 'mechanics', title: 'Mechanics' },
       { key: 'battle', title: 'Battle' },
       { key: 'capturing', title: 'Capturing' },
       { key: 'activities', title: 'Activities and minigames' },
@@ -151,11 +155,14 @@ const LISTS: [prefix: string, section: string, subsection: string, title: string
   ['/trainers/', 'trainers', 'browse', 'All trainers'],
   ['/environments/', 'world', 'environments', 'Environments'],
   ['/characters/', 'world', 'story', 'Characters'],
-  ['/types/', 'rules', 'mechanics', 'Types'],
+  ['/types/', 'monsters', 'properties', 'Elements'],
   ['/needs-fixing/', 'contributing', 'start', 'Needs fixing'],
   ['/files/', 'contributing', 'art', 'All files'],
   // File pages sit at /file/<Name>/, but their list is /files/ (there is no /file/ page).
   ['/file/', 'contributing', 'art', 'All files', undefined, '/files/'],
+  ['/unused/overland-sprites/', 'trainers', 'art', 'Unused overland sprites'],
+  ['/unused/main-sprites/', 'items', 'art', 'Unused main sprites'],
+  ['/unused/technique-animations/', 'techniques', 'art', 'Unused technique animations'],
   ['/contributors/', 'about', 'community', 'Contributors'],
   ['/category/', 'about', 'index', 'Categories'],
   ['/pages/', 'about', 'index', 'All pages'],

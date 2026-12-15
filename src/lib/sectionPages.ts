@@ -2,7 +2,7 @@
 // sections.ts, which the content config imports and so can't read collections).
 import { getCollection } from 'astro:content';
 import { url, articleHref, articleUrl } from './wiki';
-import { sectionByKey, isProposed, type Link } from './sections';
+import { SECTIONS, sectionByKey, isProposed, type Link } from './sections';
 
 export type Group = { key: string; title: string; intro?: string; links: Link[];
   pages: { title: string; href: string; proposed: boolean }[] };
@@ -28,4 +28,23 @@ export async function sectionGroups(key: string): Promise<Group[]> {
     ...(s.key === 'about' ? [{ key: 'unsorted', title: 'Not yet sorted', intro: 'Pages without a section. Edit a page and choose one to move it.',
       links: [], pages: all.filter((p) => !p.data.section && articleHref(p) === articleUrl(p.id)).map(entry) }] : []),
   ].filter((g) => g.links.length + g.pages.length > 0);
+}
+
+/** Each section's menu: its overview, then each subsection that has anything in it,
+ *  as a heading (linking to its place on the overview) with its lists beneath.
+ *  Built once and shared by every page. */
+export type MenuItem = { title: string; href: string; kind: 'home' | 'head' | 'link'; depth: number };
+let _menus: { key: string; title: string; items: MenuItem[] }[] | undefined;
+export async function sectionMenus() {
+  if (_menus) return _menus;
+  return (_menus = await Promise.all(SECTIONS.map(async (s) => ({
+    key: s.key, title: s.title,
+    items: [
+      { title: s.homeTitle ?? 'Overview', href: url(s.home), kind: 'home' as const, depth: 0 },
+      ...(await sectionGroups(s.key)).filter((g) => g.key !== 'unsorted').flatMap((g) => [
+        { title: g.title, href: url(`${s.home}#${g.key}`), kind: 'head' as const, depth: 0 },
+        ...g.links.filter((l) => l.menu !== false).map((l) => ({ title: l.title, href: l.href, kind: 'link' as const, depth: l.depth ?? 0 })),
+      ]),
+    ],
+  }))));
 }

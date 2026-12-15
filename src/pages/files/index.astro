@@ -3,11 +3,14 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { url, pageIndex, filePageUrl, LICENCE_NAMES, catsOf } from '../../lib/wiki';
+import { UNUSED_KINDS, HOMED_KINDS } from '../../lib/unused';
 
 const files = (await getCollection('files')).sort((a, b) => a.data.file.localeCompare(b.data.file));
 const pages = await pageIndex();
-// Not linked to any page and in no category of its own: needs sorting.
-const unsorted = (d: (typeof files)[number]['data']) => !d.illustrates.length && !d.other_categories.length;
+// Not linked to any page and in no category of its own: needs sorting. Overland sprites,
+// main sprites and technique animations are left out: each has its own list of unused ones.
+const unsorted = (d: (typeof files)[number]['data']) => !d.illustrates.length && !d.other_categories.length
+  && !d.kinds.some((k) => HOMED_KINDS.has(k));
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
 const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB` : '');
 ---
@@ -15,7 +18,9 @@ const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB`
   <h1>Files <span class="muted">({files.length})</span></h1>
   <p><input id="fq" type="search" placeholder="Filter by file name, page, credit or category" />
     · <a href={url('/category/')}>Browse by category</a></p>
-  <p><label><input id="unsorted" type="checkbox" /> Only files with no page and no category ({unsortedCount})</label></p>
+  <p><label><input id="unsorted" type="checkbox" /> Only files with no page and no category ({unsortedCount})</label>
+    <small class="muted">· Unused ones of these kinds have lists of their own:
+      {UNUSED_KINDS.map((k, i) => <>{i > 0 && ', '}<a href={url(`/unused/${k.slug}/`)}>{k.kind.toLowerCase()}s</a></>)}</small></p>
   <table id="files" class="cards" data-title-col="1">
     <thead><tr><th></th><th>File</th><th>Illustrates</th><th>Kind / size</th><th>Credits</th><th>Licence</th></tr></thead>
     <tbody>

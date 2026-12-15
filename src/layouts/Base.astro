@@ -2,25 +2,16 @@
 import '@fontsource/fredoka/latin-500.css';
 import '@fontsource/fredoka/latin-600.css';
 import { url } from '../lib/wiki';
-import { SECTIONS, crumbsForPath, type Crumb } from '../lib/sections';
+import { crumbsForPath, type Crumb } from '../lib/sections';
+import { sectionMenus } from '../lib/sectionPages';
 // search: false keeps a page out of search. image: shown in link previews.
 interface Props { title: string; description?: string; search?: boolean; crumbs?: Crumb[]; image?: string }
 const { title, description, search = true } = Astro.props;
 const shareImage = new URL(Astro.props.image ?? url('/apple-touch-icon.png'), Astro.site);
 const pageUrl = new URL(Astro.url.pathname, Astro.site);
 const crumbs = Astro.props.crumbs ?? crumbsForPath(Astro.url.pathname);
-// Each section's menu: its overview and its lists.
-const menuItems = (s: (typeof SECTIONS)[number], home = s.homeTitle ?? 'Overview') => [
-  { title: home, href: url(s.home), depth: 0 },
-  ...s.subsections.flatMap((sub) => (sub.links ?? []).filter((l) => l.menu !== false).map((l) => ({ ...l, href: url(l.href), depth: l.depth ?? 0 }))),
-];
-// About and Contributing share one menu, under About.
-const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
-  ...s,
-  items: s.key === 'about'
-    ? [...menuItems(s), ...menuItems(SECTIONS.find((x) => x.key === 'contributing')!, 'Contributing')]
-    : menuItems(s),
-}));
+// One menu per section, mirroring its subsections (see sectionMenus).
+const menus = await sectionMenus();
 ---
 <!doctype html>
 <html lang="en">
@@ -74,8 +65,14 @@ const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
       background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.4rem; box-shadow:0 6px 20px rgb(0 0 0 / .12); }
     .more .menu a { padding:.3rem .5rem; border-radius:5px; text-decoration:none; font-weight:400; }
     .more .menu a:hover { background:var(--bg); }
-    .more .menu a.sub { padding-left:1.3rem; font-size:.92em; }
-    .more .menu a.subsub { padding-left:2.1rem; font-size:.92em; }
+    .more .menu { max-height:calc(100vh - 7rem); overflow-y:auto; }
+    /* Subsection headings, with their lists indented beneath. */
+    .more .menu a.head { margin-top:.35rem; padding:.2rem .5rem .1rem; font-size:.72rem; font-weight:600; letter-spacing:.06em;
+      text-transform:uppercase; color:var(--muted); }
+    .more .menu a.head:hover { color:var(--accent); }
+    .more .menu a.link { padding-left:1.1rem; }
+    .more .menu a.link.sub { padding-left:1.9rem; font-size:.92em; }
+    .more .menu a.link.subsub { padding-left:2.7rem; font-size:.92em; }
     nav.crumbs { font-size:.85rem; color:var(--muted); margin:0 0 .3rem; }
     nav.crumbs ol { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.3rem; }
     nav.crumbs li + li::before { content:'›'; margin-right:.3rem; }
@@ -160,7 +157,7 @@ const menus = SECTIONS.filter((s) => s.key !== 'contributing').map((s) => ({
         <details class="more">
           <summary>{m.title}</summary>
           <div class="menu">
-            {m.items.map((i) => <a href={i.href} class:list={{ sub: i.depth === 1, subsub: i.depth >= 2 }}>{i.title}</a>)}
+            {m.items.map((i) => <a href={i.href} class:list={[i.kind, { sub: i.depth === 1, subsub: i.depth >= 2 }]}>{i.title}</a>)}
           </div>
         </details>
       ))}

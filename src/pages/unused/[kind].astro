@@ -1,0 +1,19 @@
+---
+// Unused overland sprites, main sprites and technique animations: one page each.
+import Base from '../../layouts/Base.astro';
+import FileGallery from '../../components/FileGallery.astro';
+import { UNUSED_KINDS, unusedOfKind, type UnusedKind } from '../../lib/unused';
+import { url } from '../../lib/wiki';
+
+export function getStaticPaths() {
+  return UNUSED_KINDS.map((k) => ({ params: { kind: k.slug }, props: { k } }));
+}
+const { k } = Astro.props as { k: UnusedKind };
+const files = await unusedOfKind(k);
+---
+<Base title={k.title} search={false}>
+  <h1>{k.title} <span class="muted">({files.length})</span></h1>
+  <p>{k.intro} To use one, edit the page it belongs on, or the file’s page to say what it illustrates.
+    Other unused files are among the <a href={url('/files/?unsorted')}>files to sort</a>.</p>
+  {files.length ? <FileGallery files={files} format="tiles" /> : <p>Every one is in use.</p>}
+</Base>
