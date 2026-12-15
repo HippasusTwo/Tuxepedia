@@ -279,8 +279,11 @@ const nameParts = await wikiHref('Name Parts');
   .faces { position:relative; display:inline-block; vertical-align:middle; line-height:0; }
   .faces img { display:block; }
   /* Two face sprites alternate, as on the wiki. */
-  .faces.animated .second { position:absolute; inset:0; animation:faceswap 1s steps(1, end) infinite; }
-  @keyframes faceswap { 0% { opacity:0; } 50% { opacity:1; } }
+  /* Each frame is hidden while the other shows, so transparent pixels don't reveal the other one. */
+  .faces.animated img:first-child { animation:faceone 1s steps(1, end) infinite; }
+  .faces.animated .second { position:absolute; inset:0; animation:facetwo 1s steps(1, end) infinite; }
+  @keyframes faceone { 0% { opacity:1; } 50% { opacity:0; } }
+  @keyframes facetwo { 0% { opacity:0; } 50% { opacity:1; } }
   .evo td { text-align:center; vertical-align:middle; }
   .evo-how { margin:.3rem 0; }
   ul.evo-how { padding-left:1.4rem; }
