@@ -356,8 +356,10 @@ collections:
       - { name: title, label: Name, widget: string }
       - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
       - { name: positive_or_negative, label: Positive or negative, widget: select, required: false, options: [Positive, Negative] }
-      - { name: response_to_positive_condition, label: Response to positive condition, widget: string, required: false }
-      - { name: response_to_negative_condition, label: Response to negative condition, widget: string, required: false }
+      - { name: response_to_positive_condition, label: Response to positive condition, widget: select, required: false, options: [Replace, Remove, Stack, Block],
+          hint: 'What happens to this condition when a positive condition is applied on top of it. Block: this one stays and the new one is refused.' }
+      - { name: response_to_negative_condition, label: Response to negative condition, widget: select, required: false, options: [Replace, Remove, Stack, Block],
+          hint: 'What happens to this condition when a negative condition is applied on top of it. Block: this one stays and the new one is refused.' }
       - { name: response_to_technique_use, label: Response to technique use, widget: string, required: false }
       - { name: response_to_item_use, label: Response to item use, widget: string, required: false }
       - { name: response_to_end_of_round, label: Response to end of round, widget: string, required: false }

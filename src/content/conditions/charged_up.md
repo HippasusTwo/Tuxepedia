@@ -2,8 +2,8 @@
 title: Charged Up
 txmn_id: 9
 positive_or_negative: Positive
-response_to_positive_condition: (Charged Up remains)
-response_to_negative_condition: (Charged Up remains)
+response_to_positive_condition: Block
+response_to_negative_condition: Block
 response_to_technique_use: Exhausted
 text_when_gained: NAME is fully charged.
 speed_multiplier: 2
