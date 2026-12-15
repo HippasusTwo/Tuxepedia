@@ -97,7 +97,7 @@ export const SECTIONS: Section[] = [
   {
     key: 'contributing', title: 'Contributing', home: '/contributing/',
     subsections: [
-      { key: 'start', title: 'Getting started', links: [{ title: 'Needs fixing', href: '/needs-fixing/' }] },
+      { key: 'start', title: 'Getting started', links: [{ title: 'Needs fixing', href: '/needs-fixing/' }, { title: 'Files to sort', href: '/files/?unsorted' }] },
       { key: 'creating', title: 'Creating content' },
       { key: 'art', title: 'Art', links: [{ title: 'All files', href: '/files/' }] },
       { key: 'code', title: 'Code, maps and events' },

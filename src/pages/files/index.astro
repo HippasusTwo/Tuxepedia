@@ -6,12 +6,16 @@ import { url, pageIndex, filePageUrl, LICENCE_NAMES, catsOf } from '../../lib/wi
 
 const files = (await getCollection('files')).sort((a, b) => a.data.file.localeCompare(b.data.file));
 const pages = await pageIndex();
+// Not linked to any page and in no category of its own: needs sorting.
+const unsorted = (d: (typeof files)[number]['data']) => !d.illustrates.length && !d.other_categories.length;
+const unsortedCount = files.filter((f) => unsorted(f.data)).length;
 const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB` : '');
 ---
 <Base title="Files" search={false}>
   <h1>Files <span class="muted">({files.length})</span></h1>
   <p><input id="fq" type="search" placeholder="Filter by file name, page, credit or category" />
     · <a href={url('/category/')}>Browse by category</a></p>
+  <p><label><input id="unsorted" type="checkbox" /> Only files with no page and no category ({unsortedCount})</label></p>
   <table id="files" class="cards" data-title-col="1">
     <thead><tr><th></th><th>File</th><th>Illustrates</th><th>Kind / size</th><th>Credits</th><th>Licence</th></tr></thead>
     <tbody>
@@ -21,7 +25,7 @@ const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB`
         const isImg = d.mime?.startsWith('image/');
         const page = filePageUrl(f.id);
         return (
-          <tr data-illustrates={d.illustrates.join('|')} data-q={`${name} ${d.illustrates.join(' ')} ${catsOf(d).join(' ')}`.toLowerCase()}>
+          <tr data-unsorted={unsorted(d) ? '1' : undefined} data-illustrates={d.illustrates.join('|')} data-q={`${name} ${d.illustrates.join(' ')} ${catsOf(d).join(' ')}`.toLowerCase()}>
             <td>{isImg ? <a href={page}><img class="px" src={url(d.file)} alt="" width="48" height="48" loading="lazy" /></a>
               : d.mime?.includes('audio') || d.mime?.includes('ogg') ? <audio controls preload="none" src={url(d.file)}></audio> : null}</td>
             <td><a href={page}>{name}</a><br /><small class="muted">{d.mime} {kb(d.bytes)} {d.width && `${d.width}×${d.height}`}</small></td>
@@ -40,12 +44,16 @@ const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB`
   const rows = [...document.querySelectorAll<HTMLTableRowElement>('#files tbody tr')];
   const params = new URLSearchParams(location.search);
   const subject = params.get('illustrates');
+  const only = document.getElementById('unsorted') as HTMLInputElement;
+  only.checked = params.has('unsorted');
   if (params.get('q')) input.value = params.get('q')!;
   const apply = () => {
     const q = input.value.toLowerCase().trim();
-    for (const r of rows) r.hidden = !(r.dataset.q!.includes(q) && (!subject || r.dataset.illustrates!.split('|').includes(subject)));
+    for (const r of rows) r.hidden = !(r.dataset.q!.includes(q) && (!subject || r.dataset.illustrates!.split('|').includes(subject))
+      && (!only.checked || r.dataset.unsorted === '1'));
   };
   input.addEventListener('input', apply);
+  only.addEventListener('change', apply);
   apply();
 </script>
 <style>
