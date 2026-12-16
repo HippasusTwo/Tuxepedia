@@ -10,11 +10,15 @@ status: main
 credits:
 - Sanglorian
 - Catch Challenger
+- Jaskrendix
 license: CC-BY-4.0
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/night_forest_background.png`.
 
 
-  The game''s ATTRIBUTIONS.md: ["night_forest_background.png"] Adapted by Sanglorian from a sprite by ["Catch Challenger"](https://github.com/alphaonex86/CatchChallenger-datapack), is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) Changes made: Applied blue filter, night mode.'
+  The game''s ATTRIBUTIONS.md: ["night_forest_background.png"] Adapted by Sanglorian from a sprite by ["Catch Challenger"](https://github.com/alphaonex86/CatchChallenger-datapack), is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) Changes made: Applied blue filter, night mode.
+
+
+  The night colour shift is Jaskrendix''s.'
 mime: image/png
 bytes: 7635
 width: 256

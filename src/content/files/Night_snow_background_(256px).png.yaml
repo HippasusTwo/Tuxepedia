@@ -9,11 +9,15 @@ sizes:
 status: main
 credits:
 - Leo
+- Jaskrendix
 license: CC-BY-SA-4.0
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/night_snow_background.png`.
 
 
-  The game''s ATTRIBUTIONS.md: ["night_snow_background.png"] is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Changes made: Applied blue filter, night mode.'
+  The game''s ATTRIBUTIONS.md: ["night_snow_background.png"] is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Changes made: Applied blue filter, night mode.
+
+
+  The night colour shift is Jaskrendix''s.'
 mime: image/png
 bytes: 50491
 width: 256
