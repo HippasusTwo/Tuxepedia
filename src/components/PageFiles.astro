@@ -1,14 +1,16 @@
 ---
-// Every file that illustrates a page: main or alternative, whatever its kind, so a file
-// linked to the page always shows on it, whichever slot (if any) it fills.
+// Every alternative file that illustrates a page, whatever its kind (main files are
+// shown in the page's slots instead).
 import { filesByPage } from '../lib/wiki';
 import FileGallery from './FileGallery.astro';
 interface Props { id: string }
-const files = [...((await filesByPage()).get(Astro.props.id) ?? [])].sort((a, b) => a.name.localeCompare(b.name));
+const files = ((await filesByPage()).get(Astro.props.id) ?? [])
+  .filter((f) => f.categories.includes('Alternative'))
+  .sort((a, b) => a.name.localeCompare(b.name));
 ---
 {files.length > 0 && (
   <section class="page-files">
-    <h2>All files ({files.length})</h2>
+    <h2>Alternative files ({files.length})</h2>
     <FileGallery files={files} format="tiles" />
   </section>
 )}

@@ -2,7 +2,7 @@
 // The page's categories, as links.
 import { categoryIndex, categoryTags, categoryUrl, slugify } from '../lib/wiki';
 import PageFiles from './PageFiles.astro';
-// files: the page's id, to show every file that illustrates it first.
+// files: the page's id, to show its alternative files first.
 interface Props { body?: string | null; extra?: string[]; files?: string }
 const { body, extra = [], files } = Astro.props;
 const names = [...new Set([...extra, ...categoryTags(body)])];
