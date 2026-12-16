@@ -1,0 +1,20 @@
+file: /files/Night ocean background (256px).png
+illustrates:
+  environments:
+  - night_ocean
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- KnoblePersona
+license: CC-BY-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/night_ocean_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["night_ocean_background.png"] is by [KnoblePersona](https://opengameart.org/content/ocean-background), licensed under [CC-BY 3.0](https://creativecommons.org/licenses/by/3.0/) Changes made: Applied blue filter, night mode.'
+mime: image/png
+bytes: 3870
+width: 256
+height: 108

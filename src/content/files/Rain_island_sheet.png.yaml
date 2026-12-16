@@ -1,0 +1,17 @@
+file: /files/Rain island sheet.png
+illustrates:
+  island_sheets:
+  - rain
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Jaskrendix
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/rain_island_sheet.png`. The back island (left) is the same art as [Rain back island.png](/files/Rain%20back%20island.png), the front island (right) as [Rain front island.png](/files/Rain%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 11907
+width: 192
+height: 57

@@ -1,0 +1,17 @@
+file: /files/37707 island sheet.png
+illustrates:
+  island_sheets:
+  - 37707_island_sheet
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Mircea Kitsune
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/37707_island_sheet.png`. The back island (left) is the same art as [37707 back island.png](/files/37707%20back%20island.png), the front island (right) as [37707 front island.png](/files/37707%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 6326
+width: 192
+height: 57

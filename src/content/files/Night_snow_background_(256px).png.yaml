@@ -1,0 +1,20 @@
+file: /files/Night snow background (256px).png
+illustrates:
+  environments:
+  - night_snow
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-4.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/night_snow_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["night_snow_background.png"] is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Changes made: Applied blue filter, night mode.'
+mime: image/png
+bytes: 50491
+width: 256
+height: 108

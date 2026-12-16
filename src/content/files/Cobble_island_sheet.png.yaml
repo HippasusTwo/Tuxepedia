@@ -1,0 +1,16 @@
+file: /files/Cobble island sheet.png
+illustrates:
+  island_sheets:
+  - cobblestones
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Pixel32
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/cobble_island_sheet.png`. The back island (left) is the same art as [Cobble front island.png](/files/Cobble%20front%20island.png), the front island (right) as [Cobble front island.png](/files/Cobble%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 1161
+width: 192
+height: 57

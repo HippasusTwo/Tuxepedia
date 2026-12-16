@@ -54,6 +54,11 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   can have both), **Island 1** (the back island: the left half of the game's island sheet) or **Island 2**
   (the front island: the right half). The islands themselves are **island sheets** (`src/content/island_sheets/`),
   as in the game's `gfx/ui/island_sheet`.
+- To bring in the game's environments, backgrounds and island sheets, clone the game and run
+  `npm run import:environments -- path/to/tuxemon` (add `--dry-run` to see what would change first).
+  It updates the environments' game fields and adds the game's pictures with their credits from its
+  `ATTRIBUTIONS.md`, and leaves alone anything people have written or corrected. Run it again whenever
+  the game changes.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

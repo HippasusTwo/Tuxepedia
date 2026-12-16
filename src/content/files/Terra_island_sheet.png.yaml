@@ -1,0 +1,17 @@
+file: /files/Terra island sheet.png
+illustrates:
+  island_sheets:
+  - terra
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Jaskrendix
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/terra_island_sheet.png`. The back island (left) is the same art as [Terra back island.png](/files/Terra%20back%20island.png), the front island (right) as [Terra front island.png](/files/Terra%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 13405
+width: 192
+height: 57

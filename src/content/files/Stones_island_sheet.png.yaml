@@ -1,0 +1,17 @@
+file: /files/Stones island sheet.png
+illustrates:
+  island_sheets:
+  - stones
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Jaskrendix
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/stones_island_sheet.png`. The back island (left) is the same art as [Stones back island.png](/files/Stones%20back%20island.png), the front island (right) as [Stones front island.png](/files/Stones%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 19302
+width: 192
+height: 57

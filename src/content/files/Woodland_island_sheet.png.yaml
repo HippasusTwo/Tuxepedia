@@ -1,0 +1,16 @@
+file: /files/Woodland island sheet.png
+illustrates:
+  island_sheets:
+  - old_growth
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/woodland_island_sheet.png`. The back island (left) is the same art as [Woodland.png](/files/Woodland.png), the front island (right) as [Woodland.png](/files/Woodland.png); credit and licence as for those.'
+mime: image/png
+bytes: 3460
+width: 192
+height: 57

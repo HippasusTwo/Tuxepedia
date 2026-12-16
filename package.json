@@ -7,7 +7,8 @@
     "build": "astro build && pagefind --site dist && node tools/sitemap.mjs",
     "preview": "astro preview",
     "export": "python3 tools/export_wiki.py",
-    "export:fixtures": "python3 tools/export_wiki.py --fixtures tools/fixtures"
+    "export:fixtures": "python3 tools/export_wiki.py --fixtures tools/fixtures",
+    "import:environments": "python3 tools/import_environments.py"
   },
   "dependencies": {
     "@fontsource/fredoka": "^5.3.1",

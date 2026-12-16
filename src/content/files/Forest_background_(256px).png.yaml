@@ -1,0 +1,21 @@
+file: /files/Forest background (256px).png
+illustrates:
+  environments:
+  - forest
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Sanglorian
+- Catch Challenger
+license: CC-BY-4.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/forest_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["forest_background.png"](https://wiki.tuxemon.org/File:Background_(240px).png) Adapted by Sanglorian from a sprite by ["Catch Challenger"](https://github.com/alphaonex86/CatchChallenger-datapack), is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
+mime: image/png
+bytes: 7671
+width: 256
+height: 108

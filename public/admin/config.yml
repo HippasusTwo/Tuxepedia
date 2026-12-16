@@ -1157,6 +1157,7 @@ collections:
       - Background
       - Island 1
       - Island 2
+      - Island Sheet
       - Tilesheet
     - name: sizes
       label: Size

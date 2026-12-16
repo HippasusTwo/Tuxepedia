@@ -220,7 +220,7 @@ export async function allContributors(): Promise<Contributor[]> {
 // File kinds shown in a contributor's "Sprites" gallery (as on Template:Contributor).
 const SPRITE_CATEGORIES = new Set(['Menu Sprite', 'Menu Sprite 1', 'Menu Sprite 2', 'Back Sprite', 'Main Sprite',
   'Front Sprite', 'Other Sprite', 'Technique Animation', 'Face Sprite 1', 'Face Sprite 2', 'Front Island',
-  'Back Island', 'Island 1', 'Island 2', 'Background', 'Tilesheet']);
+  'Back Island', 'Island 1', 'Island 2', 'Island Sheet', 'Background', 'Tilesheet']);
 
 export type CreditedPage = { title: string; href: string; kind: string; complete: boolean; explanation?: string | null };
 export type CreditedFile = { file: string; name: string; categories: string[]; page: string };

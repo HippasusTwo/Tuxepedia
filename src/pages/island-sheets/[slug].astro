@@ -6,7 +6,7 @@ import PageCategories from '../../components/PageCategories.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
-import { sorted, sprite, url } from '../../lib/wiki';
+import { sorted, sprite, url, pick, environmentUrl } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
@@ -20,6 +20,13 @@ const md = await markdown();
 const edit = url(`/admin/#/collections/island_sheets/entries/${e.id}`);
 const front = sprite(e, 'front-island-96px');
 const back = sprite(e, 'back-island-96px');
+// The game's own file: both islands side by side, back on the left (tools/import_environments.py).
+const sheet = pick(e, 'island-sheet');
+// Environments whose islands are these.
+const usedBy = (await sorted('environments')).filter((v) => {
+  const isl = [pick(v, 'island-1'), pick(v, 'island-2')];
+  return (front && isl.includes(front)) || (back && isl.includes(back));
+});
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 
@@ -35,6 +42,15 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
       <td>{front ? <FileImg src={front} alt="Front island" /> : <a class="missing" href={edit}>Missing</a>}</td>
       <td>{back ? <FileImg src={back} alt="Back island" /> : <a class="missing" href={edit}>Missing</a>}</td></tr>
   </table>
+  {sheet && <>
+    <h3>In the game</h3>
+    <p>One picture with both islands: the back island on the left, the front island on the right.</p>
+    <p><FileImg src={sheet} alt="Island sheet" /></p>
+  </>}
+  {usedBy.length > 0 && <>
+    <h2>Environments</h2>
+    <p>{usedBy.map((v, i) => <>{i > 0 && ', '}<a href={environmentUrl(v.id)}>{v.data.title}</a></>)}</p>
+  </>}
   {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
   {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}

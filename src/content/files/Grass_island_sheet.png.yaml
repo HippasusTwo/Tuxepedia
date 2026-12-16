@@ -1,0 +1,16 @@
+file: /files/Grass island sheet.png
+illustrates:
+  island_sheets:
+  - grass_island_sheet
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/grass_island_sheet.png`. The back island (left) is the same art as [Grass front island.png](/files/Grass%20front%20island.png), the front island (right) as [Grass front island.png](/files/Grass%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 1551
+width: 192
+height: 57

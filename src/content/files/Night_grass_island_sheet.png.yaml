@@ -1,0 +1,17 @@
+file: /files/Night grass island sheet.png
+illustrates:
+  island_sheets:
+  - night_grass_island_sheet
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Pixel32
+- Sanglorian
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/night_grass_island_sheet.png`. The back island (left) is the same art as [Night grass island front.png](/files/Night%20grass%20island%20front.png), the front island (right) as [Night grass island front.png](/files/Night%20grass%20island%20front.png); credit and licence as for those.'
+mime: image/png
+bytes: 1543
+width: 192
+height: 57

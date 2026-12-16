@@ -43,7 +43,7 @@ const SLOT_QUERIES: Record<string, string[][]> = {
     ['Overland Sprite', '16px', 'Main'], ['Face Sprite', 'Main']],
   types: sized(['Main Sprite'], ['12px', '24px', '32px', '64px']),
   body_shapes: [['Overland Sprite', '16px']],
-  island_sheets: sized(['Front Island', 'Back Island'], ['96px']),
+  island_sheets: [...sized(['Front Island', 'Back Island'], ['96px']), ['Island Sheet', 'Main']],
   // Backgrounds: 256px is the game's current size, 280px the wiki's older one; an environment can have both.
   environments: [...sized(['Background'], ['256px', '280px']), ...sized(['Island 1', 'Island 2'], ['96px'])],
   characters: [],

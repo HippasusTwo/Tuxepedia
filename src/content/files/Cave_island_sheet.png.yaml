@@ -1,0 +1,17 @@
+file: /files/Cave island sheet.png
+illustrates:
+  island_sheets:
+  - cave_island_sheet
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Mircea Kitsune
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/cave_island_sheet.png`. The back island (left) is the same art as [Cave front island.png](/files/Cave%20front%20island.png), the front island (right) as [Cave front island.png](/files/Cave%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 1278
+width: 192
+height: 57

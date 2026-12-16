@@ -1,0 +1,20 @@
+file: /files/Ocean background (256px).png
+illustrates:
+  environments:
+  - ocean
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- KnoblePersona
+license: CC-BY-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/ocean_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["ocean_background.png"](https://wiki.tuxemon.org/File:Ocean_cropped.png) is by [KnoblePersona](https://opengameart.org/content/ocean-background), licensed under [CC-BY 3.0](https://creativecommons.org/licenses/by/3.0/) Changes made: This was cropped from the original image, the original was 480x216, this version has been cropped down to 240x112 resolution.'
+mime: image/png
+bytes: 3323
+width: 256
+height: 108

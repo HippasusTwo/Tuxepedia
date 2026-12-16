@@ -1,0 +1,22 @@
+file: /files/Cliff background (256px).png
+illustrates:
+  environments:
+  - cliff
+  - park_environment
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/cliff_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["cliff_background.png"](https://wiki.tuxemon.org/File:Cliff_battle,_compiled.png) Adapted by Sanglorian from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+mime: image/png
+bytes: 4414
+width: 256
+height: 108

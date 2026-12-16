@@ -1,0 +1,21 @@
+file: /files/Valley background (256px).png
+illustrates:
+  environments:
+  - valley
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Jaskrendix
+- Superpowers Asset Packs
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/valley_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["valley_background.png"] Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+mime: image/png
+bytes: 12902
+width: 256
+height: 108

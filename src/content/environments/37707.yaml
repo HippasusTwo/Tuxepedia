@@ -2,6 +2,3 @@ title: '37707'
 game_slug: '37707'
 background: gfx/ui/combat/battle_interior.png
 island_sheet: gfx/ui/island_sheet/37707_island_sheet.png
-needs_fixing:
-- issue: The game's island sheet (37707_island_sheet.png) no longer matches this picture; upload the game's version
-  file: /files/37707 back island.png

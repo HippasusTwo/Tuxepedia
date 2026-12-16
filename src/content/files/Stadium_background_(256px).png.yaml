@@ -1,0 +1,20 @@
+file: /files/Stadium background (256px).png
+illustrates:
+  environments:
+  - stadium
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Jaskrendix
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/stadium_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["stadium_background.png"] is by [user: 22171](https://www.peakpx.com/22171/football-stadium), adapted by JaskRendix licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) Changes made: This was cropped from the original image, the original was 1280x720, this version has been cropped down to 280x112 resolution.'
+mime: image/png
+bytes: 45254
+width: 256
+height: 108

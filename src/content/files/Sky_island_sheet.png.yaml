@@ -1,0 +1,17 @@
+file: /files/Sky island sheet.png
+illustrates:
+  island_sheets:
+  - sky_island_sheet
+kinds:
+- Island Sheet
+sizes: []
+status: main
+credits:
+- Jaskrendix
+- Pixel32
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/sky_island_sheet.png`. The back island (left) is the same art as [Sky back island.png](/files/Sky%20back%20island.png), the front island (right) as [Sky front island.png](/files/Sky%20front%20island.png); credit and licence as for those.'
+mime: image/png
+bytes: 7577
+width: 192
+height: 57

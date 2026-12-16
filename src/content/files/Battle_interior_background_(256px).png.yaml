@@ -1,0 +1,21 @@
+file: /files/Battle interior background (256px).png
+illustrates:
+  environments:
+  - '37707'
+  - interior
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/battle_interior.png`.
+
+
+  Not in the game''s ATTRIBUTIONS.md: credit and licence as for the older version, [Battle bg03.png](/files/Battle%20bg03.png).'
+mime: image/png
+bytes: 3036
+width: 256
+height: 108

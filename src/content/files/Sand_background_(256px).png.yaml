@@ -1,0 +1,20 @@
+file: /files/Sand background (256px).png
+illustrates:
+  environments:
+  - sand
+kinds:
+- Background
+sizes:
+- 256px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-4.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/sand_background.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["sand_background.png"](https://wiki.tuxemon.org/File:Background_(240px).png) is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Changes made: This was cropped from the concept art, the original was 1567×885, this version has been cropped down to 280x112 resolution.'
+mime: image/png
+bytes: 44357
+width: 256
+height: 108
