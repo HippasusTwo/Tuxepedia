@@ -1,19 +1,31 @@
 file: /files/Toufigel small.png
 illustrates:
   monsters:
-  - toufigel
+    - toufigel
+  items: []
+  item_variants: []
+  techniques: []
+  trainers: []
+  characters: []
+  conditions: []
+  types: []
+  body_shapes: []
+  environments: []
+  pages: []
 kinds:
-- Menu Sprite 1
+  - Menu Sprite 1
 sizes:
-- 64px
+  - 32px
 status: main
+variant: false
 credits:
-- Catch Challenger
+  - Catch Challenger
 license: CC-BY-SA-3.0
 description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
+other_categories: []
+uploader: Sanglorian
+uploaded: 2016-09-07T08:02:45Z
 mime: image/png
 bytes: 226
 width: 32
 height: 32
-uploader: Sanglorian
-uploaded: '2016-09-07T08:02:45Z'
