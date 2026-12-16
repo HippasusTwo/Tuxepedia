@@ -1,13 +1,12 @@
 file: /files/Freemon 15.png
 illustrates:
-  monsters:
-  - nuenflu
+  monster_forms:
+  - nuenflu_shiny
 kinds:
 - Back Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

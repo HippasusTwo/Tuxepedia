@@ -1,14 +1,13 @@
 file: /files/Nuenflu shiny.png
 illustrates:
-  monsters:
-  - nuenflu
+  monster_forms:
+  - nuenflu_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

@@ -1,14 +1,13 @@
 file: /files/Merlicun shiny .png
 illustrates:
-  monsters:
-  - merlicun
+  monster_forms:
+  - merlicun_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

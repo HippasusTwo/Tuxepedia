@@ -1,13 +1,12 @@
 file: /files/Merlicun menu 3.png
 illustrates:
-  monsters:
-  - merlicun
+  monster_forms:
+  - merlicun_shiny
 kinds:
 - Menu Sprite 1
 sizes:
 - 32px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

@@ -1,13 +1,12 @@
 file: /files/Cobarett - Menu Icon Shiny.png
 illustrates:
-  monsters:
-  - cobarett
+  monster_forms:
+  - cobarett_shiny
 kinds:
 - Other Sprite
 sizes:
 - 24px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

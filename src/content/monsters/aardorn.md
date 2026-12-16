@@ -68,4 +68,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Aardorn
+forms:
+- name: Shiny
 ---

@@ -1,13 +1,12 @@
 file: /files/Freemon 80 5.png
 illustrates:
-  monsters:
-  - firomenis
+  monster_forms:
+  - firomenis_shiny
 kinds:
 - Front Sprite
 sizes:
 - 80px
 status: alternative
-variant: true
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

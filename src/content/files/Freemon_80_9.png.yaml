@@ -1,13 +1,12 @@
 file: /files/Freemon 80 9.png
 illustrates:
-  monsters:
-  - anu
+  monster_forms:
+  - anu_shiny
 kinds:
 - Back Sprite
 sizes:
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

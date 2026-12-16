@@ -1,13 +1,12 @@
 file: /files/Baoby 64x64 Front Shiny.png
 illustrates:
-  monsters:
-  - baoby
+  monster_forms:
+  - baoby_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

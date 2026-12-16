@@ -63,4 +63,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Velocitile
+forms:
+- name: Shiny
 ---

@@ -66,6 +66,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Firomenis
+forms:
+- name: Shiny
 ---
 
 From Deviant Art:

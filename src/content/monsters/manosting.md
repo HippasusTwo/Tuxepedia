@@ -63,6 +63,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Manosting
+forms:
+- name: Shiny
 ---
 
 Levitates using its "head" full of carbon monoxide.

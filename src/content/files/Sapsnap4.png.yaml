@@ -1,13 +1,12 @@
 file: /files/Sapsnap4.png
 illustrates:
-  monsters:
-  - sapsnap
+  monster_forms:
+  - sapsnap_shiny
 kinds:
 - Back Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Spalding004
 license: CC-BY-4.0

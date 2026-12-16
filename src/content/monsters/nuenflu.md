@@ -67,6 +67,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Nuenflu
+forms:
+- name: Shiny
 ---
 
 The Snowball tuxemon.

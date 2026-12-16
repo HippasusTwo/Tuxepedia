@@ -62,6 +62,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Merlicun
+forms:
+- name: Shiny
 ---
 
 Designed as a half larva/half pupae.

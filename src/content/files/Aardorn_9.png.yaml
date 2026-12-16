@@ -1,13 +1,12 @@
 file: /files/Aardorn 9.png
 illustrates:
-  monsters:
-  - aardart
+  monster_forms:
+  - aardart_shiny
 kinds:
 - Back Sprite
 sizes:
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Magic-Purple-Hermit
 license: CC-BY-SA-3.0

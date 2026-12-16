@@ -93,6 +93,8 @@ contributors:
   - ShadowApex
 anonymous_edits: null
 wiki_title: Bursa
+forms:
+- name: Shiny
 ---
 
 In the Sitran Fakedex, evolves from Cuburn, but that creature is based on a proprietary character.

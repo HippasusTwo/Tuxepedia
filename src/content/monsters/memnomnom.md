@@ -67,6 +67,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Memnomnom
+forms:
+- name: Oni Mask
 ---
 
 ## The Spyder in the Cathedral

@@ -67,4 +67,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Gectile
+forms:
+- name: Shiny
 ---

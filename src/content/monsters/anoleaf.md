@@ -65,4 +65,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Anoleaf
+forms:
+- name: Shiny
 ---

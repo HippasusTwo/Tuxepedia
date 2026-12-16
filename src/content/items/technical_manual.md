@@ -86,7 +86,9 @@ variants:
 - technique: surf
   sprite: Water
   cost: 2500
-  in_game: false
+- technique: solar_synthesis
+  sprite: Wood
+  cost: 2500
 sources:
 - Tamashihoshi
 - Sanglorian

@@ -1,13 +1,12 @@
 file: /files/Firomenis shiny.png
 illustrates:
-  monsters:
-  - firomenis
+  monster_forms:
+  - firomenis_shiny
 kinds:
 - Front Sprite
 sizes:
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

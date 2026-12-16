@@ -55,4 +55,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Shybulb
+forms:
+- name: Shiny
 ---

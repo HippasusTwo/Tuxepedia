@@ -1,13 +1,12 @@
 file: /files/Trapsnap2.png
 illustrates:
-  monsters:
-  - trapsnap
+  monster_forms:
+  - trapsnap_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Spalding004
 license: CC-BY-4.0

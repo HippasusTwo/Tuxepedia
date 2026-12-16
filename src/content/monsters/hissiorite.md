@@ -52,4 +52,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Hissiorite
+forms:
+- name: Shiny
 ---

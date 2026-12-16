@@ -66,4 +66,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Dracune
+forms:
+- name: Shiny
 ---

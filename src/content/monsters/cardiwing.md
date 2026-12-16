@@ -72,4 +72,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Cardiwing
+forms:
+- name: Shiny
 ---

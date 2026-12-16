@@ -1,13 +1,12 @@
 file: /files/Vyking naked.png
 illustrates:
-  monsters:
-  - vyking
+  monster_forms:
+  - vyking_naked
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Chickenshowman
 - Sanglorian

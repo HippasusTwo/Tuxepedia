@@ -63,6 +63,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Flambear
+forms:
+- name: Shiny
 ---
 
 Like its blurb, it would likely eat a lot of fish, but occasionally snack on berries if they are available. A bear of this size would happily attack a deer Tuxemon if it saw one fleeing like <a href="Candeer" class="wikilink" title="Candeer">Candeer</a> or <a href="Aerostag" class="wikilink" title="Aerostag">Aerostag</a>.

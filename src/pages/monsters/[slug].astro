@@ -17,7 +17,7 @@ import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { tagHref } from '../../lib/url';
-import { formsOf } from '../../lib/forms';
+import { formsOf, evolvedForm, type NamedForm } from '../../lib/forms';
 
 export async function getStaticPaths() {
   const [ms, ts] = await Promise.all([allMonsters(), allTechniques()]);
@@ -110,15 +110,40 @@ const numLink = (n: number) => (byNum.get(n) ? monsterUrl(byNum.get(n)!.id) : un
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const hasTranslations = Object.values(d.translations).some((t) => Object.values(t ?? {}).some((v) => v && String(v).trim()));
 const nameParts = await wikiHref('Name Parts');
+// What a form changes besides its sprites and elements: stats, techniques, and which forms it
+// evolves from and into. Each line is a label and a list of (linked) values.
+type Line = { label: string; items: { title: string; href?: string }[] };
+const techLink = (t: { technique: string; level?: number | null; on_evolution?: boolean | null }) => {
+  const tid = slugify(t.technique); const x = techById.get(tid);
+  const when = t.on_evolution ? ' (on evolution)' : t.level != null ? ` (Lv ${t.level})` : '';
+  return { title: (x?.data.title ?? t.technique) + when, href: x ? techniqueUrl(tid) : undefined };
+};
+const formLink = (f: NamedForm | undefined, to: string) =>
+  f ? { title: f.label, href: f.href } : { title: nameOf(to), href: byId.has(to) ? monsterUrl(to) : undefined };
+function formLines(f: NamedForm): Line[] {
+  const lines: Line[] = [];
+  const val = (label: string, v: unknown) => { if (v != null && v !== '') lines.push({ label, items: [{ title: String(v) }] }); };
+  if (f.body_shape.length) lines.push({ label: 'Body shape', items: links(f.body_shape, (v) => shapePage(v)?.href) });
+  val('Height (cm)', f.height_cm); val('Weight (kg)', f.weight_kg); val('Catch rate', f.catch_rate);
+  if (f.techniques.length) lines.push({ label: 'Also learns', items: f.techniques.map(techLink) });
+  const dropped = d.techniques.filter((t) => f.drops_techniques.map(slugify).includes(slugify(t.technique)));
+  if (dropped.length) lines.push({ label: "Doesn't learn", items: dropped.map(techLink) });
+  const from = parents.flatMap((p) => byId.has(p) ? formsOf(byId.get(p)!).filter((pf) => evolvedForm(pf, m)?.anchor === f.anchor) : []);
+  if (from.length) lines.push({ label: 'Evolves from', items: from.map((pf) => ({ title: pf.label, href: pf.href })) });
+  if (evolvesInto.length) lines.push({ label: 'Evolves into', items: evolvesInto.map((e) => formLink(evolvedForm(f, byId.get(e.to)), e.to)) });
+  return lines;
+}
 // Forms: the page is the default; each form shows its own sprites where it has them.
+// A form's sprite of another size, where it has no 64px one.
+const anySize = (f: NamedForm, prefix: string) => Object.entries(f.sprites).find(([k]) => k.startsWith(prefix))?.[1];
 const forms = formsOf(m);
 const formRows = forms.length ? [
   { anchor: undefined, name: d.default_form ?? d.title, front: sprite(m, 'front-sprite-64px'), back: sprite(m, 'back-sprite-64px'),
     faces: [sprite(m, 'face-sprite-1-24px'), sprite(m, 'face-sprite-2-24px')],
-    elements: d.sub_elements, description: undefined, planned: false, isDefault: true },
-  ...forms.map((f) => ({ anchor: f.anchor, name: f.name, front: f.sprites['front-sprite-64px'] ?? f.sprites['art-main'],
-    back: f.sprites['back-sprite-64px'], faces: [f.sprites['face-sprite-1-24px'], f.sprites['face-sprite-2-24px']],
-    elements: f.elements, description: f.description, planned: f.in_game === false, isDefault: false })),
+    elements: d.sub_elements, description: undefined, planned: false, isDefault: true, lines: [] as Line[] },
+  ...forms.map((f) => ({ anchor: f.anchor, name: f.name, front: f.sprites['front-sprite-64px'] ?? anySize(f, 'front-sprite-') ?? f.sprites['art-main'],
+    back: f.sprites['back-sprite-64px'] ?? anySize(f, 'back-sprite-'), faces: [f.sprites['face-sprite-1-24px'], f.sprites['face-sprite-2-24px']],
+    elements: f.elements, description: f.description, planned: f.in_game === false, isDefault: false, lines: formLines(f) })),
 ] : [];
 const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixing('monsters', { id: f.anchor, data: {} }))];
 
@@ -239,7 +264,10 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
         <td>{r.back ? <FileImg src={r.back} alt={`${d.title} ${r.name} back`} loading="lazy" /> : <span class="muted">—</span>}</td>
         <td>{r.faces.some(Boolean) ? r.faces.filter(Boolean).map((s, i) => <FileImg src={s} alt={`${d.title} ${r.name} face ${i + 1}`} loading="lazy" />) : <span class="muted">—</span>}</td>
         <td>{typeLinks(r.elements, (v) => typePage(v)?.href).map((l, i) => <>{i > 0 && ', '}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)}</td>
-        <td class="desc">{r.description ? <Fragment set:html={md.inline(r.description)} /> : r.isDefault ? '' : <span class="muted">—</span>}</td>
+        <td class="desc">
+          {r.description ? <Fragment set:html={md.inline(r.description)} /> : r.isDefault || r.lines.length ? '' : <span class="muted">—</span>}
+          {r.lines.map((l) => <div class="form-line"><strong>{l.label}:</strong> {l.items.map((x, i) => <>{i > 0 && ', '}{x.href ? <a href={x.href}>{x.title}</a> : x.title}</>)}</div>)}
+        </td>
       </tr>
     ))}
   </table></>}
@@ -327,6 +355,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   .sprites img { max-width:96px; max-height:96px; }
   .missing { color:var(--red); }
   .forms td.desc { text-align:left; max-width:28rem; }
+  .forms .form-line { font-size:.9rem; margin-top:.2rem; }
   .forms tr:target th, .forms tr:target td { outline:2px solid var(--accent); }
   .small { font-size:.85rem; }
   .chip.warn { border-color:var(--red); color:var(--red); }

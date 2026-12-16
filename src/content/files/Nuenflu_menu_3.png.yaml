@@ -1,13 +1,12 @@
 file: /files/Nuenflu menu 3.png
 illustrates:
-  monsters:
-  - nuenflu
+  monster_forms:
+  - nuenflu_shiny
 kinds:
 - Menu Sprite 1
 sizes:
 - 32px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

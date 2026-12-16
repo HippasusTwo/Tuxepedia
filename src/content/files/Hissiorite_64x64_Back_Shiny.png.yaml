@@ -1,13 +1,12 @@
 file: /files/Hissiorite 64x64 Back Shiny.png
 illustrates:
-  monsters:
-  - hissiorite
+  monster_forms:
+  - hissiorite_shiny
 kinds:
 - Back Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

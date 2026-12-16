@@ -18,6 +18,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Vyking
+forms:
+- name: Naked
 ---
 
 <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>

@@ -1,13 +1,12 @@
 file: /files/Baoby 96x96 Back Shiny.png
 illustrates:
-  monsters:
-  - baoby
+  monster_forms:
+  - baoby_shiny
 kinds:
 - Back Sprite
 sizes:
 - 96px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

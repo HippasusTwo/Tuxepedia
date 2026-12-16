@@ -47,6 +47,9 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
 - A monster's shinies, colourings and regional forms go under **Forms** on its page, which is the
   default form: list only what's different. A form's sprites illustrate the form (`delichick_eastern`)
   and fill its own slots. A form that the game treats as a separate monster gets a page of its own.
+  A form can have its own body shape, height, weight, catch rate and techniques (extra ones, and ones
+  it doesn't learn). It evolves into the next stage's form of the same name (Eastern Delichick into
+  Eastern Herotint) unless **Evolves into form** says otherwise.
 - Use the game's names. Environments mirror the game's `mods/tuxemon/db/environment` files: one YAML file
   each in `src/content/environments/`, named after the game's slug (`arid.yaml`), or `<slug>_environment.yaml`
   when another page has that name (`desert_environment.yaml`). Their pictures illustrate the environment, as kind

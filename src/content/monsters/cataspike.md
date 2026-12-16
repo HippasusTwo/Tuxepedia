@@ -60,4 +60,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Cataspike
+forms:
+- name: Shiny
 ---

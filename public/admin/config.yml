@@ -81,6 +81,24 @@ collections:
               options: [Earth, Fire, Frost, Heroic, Lightning, Cosmic, Metal, Normal, Shadow, Sky, Venom, Water, Wood] }
           - { name: description, label: How it differs, widget: text, required: false }
           - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
+          - { name: body_shape, label: Body shape, widget: list, required: false, hint: Only if different from the page's }
+          - { name: height_cm, label: Height (cm), widget: number, value_type: float, required: false }
+          - { name: weight_kg, label: Weight (kg), widget: number, value_type: float, required: false }
+          - { name: catch_rate, label: Catch rate, widget: number, value_type: float, required: false }
+          - name: techniques
+            label: Extra techniques
+            hint: Learned as well as the page's. The same technique at another level replaces the page's entry.
+            widget: list
+            required: false
+            summary: "Lv {{fields.level}} {{fields.technique}}"
+            fields:
+              - { name: technique, label: Technique, widget: string }
+              - { name: level, label: Level, widget: number, value_type: int, required: false }
+              - { name: on_evolution, label: Learned on evolution, widget: boolean, required: false }
+          - { name: drops_techniques, label: Techniques it doesn't learn, widget: list, required: false,
+              hint: Techniques from the page's list that this form doesn't learn }
+          - { name: evolves_into_form, label: Evolves into form, widget: string, required: false,
+              hint: 'Left blank, it evolves into the next stage''s form with the same name (if there is one). Write "default" for the next stage''s page form.' }
       - { name: completed, label: Completed, widget: select, multiple: true, required: false,
           options: [Complete, Complete Threat] }
       - { name: body_shape, label: Body shape, widget: list, required: false }
@@ -389,7 +407,6 @@ collections:
           - { name: obtain, label: How to obtain, widget: string, required: false }
           - { name: cost, label: Price, widget: number, value_type: int, required: false }
           - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
-          - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
       - name: sources
         label: Sources
         widget: relation

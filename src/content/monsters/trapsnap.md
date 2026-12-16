@@ -61,4 +61,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Trapsnap
+forms:
+- name: Shiny
 ---

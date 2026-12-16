@@ -58,4 +58,6 @@ contributors:
 wiki_title: Cobarett
 stages:
 - Stage1
+forms:
+- name: Shiny
 ---

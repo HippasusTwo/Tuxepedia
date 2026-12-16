@@ -1,13 +1,12 @@
 file: /files/Freemon 80 2.png
 illustrates:
-  monsters:
-  - merlicun
+  monster_forms:
+  - merlicun_shiny
 kinds:
 - Back Sprite
 sizes:
 - 80px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

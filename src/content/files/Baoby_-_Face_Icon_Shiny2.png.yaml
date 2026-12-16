@@ -1,13 +1,12 @@
 file: /files/Baoby - Face Icon Shiny2.png
 illustrates:
-  monsters:
-  - baoby
+  monster_forms:
+  - baoby_shiny
 kinds:
 - Face Sprite 2
 sizes:
 - 24px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

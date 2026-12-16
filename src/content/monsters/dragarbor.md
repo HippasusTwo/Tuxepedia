@@ -68,6 +68,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Dragarbor
+forms:
+- name: Shiny
 ---
 
 <a href="Category:Dragons" class="wikilink" title="Category:Dragons">Category:Dragons</a>

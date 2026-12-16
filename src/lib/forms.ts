@@ -33,3 +33,12 @@ export function formsOf(m: Monster): NamedForm[] {
 let _all: Promise<NamedForm[]> | undefined;
 /** Every form of every monster. */
 export const allForms = () => (_all ??= (async () => (await getCollection('monsters')).flatMap(formsOf))());
+
+/** The form of `to` that form `f` evolves into: its evolves_into_form, else the form with the
+ *  same name if `to` has one, else `to`'s default (undefined). */
+export function evolvedForm(f: Form, to: Monster | undefined): NamedForm | undefined {
+  if (!to) return undefined;
+  const want = f.evolves_into_form ?? f.name;
+  if (want.toLowerCase() === 'default') return undefined;
+  return formsOf(to).find((t) => t.name.toLowerCase() === want.toLowerCase());
+}

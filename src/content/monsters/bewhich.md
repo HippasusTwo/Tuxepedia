@@ -66,6 +66,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Bewhich
+forms:
+- name: Sealed
 ---
 
 It also has a "sealed" form: ![](/files/Bewhich%20sealed%20form%20by%20piacarrot-dci6vmk.png "Bewhich_sealed_form_by_piacarrot-dci6vmk.png").

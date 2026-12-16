@@ -58,6 +58,23 @@ const monsters = defineCollection({
       sub_elements: list,
       description: z.string().nullish(),
       in_game: z.boolean().nullish(),     // false: an idea, not in the game yet
+      // Stats, when different from the page's.
+      body_shape: list,
+      height_cm: z.number().nullish(),
+      weight_kg: z.number().nullish(),
+      catch_rate: z.number().nullish(),
+      // Techniques: learned as well as the page's (the same technique at another level replaces
+      // the page's entry), and the page's techniques it doesn't learn.
+      techniques: z.array(z.object({
+        technique: z.string(),
+        level: z.number().nullish(),
+        on_evolution: z.boolean().nullish(),
+      })).default([]),
+      drops_techniques: list,
+      // The form of the next stage it evolves into. Left out: the form with the same name, if the
+      // next stage has one (Eastern Delichick into Eastern Herotint), else the next stage's default.
+      // "default" for the default even when a same-named form exists.
+      evolves_into_form: z.string().nullish(),
     })).default([]),
     name_origin: z.string().nullish(),
     design_origin: z.string().nullish(),
@@ -294,7 +311,6 @@ const items = defineCollection({
       obtain: z.string().nullish(),       // how ("Sold by Scoop vendor")
       cost: z.number().nullish(),
       in_game: z.boolean().nullish(),     // false: planned, not in the game yet
-      txmn_id: z.number().nullish(),
     })).default([]),
     sources: list,
     source_explanation: z.string().nullish(),

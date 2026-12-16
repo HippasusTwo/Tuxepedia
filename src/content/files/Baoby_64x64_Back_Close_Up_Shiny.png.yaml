@@ -1,13 +1,12 @@
 file: /files/Baoby 64x64 Back Close Up Shiny.png
 illustrates:
-  monsters:
-  - baoby
+  monster_forms:
+  - baoby_shiny
 kinds:
 - Back Sprite
 sizes:
 - 64px
 status: alternative
-variant: true
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

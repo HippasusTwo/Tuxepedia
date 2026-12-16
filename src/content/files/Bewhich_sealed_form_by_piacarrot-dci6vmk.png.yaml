@@ -1,13 +1,12 @@
 file: /files/Bewhich sealed form by piacarrot-dci6vmk.png
 illustrates:
-  monsters:
-  - bewhich
+  monster_forms:
+  - bewhich_sealed
 kinds:
 - Front Sprite
 sizes:
 - 56px
-status: alternative
-variant: true
+status: main
 credits:
 - Piacarrot
 license: CC-BY-SA-3.0

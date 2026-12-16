@@ -59,4 +59,6 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Baobaraffe
+forms:
+- name: Shiny
 ---

@@ -58,4 +58,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Narcileaf
+forms:
+- name: Shiny
 ---

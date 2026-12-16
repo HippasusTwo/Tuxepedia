@@ -57,4 +57,6 @@ contributors:
 wiki_title: Pythonova
 stages:
 - Stage2
+forms:
+- name: Shiny
 ---

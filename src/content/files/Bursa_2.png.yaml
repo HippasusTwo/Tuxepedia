@@ -1,13 +1,12 @@
 file: /files/Bursa 2.png
 illustrates:
-  monsters:
-  - bursa
+  monster_forms:
+  - bursa_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Spalding004
 license: CC-BY-4.0

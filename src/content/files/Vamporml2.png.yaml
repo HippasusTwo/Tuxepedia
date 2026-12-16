@@ -1,13 +1,12 @@
 file: /files/Vamporml2.png
 illustrates:
-  monsters:
-  - vamporm
+  monster_forms:
+  - vamporm_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Spalding004
 license: CC-BY-4.0

@@ -1,13 +1,12 @@
 file: /files/Freemon 5.png
 illustrates:
-  monsters:
-  - merlicun
+  monster_forms:
+  - merlicun_shiny
 kinds:
 - Back Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

@@ -1,13 +1,12 @@
 file: /files/Baobaraffe - face icon Shiny1.png
 illustrates:
-  monsters:
-  - baobaraffe
+  monster_forms:
+  - baobaraffe_shiny
 kinds:
 - Face Sprite 1
 sizes:
 - 24px
-status: alternative
-variant: true
+status: main
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0
