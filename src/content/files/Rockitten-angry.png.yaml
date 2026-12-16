@@ -1,17 +1,33 @@
 file: /files/Rockitten-angry.png
 illustrates:
   monsters:
-  - rockitten
+    - rockitten
+  monster_forms: []
+  items: []
+  item_variants: []
+  techniques: []
+  trainers: []
+  characters: []
+  conditions: []
+  types: []
+  body_shapes: []
+  environments: []
+  pages: []
+kinds: []
+sizes: []
+status: alternative
+variant: false
+ai_assisted: false
 credits:
-- Sanglorian
+  - Sanglorian
 license: CC-BY-SA-3.0
 description: Modified by Sanglorian from the original by ShadowApex.
 other_categories:
-- Flair Sprite
-- ShadowApex
+  - Flair Sprite
+  - ShadowApex
+uploader: Sanglorian
+uploaded: 2020-01-20T07:58:47Z
 mime: image/png
 bytes: 808
 width: 64
 height: 64
-uploader: Sanglorian
-uploaded: '2020-01-20T07:58:47Z'
