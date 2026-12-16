@@ -65,6 +65,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Birdee
+forms:
+- name: Shiny
 ---
 
 Originally from the <a href="Zoonami" class="wikilink" title="Zoonami">Zoonami</a> game, where it has been renamed from Birdee to Spaero.

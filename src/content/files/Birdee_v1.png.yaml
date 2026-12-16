@@ -1,13 +1,12 @@
 file: /files/Birdee v1.png
 illustrates:
-  monsters:
-  - birdee
+  monster_forms:
+  - birdee_shiny
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Isaiah658
 - Jaskrendix

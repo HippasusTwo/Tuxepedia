@@ -1,13 +1,12 @@
 file: /files/Islfin4.png
 illustrates:
-  monsters:
-  - delfeco
+  monster_forms:
+  - delfeco_coral
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Chairry-Art
 license: CC-BY-SA-3.0

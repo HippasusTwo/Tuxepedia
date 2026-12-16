@@ -7,8 +7,14 @@ interface Props { variants: NamedVariant[] }
 const { variants } = Astro.props;
 const pages = await pageIndex();
 const has = (k: keyof NamedVariant) => variants.some((v) => v[k] != null && v[k] !== '');
-const cols = { technique: has('technique'), element: has('element'), sprite: has('sprite') || has('image'), obtain: has('obtain'),
-  cost: has('cost') };
+// A detail gets a column only where the variants differ. One they all share is said once, above.
+const val = (v: NamedVariant, k: 'sprite' | 'obtain' | 'cost') => (v[k] == null || v[k] === '' ? undefined : String(v[k]));
+const varies = (k: 'sprite' | 'obtain' | 'cost') => new Set(variants.map((v) => val(v, k))).size > 1;
+const shared = (k: 'sprite' | 'obtain' | 'cost') => (!varies(k) && variants.length > 1 ? val(variants[0], k) : undefined);
+const cols = { technique: has('technique'), element: has('element'), sprite: has('image') || varies('sprite'), obtain: varies('obtain'),
+  cost: varies('cost') };
+const common = ([['Sprite', shared('sprite')], ['How to obtain', shared('obtain')], ['Price', shared('cost')]] as const)
+  .filter(([, v]) => v != null);
 // Groups in page order: by place, then those not in the game yet.
 const groups: { key: string; title?: string; href?: string; rows: NamedVariant[] }[] = [];
 for (const v of variants) {
@@ -25,6 +31,7 @@ groups.sort((a, b) => Number(a.key === '~planned') - Number(b.key === '~planned'
 const grouped = groups.some((g) => g.title);
 const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique || cols.element ? 1 : 0);
 ---
+{common.length > 0 && <p class="variants-common">Every variant: {common.map(([k, v], i) => <>{i > 0 && ' · '}<strong>{k}:</strong> {v}</>)}</p>}
 <table class="variants">
   <thead><tr>
     <th>Item</th>
@@ -42,7 +49,7 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
           <td>{v.label}</td>
           {cols.technique && <td>{v.technique && <a href={techniqueUrl(v.technique)}>{v.subject}</a>}</td>}
           {cols.element && !cols.technique && <td>{v.element && <a href={typeUrl(v.element)}>{v.subject}</a>}</td>}
-          {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && <span>{v.sprite}</span>}</td>}
+          {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && varies('sprite') && <span>{v.sprite}</span>}</td>}
           {cols.obtain && <td>{v.obtain}</td>}
           {cols.cost && <td>{v.cost}</td>}
         </tr>

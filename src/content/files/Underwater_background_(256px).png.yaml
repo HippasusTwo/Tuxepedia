@@ -9,12 +9,12 @@ sizes:
 status: main
 credits:
 - Jaskrendix
-- Superpowers Asset Packs
-license: CC0-1.0
+- Ansimuz
+license: CC-BY-3.0
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/underwater_background.png`.
 
 
-  The game''s ATTRIBUTIONS.md: ["underwater_background.png"] Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+  Compiled from ansimuz''s [Underwater Fantasy](https://opengameart.org/content/underwater-fantasy) (CC BY 3.0, on OpenGameArt), as are [Underwater-fantasy-1.png](/files/Underwater-fantasy-1.png) and [Underwater-fantasy-2.png](/files/Underwater-fantasy-2.png). The game''s ATTRIBUTIONS.md says instead that JaskRendix adapted it from the Superpowers Asset Packs (CC0), but the art is ansimuz''s.'
 mime: image/png
 bytes: 40615
 width: 256

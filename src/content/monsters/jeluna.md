@@ -61,6 +61,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Jeluna
+default_form: Phase 2
+forms:
+- name: Phase 1
+- name: Phase 3
+- name: Phase 4
 ---
 
 Changes appearance based on the time of the month.

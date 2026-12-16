@@ -9,8 +9,9 @@ sizes:
 status: main
 credits:
 - Jaskrendix
-license: CC-BY-SA-3.0
-description: <a href="category:Jaskrendix" class="wikilink" title="category:Jaskrendix">category:Jaskrendix</a> <a href="category:Main" class="wikilink" title="category:Main">category:Main</a> <a href="category:Battle_Terrain" class="wikilink" title="category:Battle Terrain">category:Battle Terrain</a>
+- 'user: 22171 (peakpx.com)'
+license: CC0-1.0
+description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/stadium_background.png`): ["stadium_background.png"] is by [user: 22171](https://www.peakpx.com/22171/football-stadium), adapted by JaskRendix licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) Changes made: This was cropped from the original image, the original was 1280x720, this version has been cropped down to 280x112 resolution.'
 mime: image/png
 bytes: 62877
 width: 280

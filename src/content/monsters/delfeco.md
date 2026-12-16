@@ -69,6 +69,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Delfeco
+forms:
+- name: Coral
 ---
 
 <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>

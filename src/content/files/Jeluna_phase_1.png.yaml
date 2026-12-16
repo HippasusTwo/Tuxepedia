@@ -1,0 +1,18 @@
+file: /files/Jeluna phase 1.png
+illustrates:
+  monster_forms:
+  - jeluna_phase_1
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- FrozenFeather
+- Piacarrot
+license: CC-BY-SA-3.0
+description: Phase 1, cut from [Jeluna by piacarrot-dci6vx7.png](/files/Jeluna%20by%20piacarrot-dci6vx7.png) and placed on a 64px canvas like the main front sprite.
+mime: image/png
+bytes: 551
+width: 64
+height: 64

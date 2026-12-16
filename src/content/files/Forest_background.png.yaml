@@ -8,9 +8,10 @@ sizes:
 - 280px
 status: main
 credits:
-- Jaskrendix
-license: CC-BY-SA-3.0
-description: <a href="category:Jaskrendix" class="wikilink" title="category:Jaskrendix">category:Jaskrendix</a> <a href="category:Main" class="wikilink" title="category:Main">category:Main</a> <a href="category:Battle_Terrain" class="wikilink" title="category:Battle Terrain">category:Battle Terrain</a>
+- Sanglorian
+- Catch Challenger
+license: CC-BY-4.0
+description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/forest_background.png`): ["forest_background.png"](https://wiki.tuxemon.org/File:Background_(240px).png) Adapted by Sanglorian from a sprite by ["Catch Challenger"](https://github.com/alphaonex86/CatchChallenger-datapack), is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
 mime: image/png
 bytes: 16648
 width: 280

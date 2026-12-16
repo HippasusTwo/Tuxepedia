@@ -1,13 +1,12 @@
 file: /files/4 by levaine-da7svx9.png
 illustrates:
-  monsters:
-  - moloch
+  monster_forms:
+  - moloch_ancient
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Levaine
 license: CC-BY-SA-3.0

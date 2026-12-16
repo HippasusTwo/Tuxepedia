@@ -145,6 +145,8 @@ const formRows = forms.length ? [
     back: f.sprites['back-sprite-64px'] ?? anySize(f, 'back-sprite-'), faces: [f.sprites['face-sprite-1-24px'], f.sprites['face-sprite-2-24px']],
     elements: f.elements, description: f.description, planned: f.in_game === false, isDefault: false, lines: formLines(f) })),
 ] : [];
+// The Element(s) column only when some form's elements differ from the page's.
+const elementsVary = new Set(formRows.map((r) => r.elements.join(','))).size > 1;
 const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixing('monsters', { id: f.anchor, data: {} }))];
 
 ---
@@ -256,14 +258,14 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
 
   {formRows.length > 0 && <><h2>Forms</h2>
   <table class="wikitable forms">
-    <tr><th>Form</th><th>Front</th><th>Back</th><th>Face sprites</th><th>Element(s)</th><th>How it differs</th></tr>
+    <tr><th>Form</th><th>Front</th><th>Back</th><th>Face sprites</th>{elementsVary && <th>Element(s)</th>}<th>How it differs</th></tr>
     {formRows.map((r) => (
       <tr id={r.anchor}>
         <th>{r.name}{r.isDefault && <span class="muted"> (this page)</span>}{r.planned && <><br /><span class="muted small">not yet in the game</span></>}</th>
         <td>{r.front ? <FileImg src={r.front} alt={`${d.title} ${r.name} front`} loading="lazy" /> : <span class="muted">—</span>}</td>
         <td>{r.back ? <FileImg src={r.back} alt={`${d.title} ${r.name} back`} loading="lazy" /> : <span class="muted">—</span>}</td>
         <td>{r.faces.some(Boolean) ? r.faces.filter(Boolean).map((s, i) => <FileImg src={s} alt={`${d.title} ${r.name} face ${i + 1}`} loading="lazy" />) : <span class="muted">—</span>}</td>
-        <td>{typeLinks(r.elements, (v) => typePage(v)?.href).map((l, i) => <>{i > 0 && ', '}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)}</td>
+        {elementsVary && <td>{typeLinks(r.elements, (v) => typePage(v)?.href).map((l, i) => <>{i > 0 && ', '}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)}</td>}
         <td class="desc">
           {r.description ? <Fragment set:html={md.inline(r.description)} /> : r.isDefault || r.lines.length ? '' : <span class="muted">—</span>}
           {r.lines.map((l) => <div class="form-line"><strong>{l.label}:</strong> {l.items.map((x, i) => <>{i > 0 && ', '}{x.href ? <a href={x.href}>{x.title}</a> : x.title}</>)}</div>)}

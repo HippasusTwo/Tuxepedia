@@ -1,7 +1,7 @@
 // Monster forms (shinies, colourings, regional forms, sub-species). The monster's page is
 // its default form; each form lists only what's different, and its sprites illustrate it.
 import { getCollection } from 'astro:content';
-import { monsterUrl, slugify, type Monster } from './wiki';
+import { monsterUrl, slugify, url, type Monster } from './wiki';
 import { spritesOf } from './slots';
 
 export type Form = Monster['data']['forms'][number];
@@ -26,7 +26,8 @@ export function formsOf(m: Monster): NamedForm[] {
     return { ...f, monster: m, label, anchor, href: `${monsterUrl(m.id)}#${anchor}`,
       elements: f.sub_elements.length ? f.sub_elements : m.data.sub_elements,
       typesOrPage: f.types.length ? f.types : m.data.types,
-      sprites: spritesOf({ id: anchor }) };
+      // With the site's base path, as sprite() gives a page's own sprites.
+      sprites: Object.fromEntries(Object.entries(spritesOf({ id: anchor })).map(([k, v]) => [k, url(v)])) };
   });
 }
 

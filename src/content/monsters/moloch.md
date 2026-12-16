@@ -71,4 +71,6 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Moloch
+forms:
+- name: Ancient
 ---

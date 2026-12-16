@@ -9,8 +9,9 @@ sizes:
 status: main
 credits:
 - Jaskrendix
-license: CC-BY-SA-3.0
-description: <a href="category:Jaskrendix" class="wikilink" title="category:Jaskrendix">category:Jaskrendix</a> <a href="category:Main" class="wikilink" title="category:Main">category:Main</a> <a href="category:Battle_Terrain" class="wikilink" title="category:Battle Terrain">category:Battle Terrain</a>
+- Superpowers Asset Packs
+license: CC0-1.0
+description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/night_plain_background.png`): ["night_plain_background.png"](https://wiki.tuxemon.org/File:7-night_(240).png) Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
 mime: image/png
 bytes: 24111
 width: 280

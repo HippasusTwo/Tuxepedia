@@ -65,6 +65,8 @@ contributors:
 - Sanglorian
 - ShadowApex
 wiki_title: Snarlon
+forms:
+- name: Humble
 ---
 
 Designed as a <a href="unique" class="wikilink" title="unique">unique</a> tuxemon, but no place in the plot yet.

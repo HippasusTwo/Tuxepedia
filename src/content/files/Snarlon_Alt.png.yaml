@@ -1,13 +1,12 @@
 file: /files/Snarlon Alt.png
 illustrates:
-  monsters:
-  - snarlon
+  monster_forms:
+  - snarlon_humble
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
-variant: true
+status: main
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

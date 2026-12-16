@@ -8,9 +8,9 @@ sizes:
 - 280px
 status: main
 credits:
-- Jaskrendix
-license: CC-BY-SA-3.0
-description: <a href="category:Jaskrendix" class="wikilink" title="category:Jaskrendix">category:Jaskrendix</a> <a href="category:Main" class="wikilink" title="category:Main">category:Main</a> <a href="category:Battle_Terrain" class="wikilink" title="category:Battle Terrain">category:Battle Terrain</a>
+- Leo
+license: CC-BY-SA-4.0
+description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/snow_background.png`): ["snow_background.png"](https://wiki.tuxemon.org/File:Region_concept_art.jpeg) is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Changes made: This was cropped from the concept art (bottom right), the original was 1024×576, this version has been cropped down to 280x112 resolution.'
 mime: image/png
 bytes: 69442
 width: 280
