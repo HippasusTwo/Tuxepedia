@@ -2,10 +2,11 @@ file: /files/Tuxemon 1 by drummyfish-da67uqc.png
 kinds:
 - Art
 status: main
+credits:
+- Drummyfish
 license: CC-BY-SA-3.0
 description: '[From Reddit](https://www.reddit.com/r/Tuxemon/comments/4nwhk8/made_a_tuxemon_concept_what_do_you_think/)'
 other_categories:
-- Drummyfish
 - Unidentified Monster
 mime: image/png
 bytes: 124808

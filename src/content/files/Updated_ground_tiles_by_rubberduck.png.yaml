@@ -3,16 +3,15 @@ kinds:
 - Tilesheet
 credits:
 - Rubberduck
+- Buch
+- George
+- Luke83
+- PastTheFuture
 license: CC-BY-SA-3.0
 description: 'Original tiles by [Buch](http://opengameart.org/content/tuxemon-tileset), [commissioned by luke83](https://forum.tuxemon.org/thread.php?id=16). Changes and additions by luke83, [Past the Future](https://forum.tuxemon.org/thread.php?pid=280) and [rubberduck](https://forum.tuxemon.org/thread.php?pid=2311#p2311).
 
 
   Cave entrance based on [George\_''s waterfall sprite](http://opengameart.org/content/16x16-game-assets)'
-other_categories:
-- Buch
-- George
-- Luke83
-- PastTheFuture
 mime: image/png
 bytes: 112768
 width: 592

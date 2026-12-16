@@ -1,10 +1,10 @@
 file: /files/LimeZu - Kitchen Tileset.png
 kinds:
 - Tilesheet
+credits:
+- LimeZu
 license: CC-BY-SA-3.0
 description: CC BY on Itch.io. Pay what you want, so [please purchase if it is useful to you.](https://limezu.itch.io/kitchen)
-other_categories:
-- LimeZu
 mime: image/png
 bytes: 11725
 width: 144

@@ -4,10 +4,10 @@ kinds:
 reverse_of: /files/Insekt001 clipped.ogg
 sound_effect_slugs:
 - sound_insekt001_faint
+credits:
+- Tim Mortimer
 license: CC-BY-3.0
 description: '[Insekt001 clipped.ogg](/files/Insekt001%20clipped.ogg) played backwards: the fainting sound of monsters whose call is Insekt001 clipped.ogg, as in the game.'
-other_categories:
-- Tim Mortimer
 mime: application/ogg
 bytes: 16333
 width: 0

@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Ansimuz
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/gotthicvania-swamp)'
-other_categories:
-- Ansimuz
 mime: image/gif
 bytes: 1802
 width: 64

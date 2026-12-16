@@ -7,13 +7,13 @@ kinds:
 sizes:
 - 12px
 status: alternative
+credits:
+- EvidentlyCube
 license: CC-BY-SA-3.0
 description: '## Summary
 
 
   CC BY from <https://opengameart.org/content/rock-rush-tiles-sprites-hud-backgrounds>'
-other_categories:
-- EvidentlyCube
 mime: image/png
 bytes: 314
 width: 12

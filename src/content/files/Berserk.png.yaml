@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: alternative
+credits:
+- Tango Desktop Project
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/tango-desktop-icons)'
-other_categories:
-- Tango Desktop Project
 mime: image/png
 bytes: 707
 width: 16

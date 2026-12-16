@@ -14,11 +14,11 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_ice
-license: CC0-1.0
-description: '[CC0](https://opengameart.org/content/ice-spells)'
-other_categories:
+credits:
 - Bart
 - Stephan
+license: CC0-1.0
+description: '[CC0](https://opengameart.org/content/ice-spells)'
 mime: audio/wav
 bytes: 205356
 width: 0

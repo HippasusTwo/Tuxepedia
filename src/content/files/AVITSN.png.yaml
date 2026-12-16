@@ -7,13 +7,13 @@ illustrates:
 kinds:
 - Art
 status: alternative
+credits:
+- Emmanuel Charles
 license: CC-BY-SA-3.0
 description: '## Summary
 
 
   Also <a href="Pantern" class="wikilink" title="Pantern">Pantern</a>, but that already has main art.'
-other_categories:
-- Emmanuel Charles
 mime: image/png
 bytes: 288706
 width: 400

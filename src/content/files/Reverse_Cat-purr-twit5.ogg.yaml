@@ -4,10 +4,10 @@ kinds:
 reverse_of: /files/Cat-purr-twit5.wav
 sound_effect_slugs:
 - sound_cat_purr_twit5_faint
+credits:
+- Steffcaffrey
 license: CC0-1.0
 description: '[Cat-purr-twit5.wav](/files/Cat-purr-twit5.wav) played backwards: the fainting sound of monsters whose call is Cat-purr-twit5.wav, as in the game.'
-other_categories:
-- Steffcaffrey
 mime: application/ogg
 bytes: 10653
 width: 0

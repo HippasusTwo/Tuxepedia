@@ -3,10 +3,10 @@ kinds:
 - Overland Sprite
 sizes:
 - 16px
+credits:
+- Sogomn
 license: CC0-1.0
 description: '[CC0 on OGA](http://opengameart.org/content/pixel-icons-0)'
-other_categories:
-- Sogomn
 mime: image/png
 bytes: 2907
 width: 96

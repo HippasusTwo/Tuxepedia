@@ -3,13 +3,13 @@ kinds:
 - Main Sprite
 sizes:
 - 24px
+credits:
+- Viktor Hahn
 license: CC-BY-4.0
 description: 'This work, made by Viktor Hahn (Viktor.Hahn@web.de), is licensed under the Creative Commons Attribution 4.0 International License. <http://creativecommons.org/licenses/by/4.0/>
 
 
   [From OGA](https://opengameart.org/content/24x24-icons)'
-other_categories:
-- Viktor Hahn
 mime: image/png
 bytes: 5123
 width: 192

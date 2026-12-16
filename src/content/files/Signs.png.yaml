@@ -1,10 +1,10 @@
 file: /files/Signs.png
 kinds:
 - Tilesheet
+credits:
+- ItsBobberson
 license: Public-Domain
 description: In public domain, apparently.
-other_categories:
-- ItsBobberson
 mime: image/png
 bytes: 614
 width: 64

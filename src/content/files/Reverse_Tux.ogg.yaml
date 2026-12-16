@@ -15,6 +15,7 @@ sound_effect_slugs:
 - sound_tux_faint
 credits:
 - Hyperdriveguy
+- Soundbytez
 license: CC-BY-SA-3.0
 description: '## Summary
 
@@ -23,8 +24,6 @@ description: '## Summary
 
 
   CC BY based upon magellanic penguin: <http://www.freesound.org/people/soundbytez/sounds/111079/>'
-other_categories:
-- Soundbytez
 mime: application/ogg
 bytes: 9877
 width: 0

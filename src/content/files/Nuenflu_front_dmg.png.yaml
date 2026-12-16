@@ -7,10 +7,11 @@ kinds:
 sizes:
 - 64px
 status: alternative
+credits:
+- Basxto
 license: CC-BY-SA-3.0
 description: DMG compatible version of ![](/files/Nuenflu%20front%20cgb.png "Nuenflu_front_cgb.png")
 other_categories:
-- Basxto
 - Dmg
 mime: image/png
 bytes: 574

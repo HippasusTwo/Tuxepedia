@@ -11,13 +11,13 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_ghost_1
+credits:
+- The Berklee College of Music
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/scary-ghost-1)
 
 
   [Ghost 1.ogg](/files/Ghost%201.ogg) shortened to 1.46 seconds (fading out over the last 0.15 seconds), for use as a call. The original is 10 seconds long.'
-other_categories:
-- The Berklee College of Music
 mime: application/ogg
 bytes: 11238
 width: 0

@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- GrafxKid
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/platformer-baddies)'
-other_categories:
-- GrafxKid
 mime: image/gif
 bytes: 654
 width: 16

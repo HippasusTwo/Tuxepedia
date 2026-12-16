@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 24px
 status: main
+credits:
+- Basxto
 license: CC-BY-SA-3.0
 description: Adapted from ![](/files/Cubfort%20fullcolor.png "Cubfort_fullcolor.png")
-other_categories:
-- Basxto
 mime: image/png
 bytes: 298
 width: 24

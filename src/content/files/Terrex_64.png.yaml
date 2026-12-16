@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Wyverii
 license: CC-BY-SA-3.0
 description: '[OGA CC BY-SA 3.0](https://opengameart.org/content/unsealed-terrex)'
-other_categories:
-- Wyverii
 mime: image/png
 bytes: 1710
 width: 64

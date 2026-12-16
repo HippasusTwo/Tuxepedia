@@ -4,10 +4,10 @@ kinds:
 reverse_of: /files/262314 steffcaffrey cat-meow3.wav
 sound_effect_slugs:
 - sound_cat_meow3_faint
+credits:
+- Steffcaffrey
 license: CC0-1.0
 description: '[262314 steffcaffrey cat-meow3.wav](/files/262314%20steffcaffrey%20cat-meow3.wav) played backwards: the fainting sound of monsters whose call is 262314 steffcaffrey cat-meow3.wav, as in the game.'
-other_categories:
-- Steffcaffrey
 mime: application/ogg
 bytes: 17711
 width: 0

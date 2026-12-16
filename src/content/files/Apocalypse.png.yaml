@@ -3,10 +3,10 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+credits:
+- CobraLad
 license: CC-BY-SA-3.0
 description: '[CC BY-SA on OGA](https://opengameart.org/content/post-apocalyptic-16x16-tileset-update1)'
-other_categories:
-- CobraLad
 mime: image/png
 bytes: 70127
 width: 640

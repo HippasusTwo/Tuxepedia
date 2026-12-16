@@ -2,11 +2,11 @@ file: /files/Buch Outdoor Tiles (Detailed).png
 kinds:
 - Tilesheet
 status: main
-license: CC0-1.0
-description: '[CC0](http://opengameart.org/content/floating-islands-0), originally by Buch and expanded by keith.'
-other_categories:
+credits:
 - Buch
 - Keith karnage
+license: CC0-1.0
+description: '[CC0](http://opengameart.org/content/floating-islands-0), originally by Buch and expanded by keith.'
 mime: image/png
 bytes: 14483
 width: 256

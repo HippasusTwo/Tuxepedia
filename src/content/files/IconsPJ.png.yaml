@@ -3,10 +3,10 @@ kinds:
 - Main Sprite
 sizes:
 - 32px
+credits:
+- BizmasterStudios
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/tool-icons)'
-other_categories:
-- BizmasterStudios
 mime: image/png
 bytes: 8277
 width: 128

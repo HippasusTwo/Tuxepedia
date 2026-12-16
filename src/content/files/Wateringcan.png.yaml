@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+credits:
+- Bluecarrot16
 license: CC-BY-SA-3.0
 description: '## Summary
 
@@ -15,8 +17,6 @@ description: '## Summary
 
 
   [CC0 on OGA](https://opengameart.org/content/icons-items-1)'
-other_categories:
-- Bluecarrot16
 mime: image/png
 bytes: 469
 width: 24

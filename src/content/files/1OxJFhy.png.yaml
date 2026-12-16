@@ -4,9 +4,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Lukejodonnell
 license: CC-BY-SA-3.0
 other_categories:
-- Lukejodonnell
 - Unidentified Monster
 mime: image/png
 bytes: 680

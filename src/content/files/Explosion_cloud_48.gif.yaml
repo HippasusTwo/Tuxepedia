@@ -1,10 +1,10 @@
 file: /files/Explosion cloud 48.gif
 kinds:
 - Technique Animation
+credits:
+- Ansimuz
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/animated-explosions)'
-other_categories:
-- Ansimuz
 mime: image/gif
 bytes: 1551
 width: 48

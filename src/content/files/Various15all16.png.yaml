@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: alternative
+credits:
+- Qubodup
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/various-icons)'
-other_categories:
-- Qubodup
 mime: image/png
 bytes: 373
 width: 15

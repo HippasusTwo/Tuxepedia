@@ -3,10 +3,10 @@ kinds:
 - Main Sprite
 sizes:
 - 24px
+credits:
+- BizmasterStudios
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/shield-icons-from-pixeltime-videos).'
-other_categories:
-- BizmasterStudios
 mime: image/png
 bytes: 4681
 width: 96

@@ -7,10 +7,11 @@ kinds:
 sizes:
 - 64px
 status: alternative
+credits:
+- Basxto
 license: CC-BY-SA-3.0
 description: CGB compatible version of ![](/files/4%20by%20levaine-dalforb.png "4_by_levaine-dalforb.png")
 other_categories:
-- Basxto
 - Cgb
 mime: image/png
 bytes: 609

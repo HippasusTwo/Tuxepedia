@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: alternative
+credits:
+- AngryMeteor.com
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/2d-static-spritesicons)'
-other_categories:
-- AngryMeteor.com
 mime: image/png
 bytes: 529
 width: 16

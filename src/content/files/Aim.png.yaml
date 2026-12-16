@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Sogomn
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/pixel-icons-0)'
-other_categories:
-- Sogomn
 mime: image/png
 bytes: 278
 width: 16

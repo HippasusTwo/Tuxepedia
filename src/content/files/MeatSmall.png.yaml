@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 32px
 status: alternative
+credits:
+- BizmasterStudios
 license: CC-BY-SA-3.0
 description: '[CC BY](https://opengameart.org/content/food-icons)'
-other_categories:
-- BizmasterStudios
 mime: image/png
 bytes: 3788
 width: 128

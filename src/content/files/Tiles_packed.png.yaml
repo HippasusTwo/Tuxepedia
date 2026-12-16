@@ -1,11 +1,12 @@
 file: /files/Tiles packed.png
 kinds:
 - Tilesheet
+credits:
+- Buch
+- Surt
 license: CC0-1.0
 description: '[CC0](http://opengameart.org/content/the-field-of-the-floating-islands)'
 other_categories:
-- Buch
-- Surt
 - Usr share
 mime: image/png
 bytes: 21019

@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- ArMM1998
 license: CC0-1.0
 description: '[CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites)'
-other_categories:
-- ArMM1998
 mime: image/png
 bytes: 4950
 width: 192

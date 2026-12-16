@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Pixel Scuba
 license: CC0-1.0
 description: On OpenGameArt by Pixel Scuba [CC0](http://opengameart.org/content/nora-world-view-sprites).
-other_categories:
-- Pixel Scuba
 mime: image/gif
 bytes: 2395
 width: 16

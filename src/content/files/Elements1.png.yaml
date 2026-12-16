@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- MNDV.ecb
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/elemental-badges-from-the-savage-swordsman)'
-other_categories:
-- MNDV.ecb
 mime: image/png
 bytes: 5323
 width: 64

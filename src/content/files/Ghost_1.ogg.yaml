@@ -1,13 +1,13 @@
 file: /files/Ghost 1.ogg
 kinds:
 - Call
+credits:
+- The Berklee College of Music
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/scary-ghost-1)
 
 
   Full-length original. Monsters use [Ghost 1 clipped.ogg](/files/Ghost%201%20clipped.ogg).'
-other_categories:
-- The Berklee College of Music
 mime: application/ogg
 bytes: 76303
 width: 0

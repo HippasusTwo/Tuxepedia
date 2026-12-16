@@ -8,10 +8,10 @@ kinds:
 - Other Sprite
 sizes:
 - 16px
+credits:
+- PixElthen
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-imp-sprites)'
-other_categories:
-- PixElthen
 mime: image/gif
 bytes: 3714
 width: 16

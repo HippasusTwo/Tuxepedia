@@ -3,10 +3,10 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+credits:
+- Buch
 license: CC-BY-3.0
 description: '[CC BY 3.0 on OGA](http://opengameart.org/content/a-cute-dungeon)'
-other_categories:
-- Buch
 mime: image/png
 bytes: 55974
 width: 448

@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: alternative
+credits:
+- Henry Software
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/64-16x16-food-sprites)'
-other_categories:
-- Henry Software
 mime: image/png
 bytes: 22602
 width: 128

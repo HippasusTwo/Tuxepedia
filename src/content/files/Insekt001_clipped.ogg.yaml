@@ -15,13 +15,13 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_insekt001
+credits:
+- Tim Mortimer
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)
 
 
   The version used in the game: [Insekt001.ogg](/files/Insekt001.ogg) shortened to 2 seconds, with the first 0.9 seconds silenced.'
-other_categories:
-- Tim Mortimer
 mime: application/ogg
 bytes: 15983
 width: 0

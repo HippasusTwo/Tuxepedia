@@ -1,10 +1,11 @@
 file: /files/Lizard 1.png
 kinds:
 - Art
+credits:
+- Ironthunder
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/monster-pack)'
 other_categories:
-- Ironthunder
 - Unidentified Monster
 mime: image/png
 bytes: 34199

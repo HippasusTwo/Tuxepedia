@@ -13,10 +13,10 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_growl1
+credits:
+- Bart
 license: CC-BY-SA-3.0
 description: '[CC BY-SA 3.0](https://opengameart.org/content/6-monstrous-growls)'
-other_categories:
-- Bart
 mime: audio/wav
 bytes: 367604
 width: 0

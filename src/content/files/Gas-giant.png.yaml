@@ -1,4 +1,6 @@
 file: /files/Gas-giant.png
+credits:
+- Master484
 license: CC0-1.0
 description: 'These graphics are in the Public Domain. Attribution is not needed.
 
@@ -9,7 +11,6 @@ description: 'These graphics are in the Public Domain. Attribution is not needed
   [CC0 on OGA](https://opengameart.org/content/pixel-planets)'
 other_categories:
 - Flair Sprite
-- Master484
 mime: image/png
 bytes: 438
 width: 32

@@ -4,11 +4,12 @@ kinds:
 sizes:
 - 32px
 status: main
+credits:
+- OwlishMedia
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
 other_categories:
 - Cold
-- OwlishMedia
 mime: image/png
 bytes: 760
 width: 32

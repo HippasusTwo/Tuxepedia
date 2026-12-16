@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Basxto
 license: CC-BY-SA-3.0
 description: Pixelation of ![](/files/Ironbarr.png "Ironbarr.png") with palette from ![](/files/Baby-cub-front-alt2.png "Baby-cub-front-alt2.png")
-other_categories:
-- Basxto
 mime: image/png
 bytes: 442
 width: 64

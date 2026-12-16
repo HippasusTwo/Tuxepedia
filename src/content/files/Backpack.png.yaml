@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- DitzyDM
 license: CC-BY-SA-3.0
 description: '[CC BY-SA](http://opengameart.org/content/rpg-icons)'
-other_categories:
-- DitzyDM
 mime: image/png
 bytes: 976
 width: 58

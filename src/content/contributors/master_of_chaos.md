@@ -1,0 +1,3 @@
+---
+title: Master Of Chaos
+---

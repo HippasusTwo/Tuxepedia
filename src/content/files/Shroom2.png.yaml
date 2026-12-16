@@ -3,13 +3,13 @@ kinds:
 - Main Sprite
 sizes:
 - 24px
+credits:
+- BizmasterStudios
 license: CC-BY-SA-3.0
 description: '## Summary
 
 
   [CC BY on OGA](https://opengameart.org/content/random-objects-from-pixeltime-videos).'
-other_categories:
-- BizmasterStudios
 mime: image/png
 bytes: 344
 width: 24

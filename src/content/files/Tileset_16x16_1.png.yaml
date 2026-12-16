@@ -1,10 +1,10 @@
 file: /files/Tileset 16x16 1.png
 kinds:
 - Tilesheet
+credits:
+- LimeZu
 license: CC-BY-SA-3.0
 description: '[CC BY on Itch.io.](https://limezu.itch.io/moderninteriors) Sanglorian has purchased the full version under CC BY, but to respect LimeZu''s business model will not post the whole thing here.'
-other_categories:
-- LimeZu
 mime: image/png
 bytes: 2246
 width: 160

@@ -9,10 +9,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- PixElthen
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-monster-worm-sprites)'
-other_categories:
-- PixElthen
 mime: image/gif
 bytes: 1007
 width: 18

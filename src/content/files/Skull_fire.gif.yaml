@@ -7,10 +7,10 @@ kinds:
 - Technique Animation
 sizes:
 - 112px
+credits:
+- Ansimuz
 license: CC-BY-SA-3.0
 description: '[CC BY](https://ansimuz.itch.io/gothicvania-patreon-collection)'
-other_categories:
-- Ansimuz
 mime: image/gif
 bytes: 5086
 width: 96

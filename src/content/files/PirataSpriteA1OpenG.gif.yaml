@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Pixelartm
 license: CC-BY-3.0
 description: On OpenGameArt by pixelartm [CC BY 3.0](http://opengameart.org/content/pirate-1).
-other_categories:
-- Pixelartm
 mime: image/gif
 bytes: 1850
 width: 16

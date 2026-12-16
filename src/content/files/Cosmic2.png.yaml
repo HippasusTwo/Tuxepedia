@@ -7,13 +7,13 @@ kinds:
 sizes:
 - 12px
 status: main
+credits:
+- Winternaut
 license: CC0-1.0
 description: '## Summary
 
 
   CC0 from <https://opengameart.org/content/gems-2>'
-other_categories:
-- Winternaut
 mime: image/png
 bytes: 158
 width: 12

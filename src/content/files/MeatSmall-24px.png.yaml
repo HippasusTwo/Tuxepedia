@@ -1,6 +1,7 @@
 file: /files/MeatSmall-24px.png
 credits:
 - Sanglorian
+- BizmasterStudios
 license: CC-BY-SA-3.0
 description: 'Resized by Sanglorian.
 
@@ -9,8 +10,6 @@ description: 'Resized by Sanglorian.
 
 
   Split into its constituent parts, which all have their own file now.'
-other_categories:
-- BizmasterStudios
 mime: image/png
 bytes: 5044
 width: 118

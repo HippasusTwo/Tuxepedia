@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- GrafxKid
 license: CC-BY-SA-3.0
 description: A sprite from [OGA (CC 0)](http://opengameart.org/content/rpg-character-sprites), by GrafxKid
-other_categories:
-- GrafxKid
 mime: image/gif
 bytes: 1005
 width: 16

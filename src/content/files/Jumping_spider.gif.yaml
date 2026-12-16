@@ -8,10 +8,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- PixElthen
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-spider-sprites)'
-other_categories:
-- PixElthen
 mime: image/gif
 bytes: 804
 width: 16

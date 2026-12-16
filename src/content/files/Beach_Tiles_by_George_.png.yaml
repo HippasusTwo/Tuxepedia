@@ -3,10 +3,10 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+credits:
+- George
 license: CC-BY-3.0
 description: '[CC BY 3.0 at OpenGameArt](http://opengameart.org/content/16x16-game-assets)'
-other_categories:
-- George
 mime: image/png
 bytes: 5294
 width: 144

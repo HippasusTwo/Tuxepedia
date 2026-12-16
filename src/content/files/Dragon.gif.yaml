@@ -4,10 +4,10 @@ kinds:
 - Other Sprite
 sizes:
 - 48px
+credits:
+- BilouMaster
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/rpg-asset-pack)'
-other_categories:
-- BilouMaster
 mime: image/gif
 bytes: 5398
 width: 48

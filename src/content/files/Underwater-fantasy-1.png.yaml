@@ -1,9 +1,10 @@
 file: /files/Underwater-fantasy-1.png
 status: main
+credits:
+- Ansimuz
 license: CC-BY-3.0
 description: '[CC BY 3.0 by ansimuz.com on OGA](https://opengameart.org/content/underwater-fantasy)'
 other_categories:
-- Ansimuz
 - Background
 mime: image/png
 bytes: 9608

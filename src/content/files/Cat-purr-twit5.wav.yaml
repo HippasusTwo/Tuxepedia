@@ -22,10 +22,10 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_cat_purr_twit5
+credits:
+- Steffcaffrey
 license: CC0-1.0
 description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262310/)'
-other_categories:
-- Steffcaffrey
 mime: audio/wav
 bytes: 86634
 width: 0

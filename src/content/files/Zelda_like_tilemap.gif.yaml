@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- E.ivkov
 license: CC0-1.0
 description: '[CC0 on OGA](http://opengameart.org/content/zelda-like-simple-tileset)'
-other_categories:
-- E.ivkov
 mime: image/gif
 bytes: 8166
 width: 256

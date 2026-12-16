@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 32px
 status: alternative
+credits:
+- SCay
 license: GPL
 description: '[GPL 2.0 or 3.0 on OGA](https://opengameart.org/content/the-last-element-elemental-beads)'
-other_categories:
-- SCay
 mime: image/png
 bytes: 584
 width: 34

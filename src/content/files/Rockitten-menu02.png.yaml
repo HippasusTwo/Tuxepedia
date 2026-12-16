@@ -7,10 +7,10 @@ kinds:
 sizes:
 - 24px
 status: main
+credits:
+- ShadowApex
 license: CC-BY-SA-3.0
 description: By ShadowApex.
-other_categories:
-- ShadowApex
 mime: image/png
 bytes: 510
 width: 24

@@ -1,11 +1,12 @@
 file: /files/1px All.png
 sizes:
 - 16px
+credits:
+- SnoopethDuckDuck
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/squiggly-things-game-art-cc0)'
 other_categories:
 - Badge
-- SnoopethDuckDuck
 mime: image/png
 bytes: 9036
 width: 244

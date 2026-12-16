@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Kenney
 license: CC0-1.0
 description: '[Kenney, CC0](http://opengameart.org/content/roguelike-modern-city-pack)'
-other_categories:
-- Kenney
 mime: image/png
 bytes: 57475
 width: 628

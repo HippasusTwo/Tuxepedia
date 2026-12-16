@@ -1,13 +1,13 @@
 file: /files/25819 freqman splash-1.wav
 kinds:
 - Call
+credits:
+- FreqMan
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://www.freesound.org/people/FreqMan/sounds/25819/)
 
 
   Full-length original. The game uses [25819 freqman splash-1 clipped.wav](/files/25819%20freqman%20splash-1%20clipped.wav).'
-other_categories:
-- FreqMan
 mime: audio/wav
 bytes: 1125748
 width: 0

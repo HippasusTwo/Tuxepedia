@@ -12,6 +12,8 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Joe Williamson
 license: CC-BY-SA-3.0
 description: 'Copyright NightBlade9 (twitter.com/nightblade99). Original art copyright Joe Williamson.
 
@@ -21,7 +23,6 @@ description: 'Copyright NightBlade9 (twitter.com/nightblade99). Original art cop
 
   [CC BY-SA on OGA](https://opengameart.org/content/animated-roguelikerpg-monsters-from-eman-quest)'
 other_categories:
-- Joe Williamson
 - Night Blade
 mime: image/gif
 bytes: 2398

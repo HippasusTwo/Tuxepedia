@@ -1,10 +1,11 @@
 file: /files/Ocean cropped.png
 status: main
+credits:
+- KnoblePersona
 license: CC-BY-3.0
 description: '[CC BY 3.0, OGA](http://opengameart.org/content/ocean-background)'
 other_categories:
 - Background
-- KnoblePersona
 mime: image/png
 bytes: 3045
 width: 240

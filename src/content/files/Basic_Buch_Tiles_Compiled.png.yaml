@@ -1,12 +1,12 @@
 file: /files/Basic Buch Tiles Compiled.png
 kinds:
 - Tilesheet
-license: CC-BY-SA-3.0
-description: Original tiles by [Buch](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83. Some changes and additions by luke83 and [Past the Future](https://forum.tuxemon.org/thread.php?pid=280).
-other_categories:
+credits:
 - Buch
 - Luke83
 - PastTheFuture
+license: CC-BY-SA-3.0
+description: Original tiles by [Buch](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83. Some changes and additions by luke83 and [Past the Future](https://forum.tuxemon.org/thread.php?pid=280).
 mime: image/png
 bytes: 14924
 width: 512

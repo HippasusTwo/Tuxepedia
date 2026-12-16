@@ -1,10 +1,11 @@
 file: /files/Seaweed.gif
+credits:
+- Cbritez
+- Surt
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/sj-water-world-and-more)'
 other_categories:
-- Cbritez
 - Flair Sprite
-- Surt
 mime: image/gif
 bytes: 567
 width: 24

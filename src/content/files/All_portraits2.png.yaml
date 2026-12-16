@@ -3,10 +3,11 @@ kinds:
 - Front Sprite
 sizes:
 - 32px
+credits:
+- CraftPix.net 2D Game Assets
 license: CC-BY-SA-3.0
 description: '[CC BY](https://opengameart.org/content/monster-portrait-icons-pixel-art)'
 other_categories:
-- CraftPix.net 2D Game Assets
 - Unidentified Monster
 mime: image/png
 bytes: 8585

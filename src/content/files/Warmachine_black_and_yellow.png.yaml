@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+credits:
+- Drummyfish
 license: CC0-1.0
 description: '[From OGA, CC0](https://opengameart.org/content/warmachine-sprite)'
-other_categories:
-- Drummyfish
 mime: image/png
 bytes: 4873
 width: 200

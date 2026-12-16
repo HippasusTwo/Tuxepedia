@@ -4,10 +4,10 @@ kinds:
 - Other Sprite
 sizes:
 - 16px
+credits:
+- PixElthen
 license: CC-BY-SA-3.0
 description: '[CC BY on OGA](https://opengameart.org/content/pixel-art-totem-sprites)'
-other_categories:
-- PixElthen
 mime: image/png
 bytes: 22712
 width: 261

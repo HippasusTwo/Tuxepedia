@@ -9,13 +9,12 @@ sound_effect_slugs:
 - sound_tux
 credits:
 - Hyperdriveguy
+- Soundbytez
 license: CC-BY-SA-3.0
 description: '## Summary
 
 
   CC BY based upon magellanic penguin: <http://www.freesound.org/people/soundbytez/sounds/111079/>'
-other_categories:
-- Soundbytez
 mime: application/ogg
 bytes: 11359
 width: 0

@@ -4,13 +4,14 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Kixune
 license: CC-BY-SA-3.0
 description: '## Summary
 
 
   Contributed by Kixune on the Discord. Named <a href="Cheezap" class="wikilink" title="Cheezap">Cheezap</a> but clearly inspired by the name of the existing tuxemon not the design.'
 other_categories:
-- Kixune
 - Unidentified Monster
 mime: image/png
 bytes: 1317

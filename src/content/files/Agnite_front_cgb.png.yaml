@@ -7,10 +7,11 @@ kinds:
 sizes:
 - 56px
 status: main
+credits:
+- Basxto
 license: CC-BY-SA-3.0
 description: CGB demake of ![](/files/Agnite%20by%20aviculor-da6gkxs.png "Agnite_by_aviculor-da6gkxs.png")
 other_categories:
-- Basxto
 - Cgb
 mime: image/png
 bytes: 994

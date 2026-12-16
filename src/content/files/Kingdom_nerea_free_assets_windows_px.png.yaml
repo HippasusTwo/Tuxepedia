@@ -1,10 +1,10 @@
 file: /files/Kingdom nerea free assets windows px.png
 kinds:
 - Tilesheet
+credits:
+- Davit Masia
 license: CC0-1.0
 description: '[CC0 on Itch.io.](https://kronbits.itch.io/kingdom-of-nerea-dark-ages)'
-other_categories:
-- Davit Masia
 mime: image/png
 bytes: 2308
 width: 155

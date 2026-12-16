@@ -4,10 +4,10 @@ kinds:
 sizes:
 - 64px
 status: main
+credits:
+- Stealthix
 license: CC0-1.0
 description: '[CC0](https://opengameart.org/content/animated-traps)'
-other_categories:
-- Stealthix
 mime: image/gif
 bytes: 2473
 width: 64

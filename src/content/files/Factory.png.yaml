@@ -3,13 +3,13 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+credits:
+- Keith karnage
 license: CC0-1.0
 description: '\]
 
 
   [From OGA, CC0](https://opengameart.org/content/platformer-tileset-0)'
-other_categories:
-- Keith karnage
 mime: image/png
 bytes: 1013
 width: 128

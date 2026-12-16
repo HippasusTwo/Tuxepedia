@@ -3,10 +3,9 @@ kinds:
 - Tilesheet
 credits:
 - Mircea Kitsune
+- George
 license: CC-BY-SA-3.0
 description: Adapted from [Interior Walls](https://wiki.tuxemon.org/index.php?title=File:Interior_Walls_by_George.png) by George.
-other_categories:
-- George
 mime: image/png
 bytes: 20023
 width: 320

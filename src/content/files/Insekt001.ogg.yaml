@@ -1,13 +1,13 @@
 file: /files/Insekt001.ogg
 kinds:
 - Call
+credits:
+- Tim Mortimer
 license: CC-BY-3.0
 description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)
 
 
   Full-length original. The game uses [Insekt001 clipped.ogg](/files/Insekt001%20clipped.ogg).'
-other_categories:
-- Tim Mortimer
 mime: application/ogg
 bytes: 60432
 width: 0

@@ -9,6 +9,7 @@ sizes:
 status: main
 credits:
 - Isaiah658
+- AntumDeluge
 license: CC0-1.0
 description: '[CC0 on OGA](https://opengameart.org/content/gnomes)
 
@@ -17,8 +18,6 @@ description: '[CC0 on OGA](https://opengameart.org/content/gnomes)
 
 
   Reworked versions for Stendhal by Jordan Irwin (AntumDeluge).'
-other_categories:
-- AntumDeluge
 mime: image/gif
 bytes: 2862
 width: 16
