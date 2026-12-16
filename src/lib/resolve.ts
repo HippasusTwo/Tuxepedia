@@ -57,7 +57,7 @@ export function resolveTitle(tables: LinkTables, raw: string): Resolved {
     return h ? { href: h } : toWiki(page);
   }
   const hpre = ns ? get(prefixes, ns) : undefined;
-  if (hpre) return { href: hpre };
+  if (hpre) return { href: get(pages, slugify(page)) ?? hpre };   // "TM: Acid" → its row, if listed
   const s = slugify(page);
   const h = get(pages, s);
   if (h) return { href: h + anchor };

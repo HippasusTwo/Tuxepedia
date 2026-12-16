@@ -8,10 +8,11 @@ import StatsBox from '../../components/StatsBox.astro';
 import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
-import { allMonsters, allTechniques, learnedBy, url, monsterUrl, pct, animation, sprite, linker } from '../../lib/wiki';
+import { allMonsters, allTechniques, learnedBy, url, monsterUrl, pct, animation, sprite, linker, pageIndex } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
+import { variantsTeaching } from '../../lib/variants';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
@@ -28,6 +29,8 @@ const edit = url(`/admin/#/collections/techniques/entries/${t.id}`);
 const ln = (vals: string[], f: (v: string) => { href: string } | undefined) => vals.map((v) => ({ title: v, href: f(v)?.href }));
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+const taughtBy = await variantsTeaching(t.id);
+const placeOf = await pageIndex();
 
 ---
 <Base title={d.title} description={d.blurb ?? undefined} image={animation(t)}>
@@ -59,6 +62,11 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 
   <Fragment set:html={md(t.body)} />
 
+  {taughtBy.length > 0 && <><h2>Items that teach it</h2>
+  <ul>{taughtBy.map((v) => { const p = v.place ? placeOf.get(v.place) : undefined; return (
+    <li>{v.image && <img class="px vicon" src={v.image.src} alt="" />}<a href={v.href}>{v.label}</a>{v.in_game === false ? <span class="muted"> (not yet in the game)</span>
+      : <>{(v.obtain || p) && <>: {v.obtain}{v.obtain && p && ', at '}{p && <a href={p.href}>{p.title}</a>}</>}{v.cost != null && <span class="muted"> ({v.cost})</span>}</>}</li>); })}</ul></>}
+
   {users.length > 0 && <><h2>Monsters using this technique ({users.length})</h2>
   <p>{users.map(({ monster: m, level, onEvolution }, i) => <>{i > 0 && <br />}<a href={monsterUrl(m.id)}>{m.data.title}</a>{onEvolution ? <span class="muted"> (on evolution)</span> : level != null && <span class="muted"> (level {level})</span>}</>)}</p></>}
 
@@ -77,5 +85,6 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 </Base>
 <style>
   h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .vicon { width:24px; height:24px; object-fit:contain; vertical-align:middle; margin-right:.35rem; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
 </style>

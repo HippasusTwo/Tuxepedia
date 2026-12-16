@@ -8,6 +8,7 @@ import {
 } from './wiki';
 export { categoryTags } from './wiki';
 import { askContext, runAsk } from './ask';
+import { allVariants } from './variants';
 import { resolveTitle, oldWikiTitle, fileKey, type LinkTables, type Resolved } from './resolve';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -44,6 +45,9 @@ export function linkTables() {
         if (to) for (const a of e.data.alternative_names) if (slugify(a) && !href.has(slugify(a))) href.set(slugify(a), to);
       }
     }
+    // Each game item an item page stands for ("Fire Mantle", "TM: Acid") leads to its row there,
+    // ahead of redirects that point at the whole page.
+    for (const v of await allVariants()) if (!href.has(v.anchor)) href.set(v.anchor, v.href);
     for (const r of await getCollection('redirects')) {
       if (href.has(r.id)) continue;
       const d = r.data;

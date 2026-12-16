@@ -38,6 +38,10 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
 - Field names and allowed values are defined in `src/content.config.ts`; the build
   tells you if something doesn't fit.
 - Link to another monster in Markdown with a relative link: `[Fixturex](../fixturex/)`.
+- When the game has one item per element or technique (Fire Mantle, Sky Mantle…; TM: Acid,
+  TM: Blade…), keep one item page and list each game item under **Variants**. The page shows
+  them in a table, and links to "Fire Mantle" or "TM: Acid" go to the right row. A sprite for one
+  variant illustrates the variant itself (`fire_mantle`, `tm_acid`) instead of the item.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

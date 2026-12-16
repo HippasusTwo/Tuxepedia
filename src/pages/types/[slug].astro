@@ -10,6 +10,7 @@ import FileImg from '../../components/FileImg.astro';
 import { sorted, sprite, url, slugify, typeUrl, monsterUrl, allMonsters, filesWhere, type Monster } from '../../lib/wiki';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
+import { variantsForElement } from '../../lib/variants';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([sorted('types'), allMonsters()]);
@@ -32,6 +33,7 @@ const done = members.filter((m) => m.data.completed.includes('Complete'));
 const todo = members.filter((m) => m.data.completed.length === 0);
 const art = (m: Monster) => sprite(m, 'art-main');
 const front = (m: Monster) => sprite(m, 'front-sprite-64px');
+const items = await variantsForElement(t.id);
 ---
 <Base title={d.title} image={icons.at(-1)}>
   <h1>{d.title}</h1>
@@ -75,6 +77,9 @@ const front = (m: Monster) => sprite(m, 'front-sprite-64px');
     </table>
   )}
 
+  {items.length > 0 && <><h2>Items for This Element</h2>
+  <p>{items.map((v, i) => <>{i > 0 && ' · '}{v.image && <img class="px vicon" src={v.image.src} alt="" />}<a href={v.href}>{v.label}</a></>)}</p></>}
+
   <h2>Five-Type System</h2>
   <StatsBox title={`<a href="${fiveHref}">Five-Type System</a>`} rows={[
     ['ID', d.txmn_id],
@@ -92,6 +97,7 @@ const front = (m: Monster) => sprite(m, 'front-sprite-64px');
 </Base>
 <style>
   h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .vicon { width:24px; height:24px; object-fit:contain; vertical-align:middle; margin-right:.3rem; }
   .icons img { margin-right:.75rem; vertical-align:bottom; }
   .cell { width:48px; height:48px; object-fit:contain; }
   .small { font-size:.85rem; }

@@ -1,4 +1,11 @@
 file: /files/Book-fire-throw.png
+illustrates:
+  item_variants:
+  - tm_frostbite
+  - tm_ice_shield
+  - tm_surf
+kinds:
+- Main Sprite
 sizes:
 - 24px
 status: alternative
@@ -6,8 +13,6 @@ credits:
 - Catch Challenger
 license: CC-BY-SA-3.0
 description: A sprite from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
-other_categories:
-- Technical Manual (Water)
 mime: image/png
 bytes: 310
 width: 24

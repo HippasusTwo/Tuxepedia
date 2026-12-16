@@ -11,6 +11,21 @@ usable_in:
 description: It changes monster type to Cosmic/Earth/etc.
 consumable: true
 spyder_campaign: Metal Berry — Found in the Mansion top floor (box)
+variant_name: "{name} Berry"
+variants:
+- element: cosmic
+- element: earth
+- element: fire
+- element: frost
+- element: heroic
+- element: lightning
+- element: metal
+- element: normal
+- element: shadow
+- element: sky
+- element: venom
+- element: water
+- element: wood
 sources:
 - Sanglorian
 - Josepharaoh99

@@ -12,6 +12,8 @@ import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
+import VariantTable from '../../components/VariantTable.astro';
+import { variantsOf } from '../../lib/variants';
 
 export async function getStaticPaths() {
   const is = await allItems();
@@ -29,6 +31,7 @@ const otherArt = await filesWhere(it.id, ['Art', 'Alternative']);
 const altSprites = await filesWhere(it.id, ['Main Sprite', 'Alternative']);
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+const variants = await variantsOf(it);
 
 ---
 <Base title={d.title} description={d.description ?? undefined} image={mainArt(it) ?? mainSprite(it)}>
@@ -55,6 +58,9 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
     ]} />
 
   <Fragment set:html={md(it.body)} />
+
+  {variants.length > 0 && <><h2>Variants ({variants.length})</h2>
+  <VariantTable variants={variants} /></>}
 
   {nonEmpty(d.spyder_campaign) && <><h2>In Game</h2>
   <h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>

@@ -79,7 +79,7 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
       {d.illustrates.map((id) => {
         const p = pages.get(id);
         const here = uses.filter((u) => u.page === id).map((u) => u.where);
-        return <li>{p ? <a href={p.href}>{p.title}</a> : id}{' — '}<span class="muted">{here.length ? here.join('; ') : 'not placed on the page'}</span></li>;
+        return <li>{p ? <a href={p.href}>{p.title}</a> : id}{' — '}<span class="muted">{here.length ? here.join('; ') : p?.href.includes('#') ? 'shown in its row' : 'not placed on the page'}</span></li>;
       })}
     </ul>
   )}

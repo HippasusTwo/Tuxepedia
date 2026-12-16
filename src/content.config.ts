@@ -238,6 +238,20 @@ const items = defineCollection({
     consumable: z.boolean().nullish(),
     key_item: z.boolean().nullish(),
     spyder_campaign: z.string().nullish(),
+    // One page for a family of game items (a Mantle for each element, a TM for each technique):
+    // each variant is one item in the game, with only what differs from the family.
+    variant_name: z.string().nullish(),   // how variants are named, "{name}" = the technique or element ("TM: {name}")
+    variants: z.array(z.object({
+      name: z.string().nullish(),         // when it doesn't follow variant_name
+      technique: z.string().nullish(),    // the technique it teaches (slug)
+      element: z.string().nullish(),      // the element it's for (type slug)
+      sprite: z.string().nullish(),       // which picture on the sprite sheet
+      place: z.string().nullish(),        // where it's found or sold (page slug)
+      obtain: z.string().nullish(),       // how ("Sold by Scoop vendor")
+      cost: z.number().nullish(),
+      in_game: z.boolean().nullish(),     // false: planned, not in the game yet
+      txmn_id: z.number().nullish(),
+    })).default([]),
     sources: list,
     source_explanation: z.string().nullish(),
     translations,

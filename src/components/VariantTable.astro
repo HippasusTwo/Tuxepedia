@@ -1,0 +1,60 @@
+---
+// The game items an item page stands for (a TM for each technique, a Mantle for each
+// element), grouped by where they're found when the page says.
+import type { NamedVariant } from '../lib/variants';
+import { pageIndex, techniqueUrl, typeUrl } from '../lib/wiki';
+interface Props { variants: NamedVariant[] }
+const { variants } = Astro.props;
+const pages = await pageIndex();
+const has = (k: keyof NamedVariant) => variants.some((v) => v[k] != null && v[k] !== '');
+const cols = { technique: has('technique'), element: has('element'), sprite: has('sprite') || has('image'), obtain: has('obtain'),
+  cost: has('cost'), id: has('txmn_id') };
+// Groups in page order: by place, then those not in the game yet.
+const groups: { key: string; title?: string; href?: string; rows: NamedVariant[] }[] = [];
+for (const v of variants) {
+  const key = v.in_game === false ? '~planned' : v.place ?? '';
+  let g = groups.find((x) => x.key === key);
+  if (!g) {
+    const p = v.place ? pages.get(v.place) : undefined;
+    g = { key, title: v.in_game === false ? 'Not yet in the game' : p?.title ?? v.place ?? undefined, href: p?.href, rows: [] };
+    groups.push(g);
+  }
+  g.rows.push(v);
+}
+groups.sort((a, b) => Number(a.key === '~planned') - Number(b.key === '~planned'));
+const grouped = groups.some((g) => g.title);
+const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique || cols.element ? 1 : 0);
+---
+<table class="variants">
+  <thead><tr>
+    <th>Item</th>
+    {cols.technique && <th>Teaches</th>}
+    {cols.element && !cols.technique && <th>Element</th>}
+    {cols.sprite && <th>Sprite</th>}
+    {cols.obtain && <th>How to obtain</th>}
+    {cols.cost && <th>Price</th>}
+    {cols.id && <th>ID</th>}
+  </tr></thead>
+  <tbody>
+    {groups.map((g) => <>
+      {grouped && <tr class="group"><th colspan={span + (cols.technique || cols.element ? 1 : 0)}>{g.href ? <a href={g.href}>{g.title}</a> : g.title ?? 'Elsewhere'}</th></tr>}
+      {g.rows.map((v) => (
+        <tr id={v.anchor}>
+          <td>{v.label}</td>
+          {cols.technique && <td>{v.technique && <a href={techniqueUrl(v.technique)}>{v.subject}</a>}</td>}
+          {cols.element && !cols.technique && <td>{v.element && <a href={typeUrl(v.element)}>{v.subject}</a>}</td>}
+          {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && <span>{v.sprite}</span>}</td>}
+          {cols.obtain && <td>{v.obtain}</td>}
+          {cols.cost && <td>{v.cost}</td>}
+          {cols.id && <td>{v.txmn_id}</td>}
+        </tr>
+      ))}
+    </>)}
+  </tbody>
+</table>
+<style>
+  .variants { width:auto; }
+  .variants tr.group th { text-align:center; text-transform:none; letter-spacing:0; font-size:.95rem; color:var(--fg); background:var(--card); }
+  .variants td.sprite img { width:24px; height:24px; object-fit:contain; vertical-align:middle; margin-right:.4rem; }
+  .variants tr:target td { background:var(--card); outline:2px solid var(--accent); }
+</style>

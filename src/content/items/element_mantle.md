@@ -6,6 +6,21 @@ cost: 5000
 usable_in:
 - combat
 description: Gain resistance to this element.
+variant_name: "{name} Mantle"
+variants:
+- element: cosmic
+- element: earth
+- element: fire
+- element: frost
+- element: heroic
+- element: lightning
+- element: metal
+- element: normal
+- element: shadow
+- element: sky
+- element: venom
+- element: water
+- element: wood
 sources:
 - Archeia
 - Sanglorian
