@@ -6,12 +6,11 @@ kinds:
 - Front Sprite
 sizes:
 - 64px
+status: alternative
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 description: By Sanglorian
-other_categories:
-- Altenative
 mime: image/png
 bytes: 1354
 width: 64

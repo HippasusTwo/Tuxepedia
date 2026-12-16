@@ -1,10 +1,12 @@
 file: /files/Route 1.png
+illustrates:
+  pages:
+  - route_1
 license: CC-BY-SA-3.0
 description: Cut from a map by someone else, perhaps ShadowApex.
 other_categories:
 - Map
 - Route
-- Route 1
 mime: image/png
 bytes: 37768
 width: 640

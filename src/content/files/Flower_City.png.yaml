@@ -1,9 +1,11 @@
 file: /files/Flower City.png
+illustrates:
+  pages:
+  - flower_city
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- Flower City
 - Map
 - Settlement
 mime: image/png

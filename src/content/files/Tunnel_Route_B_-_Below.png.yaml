@@ -1,11 +1,13 @@
 file: /files/Tunnel Route B - Below.png
+illustrates:
+  pages:
+  - tunnel_b
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Dungeon
 - Map
-- Tunnel B
 mime: image/png
 bytes: 35832
 width: 320

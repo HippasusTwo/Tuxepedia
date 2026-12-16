@@ -1,11 +1,13 @@
 file: /files/Paper town.png
+illustrates:
+  pages:
+  - paper_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 description: Adapted from a map by someone else, perhaps ShadowApex.
 other_categories:
 - Map
-- Paper Town
 - Settlement
 mime: image/png
 bytes: 39921

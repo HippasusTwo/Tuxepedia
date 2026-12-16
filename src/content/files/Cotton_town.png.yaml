@@ -1,10 +1,12 @@
 file: /files/Cotton town.png
+illustrates:
+  pages:
+  - cotton_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 description: Adapted from a map by someone else, perhaps ShadowApex?
 other_categories:
-- Cotton Town
 - Map
 - Settlement
 mime: image/png

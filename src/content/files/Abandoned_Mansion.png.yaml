@@ -1,10 +1,12 @@
 file: /files/Abandoned Mansion.png
+illustrates:
+  pages:
+  - mansion
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Interior
-- Mansion
 - Map
 mime: image/png
 bytes: 12981

@@ -655,7 +655,8 @@ def drop_known_categories(description: str, meta: dict) -> str:
     """Remove category links the file's fields already say (kind, size, status,
     variant, credits, illustrated pages, other categories). Others stay."""
     known = {*meta.get("kinds", []), *meta.get("sizes", []), *meta.get("credits", []),
-             *meta.get("other_categories", []), *meta.get("categories", [])}
+             *meta.get("other_categories", []), *meta.get("categories", []),
+             "Used Technique Animation"}
     if meta.get("status") == "main":
         known.add("Main")
     if meta.get("status") == "alternative":
@@ -753,7 +754,9 @@ def structure_file(f: dict, illustrates: set[str]) -> dict:
     kinds = kinds_in(cats)
     sizes = sizes_in(cats)
     status = "main" if "Main" in cats else ("alternative" if "Alternative" in cats else None)
-    used = {*kinds, *sizes, "Main" if status == "main" else None, "Alternative" if status else None, "Variant"}
+    # "Used Technique Animation" is worked out from the techniques a file illustrates, so it's dropped.
+    used = {*kinds, *sizes, "Main" if status == "main" else None, "Alternative" if status else None, "Variant",
+            "Used Technique Animation"}
     credits, other, pages = [], [], set(illustrates)
     for c in cats:
         if c in used:

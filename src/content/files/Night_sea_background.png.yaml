@@ -1,4 +1,7 @@
 file: /files/Night sea background.png
+illustrates:
+  pages:
+  - battle_terrain
 status: main
 credits:
 - Jaskrendix
@@ -8,8 +11,6 @@ description: '<a href="category:Jaskrendix" class="wikilink" title="category:Jas
 
 
   From the Superpowers Asset Packs.'
-other_categories:
-- Battle Terrain
 mime: image/png
 bytes: 16575
 width: 280

@@ -1,11 +1,13 @@
 file: /files/Scoop HQ 4.png
+illustrates:
+  pages:
+  - scoop_hq
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Building
 - Map
-- Scoop HQ
 mime: image/png
 bytes: 15650
 width: 192

@@ -1,9 +1,11 @@
 file: /files/Dragon's Cave.png
+illustrates:
+  pages:
+  - dragons_cave
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- Dragon's Cave
 - Map
 - Route
 mime: image/png

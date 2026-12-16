@@ -1,11 +1,13 @@
 file: /files/Route 6.png
+illustrates:
+  pages:
+  - route_6
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Map
 - Route
-- Route 6
 mime: image/png
 bytes: 32650
 width: 640

@@ -1,4 +1,7 @@
 file: /files/Daycare Centre.png
+illustrates:
+  pages:
+  - paper_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
@@ -6,7 +9,6 @@ other_categories:
 - Daycare Centre
 - Interior
 - Map
-- Paper Town
 mime: image/png
 bytes: 7032
 width: 224

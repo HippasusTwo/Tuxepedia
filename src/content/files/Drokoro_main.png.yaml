@@ -5,10 +5,10 @@ illustrates:
 kinds:
 - Art
 status: main
+credits:
+- Moritz gunz
 license: CC-BY-SA-3.0
 description: By moritz_gunz
-other_categories:
-- Moritz guns
 mime: image/png
 bytes: 119785
 width: 440

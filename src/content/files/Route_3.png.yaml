@@ -1,11 +1,13 @@
 file: /files/Route 3.png
+illustrates:
+  pages:
+  - route_3
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Map
 - Route
-- Route 3
 mime: image/png
 bytes: 89826
 width: 640

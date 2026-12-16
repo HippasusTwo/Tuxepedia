@@ -1,9 +1,11 @@
 file: /files/Leather Town (labeled).png
+illustrates:
+  pages:
+  - leather_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- Leather Town
 - Map
 - Settlement
 mime: image/png

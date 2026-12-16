@@ -1,9 +1,11 @@
 file: /files/Dryad's Grove.png
+illustrates:
+  pages:
+  - dryads_grove
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- Dryad's Grove
 - Map
 - Route
 mime: image/png

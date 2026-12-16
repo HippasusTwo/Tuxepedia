@@ -1,11 +1,13 @@
 file: /files/Wayfarer Inn, Level 1.png
+illustrates:
+  pages:
+  - wayfarer_inn
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Building
 - Map
-- Wayfarer Inn
 mime: image/png
 bytes: 14849
 width: 240

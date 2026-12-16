@@ -1,11 +1,13 @@
 file: /files/Nimrod middle.png
+illustrates:
+  pages:
+  - nimrod_hq
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Interior
 - Map
-- Nimrod HQ
 mime: image/png
 bytes: 4268
 width: 288

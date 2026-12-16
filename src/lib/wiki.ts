@@ -322,6 +322,13 @@ function firstRole(x: { id: string }, prefix: string) {
 }
 export const mainSprite = (x: { id: string }) => firstRole(x, 'main-sprite');
 export const mainArt = (x: { id: string }) => firstRole(x, 'art');
+/** An item's animation (the Tuxeballs' capture animations): a main file with no kind, at any
+ *  size but its sprite's 24px. Such files fill "icon-<size>" slots (see slots.ts). */
+export function itemAnimation(x: { id: string }) {
+  const roles = Object.keys(spritesOf(x)).filter((r) => r.startsWith('icon-') && r !== 'icon-24px');
+  const pick = roles.find((r) => r === 'icon-64px') ?? roles.sort()[0];
+  return pick ? url(spritesOf(x)[pick]) : undefined;
+}
 
 // ------------------------------------------------------ the smaller page types
 export const trainerUrl = (id: string) => url(`/trainers/${id}/`);

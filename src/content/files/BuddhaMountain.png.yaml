@@ -1,7 +1,9 @@
 file: /files/BuddhaMountain.png
+illustrates:
+  pages:
+  - lion_mountain
 license: CC-BY-SA-3.0
 other_categories:
-- Buddha Mountain
 - In game
 - Map
 - Route

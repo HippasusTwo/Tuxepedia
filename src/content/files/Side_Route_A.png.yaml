@@ -1,11 +1,13 @@
 file: /files/Side Route A.png
+illustrates:
+  pages:
+  - side_route_a
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Map
 - Route
-- Side Route A
 mime: image/png
 bytes: 47582
 width: 320

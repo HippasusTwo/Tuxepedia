@@ -980,6 +980,18 @@ collections:
         - title
         multiple: true
         required: false
+      - name: pages
+        label: Other pages
+        hint: Places such as Route 1 or Paper Town, Battle Terrain, and any other article.
+        widget: relation
+        collection: pages
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
     - name: kinds
       label: Kind
       hint: Pick every kind that applies, e.g. both Art and Front Sprite.

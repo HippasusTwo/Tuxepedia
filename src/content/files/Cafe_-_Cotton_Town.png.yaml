@@ -1,10 +1,12 @@
 file: /files/Cafe - Cotton Town.png
+illustrates:
+  pages:
+  - cotton_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Cafe
-- Cotton Town
 - Interior
 - Map
 mime: image/png

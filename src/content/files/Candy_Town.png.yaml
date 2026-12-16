@@ -1,9 +1,11 @@
 file: /files/Candy Town.png
+illustrates:
+  pages:
+  - candy_town
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- Candy Town
 - Map
 - Settlement
 mime: image/png

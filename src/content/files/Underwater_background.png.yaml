@@ -1,4 +1,7 @@
 file: /files/Underwater background.png
+illustrates:
+  pages:
+  - battle_terrain
 status: main
 credits:
 - Jaskrendix
@@ -9,7 +12,6 @@ description: '<a href="category:Jaskrendix" class="wikilink" title="category:Jas
   [CC BY 3.0 by ansimuz.com on OGA](https://opengameart.org/content/underwater-fantasy)'
 other_categories:
 - Ansimuz
-- Battle Terrain
 mime: image/png
 bytes: 53052
 width: 280

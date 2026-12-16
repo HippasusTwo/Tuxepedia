@@ -1,11 +1,13 @@
 file: /files/Sea Route C.png
+illustrates:
+  pages:
+  - sea_route_c
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
 - Map
 - Route
-- Sea Route C
 mime: image/png
 bytes: 51235
 width: 640

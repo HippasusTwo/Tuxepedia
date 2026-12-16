@@ -1,11 +1,13 @@
 file: /files/City Park (labeled).png
+illustrates:
+  pages:
+  - city_park
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
 other_categories:
-- City Park
 - Map
-- Settlment
+- Settlement
 mime: image/png
 bytes: 67064
 width: 640
