@@ -1,10 +1,9 @@
 ---
 title: Transfer
+for_techniques: true
 ---
 
-`transfer x` If the user has the specified condition (x), the target gets the condition instead. <a href="Suck_Poison" class="wikilink" title="Suck Poison">Suck Poison</a> transfers <a href="Poisoned" class="wikilink" title="Poisoned">Poisoned</a>, and is the only technique with this effect so far.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`transfer x, y` If the user has the specified condition (x), the target gets the condition instead (or the other way round, if y is `target_to_user`). <a href="Suck_Poison" class="wikilink" title="Suck Poison">Suck Poison</a> transfers <a href="Poisoned" class="wikilink" title="Poisoned">Poisoned</a>, and is the only technique with this effect so far.
 
 ## In the game's code
 

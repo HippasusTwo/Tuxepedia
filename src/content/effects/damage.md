@@ -1,5 +1,6 @@
 ---
 title: Damage
+for_techniques: true
 ---
 
 ## In the game's code

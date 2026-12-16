@@ -68,32 +68,7 @@ An attack targeting both enemies in a double battle has its damage reduced to 75
 
 ### Effects
 
-- `areas` Do damage to all enemy creatures currently in the battle. In other words, this effect makes no difference in a one-on-one battle but damages both enemies in a two-on-two battle. <a href="Firestorm" class="wikilink" title="Firestorm">Firestorm</a>, for example.
-- `cooldown x` Increases or decreases the recharge time for x's techniques (with x being own monster, enemy monster or both). Can indicate which types of technique are \*not\* affected, so for example <a href="Pouch" class="wikilink" title="Pouch">Pouch</a> reduces the user's recharge time for non-damaging techniques. Currently <a href="Pouch" class="wikilink" title="Pouch">Pouch</a> is unique in using this effect.
-- `disappear x` The user disappears for a turn (not able to be targeted by attacks), and then returns to use technique "x". For example, <a href="Oven" class="wikilink" title="Oven">Oven</a> causes the user to disappear for a turn and then use <a href="Fire_Ball" class="wikilink" title="Fire Ball">Fire Ball</a> on their return. <a href="Burrow_Blast" class="wikilink" title="Burrow Blast">Burrow Blast</a> does the same but with <a href="Strike" class="wikilink" title="Strike">Strike</a>. `appear` is the matching effect that ends the disappear effect.
-- `empty` The technique does nothing, by design. <a href="Wiggle" class="wikilink" title="Wiggle">Wiggle</a> is the only example so far.
-- `foresight x` The technique is reused x turns later, with Power x. *(No such examples yet.)*
-- `heal x, y` Heal x by y damage, if y is a number (say, 20 or 50). If y is a fraction, heal x by (y \* target's maximum HP). *(No such examples yet, except among items.)*
-- `healing` Heal the user an amount equal to (the technique's "healing power" value \* (7 + user's level)). For example, <a href="Gourmet" class="wikilink" title="Gourmet">Gourmet</a> has healing power 3.
-- `life_share` Shares the current HP amounts of the two monsters. The direction of the sharing is determined by the \`direction\` attribute, which can be either "user_to_target" or "target_to_user". The method of the sharing is determined by the \`method\` attribute, which can be either "weighted", "geometric" or "simple". *(No such examples yet.)*
-- `life_swap` Swaps the current HP amounts of the two monsters. The user receives the target's HP (up to the user's max HP), and the target receives the user's HP (up to the target's max HP). *(No such examples yet.)*
-- `money` On a hit, gain dollars equal to the HP damage done. On a miss, user loses HP equal to the damage that would have been done. <a href="Gold_Digger" class="wikilink" title="Gold Digger">Gold Digger</a> is currently the only technique to use this effect.
-- `move_type x` The element of the move changes to match the element of x, which is either the user or the target. *(No such examples yet.)*
-- `multiattack x` Make a number of attacks equal to x. For example, <a href="Leaf_Barrage" class="wikilink" title="Leaf Barrage">Leaf Barrage</a> attempts two hits.
-- `photogenesis x, y, z` Heals the user based on time of day. The entry specifies the start hour (x), peak hour (y, when healing is greatest) and end hour (z). Healing is skipped if the user is indoors, the technique misses, or the user is at full health. <a href="Solar_Synthesis" class="wikilink" title="Solar Synthesis">Solar Synthesis</a> heals the user via `photogenesis 6,12,18`.
-- `prop_damage x, y` Do damage to x, an amount equal to (y \* the target's maximum HP). <a href="Panjandrum" class="wikilink" title="Panjandrum">Panjandrum</a> deals 25% of the target’s max HP. <a href="Tooth_for_Tooth" class="wikilink" title="Tooth for Tooth">Tooth for Tooth</a> does proportional damage to both user and target.
-- `prop_healing x, y` Heal x an amount equal to (y \* the user's maximum HP). <a href="Blossom" class="wikilink" title="Blossom">Blossom</a> heals its user for 20% of max HP after damaging the foe.
-- `remove x, y` Remove y condition from x (own monster, enemy monster or both). Can indicate a single condition or multiple, or use "positive", "negative" or "all". <a href="Feint" class="wikilink" title="Feint">Feint</a> removes positive conditions from the enemy.
-- `reverse x` Change x's element back to its original element after it has been switched. X can be the player's monster, the opponent's monster, both, etc. <a href="Neutralize" class="wikilink" title="Neutralize">Neutralize</a> reverses type changes for every creature on the field, if they have been `switch`ed, and is currently the only technique to use the reverse effect.
-- `sacrifice x` The user loses all of their HP, and the target takes damage equal to the user's HP loss \* x. <a href="Undertaker" class="wikilink" title="Undertaker">Undertaker</a> spends all of the user’s current HP to do that much damage; currently the only technique to use this effect.
-- `scope` The opponent's stats are revealed. <a href="Scope" class="wikilink" title="Scope">Scope</a> is the archetypal (and to date only) example.
-- `splash x` If the attack misses, do damage divided by x (always 8 in the conditions implemented so far). <a href="Surf" class="wikilink" title="Surf">Surf</a> is such an example.
-- `step_damage x, y, z` Do damage based on the number of <a href="Steps" class="wikilink" title="Steps">Steps</a> that the user has taken. *(No such examples yet.)*
-- `step_healing x, y, z` Do damage based on the number of <a href="Steps" class="wikilink" title="Steps">Steps</a> that the user has taken. *(No such examples yet.)*
-- `switch x, y` Changes x's element to y, which can be a specific element or random. X can be the player's monster, the opponent's monster, both, etc. For example, <a href="Ants" class="wikilink" title="Ants">Ants</a> changes the opponent's element to Earth while <a href="Chameleon" class="wikilink" title="Chameleon">Chameleon</a> changes the user's element to Wood. If a monster has two elements, both are replaced by the new element.
-- `transfer x` If the user has the specified condition (x), the target gets the condition instead. <a href="Suck_Poison" class="wikilink" title="Suck Poison">Suck Poison</a> transfers <a href="Poisoned" class="wikilink" title="Poisoned">Poisoned</a>, and is the only technique with this effect so far.
-
-(Damage is technically an effect too, but is omitted from this list since it is discussed above.)
+<x-ask query="effects"></x-ask>
 
 # Related links
 

@@ -1,10 +1,9 @@
 ---
 title: Switch
+for_techniques: true
 ---
 
 `switch x, y` Changes x's element to y, which can be a specific element or random. X can be the player's monster, the opponent's monster, both, etc. For example, <a href="Ants" class="wikilink" title="Ants">Ants</a> changes the opponent's element to Earth while <a href="Chameleon" class="wikilink" title="Chameleon">Chameleon</a> changes the user's element to Wood. If a monster has two elements, both are replaced by the new element.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

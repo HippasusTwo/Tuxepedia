@@ -1,10 +1,9 @@
 ---
 title: Cooldown Modifier
+for_techniques: true
 ---
 
-`cooldown x` Increases or decreases the recharge time for x's techniques (with x being own monster, enemy monster or both). Can indicate which types of technique are \*not\* affected, so for example <a href="Pouch" class="wikilink" title="Pouch">Pouch</a> reduces the user's recharge time for non-damaging techniques. Currently <a href="Pouch" class="wikilink" title="Pouch">Pouch</a> is unique in using this effect.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`cooldown_modifier x, y, z, w` Increases the recharge time for x's techniques (with x being own monster, enemy monster or both) by y turns, or decreases it by one turn if y is 0. Can indicate which types of technique are \*not\* affected (those whose z is w; w can list several, separated by colons), so for example <a href="Pouch" class="wikilink" title="Pouch">Pouch</a> reduces the user's recharge time for non-damaging techniques. <a href="Counterspell" class="wikilink" title="Counterspell">Counterspell</a>, <a href="Magic_Spell" class="wikilink" title="Magic Spell">Magic Spell</a> and <a href="Sockpuppet" class="wikilink" title="Sockpuppet">Sockpuppet</a> use this effect too.
 
 ## In the game's code
 
@@ -18,6 +17,10 @@ within a specified recharge range.
 - `current_cooldown`: The number of turns to delay before the technique can be used
   again. Must be within `RECHARGE_RANGE`.
 - `parameter`: The technique attribute to check (e.g. `category`, `range`, etc.).
-- `value`: The expected attribute value (e.g. `animal` for category).
+- `value`: The attribute value, or several separated by `:` (e.g.
+  `ranged:special` for range). Techniques with one of these values are
+  left alone and all the others are affected. With `types` as the
+  parameter it is the other way round: only techniques of that type are
+  affected.
 
 *From the [Tuxemon](https://github.com/Tuxemon/Tuxemon) source code, `tuxemon/core/effects/cooldown_modifier.py` (GPL-3.0).*

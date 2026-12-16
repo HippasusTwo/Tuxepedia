@@ -1,10 +1,9 @@
 ---
 title: Proportional Healing
+for_techniques: true
 ---
 
-`prop_healing x, y` Heal x an amount equal to (y \* the user's maximum HP). <a href="Blossom" class="wikilink" title="Blossom">Blossom</a> heals its user for 20% of max HP after damaging the foe.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`prop_healing x, y` Heal x an amount equal to (y \* the user's maximum HP). <a href="Healing_Herb" class="wikilink" title="Healing Herb">Healing Herb</a> heals the user's team for 33% of the user's max HP.
 
 ## In the game's code
 

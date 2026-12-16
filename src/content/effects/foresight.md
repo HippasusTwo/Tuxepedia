@@ -1,10 +1,9 @@
 ---
 title: Foresight
+for_techniques: true
 ---
 
-`foresight x` The technique is reused x turns later, with Power x. *(No such examples yet.)*
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`foresight x` The technique is reused x turns later, with Power x. <a href="Bomb" class="wikilink" title="Bomb">Bomb</a>, <a href="Combat_Clone" class="wikilink" title="Combat Clone">Combat Clone</a>, <a href="Curse" class="wikilink" title="Curse">Curse</a> and <a href="Deletion_Request" class="wikilink" title="Deletion Request">Deletion Request</a> use this effect.
 
 ## In the game's code
 

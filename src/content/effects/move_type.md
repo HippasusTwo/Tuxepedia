@@ -1,10 +1,9 @@
 ---
 title: Move Type
+for_techniques: true
 ---
 
-`move_type x` The element of the move changes to match the element of x, which is either the user or the target. *(No such examples yet.)*
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`move_type x` The element of the move changes to match the element of x, which is either the user or the target. <a href="External_Power" class="wikilink" title="External Power">External Power</a> and <a href="Inner_Power" class="wikilink" title="Inner Power">Inner Power</a> take the user's element; <a href="Power_Theft" class="wikilink" title="Power Theft">Power Theft</a> takes the target's.
 
 ## In the game's code
 

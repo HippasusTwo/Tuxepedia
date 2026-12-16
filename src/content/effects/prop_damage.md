@@ -1,10 +1,9 @@
 ---
 title: Proportional Damage
+for_techniques: true
 ---
 
 `prop_damage x, y` Do damage to x, an amount equal to (y \* the target's maximum HP). <a href="Panjandrum" class="wikilink" title="Panjandrum">Panjandrum</a> deals 25% of the target’s max HP. <a href="Tooth_for_Tooth" class="wikilink" title="Tooth for Tooth">Tooth for Tooth</a> does proportional damage to both user and target.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

@@ -6,7 +6,9 @@
 //   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
-//        files | source_counts | monster_maths
+//        effects | files | source_counts | monster_maths
+// effects: the technique effects (effect pages with for_techniques), with each page's own
+//   text (up to its "In the game's code" section) and how many techniques use it.
 // Filters (monsters): status (complete | incomplete | threat), tag, type, element,
 //   body_shape, stage, source, set (1–3), has (a field that must be filled:
 //   fusion, spyder_campaign, call, art, translations, species).
@@ -16,9 +18,10 @@
 //   (words in the description).
 // format: gallery (default) | list | table | count. columns (tables): see COLUMNS.
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { marked } from 'marked';
 import {
   allMonsters, allTechniques, allItems, sorted, allFiles, thumb, call, isComplete, isThreat, setOf,
-  monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, slugify, sprite, pick,
+  monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, effectUrl, slugify, sprite, pick,
   icon, mainSprite, pct, type Monster, type FileInfo,
 } from './wiki';
 
@@ -27,12 +30,12 @@ const plain = (s?: string | null) => (s ?? '').replace(/<[^>]+>/g, '').replace(/
 
 export type AskContext = Awaited<ReturnType<typeof load>>;
 async function load() {
-  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries] = await Promise.all([
+  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries, effects] = await Promise.all([
     allMonsters(), allTechniques(), allItems(), sorted('trainers'), sorted('conditions'), sorted('types'),
-    sorted('body_shapes'), allFiles(), getCollection('files'),
+    sorted('body_shapes'), allFiles(), getCollection('files'), sorted('effects'),
   ]);
   const descriptions = new Map(fileEntries.map((f) => [f.id, (f.data.description ?? '').toLowerCase()]));
-  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions };
+  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions, effects };
 }
 let _ctx: Promise<AskContext> | undefined;
 export const askContext = () => (_ctx ??= load());
@@ -176,6 +179,24 @@ function showTypes(ctx: AskContext, a: Record<string, string>) {
   return table(['', '', 'Type'], ts.map((t: any) => [img(icon(t, '16px')), img(icon(t, '9px')), link(typeUrl(t.id), t.data.title)]));
 }
 
+// The text an effect page gives before the game's own description (its first part).
+// With none, the first paragraph of the game's description.
+const effectText = (body?: string) => {
+  const [own, game = ''] = (body ?? '').split(/^## In the game's code/m);
+  return own.trim() || game.trim().split(/\n\s*\n/)[0];
+};
+
+function showEffects(ctx: AskContext, a: Record<string, string>) {
+  const es = (ctx.effects as any[]).filter((e) => e.data.for_techniques).sort((x, y) => x.id.localeCompare(y.id));
+  if (a.format === 'count') return String(es.length);
+  const uses = (id: string) => ctx.techniques.filter((t) => t.data.effects.some((e) => e.type === id)).length;
+  return table(['Effect', 'Details', 'Techniques'], es.map((e) => [
+    link(effectUrl(e.id), e.data.title),
+    effectText(e.body).split(/\n\s*\n/).map((p) => marked.parseInline(p) as string).join('<br /><br />'),
+    String(uses(e.id) || ''),
+  ]));
+}
+
 function showBodyShapes(ctx: AskContext) {
   const n = (v?: number | null) => esc(v ?? '');
   const count = (id: string) => ctx.monsters.filter((m) => m.data.body_shape.some((b) => slugify(b) === id)).length;
@@ -254,6 +275,7 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'conditions': return showConditions(ctx, a);
     case 'types': return showTypes(ctx, a);
     case 'body_shapes': return showBodyShapes(ctx);
+    case 'effects': return showEffects(ctx, a);
     case 'files': return showFiles(ctx, a);
     case 'source_counts': return sourceCounts(ctx, a);
     case 'monster_maths': return monsterMaths(ctx);

@@ -1,10 +1,9 @@
 ---
 title: Sacrifice
+for_techniques: true
 ---
 
-`sacrifice x` The user loses all of their HP, and the target takes damage equal to the user's HP loss \* x. <a href="Undertaker" class="wikilink" title="Undertaker">Undertaker</a> spends all of the user’s current HP to do that much damage; currently the only technique to use this effect.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`sacrifice x` The user loses all of their HP, and the target takes damage equal to the user's HP loss \* x. <a href="Undertaker" class="wikilink" title="Undertaker">Undertaker</a> spends all of the user’s current HP to do that much damage; <a href="Implosion" class="wikilink" title="Implosion">Implosion</a> does the same.
 
 ## In the game's code
 

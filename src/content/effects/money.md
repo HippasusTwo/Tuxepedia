@@ -1,10 +1,9 @@
 ---
 title: Money
+for_techniques: true
 ---
 
 `money` On a hit, gain dollars equal to the HP damage done. On a miss, user loses HP equal to the damage that would have been done. <a href="Gold_Digger" class="wikilink" title="Gold Digger">Gold Digger</a> is currently the only technique to use this effect.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

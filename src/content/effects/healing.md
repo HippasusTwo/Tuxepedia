@@ -1,10 +1,9 @@
 ---
 title: Healing
+for_techniques: true
 ---
 
-`healing` Heal the user an amount equal to (the technique's "healing power" value \* (7 + user's level)). For example, <a href="Gourmet" class="wikilink" title="Gourmet">Gourmet</a> has healing power 3.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`healing` Heal the user an amount equal to (7 + (user's level \* the technique's "healing power" value)). For example, <a href="Gourmet" class="wikilink" title="Gourmet">Gourmet</a> has healing power 3.
 
 ## In the game's code
 

@@ -852,6 +852,11 @@ collections:
     - name: title
       label: Name
       widget: string
+    - name: for_techniques
+      label: Technique effect
+      hint: Listed in the table of effects on the Techniques page. Its Details are this page's text before "In the game's code".
+      widget: boolean
+      required: false
     - name: txmn_id
       label: TXMN ID
       widget: number

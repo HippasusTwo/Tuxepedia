@@ -1,10 +1,9 @@
 ---
 title: Remove
+for_techniques: true
 ---
 
-`remove x, y` Remove y condition from x (own monster, enemy monster or both). Can indicate a single condition or multiple, or use "positive", "negative" or "all". <a href="Feint" class="wikilink" title="Feint">Feint</a> removes positive conditions from the enemy.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`remove x, y` Remove y condition from x (own monster, enemy monster or both). Can indicate a single condition, or use "positive", "negative" or "all". <a href="Feint" class="wikilink" title="Feint">Feint</a> removes positive conditions from the enemy.
 
 ## In the game's code
 

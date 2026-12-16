@@ -1,10 +1,9 @@
 ---
 title: Multiattack
+for_techniques: true
 ---
 
-`multiattack x` Make a number of attacks equal to x. For example, <a href="Leaf_Barrage" class="wikilink" title="Leaf Barrage">Leaf Barrage</a> attempts two hits.
-
-*From [Techniques](../../pages/techniques/#Effects).*
+`multiattack x` Make up to x attacks, stopping at the first miss. For example, <a href="Leaf_Barrage" class="wikilink" title="Leaf Barrage">Leaf Barrage</a> attempts two hits.
 
 ## In the game's code
 

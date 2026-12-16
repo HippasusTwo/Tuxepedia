@@ -19,8 +19,8 @@ effects:
   parameters:
   - enemy_monster
   - '2'
-  - melee
-  - special
+  - range
+  - melee:special
 recharge: 3
 animation_target: User
 tags:

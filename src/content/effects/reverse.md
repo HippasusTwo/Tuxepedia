@@ -1,10 +1,9 @@
 ---
 title: Reverse
+for_techniques: true
 ---
 
 `reverse x` Change x's element back to its original element after it has been switched. X can be the player's monster, the opponent's monster, both, etc. <a href="Neutralize" class="wikilink" title="Neutralize">Neutralize</a> reverses type changes for every creature on the field, if they have been `switch`ed, and is currently the only technique to use the reverse effect.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

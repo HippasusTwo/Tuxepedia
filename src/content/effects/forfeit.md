@@ -1,5 +1,6 @@
 ---
 title: Forfeit
+for_techniques: true
 ---
 
 ## In the game's code

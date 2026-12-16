@@ -20,8 +20,8 @@ effects:
   parameters:
   - enemy_monster
   - '2'
-  - ranged
-  - special
+  - range
+  - ranged:special
 potency: 1.0
 recharge: 3
 animation_target: User

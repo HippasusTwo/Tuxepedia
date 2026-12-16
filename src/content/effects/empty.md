@@ -1,10 +1,9 @@
 ---
 title: Empty
+for_techniques: true
 ---
 
 `empty` The technique does nothing, by design. <a href="Wiggle" class="wikilink" title="Wiggle">Wiggle</a> is the only example so far.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

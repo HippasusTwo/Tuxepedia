@@ -1,10 +1,9 @@
 ---
 title: Splash
+for_techniques: true
 ---
 
 `splash x` If the attack misses, do damage divided by x (always 8 in the conditions implemented so far). <a href="Surf" class="wikilink" title="Surf">Surf</a> is such an example.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

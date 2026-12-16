@@ -309,7 +309,7 @@ def _fmt(v) -> str:
 
 def effect_text(e: dict) -> str:
     p = e.get("parameters") or []
-    return e["type"] + (" " + " ".join(p) if p else "")
+    return e["type"] + (" " + " ".join(str(x) for x in p) if p else "")
 
 
 WHO = {"own_monster": "user", "enemy_monster": "target", "own_team": "user's team", "enemy_team": "target's team"}

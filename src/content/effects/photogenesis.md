@@ -1,10 +1,9 @@
 ---
 title: Photogenesis
+for_techniques: true
 ---
 
 `photogenesis x, y, z` Heals the user based on time of day. The entry specifies the start hour (x), peak hour (y, when healing is greatest) and end hour (z). Healing is skipped if the user is indoors, the technique misses, or the user is at full health. <a href="Solar_Synthesis" class="wikilink" title="Solar Synthesis">Solar Synthesis</a> heals the user via `photogenesis 6,12,18`.
-
-*From [Techniques](../../pages/techniques/#Effects).*
 
 ## In the game's code
 

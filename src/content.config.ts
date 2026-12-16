@@ -332,7 +332,9 @@ const body_shapes = page('body_shapes', {
   armour_multiplier: z.number().nullish(), dodge_multiplier: z.number().nullish(),
 });
 const environments = page('environments', { first_url: z.string().nullish(), ...credits });
-const effects = page('effects', { txmn_id: z.number().nullish() });
+// for_techniques: listed in the table of technique effects (<x-ask query="effects">), whose
+// Details column is the page's text before its "In the game's code" section.
+const effects = page('effects', { txmn_id: z.number().nullish(), for_techniques: z.boolean().nullish() });
 // Every other wiki article (Game Bible, guides, lore…): free-form Markdown.
 const pages = page('pages', {
   // Where the page sits in the site's topics (src/lib/sections.ts): e.g. world / settlements.
