@@ -21,6 +21,13 @@ effects:
   - own_monster
   - '0.2'
 - type: damage
+target:
+  enemy_monster: true
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 healing_power: 0.2
 potency: 1.0
 recharge: 4

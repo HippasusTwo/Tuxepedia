@@ -10,6 +10,13 @@ accuracy: 0.0
 power: 0.0
 effects:
 - type: empty
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 potency: 0.0
 animation_target: User
 ---

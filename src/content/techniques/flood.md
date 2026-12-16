@@ -19,6 +19,13 @@ effects:
 - type: splash
   parameters:
   - '8'
+target:
+  enemy_monster: false
+  enemy_team: true
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 recharge: 1
 animation_target: Target
 tags:

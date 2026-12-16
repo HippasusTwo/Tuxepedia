@@ -284,6 +284,18 @@ collections:
               { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
               { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
               { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+      - name: target
+        label: Target
+        hint: Who it is aimed at, as in the game. An area attack is aimed at enemy_team.
+        widget: object
+        required: false
+        fields:
+          - { name: enemy_monster, label: enemy_monster, widget: boolean, default: false, required: false }
+          - { name: enemy_team, label: enemy_team, widget: boolean, default: false, required: false }
+          - { name: enemy_trainer, label: enemy_trainer, widget: boolean, default: false, required: false }
+          - { name: own_monster, label: own_monster, widget: boolean, default: false, required: false }
+          - { name: own_team, label: own_team, widget: boolean, default: false, required: false }
+          - { name: own_trainer, label: own_trainer, widget: boolean, default: false, required: false }
       - { name: healing_power, label: Healing power, hint: 0.0 to 3.0, widget: number, value_type: float, required: false }
       - { name: potency, label: Potency, hint: 0 to 1 (0.3 = 30%), widget: number, value_type: float, min: 0, max: 1, required: false }
       - { name: recharge, label: Recharge, widget: number, value_type: int, required: false }

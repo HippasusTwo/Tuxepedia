@@ -22,6 +22,13 @@ effects:
 - type: healing
   parameters:
   - own_monster
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 healing_power: 0.5
 potency: 1.0
 recharge: 2

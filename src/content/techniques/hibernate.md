@@ -23,6 +23,13 @@ effects:
   parameters:
   - own_monster
   - '0.66'
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 potency: 1.0
 recharge: 3
 animation_target: User

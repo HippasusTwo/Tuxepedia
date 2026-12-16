@@ -19,6 +19,13 @@ effects:
   parameters:
   - own_monster
   - '0.5'
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 recharge: 3
 animation_target: User
 tags:

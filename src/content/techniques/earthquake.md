@@ -17,6 +17,13 @@ accuracy: 0.7
 power: 2.9
 effects:
 - type: damage
+target:
+  enemy_monster: false
+  enemy_team: true
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 recharge: 2
 animation_target: Target
 tags:

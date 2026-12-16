@@ -23,6 +23,13 @@ effects:
   parameters:
   - festering
   - own_team:enemy_team
+target:
+  enemy_monster: false
+  enemy_team: true
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 potency: 0.8
 recharge: 2
 animation_target: Both

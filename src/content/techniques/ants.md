@@ -19,6 +19,13 @@ effects:
   parameters:
   - enemy_monster
   - earth
+target:
+  enemy_monster: true
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 potency: 1.0
 recharge: 4
 animation_target: Target

@@ -21,6 +21,13 @@ effects:
   - '6'
   - '12'
   - '18'
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 healing_power: 2
 potency: 1.0
 recharge: 2

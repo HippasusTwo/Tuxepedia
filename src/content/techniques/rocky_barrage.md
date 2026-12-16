@@ -17,6 +17,13 @@ effects:
 - type: multiattack
   parameters:
   - '3'
+target:
+  enemy_monster: true
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 recharge: 3
 animation_target: Target
 tags:

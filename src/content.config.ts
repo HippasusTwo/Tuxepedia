@@ -153,6 +153,11 @@ const techniques = defineCollection({
     stat_modifiers: z.preprocess((v) => Object.fromEntries(Object.entries((v ?? {}) as Record<string, any>)
       .filter(([, m]) => m && Object.values(m).some((x) => x != null && x !== ''))),
     z.record(z.string(), statModifier)),
+    // Who it is aimed at (game: target): an area attack is aimed at enemy_team.
+    target: z.object({
+      enemy_monster: z.boolean().nullish(), enemy_team: z.boolean().nullish(), enemy_trainer: z.boolean().nullish(),
+      own_monster: z.boolean().nullish(), own_team: z.boolean().nullish(), own_trainer: z.boolean().nullish(),
+    }).nullish(),
     healing_power: z.number().nullish(),
     potency: z.number().nullish(),
     recharge: z.number().nullish(),

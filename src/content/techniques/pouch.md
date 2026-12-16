@@ -22,6 +22,13 @@ effects:
   - '0'
   - sort
   - damage
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 potency: 1.0
 recharge: 2
 tags:

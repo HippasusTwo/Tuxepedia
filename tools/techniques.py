@@ -16,13 +16,20 @@ as rules, and the wiki now does too, with the game's field names:
                   `give` effects aimed at own_* or enemy_* monsters.
   conditions      when it can be used: {type, parameters, operator: is | not}
   stat_modifiers  for `statchange`: {stat: {step: 1}} (or value/operation/...)
+  target          who it is aimed at, the game's six switches: enemy_monster,
+                  enemy_team, enemy_trainer, own_monster, own_team, own_trainer.
+                  An area attack is one aimed at enemy_team (the old "Is area").
 
 Commands (GAME is a checkout of the Tuxemon repository, default ../Tuxemon):
 
-    python tools/techniques.py convert [--game GAME]
+    python tools/techniques.py convert [--game GAME] [--before DIR]
         Rewrite technique pages still in the old format. Techniques the game has
-        take the game's effects; the rest are converted by hand (WIKI_ONLY below)
-        or, failing that, from their phrases.
+        take the game's effects and target; the rest are converted by hand
+        (WIKI_ONLY below) or, failing that, from their phrases. Pages already
+        converted but without a target get one. With --before (a copy of the
+        pages in the old format), where the old fields said something the game
+        doesn't (a condition, an area attack, who is healed), the old value is
+        kept on the page as a needs_fixing note.
 
     python tools/techniques.py add [--game GAME]
         Make a page for each game technique the wiki doesn't have yet, from the
@@ -51,64 +58,70 @@ RENAMED = {"wall_of_fire": "wall_fire"}
 # Game status slugs whose condition page isn't the slug with its underscores removed.
 STATUS_ALIASES = {"poison": "poisoned", "recover": "recovering", "spyderbite": "spyder_bite"}
 
+TARGET_KEYS = ("enemy_monster", "enemy_team", "enemy_trainer", "own_monster", "own_team", "own_trainer")
+
+
+def target_of(*aimed: str) -> dict:
+    return {k: k in aimed for k in TARGET_KEYS}
+
 # Techniques the game doesn't have (proposals), converted by hand from the old
 # Effects / User Condition / Target Condition fields and the page text.
 WIKI_ONLY: dict[str, dict] = {
-    "body_swap": {"effects": []},          # unfinished: the page lists three ideas
-    "charge": {"effects": [
+    "body_swap": {"target": target_of("enemy_monster"), "effects": []},          # unfinished: the page lists three ideas
+    "charge": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"},
         {"type": "give", "parameters": ["charging", "own_monster"]}]},
     "cheat": {"effects": []},              # "a random buff to a random target": no game effect does this
-    "earth_charge": {"effects": [
+    "earth_charge": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"},
         {"type": "give", "parameters": ["charging", "own_monster"]}]},
-    "fey_light": {"effects": [
+    "fey_light": {"target": target_of("enemy_monster"), "effects": [
         {"type": "damage"},
         {"type": "give", "parameters": ["lifeleech", "enemy_monster"]}]},
-    "glowing_punch": {"effects": [{"type": "damage"}]},
-    "heavy_metal": {"effects": [
+    "glowing_punch": {"target": target_of("enemy_monster"), "effects": [{"type": "damage"}]},
+    "heavy_metal": {"target": target_of("enemy_monster"), "effects": [
         {"type": "damage"},
         {"type": "remove", "parameters": ["all", "own_monster:enemy_monster"]}]},
     "lie": {"effects": []},                # "a random negative condition to a random target"
-    "neuroshock": {"effects": [
+    "neuroshock": {"target": target_of("enemy_monster"), "effects": [
         {"type": "damage"},
         {"type": "give", "parameters": ["confused", "enemy_monster"]}]},
-    "nursery_song": {"effects": [
+    "nursery_song": {"target": target_of("enemy_monster"), "effects": [
         {"type": "give", "parameters": ["noddingoff", "enemy_monster"]}]},
-    "poison_gas": {"effects": [
+    "poison_gas": {"target": target_of("enemy_monster"), "effects": [
         {"type": "damage"},
         {"type": "give", "parameters": ["poison", "enemy_monster"]}]},
-    "poisonous": {"effects": [
+    "poisonous": {"target": target_of("own_monster"), "effects": [
         {"type": "reverse", "parameters": ["own_monster"]},
         {"type": "remove", "parameters": ["poison", "own_monster"]},
         {"type": "give", "parameters": ["elementalshield", "own_monster"]}]},
-    "psychic_puppets": {"effects": [
+    "psychic_puppets": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"}]},
-    "shade_shield": {"effects": [
+    "shade_shield": {"target": target_of("own_monster"), "effects": [
         {"type": "give", "parameters": ["elementalshield", "own_monster"]}]},
-    "shadow_sphere": {"effects": [{"type": "damage"}]},
-    "siren": {"effects": [{"type": "sacrifice", "parameters": ["1"]}]},
-    "spread_disease": {"effects": [
+    "shadow_sphere": {"target": target_of("enemy_monster"), "effects": [{"type": "damage"}]},
+    "siren": {"target": target_of("enemy_monster"), "effects": [{"type": "sacrifice", "parameters": ["1"]}]},
+    "spread_disease": {"target": target_of("enemy_monster"), "effects": [
         {"type": "damage"},
         {"type": "give", "parameters": ["festering", "enemy_monster"]}]},
-    "summon_fire_spirits": {"effects": [
+    "summon_fire_spirits": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"}]},
-    "summon_ice_spirits": {"effects": [
+    "summon_ice_spirits": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"},
         {"type": "give", "parameters": ["slow", "enemy_monster"]}]},
-    "summon_shadows": {"effects": [
+    "summon_shadows": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["2"]},
         {"type": "damage"}]},
-    "summon_water_spirits": {"effects": [
+    "summon_water_spirits": {"target": target_of("enemy_monster"), "effects": [
         {"type": "foresight", "parameters": ["3"]},
         {"type": "damage"},
         {"type": "give", "parameters": ["stuck", "enemy_monster"]}]},
-    "wind_leaf_blade": {"effects": [{"type": "damage"}]},
+    "wind_leaf_blade": {"target": target_of("enemy_monster"), "effects": [{"type": "damage"}]},
 }
 
 OLD_FIELDS = ("user_condition", "target_condition", "is_area")
@@ -207,6 +220,8 @@ def game_fields(g: dict) -> dict:
         out["conditions"] = conds
     if g.get("stat_modifiers"):
         out["stat_modifiers"] = g["stat_modifiers"]
+    if g.get("target"):
+        out["target"] = {k: bool(g["target"].get(k)) for k in TARGET_KEYS}
     return out
 
 
@@ -258,16 +273,63 @@ def place(fm: dict, new: dict) -> dict:
     return out
 
 
-def convert(game: Path) -> int:
+def old_notes(old: dict, g: dict) -> list[str]:
+    """What the old wiki fields said that the game's data doesn't, as needs_fixing notes."""
+    notes = []
+    new = game_fields(g)
+    given = gives(new["effects"])
+    for c in old.get("user_condition") or []:
+        if not any(s == status_slug(c) and w.startswith("user") for s, w in given):
+            notes.append(f"Old wiki User Condition: {c}. The game doesn't give it to the user.")
+    for c in old.get("target_condition") or []:
+        if not any(s == status_slug(c) and w.startswith("target") for s, w in given):
+            notes.append(f"Old wiki Target Condition: {c}. The game doesn't give it to the target.")
+    phrases = [str(p).strip().lower() for p in old.get("effects") or []]
+    area = str(old.get("is_area")) == "True" or any(p in ("area", "areas") for p in phrases)
+    team = bool(new.get("target", {}).get("enemy_team"))
+    if area != team:
+        aimed = ", ".join(k for k, v in new.get("target", {}).items() if v) or "nothing"
+        notes.append(f"Old wiki: {'an area attack' if area else 'not an area attack'}. The game targets {aimed}.")
+    healing = {e["parameters"][0] for e in new["effects"] if e["type"] == "healing" and e.get("parameters")}
+    if "healing target" in phrases and "enemy_monster" not in healing:
+        notes.append(f"Old wiki Effects: healing target. The game heals {', '.join(sorted(healing)) or 'its targets'}.")
+    return notes
+
+
+def add_target(fm: dict, target: dict) -> dict:
+    """fm with target after the effect fields."""
+    keys = [k for k in fm if k != "target"]
+    anchor = next(k for k in ("stat_modifiers", "conditions", "effects") if k in keys)
+    out: dict = {}
+    for k in keys:
+        out[k] = fm[k]
+        if k == anchor:
+            out["target"] = target
+    return out
+
+
+def convert(game: Path, before: Path | None = None) -> int:
     techs, _ = load_game(game)
     unread = []
     n = 0
     for path in sorted(TECH.glob("*.md")):
         fm, body = read_page(path)
-        if not is_old(fm) and "effects" in fm:
-            continue
         pid = path.stem
         g = techs.get(RENAMED.get(pid, pid))
+        if before and g and (before / path.name).exists():
+            old = read_page(before / path.name)[0]
+            have = {x.get("issue") for x in fm.get("needs_fixing") or []}
+            notes = [x for x in old_notes(old, g) if x not in have]
+            if notes:
+                fm["needs_fixing"] = (fm.get("needs_fixing") or []) + [{"issue": x} for x in notes]
+                write_page(path, fm, body)
+                n += 1
+        if not is_old(fm) and "effects" in fm:
+            target = game_fields(g).get("target") if g else (WIKI_ONLY.get(pid) or {}).get("target")
+            if target and fm.get("target") != target:
+                write_page(path, add_target(fm, target), body)
+                n += 1
+            continue
         if g:
             new = game_fields(g)
         elif pid in WIKI_ONLY:
@@ -367,6 +429,9 @@ def compare(pid: str, fm: dict, g: dict, po: dict) -> list[tuple[str, str, str]]
     if (fm.get("conditions") or []) != new.get("conditions", []):
         d("conditions", [effect_text(c) + f" ({c.get('operator')})" for c in fm.get("conditions") or []],
           [effect_text(c) + f" ({c['operator']})" for c in new.get("conditions", [])])
+    if (fm.get("target") or {}) != new.get("target", {}):
+        d("target", ", ".join(k for k, v in (fm.get("target") or {}).items() if v),
+          ", ".join(k for k, v in new.get("target", {}).items() if v))
     if (fm.get("stat_modifiers") or {}) != new.get("stat_modifiers", {}):
         d("stat_modifiers", str(fm.get("stat_modifiers") or ""), str(new.get("stat_modifiers") or ""))
     return diffs
@@ -509,10 +574,10 @@ def main() -> int:
     ap.add_argument("command", choices=["convert", "add", "report"])
     ap.add_argument("--game", type=Path, default=ROOT.parent / "Tuxemon", help="Tuxemon repository checkout")
     ap.add_argument("--out", type=Path, default=ROOT / "tools" / "technique-report.md")
-    ap.add_argument("--before", type=Path, help="report: a copy of src/content/techniques from before `convert`")
+    ap.add_argument("--before", type=Path, help="a copy of src/content/techniques from before `convert`")
     a = ap.parse_args()
     if a.command == "convert":
-        return convert(a.game)
+        return convert(a.game, a.before)
     if a.command == "add":
         return add(a.game)
     return report(a.game, a.out, a.before)

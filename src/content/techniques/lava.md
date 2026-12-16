@@ -21,6 +21,13 @@ effects:
   parameters:
   - burn
   - own_team:enemy_team
+target:
+  enemy_monster: false
+  enemy_team: true
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 potency: 1.0
 recharge: 2
 animation_target: Target

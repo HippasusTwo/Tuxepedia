@@ -23,6 +23,13 @@ effects:
   parameters:
   - burn
   - enemy_monster
+target:
+  enemy_monster: true
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: false
+  own_team: false
+  own_trainer: false
 healing_power: 0
 potency: 0.5
 recharge: 4

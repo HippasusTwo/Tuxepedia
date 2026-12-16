@@ -16,6 +16,13 @@ speed: Extremely Fast
 accuracy: 1.0
 effects:
 - type: empty
+target:
+  enemy_monster: false
+  enemy_team: false
+  enemy_trainer: false
+  own_monster: true
+  own_team: false
+  own_trainer: false
 recharge: 1
 animation_target: User
 tags:
