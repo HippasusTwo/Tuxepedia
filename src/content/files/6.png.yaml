@@ -1,18 +1,31 @@
 file: /files/6.png
 illustrates:
-  environments:
-  - ice
+  monsters: []
+  items: []
+  item_variants: []
+  techniques: []
+  trainers: []
+  characters: []
+  conditions: []
+  types:
+    - frost
+  body_shapes: []
+  environments: []
+  pages: []
 kinds:
-- Main Sprite
+  - Main Sprite
 sizes:
-- 12px
+  - 12px
 status: main
+variant: false
 credits:
-- Superpowers Asset Packs
+  - Superpowers Asset Packs
 license: CC-BY-SA-3.0
+description: ''
+other_categories: []
+uploader: ShadowApex
+uploaded: 2016-07-29T02:13:15Z
 mime: image/png
 bytes: 3018
 width: 12
 height: 11
-uploader: ShadowApex
-uploaded: '2016-07-29T02:13:15Z'
