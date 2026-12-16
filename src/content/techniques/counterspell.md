@@ -20,7 +20,7 @@ effects:
   - enemy_monster
   - '2'
   - range
-  - melee:special
+  - melee:touch:special
 recharge: 3
 animation_target: User
 tags:
