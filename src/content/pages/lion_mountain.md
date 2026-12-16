@@ -21,7 +21,7 @@ wiki_title: Lion Mountain
 
 ### <a href="Crystal_Town" class="wikilink" title="Crystal Town">Crystal Town</a> from Lion Mountain (low)
 
-### <a href="Park" class="wikilink" title="Park">Park</a> from Lion Mountain (low)
+### <a href="Pepper_Park" class="wikilink" title="Pepper Park">Pepper Park</a> from Lion Mountain (low)
 
 ### <a href="Obsidian_Town" class="wikilink" title="Obsidian Town">Obsidian Town</a> from Lion Mountain (high)
 
