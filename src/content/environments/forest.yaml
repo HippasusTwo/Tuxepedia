@@ -1,0 +1,5 @@
+title: Forest
+game_slug: forest
+background: gfx/ui/combat/forest_background.png
+island_sheet: gfx/ui/island_sheet/woodland_island_sheet.png
+unused: true

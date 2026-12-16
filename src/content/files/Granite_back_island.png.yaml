@@ -1,6 +1,6 @@
 file: /files/Granite back island.png
 illustrates:
-  environments:
+  island_sheets:
   - granite
 kinds:
 - Back Island

@@ -1,6 +1,6 @@
 file: /files/Ice back island.png
 illustrates:
-  environments:
+  island_sheets:
   - ice
 kinds:
 - Back Island

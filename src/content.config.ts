@@ -349,7 +349,9 @@ const body_shapes = page('body_shapes', {
   melee_multiplier: z.number().nullish(), ranged_multiplier: z.number().nullish(),
   armour_multiplier: z.number().nullish(), dodge_multiplier: z.number().nullish(),
 });
-const environments = page('environments', { first_url: z.string().nullish(), ...credits });
+// Island sheets: the islands under the monsters in a battle (the wiki's Template:Environment; in the
+// game, gfx/ui/island_sheet/<name>_island_sheet.png). Files: kind Front Island / Back Island, 96px.
+const island_sheets = page('island_sheets', { first_url: z.string().nullish(), ...credits });
 // for_techniques: listed in the table of technique effects (<x-ask query="effects">), whose
 // Details column is the page's text before its "In the game's code" section.
 const effects = page('effects', { txmn_id: z.number().nullish(), for_techniques: z.boolean().nullish() });
@@ -378,6 +380,30 @@ const redirects = defineCollection({
     to_slug: z.string(),
     section: z.string().nullish(),
     generated: z.string().nullish(),   // a page the site makes itself, e.g. "completed/"
+  }),
+});
+
+// Environments: the game's mods/tuxemon/db/environment/<slug>.yaml, the background and
+// islands a battle is fought on. Listed on /environments/ (or <x-ask query="environments">).
+// Pictures are files that illustrate the environment, of kind Background (size 256px for the game's current ones, 280px for the wiki's older ones),
+// Island 1 (the back island, left half of the game's island sheet)
+// or Island 2 (the front island, right half). The file name is the id; it is the game_slug
+// unless another page already has that name (desert_environment for "desert").
+const environments = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/environments', generateId: ({ entry }) => entry.replace(/\.yaml$/, '') }),
+  schema: z.object({
+    title: z.string(),
+    game_slug: z.coerce.string(),           // the game's slug, as set_environment takes it
+    background: z.string().nullish(),       // the game's file: gfx/ui/combat/…
+    island_sheet: z.string().nullish(),     // the game's file: gfx/ui/island_sheet/…
+    menu: z.string().nullish(),             // the game's combat menu, when not the usual one (MainParkMenuState)
+    unused: z.boolean().nullish(),          // no map in the game sets it
+    description: z.string().nullish(),
+    needs_fixing: z.array(z.object({
+      issue: z.string(),
+      file: z.string().nullish(),
+      conflicts_with: z.string().nullish(),
+    })).default([]),
   }),
 });
 
@@ -415,6 +441,6 @@ const files = defineCollection({
 
 export const collections = {
   monsters, techniques, contributors, conditions, items,
-  trainers, characters, types, body_shapes, environments, effects,
-  pages, category_pages, redirects, files,
+  trainers, characters, types, body_shapes, island_sheets, effects,
+  environments, pages, category_pages, redirects, files,
 };

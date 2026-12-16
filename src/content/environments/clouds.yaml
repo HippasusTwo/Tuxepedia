@@ -1,0 +1,5 @@
+title: Clouds
+game_slug: clouds
+background: gfx/ui/combat/clouds_background.png
+island_sheet: gfx/ui/island_sheet/sky_island_sheet.png
+unused: true

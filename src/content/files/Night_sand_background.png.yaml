@@ -1,7 +1,11 @@
 file: /files/Night sand background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_sand
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

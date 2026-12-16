@@ -1,7 +1,12 @@
 file: /files/Night cliff background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_cliff
+  - night_park
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

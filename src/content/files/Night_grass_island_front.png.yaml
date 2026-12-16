@@ -1,10 +1,17 @@
 file: /files/Night grass island front.png
 illustrates:
+  island_sheets:
+  - night_grass_island_sheet
   environments:
+  - night_cliff
   - night_grass
+  - night_plain
+  - night_valley
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

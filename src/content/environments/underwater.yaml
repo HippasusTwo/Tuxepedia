@@ -1,0 +1,5 @@
+title: Underwater
+game_slug: underwater
+background: gfx/ui/combat/underwater_background.png
+island_sheet: gfx/ui/island_sheet/big_blue_island_sheet.png
+unused: true

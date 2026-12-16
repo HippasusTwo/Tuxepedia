@@ -1,10 +1,19 @@
 file: /files/Sand front island.png
 illustrates:
+  island_sheets:
+  - sand_island_sheet
   environments:
+  - beach
+  - desert_environment
+  - night_beach
+  - night_desert
+  - night_sand
   - sand
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

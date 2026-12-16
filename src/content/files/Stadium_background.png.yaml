@@ -1,7 +1,11 @@
 file: /files/Stadium background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - stadium
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

@@ -1,7 +1,11 @@
 file: /files/Night snowplain background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_snowplain
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

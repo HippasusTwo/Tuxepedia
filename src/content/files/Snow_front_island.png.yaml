@@ -1,10 +1,17 @@
 file: /files/Snow front island.png
 illustrates:
+  island_sheets:
+  - snow_island_sheet
   environments:
+  - night_snow
+  - night_snowplain
   - snow
+  - snowplain
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

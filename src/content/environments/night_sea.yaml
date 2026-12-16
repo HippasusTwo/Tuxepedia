@@ -1,0 +1,5 @@
+title: Night Sea
+game_slug: night_sea
+background: gfx/ui/combat/night_sea_background.png
+island_sheet: gfx/ui/island_sheet/water_island_sheet.png
+unused: true

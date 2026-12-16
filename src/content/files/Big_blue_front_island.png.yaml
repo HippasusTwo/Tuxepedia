@@ -1,9 +1,12 @@
 file: /files/Big blue front island.png
 illustrates:
-  environments:
+  island_sheets:
   - big_blue
+  environments:
+  - underwater
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

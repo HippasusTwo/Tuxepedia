@@ -185,10 +185,12 @@ export async function pageIndex() {
   for (const i of await getCollection('items')) idx.set(i.id, { title: i.data.title, href: itemUrl(i.id) });
   const more: [Parameters<typeof getCollection>[0], (id: string) => string][] = [
     ['trainers', trainerUrl], ['characters', characterUrl], ['types', typeUrl], ['body_shapes', bodyShapeUrl],
-    ['environments', environmentUrl], ['effects', effectUrl],
+    ['island_sheets', islandSheetUrl], ['effects', effectUrl],
   ];
   for (const [c, f] of more) for (const e of await getCollection(c) as any[]) idx.set(e.id, { title: e.data.title, href: f(e.id) });
   for (const p of await getCollection('pages')) if (!idx.has(p.id)) idx.set(p.id, { title: p.data.title, href: articleHref(p) });
+  // Environments: their row on the list of environments.
+  for (const e of await getCollection('environments')) if (!idx.has(e.id)) idx.set(e.id, { title: `${e.data.title} (environment)`, href: environmentUrl(e.id) });
   // Variants of family items ("TM: Acid", "Fire Mantle") and monster forms ("Delichick (Eastern)"): their row.
   // (Imported here, not at the top: those modules import this one.)
   const { allVariants } = await import('./variants');
@@ -218,7 +220,7 @@ export async function allContributors(): Promise<Contributor[]> {
 // File kinds shown in a contributor's "Sprites" gallery (as on Template:Contributor).
 const SPRITE_CATEGORIES = new Set(['Menu Sprite', 'Menu Sprite 1', 'Menu Sprite 2', 'Back Sprite', 'Main Sprite',
   'Front Sprite', 'Other Sprite', 'Technique Animation', 'Face Sprite 1', 'Face Sprite 2', 'Front Island',
-  'Back Island', 'Tilesheet']);
+  'Back Island', 'Island 1', 'Island 2', 'Background', 'Tilesheet']);
 
 export type CreditedPage = { title: string; href: string; kind: string; complete: boolean; explanation?: string | null };
 export type CreditedFile = { file: string; name: string; categories: string[]; page: string };
@@ -247,7 +249,7 @@ export async function creditIndex() {
   });
   const credited: [Parameters<typeof getCollection>[0], string, (id: string) => string][] = [
     ['trainers', 'Trainer', trainerUrl], ['characters', 'Character', characterUrl],
-    ['environments', 'Environment', environmentUrl],
+    ['island_sheets', 'Island sheet', islandSheetUrl],
   ];
   for (const [c, kind, f] of credited) {
     for (const e of await getCollection(c) as any[]) for (const n of e.data.sources ?? []) addPage(n, {
@@ -337,7 +339,9 @@ export const trainerUrl = (id: string) => url(`/trainers/${id}/`);
 export const characterUrl = (id: string) => url(`/characters/${id}/`);
 export const typeUrl = (id: string) => url(`/types/${id}/`);
 export const bodyShapeUrl = (id: string) => url(`/body-shapes/${id}/`);
-export const environmentUrl = (id: string) => url(`/environments/${id}/`);
+/** Environments have no page of their own: each is a row on the list of environments. */
+export const environmentUrl = (id: string) => url(`/environments/#${id}`);
+export const islandSheetUrl = (id: string) => url(`/island-sheets/${id}/`);
 export const effectUrl = (id: string) => url(`/effects/${id}/`);
 
 type Collection = Parameters<typeof getCollection>[0];
@@ -392,7 +396,7 @@ export const stripCategoryTags = (html: string) =>
 const TAGGABLE: [Collection, (id: string) => string][] = [
   ['monsters', monsterUrl], ['techniques', techniqueUrl], ['items', itemUrl], ['conditions', conditionUrl],
   ['trainers', trainerUrl], ['characters', characterUrl], ['types', typeUrl], ['body_shapes', bodyShapeUrl],
-  ['environments', environmentUrl], ['effects', effectUrl], ['contributors', contributorUrl],
+  ['island_sheets', islandSheetUrl], ['effects', effectUrl], ['contributors', contributorUrl],
 ];
 let _tagged: { title: string; href: string; categories: string[] }[] | undefined;
 /** Every non-article page with [[Category:X]] tags in its text. */

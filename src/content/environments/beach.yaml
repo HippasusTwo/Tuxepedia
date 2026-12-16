@@ -1,0 +1,8 @@
+title: Beach
+game_slug: beach
+background: gfx/ui/combat/beach_background.png
+island_sheet: gfx/ui/island_sheet/sand_island_sheet.png
+unused: true
+needs_fixing:
+- issue: The game's island sheet (sand_island_sheet.png) no longer matches this picture; upload the game's version
+  file: /files/Sand front island.png

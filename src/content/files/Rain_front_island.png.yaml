@@ -1,6 +1,6 @@
 file: /files/Rain front island.png
 illustrates:
-  environments:
+  island_sheets:
   - rain
 kinds:
 - Front Island

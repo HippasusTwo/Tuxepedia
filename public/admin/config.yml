@@ -828,10 +828,11 @@ collections:
     - name: wiki_title
       widget: hidden
       required: false
-  - name: environments
-    label: Environments
-    label_singular: Environment
-    folder: src/content/environments
+  - name: island_sheets
+    label: Island sheets
+    label_singular: Island sheet
+    description: "The islands under the monsters in a battle (the game's gfx/ui/island_sheet). Which one a battle uses is set by its environment."
+    folder: src/content/island_sheets
     create: true
     extension: md
     format: frontmatter
@@ -868,6 +869,56 @@ collections:
       label: Original wiki title
       widget: hidden
       required: false
+  - name: environments
+    label: Environments
+    label_singular: Environment
+    description: "The game's environments (mods/tuxemon/db/environment), listed under Environments. Pictures are files that illustrate the environment: kind Background, Island 1 (back island) or Island 2 (front island)."
+    folder: src/content/environments
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}} ({{game_slug}})'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: game_slug
+      label: Game slug
+      hint: "The environment's slug in the game, as set_environment takes it (e.g. night_arid). It also names the file, unless another page already has that name: then the file is <slug>_environment (ask a maintainer to rename it)."
+      widget: string
+    - name: background
+      label: Game background file
+      hint: e.g. gfx/ui/combat/arid_background.png
+      widget: string
+      required: false
+    - name: island_sheet
+      label: Game island sheet
+      hint: e.g. gfx/ui/island_sheet/dried_mud_island_sheet.png. The left half is the back island (Island 1), the right half the front island (Island 2).
+      widget: string
+      required: false
+    - name: menu
+      label: Game combat menu
+      hint: Only when it isn't the usual one, e.g. MainParkMenuState
+      widget: string
+      required: false
+    - name: unused
+      label: Unused
+      hint: No map in the game sets this environment
+      widget: boolean
+      required: false
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: needs_fixing
+      label: Needs fixing
+      hint: Delete an entry once it's sorted.
+      widget: list
+      required: false
+      summary: '{{fields.issue}}'
+      fields: *id004
   - name: effects
     label: Effects
     label_singular: Effect
@@ -1044,8 +1095,20 @@ collections:
         - title
         multiple: true
         required: false
+      - name: island_sheets
+        label: Island sheets
+        widget: relation
+        collection: island_sheets
+        value_field: '{{slug}}'
+        search_fields:
+        - title
+        display_fields:
+        - title
+        multiple: true
+        required: false
       - name: environments
         label: Environments
+        hint: 'A background or island the game uses for an environment: kind Background, Island 1 (back) or Island 2 (front).'
         widget: relation
         collection: environments
         value_field: '{{slug}}'
@@ -1057,7 +1120,7 @@ collections:
         required: false
       - name: pages
         label: Other pages
-        hint: Places such as Route 1 or Paper Town, Battle Terrain, and any other article.
+        hint: Places such as Route 1 or Paper Town, and any other article.
         widget: relation
         collection: pages
         value_field: '{{slug}}'
@@ -1091,6 +1154,9 @@ collections:
       - Fusion Blank
       - Front Island
       - Back Island
+      - Background
+      - Island 1
+      - Island 2
       - Tilesheet
     - name: sizes
       label: Size
@@ -1116,6 +1182,8 @@ collections:
       - 128px
       - 160px
       - 240px
+      - 256px
+      - 280px
     - name: status
       label: Status
       hint: Main fills the slot on the page; Alternative goes under Variations

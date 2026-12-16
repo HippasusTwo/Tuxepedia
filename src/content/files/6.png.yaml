@@ -10,7 +10,7 @@ illustrates:
   types:
     - frost
   body_shapes: []
-  environments: []
+  island_sheets: []
   pages: []
 kinds:
   - Main Sprite

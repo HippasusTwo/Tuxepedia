@@ -1,9 +1,12 @@
 file: /files/Stadium back island.png
 illustrates:
+  island_sheets:
+  - stadium_island_sheet
   environments:
   - stadium
 kinds:
 - Back Island
+- Island 1
 sizes:
 - 96px
 status: main

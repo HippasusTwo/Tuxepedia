@@ -1,0 +1,5 @@
+title: Night Canyon
+game_slug: night_canyon
+background: gfx/ui/combat/night_canyon_background.png
+island_sheet: gfx/ui/island_sheet/dried_mud_island_sheet.png
+unused: true

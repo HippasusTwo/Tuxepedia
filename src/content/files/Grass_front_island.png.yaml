@@ -1,10 +1,19 @@
 file: /files/Grass front island.png
 illustrates:
+  island_sheets:
+  - grass_island_sheet
   environments:
+  - cliff
   - grass
+  - night_park
+  - park_environment
+  - plain
+  - valley
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

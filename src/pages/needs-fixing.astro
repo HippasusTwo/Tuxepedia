@@ -2,7 +2,7 @@
 // Every unresolved migration problem across the site, as one to-do list.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { monsterUrl, techniqueUrl, itemUrl, conditionUrl, trainerUrl, characterUrl, typeUrl, bodyShapeUrl, environmentUrl, url, filePageFor } from '../lib/wiki';
+import { monsterUrl, techniqueUrl, itemUrl, conditionUrl, trainerUrl, characterUrl, typeUrl, bodyShapeUrl, environmentUrl, islandSheetUrl, url, filePageFor } from '../lib/wiki';
 import { needsFixing } from '../lib/slots';
 
 const sources = [
@@ -14,6 +14,7 @@ const sources = [
   { kind: 'Character', col: 'characters', href: characterUrl },
   { kind: 'Type', col: 'types', href: typeUrl },
   { kind: 'Body shape', col: 'body_shapes', href: bodyShapeUrl },
+  { kind: 'Island sheet', col: 'island_sheets', href: islandSheetUrl },
   { kind: 'Environment', col: 'environments', href: environmentUrl },
 ] as const;
 const rows: { kind: string; title: string; href: string; issue: string; file?: string | null; conflicts?: string | null }[] = [];

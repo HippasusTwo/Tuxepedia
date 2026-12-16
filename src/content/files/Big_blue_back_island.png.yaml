@@ -1,9 +1,12 @@
 file: /files/Big blue back island.png
 illustrates:
-  environments:
+  island_sheets:
   - big_blue
+  environments:
+  - underwater
 kinds:
 - Back Island
+- Island 1
 sizes:
 - 96px
 status: main

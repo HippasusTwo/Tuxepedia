@@ -78,8 +78,9 @@ for path in sorted(FILES.glob("*.yaml")):
 
 # Rename pages whose name differs from what the current rules give their wiki title.
 retitled = []
+# (Not island_sheets: some were renamed after the game's sheets, e.g. grass_island_sheet.)
 for folder in ("monsters", "techniques", "items", "conditions", "contributors", "trainers", "characters",
-               "types", "body_shapes", "environments", "effects"):
+               "types", "body_shapes", "effects"):
     d = ROOT / "src/content" / folder
     for path in sorted(d.glob("*.md")) if d.exists() else []:
         m = re.search(r"^wiki_title:\s*(.+?)\s*$", path.read_text(encoding="utf-8"), re.M)

@@ -1,7 +1,11 @@
 file: /files/Snowplain background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - snowplain
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

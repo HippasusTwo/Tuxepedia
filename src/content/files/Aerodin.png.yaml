@@ -10,7 +10,7 @@ illustrates:
   conditions: []
   types: []
   body_shapes: []
-  environments: []
+  island_sheets: []
   pages: []
 kinds:
   - Front Sprite

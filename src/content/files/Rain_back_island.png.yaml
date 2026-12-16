@@ -1,6 +1,6 @@
 file: /files/Rain back island.png
 illustrates:
-  environments:
+  island_sheets:
   - rain
 kinds:
 - Back Island

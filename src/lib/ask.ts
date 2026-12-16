@@ -6,7 +6,9 @@
 //   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
-//        effects | files | source_counts | monster_maths
+//        effects | environments | files | source_counts | monster_maths
+// environments: the game's environments, each a row (anchor = its id) with its
+//   background and islands. Filter: unused (yes | no).
 // effects: the technique effects (effect pages with for_techniques), with each page's own
 //   text (up to its "In the game's code" section) and how many techniques use it.
 // Filters (monsters): status (complete | incomplete | threat), tag, type, element,
@@ -22,7 +24,7 @@ import { marked } from 'marked';
 import {
   allMonsters, allTechniques, allItems, sorted, allFiles, thumb, call, isComplete, isThreat, setOf,
   monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, effectUrl, slugify, sprite, pick,
-  icon, mainSprite, pct, type Monster, type FileInfo,
+  icon, mainSprite, pct, url, type Monster, type FileInfo,
 } from './wiki';
 
 const esc = (s: unknown) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -30,12 +32,12 @@ const plain = (s?: string | null) => (s ?? '').replace(/<[^>]+>/g, '').replace(/
 
 export type AskContext = Awaited<ReturnType<typeof load>>;
 async function load() {
-  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries, effects] = await Promise.all([
+  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries, effects, environments] = await Promise.all([
     allMonsters(), allTechniques(), allItems(), sorted('trainers'), sorted('conditions'), sorted('types'),
-    sorted('body_shapes'), allFiles(), getCollection('files'), sorted('effects'),
+    sorted('body_shapes'), allFiles(), getCollection('files'), sorted('effects'), sorted('environments'),
   ]);
   const descriptions = new Map(fileEntries.map((f) => [f.id, (f.data.description ?? '').toLowerCase()]));
-  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions, effects };
+  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions, effects, environments };
 }
 let _ctx: Promise<AskContext> | undefined;
 export const askContext = () => (_ctx ??= load());
@@ -206,6 +208,30 @@ function showBodyShapes(ctx: AskContext) {
   ]));
 }
 
+// The game's environments: background, back island (Island 1) and front island (Island 2).
+// The background shown is the game's current 256px one when there is one, else the older 280px one.
+function showEnvironments(ctx: AskContext, a: Record<string, string>) {
+  const ts = (ctx.environments as CollectionEntry<'environments'>[])
+    .filter((t) => (a.unused === 'yes' ? t.data.unused : a.unused === 'no' ? !t.data.unused : true));
+  if (a.format === 'count') return String(ts.length);
+  if (!ts.length) return none();
+  const pic = (t: CollectionEntry<'environments'>, slot: string, alt: string) => {
+    const src = slot === 'background' ? pick(t, 'background-256px', 'background') : pick(t, slot);
+    return src ? `<img class="px" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" />` : '<span class="missing">Missing</span>';
+  };
+  const rows = ts.map((t) => {
+    const edit = url(`/admin/#/collections/environments/entries/${t.id}`);
+    const fix = t.data.needs_fixing.length ? `<br /><small class="missing">${t.data.needs_fixing.map((n) => esc(n.issue)).join('<br />')}</small>` : '';
+    return `<tr id="${esc(t.id)}"><td><strong>${esc(t.data.title)}</strong><br /><code>${esc(t.data.game_slug)}</code>`
+      + (t.data.menu ? `<br /><small>Menu: <code>${esc(t.data.menu)}</code></small>` : '')
+      + (t.data.description ? `<br /><small>${marked.parseInline(t.data.description)}</small>` : '')
+      + `${fix}<br /><small><a href="${esc(edit)}">Edit</a></small></td>`
+      + `<td>${pic(t, 'background', 'Background')}</td><td>${pic(t, 'island-1', 'Island 1')}</td><td>${pic(t, 'island-2', 'Island 2')}</td></tr>`;
+  });
+  return `<div class="ask-scroll"><table class="ask-table cards environments"><thead><tr><th>Environment</th><th>Background</th>`
+    + `<th>Island 1 (back)</th><th>Island 2 (front)</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+}
+
 function showFiles(ctx: AskContext, a: Record<string, string>) {
   const all = list(a.category), any = list(a.any), words = list(a.text).map((w) => w.toLowerCase());
   const fs = ctx.files.filter((f: FileInfo) => all.every((c) => f.categories.includes(c))
@@ -276,6 +302,7 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'types': return showTypes(ctx, a);
     case 'body_shapes': return showBodyShapes(ctx);
     case 'effects': return showEffects(ctx, a);
+    case 'environments': return showEnvironments(ctx, a);
     case 'files': return showFiles(ctx, a);
     case 'source_counts': return sourceCounts(ctx, a);
     case 'monster_maths': return monsterMaths(ctx);

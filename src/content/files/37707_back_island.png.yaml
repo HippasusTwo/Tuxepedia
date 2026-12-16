@@ -1,9 +1,12 @@
 file: /files/37707 back island.png
 illustrates:
+  island_sheets:
+  - 37707_island_sheet
   environments:
   - '37707'
 kinds:
 - Back Island
+- Island 1
 sizes:
 - 96px
 status: main

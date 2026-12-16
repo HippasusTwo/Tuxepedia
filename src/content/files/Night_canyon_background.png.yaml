@@ -1,7 +1,11 @@
 file: /files/Night canyon background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_canyon
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

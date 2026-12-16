@@ -1,0 +1,8 @@
+title: Cavern
+game_slug: cavern
+background: gfx/ui/combat/cavern_background.png
+island_sheet: gfx/ui/island_sheet/cave_island_sheet.png
+unused: true
+needs_fixing:
+- issue: The game's island sheet (cave_island_sheet.png) no longer matches this picture; upload the game's version
+  file: /files/Cave front island.png

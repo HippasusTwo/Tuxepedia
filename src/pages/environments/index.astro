@@ -1,18 +1,23 @@
 ---
+// The game's environments (mods/tuxemon/db/environment): each one's background and islands.
+// Rows are anchored by id (/environments/#arid), which is where an environment's link leads.
+import Base from '../../layouts/Base.astro';
 import ListCategoryText from '../../components/ListCategoryText.astro';
-import SimpleList from '../../components/SimpleList.astro';
-import { sorted, pick, environmentUrl } from '../../lib/wiki';
-const es = await sorted('environments');
+import { askContext, runAsk } from '../../lib/ask';
+import { url } from '../../lib/wiki';
+const ctx = await askContext();
+const count = runAsk(ctx, 'query="environments" format="count"');
 ---
-<SimpleList title="Environments" columns={['Environment', 'Front island', 'Back island', 'Sources']}
-  rows={es.map((e) => ({
-    q: e.data.title,
-    cells: [
-      { text: e.data.title, href: environmentUrl(e.id) },
-      { img: pick(e, 'front-island'), text: pick(e, 'front-island') ? '' : 'Missing' },
-      { img: pick(e, 'back-island'), text: pick(e, 'back-island') ? '' : 'Missing' },
-      { text: e.data.sources.join(', '), small: true },
-    ],
-  }))}>
-  <ListCategoryText slot="before" category="Environment" />
-</SimpleList>
+<Base title="Environments">
+  <h1>Environments <span class="muted count">({count})</span></h1>
+  <ListCategoryText category="Environment" />
+  <h2>In the game</h2>
+  <Fragment set:html={runAsk(ctx, 'query="environments" unused="no"')} />
+  <h2>Unused</h2>
+  <p>Environments the game has but no map sets.</p>
+  <Fragment set:html={runAsk(ctx, 'query="environments" unused="yes"')} />
+  <p class="muted">The islands, including those no environment uses yet: <a href={url('/island-sheets/')}>Island sheets</a>.</p>
+</Base>
+<style>
+  h1 .count { font-size:1rem; font-weight:400; }
+</style>

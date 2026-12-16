@@ -1,0 +1,54 @@
+---
+// Island sheet page (the wiki's Template:Environment): the islands an environment's battles are fought on.
+import { markdown } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import PageCategories from '../../components/PageCategories.astro';
+import Credits from '../../components/Credits.astro';
+import NeedsFixing from '../../components/NeedsFixing.astro';
+import FileImg from '../../components/FileImg.astro';
+import { sorted, sprite, url } from '../../lib/wiki';
+import FilesFor from '../../components/FilesFor.astro';
+import LastEdited from '../../components/LastEdited.astro';
+import { needsFixing } from '../../lib/slots';
+export async function getStaticPaths() {
+  const es = await sorted('island_sheets');
+  return es.map((e) => ({ params: { slug: e.id }, props: { e } }));
+}
+const { e } = Astro.props;
+const d = e.data;
+const md = await markdown();
+const edit = url(`/admin/#/collections/island_sheets/entries/${e.id}`);
+const front = sprite(e, 'front-island-96px');
+const back = sprite(e, 'back-island-96px');
+// A section's heading is shown only when the section has something in it.
+const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
+
+---
+<Base title={d.title} image={front}>
+  <h1>{d.title}</h1>
+  <NeedsFixing items={needsFixing('island_sheets', e)} edit={edit} />
+  <Fragment set:html={md(e.body)} />
+  <h2>Sprites</h2>
+  <h3>Tuxemon Standard</h3>
+  <table class="wikitable">
+    <tr><th>96px</th>
+      <td>{front ? <FileImg src={front} alt="Front island" /> : <a class="missing" href={edit}>Missing</a>}</td>
+      <td>{back ? <FileImg src={back} alt="Back island" /> : <a class="missing" href={edit}>Missing</a>}</td></tr>
+  </table>
+  {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
+  {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
+  {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
+  <Fragment set:html={md(d.source_explanation)} />
+  <PageCategories body={e.body} files={e.id} />
+  <footer class="page-meta muted">
+    <FilesFor id={e.id} title={d.title} /> · <a href={edit}>Edit this page</a>
+  <div class="last-edited"><LastEdited file={e.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .wikitable { width:auto; border:1px solid var(--line); }
+  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
+  .wikitable td { min-width:7rem; text-align:center; }
+  .missing { color:var(--red); }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+</style>

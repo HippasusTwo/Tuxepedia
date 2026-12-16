@@ -1,9 +1,12 @@
 file: /files/Stadium front island.png
 illustrates:
+  island_sheets:
+  - stadium_island_sheet
   environments:
   - stadium
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

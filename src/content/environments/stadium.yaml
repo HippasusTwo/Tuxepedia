@@ -1,0 +1,5 @@
+title: Stadium
+game_slug: stadium
+background: gfx/ui/combat/stadium_background.png
+island_sheet: gfx/ui/island_sheet/stadium_island_sheet.png
+unused: true

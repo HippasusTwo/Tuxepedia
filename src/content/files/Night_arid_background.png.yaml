@@ -1,7 +1,11 @@
 file: /files/Night arid background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_arid
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

@@ -1,10 +1,15 @@
 file: /files/Cave front island.png
 illustrates:
+  island_sheets:
+  - cave_island_sheet
   environments:
   - cave
+  - cavern
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

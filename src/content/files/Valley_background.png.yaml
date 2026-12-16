@@ -1,7 +1,11 @@
 file: /files/Valley background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - valley
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

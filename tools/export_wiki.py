@@ -603,7 +603,7 @@ SLOT_QUERIES: dict[str, list[tuple[str, ...]]] = {
                  ("Overland Sprite", "16px", "Main"), ("Face Sprite", "Main")],
     "types": _sized(["Main Sprite"], ["12px", "24px", "32px", "64px"]),
     "body_shapes": [("Overland Sprite", "16px")],  # the template doesn't ask for Main
-    "environments": _sized(["Front Island", "Back Island"], ["96px"]),
+    "island_sheets": _sized(["Front Island", "Back Island"], ["96px"]),
     "characters": [],
 }
 
@@ -631,7 +631,7 @@ def sizes_in(categories) -> list[str]:
 
 # Page types a file can illustrate, in the order the editor shows them.
 ILLUSTRATES_GROUPS = ["monsters", "items", "techniques", "trainers", "characters",
-                      "conditions", "types", "body_shapes", "environments"]
+                      "conditions", "types", "body_shapes", "island_sheets"]
 
 
 def group_illustrates(slugs) -> dict:
@@ -1202,7 +1202,8 @@ TYPES = {
     "characters": ("Character", convert_character, True),
     "types": ("Type", convert_type, True),
     "body_shapes": ("Body Shape", convert_body_shape, True),
-    "environments": ("Environment", convert_environment, True),
+    # The wiki's Environment pages are island sheets here (the game's gfx/ui/island_sheet).
+    "island_sheets": ("Environment", convert_environment, True),
     "effects": ("Effect", convert_effect, False),
 }
 

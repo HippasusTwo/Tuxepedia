@@ -1,10 +1,16 @@
 file: /files/Cobble front island.png
 illustrates:
-  environments:
+  island_sheets:
   - cobblestones
+  environments:
+  - bridge
+  - interior
+  - night_bridge
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

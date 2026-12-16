@@ -1,9 +1,12 @@
 file: /files/37707 front island.png
 illustrates:
+  island_sheets:
+  - 37707_island_sheet
   environments:
   - '37707'
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

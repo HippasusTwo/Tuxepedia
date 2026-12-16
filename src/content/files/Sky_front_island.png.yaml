@@ -1,9 +1,12 @@
 file: /files/Sky front island.png
 illustrates:
+  island_sheets:
+  - sky_island_sheet
   environments:
-  - sky_environment
+  - clouds
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

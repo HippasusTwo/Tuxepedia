@@ -1,0 +1,5 @@
+title: Night Forest
+game_slug: night_forest
+background: gfx/ui/combat/night_forest_background.png
+island_sheet: gfx/ui/island_sheet/woodland_island_sheet.png
+unused: true

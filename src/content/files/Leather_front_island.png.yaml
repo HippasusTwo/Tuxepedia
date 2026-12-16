@@ -1,6 +1,6 @@
 file: /files/Leather front island.png
 illustrates:
-  environments:
+  island_sheets:
   - leather
 kinds:
 - Front Island

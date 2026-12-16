@@ -1,7 +1,11 @@
 file: /files/Snow background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - snow
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

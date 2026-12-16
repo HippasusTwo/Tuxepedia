@@ -1,6 +1,6 @@
 file: /files/Stones front island.png
 illustrates:
-  environments:
+  island_sheets:
   - stones
 kinds:
 - Front Island

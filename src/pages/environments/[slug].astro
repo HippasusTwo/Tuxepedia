@@ -1,54 +1,22 @@
 ---
-// Environment page (Template:Environment).
-import { markdown } from '../../lib/render';
-import Base from '../../layouts/Base.astro';
-import PageCategories from '../../components/PageCategories.astro';
-import Credits from '../../components/Credits.astro';
-import NeedsFixing from '../../components/NeedsFixing.astro';
-import FileImg from '../../components/FileImg.astro';
-import { sorted, sprite, url } from '../../lib/wiki';
-import FilesFor from '../../components/FilesFor.astro';
-import LastEdited from '../../components/LastEdited.astro';
-import { needsFixing } from '../../lib/slots';
+// The islands used to be called environments here, at /environments/<id>/. They are island
+// sheets now (/island-sheets/<id>/): these pages send old links on.
+import RedirectPage from '../../components/RedirectPage.astro';
+import { sorted, islandSheetUrl } from '../../lib/wiki';
 export async function getStaticPaths() {
-  const es = await sorted('environments');
-  return es.map((e) => ({ params: { slug: e.id }, props: { e } }));
+  // Island sheets renamed when they moved, to free the game's environment slugs.
+  const RENAMED: Record<string, string> = {
+    '37707': '37707_island_sheet', cave: 'cave_island_sheet', grass: 'grass_island_sheet', night_grass: 'night_grass_island_sheet',
+    sand: 'sand_island_sheet', snow: 'snow_island_sheet', stadium: 'stadium_island_sheet',
+    sky_environment: 'sky_island_sheet', water_environment: 'water_island_sheet',
+  };
+  const sheets = new Map((await sorted('island_sheets')).map((s) => [s.id, s.data.title]));
+  const now = Object.values(RENAMED);
+  return [...sheets].map(([id, title]) => {
+    const old = Object.keys(RENAMED).find((k) => RENAMED[k] === id) ?? (now.includes(id) ? undefined : id);
+    return old ? { params: { slug: old }, props: { title, href: islandSheetUrl(id) } } : undefined;
+  }).filter((x) => !!x);
 }
-const { e } = Astro.props;
-const d = e.data;
-const md = await markdown();
-const edit = url(`/admin/#/collections/environments/entries/${e.id}`);
-const front = sprite(e, 'front-island-96px');
-const back = sprite(e, 'back-island-96px');
-// A section's heading is shown only when the section has something in it.
-const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
-
+const { title, href } = Astro.props;
 ---
-<Base title={d.title} image={front}>
-  <h1>{d.title}</h1>
-  <NeedsFixing items={needsFixing('environments', e)} edit={edit} />
-  <Fragment set:html={md(e.body)} />
-  <h2>Sprites</h2>
-  <h3>Tuxemon Standard</h3>
-  <table class="wikitable">
-    <tr><th>96px</th>
-      <td>{front ? <FileImg src={front} alt="Front island" /> : <a class="missing" href={edit}>Missing</a>}</td>
-      <td>{back ? <FileImg src={back} alt="Back island" /> : <a class="missing" href={edit}>Missing</a>}</td></tr>
-  </table>
-  {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
-  {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
-  {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
-  <Fragment set:html={md(d.source_explanation)} />
-  <PageCategories body={e.body} files={e.id} />
-  <footer class="page-meta muted">
-    <FilesFor id={e.id} title={d.title} /> · <a href={edit}>Edit this page</a>
-  <div class="last-edited"><LastEdited file={e.filePath} /></div></footer>
-</Base>
-<style>
-  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
-  .wikitable { width:auto; border:1px solid var(--line); }
-  .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
-  .wikitable td { min-width:7rem; text-align:center; }
-  .missing { color:var(--red); }
-  .page-meta { margin-top:2.5rem; font-size:.82rem; }
-</style>
+<RedirectPage from={title} to={title} href={href} search={false} />

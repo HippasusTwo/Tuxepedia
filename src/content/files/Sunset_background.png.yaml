@@ -1,7 +1,11 @@
 file: /files/Sunset background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - sunset
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

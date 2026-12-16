@@ -1,7 +1,12 @@
 file: /files/Cliff background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - cliff
+  - park_environment
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

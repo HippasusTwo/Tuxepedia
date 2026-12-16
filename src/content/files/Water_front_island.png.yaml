@@ -1,10 +1,17 @@
 file: /files/Water front island.png
 illustrates:
+  island_sheets:
+  - water_island_sheet
   environments:
-  - water_environment
+  - night_ocean
+  - night_sea
+  - ocean
+  - sea_environment
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

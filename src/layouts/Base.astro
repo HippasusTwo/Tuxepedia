@@ -126,6 +126,8 @@ const menus = await sectionMenus();
     .ask-table { width:auto; min-width:50%; }
     .ask-table img { max-height:4rem; max-width:6rem; object-fit:contain; vertical-align:middle; }
     .ask-table audio { width:14rem; }
+    .ask-table.environments img { max-height:none; max-width:min(280px, 100%); }
+    .ask-table.environments tr:target { outline:2px solid var(--accent); }
     .ask-cols { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; }
     /* Phones: list tables (class "cards") turn into one card per row. Each cell
        gets its column's heading as a label (data-label, set by the script below);

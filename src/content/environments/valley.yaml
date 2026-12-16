@@ -1,0 +1,5 @@
+title: Valley
+game_slug: valley
+background: gfx/ui/combat/valley_background.png
+island_sheet: gfx/ui/island_sheet/grass_island_sheet.png
+unused: true

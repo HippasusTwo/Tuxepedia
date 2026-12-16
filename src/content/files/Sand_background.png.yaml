@@ -1,7 +1,11 @@
 file: /files/Sand background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - sand
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

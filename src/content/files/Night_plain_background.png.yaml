@@ -1,7 +1,11 @@
 file: /files/Night plain background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_plain
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

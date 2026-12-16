@@ -1,7 +1,11 @@
 file: /files/Beach background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - beach
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

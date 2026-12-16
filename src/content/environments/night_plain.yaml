@@ -1,0 +1,5 @@
+title: Night Plain
+game_slug: night_plain
+background: gfx/ui/combat/night_plain_background.png
+island_sheet: gfx/ui/island_sheet/night_grass_island_sheet.png
+unused: true

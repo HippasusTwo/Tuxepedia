@@ -1,9 +1,12 @@
 file: /files/Terra back island.png
 illustrates:
-  environments:
+  island_sheets:
   - terra
+  environments:
+  - sunset
 kinds:
 - Back Island
+- Island 1
 sizes:
 - 96px
 status: main

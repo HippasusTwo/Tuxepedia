@@ -1,6 +1,6 @@
 file: /files/Parque back island.png
 illustrates:
-  environments:
+  island_sheets:
   - parque
 kinds:
 - Back Island

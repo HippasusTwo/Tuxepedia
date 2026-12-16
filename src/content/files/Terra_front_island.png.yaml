@@ -1,9 +1,12 @@
 file: /files/Terra front island.png
 illustrates:
-  environments:
+  island_sheets:
   - terra
+  environments:
+  - sunset
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

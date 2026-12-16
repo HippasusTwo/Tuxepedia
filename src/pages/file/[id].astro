@@ -12,7 +12,7 @@ export async function getStaticPaths() {
   const files = await getCollection('files');
   // Where each file appears: a slot, Variations, or a slot conflict, on which page.
   const collections = ['monsters', 'techniques', 'items', 'conditions', 'trainers', 'characters', 'types',
-    'body_shapes', 'environments'] as const;
+    'body_shapes', 'island_sheets', 'environments'] as const;
   const uses = new Map<string, { page: string; where: string }[]>();
   const add = (file: string, page: string, where: string) => uses.set(file, [...(uses.get(file) ?? []), { page, where }]);
   for (const c of collections) {

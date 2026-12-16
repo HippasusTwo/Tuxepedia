@@ -1,7 +1,11 @@
 file: /files/Desert background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - desert_environment
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

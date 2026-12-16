@@ -1,6 +1,6 @@
 file: /files/Warning back island.png
 illustrates:
-  environments:
+  island_sheets:
   - warning
 kinds:
 - Back Island

@@ -1,10 +1,15 @@
 file: /files/Woodland.png
 illustrates:
-  environments:
+  island_sheets:
   - old_growth
+  environments:
+  - forest
+  - night_forest
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

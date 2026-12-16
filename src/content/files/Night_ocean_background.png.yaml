@@ -1,7 +1,11 @@
 file: /files/Night ocean background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - night_ocean
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

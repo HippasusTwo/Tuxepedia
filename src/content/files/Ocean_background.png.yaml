@@ -1,7 +1,11 @@
 file: /files/Ocean background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - ocean
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

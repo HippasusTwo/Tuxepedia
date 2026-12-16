@@ -47,6 +47,13 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
 - A monster's shinies, colourings and regional forms go under **Forms** on its page, which is the
   default form: list only what's different. A form's sprites illustrate the form (`delichick_eastern`)
   and fill its own slots. A form that the game treats as a separate monster gets a page of its own.
+- Use the game's names. Environments mirror the game's `mods/tuxemon/db/environment` files: one YAML file
+  each in `src/content/environments/`, named after the game's slug (`arid.yaml`), or `<slug>_environment.yaml`
+  when another page has that name (`desert_environment.yaml`). Their pictures illustrate the environment, as kind
+  **Background** (size 256px for the game's current backgrounds, 280px for the older wiki ones; an environment
+  can have both), **Island 1** (the back island: the left half of the game's island sheet) or **Island 2**
+  (the front island: the right half). The islands themselves are **island sheets** (`src/content/island_sheets/`),
+  as in the game's `gfx/ui/island_sheet`.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

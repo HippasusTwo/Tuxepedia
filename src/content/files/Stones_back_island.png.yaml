@@ -1,6 +1,6 @@
 file: /files/Stones back island.png
 illustrates:
-  environments:
+  island_sheets:
   - stones
 kinds:
 - Back Island

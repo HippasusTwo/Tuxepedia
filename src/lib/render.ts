@@ -19,7 +19,7 @@ const GENERATED: Record<string, string> = {
   completed_tuxemon: '/completed/', creature_progress_tracker: '/progress/', main_page: '/',
   monsters: '/monsters/', items: '/items/', trainers: '/trainers/',
   characters: '/characters/', conditions: '/conditions/', types: '/types/', contributors: '/contributors/',
-  body_shapes: '/body-shapes/', environments: '/environments/', effects: '/effects/', needs_fixing: '/needs-fixing/',
+  body_shapes: '/body-shapes/', environments: '/environments/', island_sheets: '/island-sheets/', effects: '/effects/', needs_fixing: '/needs-fixing/',
 };
 
 export type { Resolved } from './resolve';

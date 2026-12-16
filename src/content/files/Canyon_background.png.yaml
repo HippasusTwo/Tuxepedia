@@ -1,7 +1,11 @@
 file: /files/Canyon background.png
 illustrates:
-  pages:
-  - battle_terrain
+  environments:
+  - canyon
+kinds:
+- Background
+sizes:
+- 280px
 status: main
 credits:
 - Jaskrendix

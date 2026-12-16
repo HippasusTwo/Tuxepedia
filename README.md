@@ -18,7 +18,7 @@ npm run preview    # serve dist/
 
 | Path | What's there |
 |---|---|
-| `src/content/<type>/` | One Markdown file per page: monsters, techniques, items, trainers, characters, conditions, types, body shapes, environments, effects, contributors, and free-form `pages` |
+| `src/content/<type>/` | One Markdown file per page: monsters, techniques, items, trainers, characters, conditions, types, body shapes, island sheets, effects, contributors, and free-form `pages` (environments are YAML, in `environments/`) |
 | `src/content/files/` | Credit, licence and use of each file in `public/files/` |
 | `src/content.config.ts` | Fields for each type (the old wiki's properties) |
 | `src/lib/wiki.ts` | Lookups that replace the wiki's `#ask` queries |

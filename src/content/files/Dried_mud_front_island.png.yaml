@@ -1,9 +1,15 @@
 file: /files/Dried mud front island.png
 illustrates:
-  environments:
+  island_sheets:
   - mud
+  environments:
+  - arid
+  - canyon
+  - night_arid
+  - night_canyon
 kinds:
 - Front Island
+- Island 2
 sizes:
 - 96px
 status: main

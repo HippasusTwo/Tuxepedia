@@ -1,0 +1,5 @@
+title: Canyon
+game_slug: canyon
+background: gfx/ui/combat/canyon_background.png
+island_sheet: gfx/ui/island_sheet/dried_mud_island_sheet.png
+unused: true

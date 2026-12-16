@@ -1,6 +1,6 @@
 file: /files/Warning front island.png
 illustrates:
-  environments:
+  island_sheets:
   - warning
 kinds:
 - Front Island

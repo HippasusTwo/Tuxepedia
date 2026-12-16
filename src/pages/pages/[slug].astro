@@ -39,7 +39,7 @@ const edit = url(`/admin/#/collections/pages/entries/${p?.id}`);
 const cats = await categoryIndex();
 const queries = d?.old_templates.filter((t) => t.startsWith('#')) ?? [];
 const templates = d?.old_templates.filter((t) => !t.startsWith('#')) ?? [];
-// Files that illustrate this page (maps of a place, Battle Terrain backgrounds…), unless the
+// Files that illustrate this page (maps of a place…), unless the
 // page's own category list above already shows them.
 const ownFiles = p && !(d?.category && slugify(d.category) === p.id) ? cats.get(p.id)?.files.length ?? 0 : 0;
 ---

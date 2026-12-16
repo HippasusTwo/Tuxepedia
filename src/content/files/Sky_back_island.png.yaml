@@ -1,9 +1,12 @@
 file: /files/Sky back island.png
 illustrates:
+  island_sheets:
+  - sky_island_sheet
   environments:
-  - sky_environment
+  - clouds
 kinds:
 - Back Island
+- Island 1
 sizes:
 - 96px
 status: main

@@ -1,6 +1,6 @@
 file: /files/Parque front island.png
 illustrates:
-  environments:
+  island_sheets:
   - parque
 kinds:
 - Front Island
