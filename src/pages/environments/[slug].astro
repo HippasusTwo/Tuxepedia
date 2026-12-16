@@ -39,7 +39,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
   <Fragment set:html={md(d.source_explanation)} />
-  <PageCategories body={e.body} />
+  <PageCategories body={e.body} files={e.id} />
   <footer class="page-meta muted">
     <FilesFor id={e.id} title={d.title} /> · <a href={edit}>Edit this page</a>
   <div class="last-edited"><LastEdited file={e.filePath} /></div></footer>

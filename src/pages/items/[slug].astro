@@ -75,7 +75,7 @@ const variants = await variantsOf(it);
 
   <LangTable translations={d.translations} languages={[['es', 'Spanish']]} columns={[['name', 'Name'], ['description', 'Description']]} />
 
-  <PageCategories body={it.body} />
+  <PageCategories body={it.body} files={it.id} />
   <footer class="page-meta muted">
     <FilesFor id={it.id} title={d.title} />
     {d.contributors.length > 0 && <> · Edited on the old wiki by {d.contributors.join(', ')}</>}

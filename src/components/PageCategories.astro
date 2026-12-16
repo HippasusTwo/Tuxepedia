@@ -1,11 +1,14 @@
 ---
 // The page's categories, as links.
 import { categoryIndex, categoryTags, categoryUrl, slugify } from '../lib/wiki';
-interface Props { body?: string | null; extra?: string[] }
-const { body, extra = [] } = Astro.props;
+import PageFiles from './PageFiles.astro';
+// files: the page's id, to show every file that illustrates it first.
+interface Props { body?: string | null; extra?: string[]; files?: string }
+const { body, extra = [], files } = Astro.props;
 const names = [...new Set([...extra, ...categoryTags(body)])];
 const cats = await categoryIndex();
 ---
+{files && <PageFiles id={files} />}
 {names.length > 0 && (
   <p class="page-cats">Categories: {names.map((c) => { const s = slugify(c);
     return cats.has(s) ? <a class="chip" href={categoryUrl(s)}>{c}</a> : <span class="chip">{c}</span>; })}</p>

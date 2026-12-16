@@ -263,7 +263,7 @@ const nameParts = await wikiHref('Name Parts');
     </nav>
   )}
 
-  <PageCategories body={m.body} />
+  <PageCategories body={m.body} files={m.id} />
   <footer class="page-meta muted">
     <FilesFor id={m.id} title={d.title} />
     {d.contributors.length > 0 && <> · Edited on the old wiki by {d.contributors.join(', ')}{d.anonymous_edits ? ` and ${d.anonymous_edits} anonymous edit(s)` : ''}</>}

@@ -34,7 +34,7 @@ const overland = (await filesWhere(b.id, ['Overland Sprite', '16px']))[0]?.src;
     <tr><th>Tuxemon</th><td>{members.map((m, i) => <>{i > 0 && ', '}<a href={monsterUrl(m.id)}>{m.data.title}</a></>)}</td></tr>
     <tr><th>Number of Tuxemon</th><td>{members.length}</td></tr>
   </table>
-  <PageCategories body={b.body} />
+  <PageCategories body={b.body} files={b.id} />
   <footer class="page-meta muted"><a href={edit}>Edit this page</a><div class="last-edited"><LastEdited file={b.filePath} /></div></footer>
 </Base>
 <style>

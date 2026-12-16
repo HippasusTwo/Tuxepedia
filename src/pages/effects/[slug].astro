@@ -29,7 +29,7 @@ const md = await markdown();
   {items.length > 0 && <><h2>Items with this effect ({items.length})</h2>
     <ul class="cols">{items.map((i) => <li><a href={itemUrl(i.id)}>{i.data.title}</a></li>)}</ul></>}
 
-  <PageCategories body={e.body} />
+  <PageCategories body={e.body} files={e.id} />
   <footer class="page-meta muted"><a href={url(`/admin/#/collections/effects/entries/${e.id}`)}>Edit this page</a><div class="last-edited"><LastEdited file={e.filePath} /></div></footer>
 </Base>
 <style>

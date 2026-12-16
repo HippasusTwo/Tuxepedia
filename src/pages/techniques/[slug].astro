@@ -84,7 +84,7 @@ const placeOf = await pageIndex();
 
   <LangTable translations={d.translations} languages={[['es', 'Spanish']]} columns={[['name', 'Name'], ['blurb', 'Blurb']]} />
 
-  <PageCategories body={t.body} />
+  <PageCategories body={t.body} files={t.id} />
   <footer class="page-meta muted">
     <FilesFor id={t.id} title={d.title} />
     {d.contributors.length > 0 && <> · Edited on the old wiki by {d.contributors.join(', ')}</>}

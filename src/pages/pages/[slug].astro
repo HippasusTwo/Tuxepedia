@@ -9,6 +9,7 @@ import FilesFor from '../../components/FilesFor.astro';
 import RedirectPage from '../../components/RedirectPage.astro';
 import { crumbsFor, isProposed } from '../../lib/sections';
 import LastEdited from '../../components/LastEdited.astro';
+import PageFiles from '../../components/PageFiles.astro';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -62,6 +63,7 @@ const ownFiles = p && !(d?.category && slugify(d.category) === p.id) ? cats.get(
     <p class="cats">Categories: {d.categories.map((c) => { const s = slugify(c);
       return cats.has(s) ? <a class="chip" href={categoryUrl(s)}>{c}</a> : <span class="chip">{c}</span>; })}</p>
   )}
+  <PageFiles id={p.id} />
   <footer class="page-meta muted">
     {d.contributors.length > 0 && <>Edited on the old wiki by {d.contributors.join(', ')}{d.anonymous_edits ? ` and ${d.anonymous_edits} anonymous edit(s)` : ''} · </>}
     <a href={edit}>Edit this page</a>

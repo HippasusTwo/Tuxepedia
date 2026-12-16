@@ -42,7 +42,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <FileGallery files={art} />
   <FileGallery files={sprites} />
 
-  <PageCategories body={c.body} />
+  <PageCategories body={c.body} files={c.id} />
   <footer class="page-meta muted">
     {d.contributors.length > 0 && <>Edited on the old wiki by {d.contributors.join(', ')} · </>}
     <a href={edit}>Edit this page</a>

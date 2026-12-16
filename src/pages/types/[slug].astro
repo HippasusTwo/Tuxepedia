@@ -89,7 +89,7 @@ const items = await variantsForElement(t.id);
     ['Takes less damage from', pointingHere('overcoming_type')],
   ]} />
 
-  <PageCategories body={t.body} />
+  <PageCategories body={t.body} files={t.id} />
   <footer class="page-meta muted">
     {d.contributors.length > 0 && <>Edited on the old wiki by {d.contributors.join(', ')} · </>}
     <a href={edit}>Edit this page</a>
