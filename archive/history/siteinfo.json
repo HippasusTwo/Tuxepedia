@@ -1,0 +1,1261 @@
+{
+ "general": {
+  "mainpage": "Main Page",
+  "base": "https://wiki.tuxemon.org/Main_Page",
+  "sitename": "Tuxepedia",
+  "mainpageisdomainroot": false,
+  "logo": "https://wiki.tuxemon.org/resources/assets/wiki.png",
+  "generator": "MediaWiki 1.37.6",
+  "phpversion": "8.2.35",
+  "phpsapi": "apache2handler",
+  "dbtype": "mysql",
+  "dbversion": "10.6.28-MariaDB-ubu2204",
+  "externalimages": [
+   ""
+  ],
+  "langconversion": true,
+  "linkconversion": true,
+  "titleconversion": true,
+  "linkprefixcharset": "",
+  "linkprefix": "",
+  "linktrail": "/^([a-z]+)(.*)$/sD",
+  "legaltitlechars": " %!\"$&'()*,\\-.\\/0-9:;=?@A-Z\\\\^_`a-z~\\x80-\\xFF+",
+  "invalidusernamechars": "@:",
+  "allunicodefixes": false,
+  "fixarabicunicode": true,
+  "fixmalayalamunicode": true,
+  "case": "first-letter",
+  "lang": "en",
+  "fallback": [],
+  "rtl": false,
+  "fallback8bitEncoding": "windows-1252",
+  "readonly": false,
+  "writeapi": true,
+  "maxarticlesize": 2097152,
+  "timezone": "UTC",
+  "timeoffset": 0,
+  "articlepath": "/$1",
+  "scriptpath": "",
+  "script": "/index.php",
+  "variantarticlepath": false,
+  "server": "https://wiki.tuxemon.org",
+  "servername": "wiki.tuxemon.org",
+  "wikiid": "tuxepedia",
+  "time": "2026-12-16T13:33:04Z",
+  "misermode": false,
+  "uploadsenabled": true,
+  "maxuploadsize": 104857600,
+  "minuploadchunksize": 1024,
+  "galleryoptions": {
+   "imagesPerRow": 0,
+   "imageWidth": 120,
+   "imageHeight": 120,
+   "captionLength": true,
+   "showBytes": true,
+   "showDimensions": true,
+   "mode": "traditional"
+  },
+  "thumblimits": {
+   "0": 120,
+   "1": 150,
+   "2": 180,
+   "3": 200,
+   "4": 250,
+   "5": 300
+  },
+  "imagelimits": {
+   "0": {
+    "width": 320,
+    "height": 240
+   },
+   "1": {
+    "width": 640,
+    "height": 480
+   },
+   "2": {
+    "width": 800,
+    "height": 600
+   },
+   "3": {
+    "width": 1024,
+    "height": 768
+   },
+   "4": {
+    "width": 1280,
+    "height": 1024
+   },
+   "5": {
+    "width": 2560,
+    "height": 2048
+   }
+  },
+  "favicon": "https://wiki.tuxemon.org/favicon.ico",
+  "centralidlookupprovider": "local",
+  "allcentralidlookupproviders": [
+   "local"
+  ],
+  "interwikimagic": true,
+  "magiclinks": {
+   "ISBN": false,
+   "PMID": false,
+   "RFC": false
+  },
+  "categorycollation": "uppercase"
+ },
+ "namespaces": {
+  "-2": {
+   "id": -2,
+   "case": "first-letter",
+   "name": "Media",
+   "subpages": false,
+   "canonical": "Media",
+   "content": false,
+   "nonincludable": false
+  },
+  "-1": {
+   "id": -1,
+   "case": "first-letter",
+   "name": "Special",
+   "subpages": false,
+   "canonical": "Special",
+   "content": false,
+   "nonincludable": false
+  },
+  "0": {
+   "id": 0,
+   "case": "first-letter",
+   "name": "",
+   "subpages": false,
+   "content": true,
+   "nonincludable": false
+  },
+  "1": {
+   "id": 1,
+   "case": "first-letter",
+   "name": "Talk",
+   "subpages": true,
+   "canonical": "Talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "2": {
+   "id": 2,
+   "case": "first-letter",
+   "name": "User",
+   "subpages": true,
+   "canonical": "User",
+   "content": false,
+   "nonincludable": false
+  },
+  "3": {
+   "id": 3,
+   "case": "first-letter",
+   "name": "User talk",
+   "subpages": true,
+   "canonical": "User talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "4": {
+   "id": 4,
+   "case": "first-letter",
+   "name": "Tuxepedia",
+   "subpages": true,
+   "canonical": "Project",
+   "content": false,
+   "nonincludable": false
+  },
+  "5": {
+   "id": 5,
+   "case": "first-letter",
+   "name": "Tuxepedia talk",
+   "subpages": true,
+   "canonical": "Project talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "6": {
+   "id": 6,
+   "case": "first-letter",
+   "name": "File",
+   "subpages": false,
+   "canonical": "File",
+   "content": false,
+   "nonincludable": false
+  },
+  "7": {
+   "id": 7,
+   "case": "first-letter",
+   "name": "File talk",
+   "subpages": true,
+   "canonical": "File talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "8": {
+   "id": 8,
+   "case": "first-letter",
+   "name": "MediaWiki",
+   "subpages": true,
+   "canonical": "MediaWiki",
+   "content": false,
+   "nonincludable": false,
+   "namespaceprotection": "editinterface"
+  },
+  "9": {
+   "id": 9,
+   "case": "first-letter",
+   "name": "MediaWiki talk",
+   "subpages": true,
+   "canonical": "MediaWiki talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "10": {
+   "id": 10,
+   "case": "first-letter",
+   "name": "Template",
+   "subpages": true,
+   "canonical": "Template",
+   "content": false,
+   "nonincludable": false
+  },
+  "11": {
+   "id": 11,
+   "case": "first-letter",
+   "name": "Template talk",
+   "subpages": true,
+   "canonical": "Template talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "12": {
+   "id": 12,
+   "case": "first-letter",
+   "name": "Help",
+   "subpages": true,
+   "canonical": "Help",
+   "content": false,
+   "nonincludable": false
+  },
+  "13": {
+   "id": 13,
+   "case": "first-letter",
+   "name": "Help talk",
+   "subpages": true,
+   "canonical": "Help talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "14": {
+   "id": 14,
+   "case": "first-letter",
+   "name": "Category",
+   "subpages": false,
+   "canonical": "Category",
+   "content": false,
+   "nonincludable": false
+  },
+  "15": {
+   "id": 15,
+   "case": "first-letter",
+   "name": "Category talk",
+   "subpages": true,
+   "canonical": "Category talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "102": {
+   "id": 102,
+   "case": "first-letter",
+   "name": "Property",
+   "subpages": false,
+   "canonical": "Property",
+   "content": false,
+   "nonincludable": false
+  },
+  "103": {
+   "id": 103,
+   "case": "first-letter",
+   "name": "Property talk",
+   "subpages": false,
+   "canonical": "Property talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "106": {
+   "id": 106,
+   "case": "first-letter",
+   "name": "Form",
+   "subpages": false,
+   "canonical": "Form",
+   "content": false,
+   "nonincludable": false
+  },
+  "107": {
+   "id": 107,
+   "case": "first-letter",
+   "name": "Form talk",
+   "subpages": false,
+   "canonical": "Form talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "108": {
+   "id": 108,
+   "case": "first-letter",
+   "name": "Concept",
+   "subpages": false,
+   "canonical": "Concept",
+   "content": false,
+   "nonincludable": false
+  },
+  "109": {
+   "id": 109,
+   "case": "first-letter",
+   "name": "Concept talk",
+   "subpages": false,
+   "canonical": "Concept talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "112": {
+   "id": 112,
+   "case": "first-letter",
+   "name": "smw/schema",
+   "subpages": false,
+   "canonical": "smw/schema",
+   "content": false,
+   "nonincludable": false,
+   "defaultcontentmodel": "smw/schema"
+  },
+  "113": {
+   "id": 113,
+   "case": "first-letter",
+   "name": "smw/schema talk",
+   "subpages": false,
+   "canonical": "smw/schema talk",
+   "content": false,
+   "nonincludable": false
+  },
+  "114": {
+   "id": 114,
+   "case": "first-letter",
+   "name": "Rule",
+   "subpages": false,
+   "canonical": "Rule",
+   "content": false,
+   "nonincludable": false
+  },
+  "115": {
+   "id": 115,
+   "case": "first-letter",
+   "name": "Rule talk",
+   "subpages": false,
+   "canonical": "Rule talk",
+   "content": false,
+   "nonincludable": false
+  }
+ },
+ "namespacealiases": [
+  {
+   "id": 6,
+   "alias": "Image"
+  },
+  {
+   "id": 7,
+   "alias": "Image talk"
+  }
+ ],
+ "statistics": {
+  "pages": 7515,
+  "articles": 1729,
+  "edits": 37111,
+  "images": 5387,
+  "users": 1590,
+  "activeusers": 2,
+  "admins": 2,
+  "jobs": 516
+ },
+ "rightsinfo": {
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "text": "Creative Commons Attribution-ShareAlike"
+ },
+ "extensions": [
+  {
+   "type": "other",
+   "name": "ParserHooks",
+   "descriptionmsg": "parserhooks-desc",
+   "author": "[https://www.entropywins.wtf/mediawiki Jeroen De Dauw], [https://professional.wiki/ Professional.Wiki]",
+   "url": "https://github.com/JeroenDeDauw/ParserHooks",
+   "version": "1.6.1",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/ParserHooks"
+  },
+  {
+   "type": "skin",
+   "name": "MonoBook",
+   "namemsg": "skinname-monobook",
+   "descriptionmsg": "monobook-desc",
+   "author": "Gabriel Wicke, Isarra Yos, ...",
+   "url": "https://www.mediawiki.org/wiki/Skin:MonoBook",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/MonoBook"
+  },
+  {
+   "type": "skin",
+   "name": "Vector",
+   "namemsg": "skinname-vector",
+   "descriptionmsg": "vector-skin-desc",
+   "author": "Trevor Parscal, Roan Kattouw, ...",
+   "url": "https://www.mediawiki.org/wiki/Skin:Vector",
+   "version": "1.0.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Vector"
+  },
+  {
+   "type": "specialpage",
+   "name": "Interwiki",
+   "descriptionmsg": "interwiki-desc",
+   "author": "Stephanie Amanda Stevens, Alexandre Emsenhuber, Robin Pepermans, Siebrand Mazeland, Platonides, Raimond Spekking, Sam Reed, Jack Phoenix, Calimonius the Estrange, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:Interwiki",
+   "version": "3.2",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Interwiki"
+  },
+  {
+   "type": "specialpage",
+   "name": "Renameuser",
+   "descriptionmsg": "renameuser-desc",
+   "author": "Ævar Arnfjörð Bjarmason, Aaron Schulz",
+   "url": "https://www.mediawiki.org/wiki/Extension:Renameuser",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Renameuser"
+  },
+  {
+   "type": "specialpage",
+   "name": "PageForms",
+   "namemsg": "pageforms-name",
+   "descriptionmsg": "pageforms-desc",
+   "author": "Yaron Koren, Stephan Gambke, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:Page_Forms",
+   "version": "5.2.1",
+   "vcs-system": "git",
+   "vcs-version": "c703ff00a0fa838bc01d44b6d99865c2a3dc6aa8",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/PageForms.git/+/c703ff00a0fa838bc01d44b6d99865c2a3dc6aa8",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/PageForms"
+  },
+  {
+   "type": "specialpage",
+   "name": "Replace Text",
+   "descriptionmsg": "replacetext-desc",
+   "author": "Yaron Koren, Niklas Laxström, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:Replace_Text",
+   "version": "1.4.2",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Replace_Text"
+  },
+  {
+   "type": "parserhook",
+   "name": "SyntaxHighlight",
+   "descriptionmsg": "syntaxhighlight-desc",
+   "author": "Brion Vibber, Tim Starling, Rob Church, Niklas Laxström, Ori Livneh, Ed Sanders",
+   "url": "https://www.mediawiki.org/wiki/Extension:SyntaxHighlight",
+   "version": "2.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/SyntaxHighlight"
+  },
+  {
+   "type": "parserhook",
+   "name": "ParserFunctions",
+   "descriptionmsg": "pfunc_desc",
+   "author": "Tim Starling, Robert Rohde, Ross McClure, Juraj Simlovic",
+   "url": "https://www.mediawiki.org/wiki/Extension:ParserFunctions",
+   "version": "1.6.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/ParserFunctions"
+  },
+  {
+   "type": "parserhook",
+   "name": "ImageMap",
+   "descriptionmsg": "imagemap_desc",
+   "author": "Tim Starling",
+   "url": "https://www.mediawiki.org/wiki/Extension:ImageMap",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/ImageMap"
+  },
+  {
+   "type": "parserhook",
+   "name": "TemplateData",
+   "descriptionmsg": "templatedata-desc",
+   "author": "Timo Tijhof, Moriel Schottlender, James D. Forrester, Trevor Parscal, Bartosz Dziewoński, Marielle Volz, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:TemplateData",
+   "version": "0.1.2",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/TemplateData"
+  },
+  {
+   "type": "parserhook",
+   "name": "CategoryTree",
+   "descriptionmsg": "categorytree-desc",
+   "author": "Daniel Kinzler",
+   "url": "https://www.mediawiki.org/wiki/Extension:CategoryTree",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/CategoryTree"
+  },
+  {
+   "type": "parserhook",
+   "name": "External Data",
+   "descriptionmsg": "externaldata-desc",
+   "author": "Yaron Koren, Alex Mashin, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:External_Data",
+   "version": "2.4.1",
+   "vcs-system": "git",
+   "vcs-version": "7dc267a77ceed4f05bc572fe7e4fa51f0992efed",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/ExternalData.git/+/7dc267a77ceed4f05bc572fe7e4fa51f0992efed",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/External_Data"
+  },
+  {
+   "type": "parserhook",
+   "name": "HierarchyBuilder",
+   "descriptionmsg": "hierarchybuilder-desc",
+   "author": "[https://www.mediawiki.org/wiki/User:Cindy.cicalese Cindy Cicalese], [https://www.mediawiki.org/wiki/User:Kevin.ji Kevin Ji]",
+   "url": "https://www.mediawiki.org/wiki/Extension:HierarchyBuilder",
+   "version": "7.0.0",
+   "vcs-system": "git",
+   "vcs-version": "59f720a5988388d43eec57e49de16b017d42ee32",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/HierarchyBuilder.git/+/59f720a5988388d43eec57e49de16b017d42ee32"
+  },
+  {
+   "type": "parserhook",
+   "name": "Arrays",
+   "descriptionmsg": "arrays-desc",
+   "author": "Li Ding, Jie Bao, [https://www.mediawiki.org/wiki/User:Danwe Daniel Werner]",
+   "url": "https://www.mediawiki.org/wiki/Extension:Arrays",
+   "version": "2.2.1",
+   "vcs-system": "git",
+   "vcs-version": "4e10317179f459e3671d9c210d8df4f01dcdce2b",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/Arrays.git/+/4e10317179f459e3671d9c210d8df4f01dcdce2b",
+   "license-name": "MIT",
+   "license": "/Special:Version/License/Arrays"
+  },
+  {
+   "type": "parserhook",
+   "name": "Header Tabs",
+   "descriptionmsg": "headertabs-desc",
+   "author": "[http://www.sergeychernyshev.com Sergey Chernyshev], Yaron Koren, [https://ofbeaton.com Finlay Beaton], Priyanshu Varshney",
+   "url": "https://www.mediawiki.org/wiki/Extension:Header_Tabs",
+   "version": "2.1",
+   "vcs-system": "git",
+   "vcs-version": "5b6f3f3dd33ec9c4815932813941f821ab9dbefc",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/HeaderTabs.git/+/5b6f3f3dd33ec9c4815932813941f821ab9dbefc",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Header_Tabs"
+  },
+  {
+   "type": "editor",
+   "name": "VisualEditor",
+   "descriptionmsg": "visualeditor-desc",
+   "author": "Alex Monk, Bartosz Dziewoński, C. Scott Ananian, Christian Williams, David Lynch, Ed Sanders, Inez Korczyński, James D. Forrester, Moriel Schottlender, Roan Kattouw, Rob Moen, Subramanya Sastry, Thalia Chan, Timo Tijhof, Trevor Parscal, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:VisualEditor",
+   "version": "0.1.2",
+   "license-name": "MIT",
+   "license": "/Special:Version/License/VisualEditor",
+   "credits": "/Special:Version/Credits/VisualEditor"
+  },
+  {
+   "type": "semantic",
+   "name": "SemanticMediaWiki",
+   "namemsg": "smw-title",
+   "descriptionmsg": "smw-desc",
+   "author": "[https://korrekt.org Markus Krötzsch], [https://EntropyWins.wtf/mediawiki Jeroen De Dauw], James Hong Kong, [https://professional.wiki/ Professional Wiki], [https://www.semantic-mediawiki.org/wiki/Contributors ...]",
+   "url": "https://www.semantic-mediawiki.org",
+   "version": "4.2.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/SemanticMediaWiki"
+  },
+  {
+   "type": "semantic",
+   "name": "SemanticCompoundQueries",
+   "namemsg": "semanticcompoundqueries-name",
+   "descriptionmsg": "semanticcompoundqueries-desc",
+   "author": "James Hong Kong, Yaron Koren, ...",
+   "url": "https://www.semantic-mediawiki.org/wiki/Extension:Semantic_Compound_Queries",
+   "version": "2.2.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/SemanticCompoundQueries"
+  },
+  {
+   "type": "hook",
+   "name": "Approved Revs",
+   "descriptionmsg": "approvedrevs-desc",
+   "author": "Yaron Koren, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:Approved_Revs",
+   "version": "1.6",
+   "vcs-system": "git",
+   "vcs-version": "b66c5e480d86cb8c8fe71e48a1aecf481f1133d2",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/ApprovedRevs.git/+/b66c5e480d86cb8c8fe71e48a1aecf481f1133d2",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/Approved_Revs"
+  },
+  {
+   "type": "antispam",
+   "name": "StopForumSpam",
+   "descriptionmsg": "stopforumspam-desc",
+   "author": "Kunal Mehta, Ryan Schmidt, Scott Bassett",
+   "url": "https://www.mediawiki.org/wiki/Extension:StopForumSpam",
+   "version": "0.4.0",
+   "vcs-system": "git",
+   "vcs-version": "27f88e6295525f1bcd1877d7c2d7d0eaef91d1f6",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/StopForumSpam.git/+/27f88e6295525f1bcd1877d7c2d7d0eaef91d1f6",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/StopForumSpam"
+  },
+  {
+   "type": "antispam",
+   "name": "ConfirmEdit",
+   "descriptionmsg": "captcha-desc",
+   "author": "Brion Vibber, Florian Schmidt, Sam Reed, ...",
+   "url": "https://www.mediawiki.org/wiki/Extension:ConfirmEdit",
+   "version": "1.6.0",
+   "license-name": "GPL-2.0-or-later",
+   "license": "/Special:Version/License/ConfirmEdit",
+   "credits": "/Special:Version/Credits/ConfirmEdit"
+  },
+  {
+   "type": "antispam",
+   "name": "SmiteSpam",
+   "namemsg": "smitespam-extensionname",
+   "descriptionmsg": "smitespam-desc",
+   "author": "Vivek Ghaisas",
+   "url": "https://www.mediawiki.org/wiki/Extension:SmiteSpam",
+   "version": "0.4-alpha",
+   "vcs-system": "git",
+   "vcs-version": "7dbd678ce84d2bc4b6537514777cb3d896ef0186",
+   "vcs-url": "https://gerrit.wikimedia.org/g/mediawiki/extensions/SmiteSpam.git/+/7dbd678ce84d2bc4b6537514777cb3d896ef0186",
+   "license-name": "GPL-2.0-only",
+   "license": "/Special:Version/License/SmiteSpam"
+  }
+ ],
+ "usergroups": [
+  {
+   "name": "*",
+   "rights": [
+    "read",
+    "edit",
+    "createtalk",
+    "writeapi",
+    "viewmywatchlist",
+    "editmywatchlist",
+    "viewmyprivateinfo",
+    "editmyprivateinfo",
+    "editmyoptions",
+    "viewedittab",
+    "viewlinktolatest"
+   ]
+  },
+  {
+   "name": "user",
+   "rights": [
+    "smw-vieweditpageinfo",
+    "move",
+    "move-subpages",
+    "move-rootuserpages",
+    "move-categorypages",
+    "movefile",
+    "read",
+    "edit",
+    "createpage",
+    "createtalk",
+    "writeapi",
+    "upload",
+    "reupload",
+    "reupload-shared",
+    "minoredit",
+    "editmyusercss",
+    "editmyuserjson",
+    "editmyuserjs",
+    "editmyuserjsredirect",
+    "purge",
+    "sendemail",
+    "applychangetags",
+    "changetags",
+    "editcontentmodel",
+    "createclass",
+    "multipageedit"
+   ]
+  },
+  {
+   "name": "autoconfirmed",
+   "rights": [
+    "autoconfirmed",
+    "editsemiprotected"
+   ]
+  },
+  {
+   "name": "bot",
+   "rights": [
+    "bot",
+    "autoconfirmed",
+    "editsemiprotected",
+    "nominornewtalk",
+    "autopatrol",
+    "suppressredirect",
+    "apihighlimits",
+    "writeapi",
+    "skipcaptcha"
+   ]
+  },
+  {
+   "name": "sysop",
+   "rights": [
+    "block",
+    "createaccount",
+    "delete",
+    "bigdelete",
+    "deletedhistory",
+    "deletedtext",
+    "undelete",
+    "editinterface",
+    "editsitejson",
+    "edituserjson",
+    "import",
+    "importupload",
+    "move",
+    "move-subpages",
+    "move-rootuserpages",
+    "move-categorypages",
+    "patrol",
+    "autopatrol",
+    "protect",
+    "editprotected",
+    "rollback",
+    "upload",
+    "reupload",
+    "reupload-shared",
+    "unwatchedpages",
+    "autoconfirmed",
+    "editsemiprotected",
+    "ipblock-exempt",
+    "blockemail",
+    "markbotedits",
+    "apihighlimits",
+    "browsearchive",
+    "noratelimit",
+    "movefile",
+    "unblockself",
+    "suppressredirect",
+    "mergehistory",
+    "managechangetags",
+    "deletechangetags",
+    "editrestrictedfields",
+    "viewapprover",
+    "approverevisions",
+    "replacetext",
+    "sfsblock-bypass",
+    "skipcaptcha",
+    "smitespam"
+   ]
+  },
+  {
+   "name": "interface-admin",
+   "rights": [
+    "editinterface",
+    "editsitecss",
+    "editsitejson",
+    "editsitejs",
+    "editusercss",
+    "edituserjson",
+    "edituserjs"
+   ]
+  },
+  {
+   "name": "bureaucrat",
+   "rights": [
+    "userrights",
+    "noratelimit",
+    "replacetext",
+    "renameuser"
+   ]
+  },
+  {
+   "name": "suppress",
+   "rights": [
+    "hideuser",
+    "suppressrevision",
+    "viewsuppressed",
+    "suppressionlog",
+    "deleterevision",
+    "deletelogentry"
+   ]
+  },
+  {
+   "name": "smwadministrator",
+   "rights": [
+    "smw-admin"
+   ]
+  },
+  {
+   "name": "smwcurator",
+   "rights": [
+    "smw-patternedit",
+    "smw-schemaedit",
+    "smw-pageedit",
+    "smw-viewjobqueuewatchlist",
+    "smw-viewentityassociatedrevisionmismatch",
+    "smw-vieweditpageinfo"
+   ]
+  },
+  {
+   "name": "smweditor",
+   "rights": [
+    "smw-vieweditpageinfo"
+   ]
+  }
+ ],
+ "fileextensions": [
+  {
+   "ext": "png"
+  },
+  {
+   "ext": "gif"
+  },
+  {
+   "ext": "jpg"
+  },
+  {
+   "ext": "jpeg"
+  },
+  {
+   "ext": "webp"
+  },
+  {
+   "ext": "mp3"
+  },
+  {
+   "ext": "wav"
+  },
+  {
+   "ext": "pdf"
+  },
+  {
+   "ext": "ogg"
+  },
+  {
+   "ext": "tmx"
+  },
+  {
+   "ext": "ase"
+  },
+  {
+   "ext": "svg"
+  }
+ ],
+ "interwikimap": [
+  {
+   "prefix": "acronym",
+   "url": "http://www.acronymfinder.com/~/search/af.aspx?string=exact&Acronym=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "advogato",
+   "url": "http://www.advogato.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "arxiv",
+   "url": "http://www.arxiv.org/abs/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "c2find",
+   "url": "http://c2.com/cgi/wiki?FindPage&value=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "cache",
+   "url": "http://www.google.com/search?q=cache:$1",
+   "protorel": false
+  },
+  {
+   "prefix": "commons",
+   "url": "https://commons.wikimedia.org/wiki/$1",
+   "protorel": false,
+   "api": "https://commons.wikimedia.org/w/api.php"
+  },
+  {
+   "prefix": "dictionary",
+   "url": "http://www.dict.org/bin/Dict?Database=*&Form=Dict1&Strategy=*&Query=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "docbook",
+   "url": "http://wiki.docbook.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "doi",
+   "url": "http://dx.doi.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "drumcorpswiki",
+   "url": "http://www.drumcorpswiki.com/$1",
+   "protorel": false,
+   "api": "http://drumcorpswiki.com/api.php"
+  },
+  {
+   "prefix": "dwjwiki",
+   "url": "http://www.suberic.net/cgi-bin/dwj/wiki.cgi?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "elibre",
+   "url": "http://enciclopedia.us.es/index.php/$1",
+   "protorel": false,
+   "api": "http://enciclopedia.us.es/api.php"
+  },
+  {
+   "prefix": "emacswiki",
+   "url": "http://www.emacswiki.org/cgi-bin/wiki.pl?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "foldoc",
+   "url": "http://foldoc.org/?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "foxwiki",
+   "url": "http://fox.wikis.com/wc.dll?Wiki~$1",
+   "protorel": false
+  },
+  {
+   "prefix": "freebsdman",
+   "url": "http://www.FreeBSD.org/cgi/man.cgi?apropos=1&query=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "gej",
+   "url": "http://www.esperanto.de/dej.malnova/aktivikio.pl?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "gentoo-wiki",
+   "url": "http://gentoo-wiki.com/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "google",
+   "url": "http://www.google.com/search?q=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "googlegroups",
+   "url": "http://groups.google.com/groups?q=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "hammondwiki",
+   "url": "http://www.dairiki.org/HammondWiki/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "hrwiki",
+   "url": "http://www.hrwiki.org/wiki/$1",
+   "protorel": false,
+   "api": "http://www.hrwiki.org/w/api.php"
+  },
+  {
+   "prefix": "imdb",
+   "url": "http://www.imdb.com/find?q=$1&tt=on",
+   "protorel": false
+  },
+  {
+   "prefix": "jargonfile",
+   "url": "http://sunir.org/apps/meta.pl?wiki=JargonFile&redirect=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "kmwiki",
+   "url": "http://kmwiki.wikispaces.com/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "linuxwiki",
+   "url": "http://linuxwiki.de/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "lojban",
+   "url": "http://www.lojban.org/tiki/tiki-index.php?page=$1",
+   "protorel": false
+  },
+  {
+   "prefix": "lqwiki",
+   "url": "http://wiki.linuxquestions.org/wiki/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "lugkr",
+   "url": "http://www.lug-kr.de/wiki/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "meatball",
+   "url": "http://www.usemod.com/cgi-bin/mb.pl?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "mediawikiwiki",
+   "url": "https://www.mediawiki.org/wiki/$1",
+   "protorel": false,
+   "api": "https://www.mediawiki.org/w/api.php"
+  },
+  {
+   "prefix": "mediazilla",
+   "url": "https://bugzilla.wikimedia.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "memoryalpha",
+   "url": "http://en.memory-alpha.org/wiki/$1",
+   "protorel": false,
+   "api": "http://en.memory-alpha.org/api.php"
+  },
+  {
+   "prefix": "metawiki",
+   "url": "http://sunir.org/apps/meta.pl?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "metawikimedia",
+   "url": "https://meta.wikimedia.org/wiki/$1",
+   "protorel": false,
+   "api": "https://meta.wikimedia.org/w/api.php"
+  },
+  {
+   "prefix": "mozillawiki",
+   "url": "http://wiki.mozilla.org/$1",
+   "protorel": false,
+   "api": "https://wiki.mozilla.org/api.php"
+  },
+  {
+   "prefix": "mw",
+   "url": "https://www.mediawiki.org/wiki/$1",
+   "protorel": false,
+   "api": "https://www.mediawiki.org/w/api.php"
+  },
+  {
+   "prefix": "oeis",
+   "url": "http://oeis.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "openwiki",
+   "url": "http://openwiki.com/ow.asp?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "pmid",
+   "url": "https://www.ncbi.nlm.nih.gov/pubmed/$1?dopt=Abstract",
+   "protorel": false
+  },
+  {
+   "prefix": "ppr",
+   "url": "http://c2.com/cgi/wiki?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "pythoninfo",
+   "url": "http://wiki.python.org/moin/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "rfc",
+   "url": "https://tools.ietf.org/html/rfc$1",
+   "protorel": false
+  },
+  {
+   "prefix": "s23wiki",
+   "url": "http://s23.org/wiki/$1",
+   "protorel": false,
+   "api": "http://s23.org/w/api.php"
+  },
+  {
+   "prefix": "seattlewireless",
+   "url": "http://seattlewireless.net/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "senseislibrary",
+   "url": "http://senseis.xmp.net/?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "shoutwiki",
+   "url": "http://www.shoutwiki.com/wiki/$1",
+   "protorel": false,
+   "api": "http://www.shoutwiki.com/w/api.php"
+  },
+  {
+   "prefix": "sourcewatch",
+   "url": "http://www.sourcewatch.org/index.php?title=$1",
+   "protorel": false,
+   "api": "http://www.sourcewatch.org/api.php"
+  },
+  {
+   "prefix": "squeak",
+   "url": "http://wiki.squeak.org/squeak/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "tejo",
+   "url": "http://www.tejo.org/vikio/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "theopedia",
+   "url": "http://www.theopedia.com/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "tmbw",
+   "url": "http://www.tmbw.net/wiki/$1",
+   "protorel": false,
+   "api": "http://tmbw.net/wiki/api.php"
+  },
+  {
+   "prefix": "tmnet",
+   "url": "http://www.technomanifestos.net/?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "twiki",
+   "url": "http://twiki.org/cgi-bin/view/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "uea",
+   "url": "http://uea.org/vikio/index.php/$1",
+   "protorel": false,
+   "api": "http://uea.org/vikio/api.php"
+  },
+  {
+   "prefix": "uncyclopedia",
+   "url": "http://en.uncyclopedia.co/wiki/$1",
+   "protorel": false,
+   "api": "http://en.uncyclopedia.co/w/api.php"
+  },
+  {
+   "prefix": "unreal",
+   "url": "http://wiki.beyondunreal.com/$1",
+   "protorel": false,
+   "api": "http://wiki.beyondunreal.com/w/api.php"
+  },
+  {
+   "prefix": "usemod",
+   "url": "http://www.usemod.com/cgi-bin/wiki.pl?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "webseitzwiki",
+   "url": "http://webseitz.fluxent.com/wiki/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "wiki",
+   "url": "http://c2.com/cgi/wiki?$1",
+   "protorel": false
+  },
+  {
+   "prefix": "wikia",
+   "url": "http://www.wikia.com/wiki/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "wikibooks",
+   "url": "https://en.wikibooks.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikibooks.org/w/api.php"
+  },
+  {
+   "prefix": "wikif1",
+   "url": "http://www.wikif1.org/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "wikihow",
+   "url": "http://www.wikihow.com/$1",
+   "protorel": false,
+   "api": "http://www.wikihow.com/api.php"
+  },
+  {
+   "prefix": "wikimedia",
+   "url": "https://wikimediafoundation.org/wiki/$1",
+   "protorel": false,
+   "api": "https://wikimediafoundation.org/w/api.php"
+  },
+  {
+   "prefix": "wikinews",
+   "url": "https://en.wikinews.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikinews.org/w/api.php"
+  },
+  {
+   "prefix": "wikinfo",
+   "url": "http://wikinfo.co/English/index.php/$1",
+   "protorel": false
+  },
+  {
+   "prefix": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikipedia.org/w/api.php"
+  },
+  {
+   "prefix": "wikiquote",
+   "url": "https://en.wikiquote.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikiquote.org/w/api.php"
+  },
+  {
+   "prefix": "wikisource",
+   "url": "https://wikisource.org/wiki/$1",
+   "protorel": false,
+   "api": "https://wikisource.org/w/api.php"
+  },
+  {
+   "prefix": "wikispecies",
+   "url": "https://species.wikimedia.org/wiki/$1",
+   "protorel": false,
+   "api": "https://species.wikimedia.org/w/api.php"
+  },
+  {
+   "prefix": "wikiversity",
+   "url": "https://en.wikiversity.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikiversity.org/w/api.php"
+  },
+  {
+   "prefix": "wikivoyage",
+   "url": "https://en.wikivoyage.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wikivoyage.org/w/api.php"
+  },
+  {
+   "prefix": "wikt",
+   "url": "https://en.wiktionary.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wiktionary.org/w/api.php"
+  },
+  {
+   "prefix": "wiktionary",
+   "url": "https://en.wiktionary.org/wiki/$1",
+   "protorel": false,
+   "api": "https://en.wiktionary.org/w/api.php"
+  }
+ ]
+}

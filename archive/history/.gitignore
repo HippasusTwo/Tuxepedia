@@ -1,0 +1,8 @@
+# Kept out of git: file bytes (~330 MB) and the uncompressed working files.
+# The committed form is the *.xz files, siteinfo.json and README.md.
+/files/
+*.json
+*.jsonl
+*.tmp
+*.part
+!siteinfo.json
