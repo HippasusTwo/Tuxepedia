@@ -5,6 +5,7 @@ illustrates:
 kinds:
 - Art
 status: alternative
+ai_assisted: true
 credits:
 - Leo
 license: CC-BY-SA-3.0
