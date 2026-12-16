@@ -15,10 +15,14 @@ family:
 speed: Fast
 accuracy: 0.95
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - revenge
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- revenge
 animation_target: Target
 tags:
 - Reserved

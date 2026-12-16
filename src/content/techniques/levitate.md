@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- sniping own_team:enemy_team
+- type: give
+  parameters:
+  - sniping
+  - own_team:enemy_team
 potency: 1.0
 recharge: 2
 animation_target: Both

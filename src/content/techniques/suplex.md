@@ -15,12 +15,18 @@ family:
 speed: Fast
 accuracy: 0.95
 power: 2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - diehard
+  - own_monster
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
 potency: 0.5
 recharge: 3
-user_condition:
-- Diehard
-target_condition:
-- Exhausted
 animation_target: Target
 tags:
 - Reserved

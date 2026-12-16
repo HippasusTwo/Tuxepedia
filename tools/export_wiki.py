@@ -56,6 +56,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from evolutions import merge_items, parse_condition  # noqa: E402
+from techniques import from_phrases  # noqa: E402
 
 API = "https://wiki.tuxemon.org/api.php"
 USER_AGENT = "TuxepediaExporter/0.1 (migration to GitHub Pages)"
@@ -972,16 +973,16 @@ def convert_technique(title: str, wikitext: str) -> tuple[dict, str, list[str]]:
     fm["speed"] = p.get("TXMN Is fast") or None
     fm["accuracy"] = fraction(p.get("TXMN Accuracy"))
     fm["power"] = num(p.get("TXMN Power"))
-    fm["effects"] = split_list(p.get("TXMN Effects", ""))
+    # The wiki's effect phrases and condition lists, as the game's effect rules (a best
+    # guess: compare them with the game with `python3 tools/techniques.py report`).
+    fm["effects"] = from_phrases(split_list(p.get("TXMN Effects", "")),
+                                 split_list(p.get("TXMN User Condition", "")),
+                                 split_list(p.get("TXMN Target Condition", "")), fm["power"])
     fm["healing_power"] = num(p.get("TXMN Healing Power"))
     fm["potency"] = fraction(p.get("TXMN Potency"))
     fm["recharge"] = num(p.get("TXMN Recharge"))
-    fm["user_condition"] = split_list(p.get("TXMN User Condition", ""))
-    fm["target_condition"] = split_list(p.get("TXMN Target Condition", ""))
     at = (p.get("TXMN Animation Target") or "").strip()
     fm["animation_target"] = ANIMATION_TARGETS.get(at, at or None)
-    if (p.get("TXMN Is area") or "").strip():
-        fm["is_area"] = p["TXMN Is area"].strip()
     fm["tags"] = split_list(p.get("Tags", ""))
     fm["sources"] = split_list(p.get("Sources", ""))
     fm["source_explanation"] = to_markdown(p.get("Source Explanation", "")) or None

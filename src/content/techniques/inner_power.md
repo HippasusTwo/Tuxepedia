@@ -16,7 +16,10 @@ speed: Normal
 accuracy: 1.0
 power: 2
 effects:
-- move_type user
+- type: move_type
+  parameters:
+  - own_monster
+- type: damage
 recharge: 1
 animation_target: User
 tags:

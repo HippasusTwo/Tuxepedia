@@ -18,7 +18,8 @@ speed: Normal
 accuracy: 1.0
 power: 1.5
 effects:
-- Appear
+- type: appear
+- type: damage
 recharge: 1
 animation_target: Target
 tags:

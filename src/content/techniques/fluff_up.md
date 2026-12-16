@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - recover
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- recovering
 animation_target: User
 tags:
 - Shielded

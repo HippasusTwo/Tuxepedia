@@ -16,7 +16,18 @@ speed: Normal
 accuracy: 0.8
 power: 1
 effects:
-- Disappear Strike
+- type: disappear
+  parameters:
+  - strike
+conditions:
+- type: status
+  parameters:
+  - grabbed
+  operator: not
+- type: status
+  parameters:
+  - stuck
+  operator: not
 potency: 1.0
 recharge: 4
 animation_target: User

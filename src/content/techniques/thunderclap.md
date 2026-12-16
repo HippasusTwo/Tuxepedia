@@ -17,10 +17,14 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
 potency: 0.75
 recharge: 2
-target_condition:
-- exhausted
 animation_target: Target
 tags:
 - Electricity

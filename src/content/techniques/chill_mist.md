@@ -16,10 +16,11 @@ speed: Slow
 accuracy: 0.8
 power: 1.5
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 1
 animation_target: Target
-is_area: 'True'
 tags:
 - Weather
 - Ice

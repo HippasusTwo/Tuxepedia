@@ -18,11 +18,15 @@ speed: Normal
 accuracy: 0.9
 power: 0.5
 effects:
-- multi_attack 5
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
+- type: multiattack
+  parameters:
+  - '5'
 potency: 0.3
 recharge: 2
-target_condition:
-- slow
 animation_target: Target
 tags:
 - Reserved

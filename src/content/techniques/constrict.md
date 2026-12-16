@@ -15,10 +15,14 @@ family:
 speed: Very Slow
 accuracy: 1.0
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster
 potency: 0.75
 recharge: 2
-target_condition:
-- grabbed
 animation_target: Target
 tags:
 - Pseudopod

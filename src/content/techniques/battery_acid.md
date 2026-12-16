@@ -17,10 +17,14 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 0.35
 recharge: 2
-target_condition:
-- poisoned
 animation_target: Target
 tags:
 - Machine

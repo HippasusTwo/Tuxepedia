@@ -16,6 +16,8 @@ family:
 speed: Fast
 accuracy: 0.8
 power: 2.5
+effects:
+- type: damage
 recharge: 4
 animation_target: User
 tags:

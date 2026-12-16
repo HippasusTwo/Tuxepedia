@@ -15,12 +15,18 @@ family:
 speed: Slow
 accuracy: 0.85
 power: 2.2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - revenge
+  - own_monster
+- type: give
+  parameters:
+  - confused
+  - enemy_monster
 potency: 0.8
 recharge: 3
-user_condition:
-- revenge
-target_condition:
-- Confused
 animation_target: Target
 tags:
 - Reserved

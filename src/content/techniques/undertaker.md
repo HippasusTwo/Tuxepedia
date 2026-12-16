@@ -16,11 +16,15 @@ speed: Extremely Slow
 accuracy: 1.0
 power: 1
 effects:
-- Sacrifice
+- type: give
+  parameters:
+  - prickly
+  - enemy_monster
+- type: sacrifice
+  parameters:
+  - '1'
 potency: 1.0
 recharge: 1
-target_condition:
-- Prickly
 animation_target: Target
 tags:
 - Ghost

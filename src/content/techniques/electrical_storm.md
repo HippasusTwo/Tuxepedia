@@ -18,10 +18,11 @@ speed: Very Slow
 accuracy: 0.75
 power: 3
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 2
 animation_target: Middle of the screen
-is_area: 'True'
 tags:
 - Electricity
 - Weather

@@ -16,13 +16,16 @@ speed: Normal
 accuracy: 0.6
 power: 2.25
 effects:
-- splash
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
+- type: splash
+  parameters:
+  - '8'
 potency: 0.5
 recharge: 2
-target_condition:
-- poisoned
 animation_target: Middle of the screen
-is_area: 'True'
 tags:
 - Bomber
 - Steel

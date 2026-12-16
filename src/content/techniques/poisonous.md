@@ -15,13 +15,19 @@ family:
 speed: Extremely Fast
 accuracy: 1.0
 effects:
-- Reverse user
-- '"remove poison'
-- user"
+- type: reverse
+  parameters:
+  - own_monster
+- type: remove
+  parameters:
+  - poison
+  - own_monster
+- type: give
+  parameters:
+  - elementalshield
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- Elemental Shield
 animation_target: User
 tags:
 - Toxic

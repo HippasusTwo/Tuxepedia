@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - feedback
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- feedback
 animation_target: Target
 tags:
 - Mental

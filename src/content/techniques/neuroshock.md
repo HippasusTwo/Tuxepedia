@@ -14,10 +14,14 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 2.6
+effects:
+- type: damage
+- type: give
+  parameters:
+  - confused
+  - enemy_monster
 potency: 0.25
 recharge: 3
-target_condition:
-- Confused
 animation_target: Both
 tags:
 - Mental

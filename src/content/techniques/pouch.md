@@ -16,10 +16,12 @@ speed: Normal
 accuracy: 1.0
 power: 0
 effects:
-- cooldown user
-- '0'
-- sort
-- damage
+- type: cooldown_modifier
+  parameters:
+  - own_monster
+  - '0'
+  - sort
+  - damage
 potency: 1.0
 recharge: 2
 tags:

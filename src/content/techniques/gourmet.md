@@ -14,11 +14,17 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - recover
+  - own_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 3
 potency: 1.0
 recharge: 3
-user_condition:
-- Recovering
 animation_target: User
 tags:
 - Food

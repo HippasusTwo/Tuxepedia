@@ -15,12 +15,14 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - lifeleech
+  - enemy_monster:own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- lifeleech
-target_condition:
-- lifeleech
 animation_target: Both
 tags:
 - Love

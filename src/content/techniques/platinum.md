@@ -17,12 +17,18 @@ family:
 speed: Normal
 accuracy: 0.7
 power: 1.7
+effects:
+- type: damage
+- type: give
+  parameters:
+  - focused
+  - own_monster
+- type: give
+  parameters:
+  - softened
+  - enemy_monster
 potency: 0.7
 recharge: 2
-user_condition:
-- Focused
-target_condition:
-- Softened
 animation_target: Target
 tags:
 - Gemstone

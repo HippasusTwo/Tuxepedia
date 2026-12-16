@@ -15,6 +15,12 @@ family:
 speed: Very Fast
 accuracy: 0.95
 power: 2.8
+effects:
+- type: prop_healing
+  parameters:
+  - own_monster
+  - '0.2'
+- type: damage
 healing_power: 0.2
 potency: 1.0
 recharge: 4

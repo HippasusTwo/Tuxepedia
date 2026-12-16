@@ -18,13 +18,16 @@ speed: Normal
 accuracy: 0.6
 power: 3
 effects:
-- splash
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
+- type: splash
+  parameters:
+  - '8'
 potency: 1.0
 recharge: 3
-target_condition:
-- exhausted
 animation_target: Middle of the screen
-is_area: 'True'
 tags:
 - Calamity
 - Weather

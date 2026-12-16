@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - charmed
+  - enemy_monster
 potency: 0.8
 recharge: 3
-target_condition:
-- Charmed
 animation_target: Target
 tags:
 - Love

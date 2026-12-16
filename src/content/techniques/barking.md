@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - flinching
+  - enemy_monster
 potency: 0.8
 recharge: 2
-target_condition:
-- Flinching
 animation_target: Target
 tags:
 - Shapeshifter

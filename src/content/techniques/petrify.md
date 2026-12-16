@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Very Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - stuck
+  - enemy_monster
 potency: 1.0
 recharge: 2
-target_condition:
-- Stuck
 animation_target: Target
 tags:
 - Rock

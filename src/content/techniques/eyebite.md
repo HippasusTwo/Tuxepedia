@@ -14,10 +14,13 @@ family:
 - Exotic
 speed: Very Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- exhausted
 animation_target: Target
 tags:
 - Gaze

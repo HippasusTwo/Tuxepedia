@@ -17,10 +17,14 @@ family:
 speed: Slow
 accuracy: 0.8
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - recover
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- recovering
 animation_target: User
 tags:
 - Leadership

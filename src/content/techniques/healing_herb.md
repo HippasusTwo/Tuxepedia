@@ -15,8 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- heal ally_monster
-- 1/3
+- type: prop_healing
+  parameters:
+  - own_team
+  - '0.33'
 recharge: 1
 animation_target: User
 tags:

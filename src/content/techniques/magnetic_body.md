@@ -15,12 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - grabbed
+  - own_monster:enemy_monster
 potency: 0.8
 recharge: 3
-user_condition:
-- Grabbed
-target_condition:
-- Grabbed
 animation_target: User
 tags:
 - Machine

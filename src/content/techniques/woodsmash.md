@@ -16,6 +16,8 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 2.9
+effects:
+- type: damage
 recharge: 3
 tags:
 - Plant

@@ -15,12 +15,16 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing target
+- type: give
+  parameters:
+  - chargedup
+  - own_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 3
 potency: 1.0
 recharge: 2
-user_condition:
-- Chargedup
 tags:
 - Healing
 sources:

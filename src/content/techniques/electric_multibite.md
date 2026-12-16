@@ -18,11 +18,15 @@ speed: Fast
 accuracy: 0.9
 power: 1.2
 effects:
-- Multi attack 2
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
+- type: multiattack
+  parameters:
+  - '2'
 potency: 0.15
 recharge: 3
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Bite

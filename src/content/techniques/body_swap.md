@@ -11,6 +11,7 @@ recharge: 4
 contributors:
 - HippasusTwo
 wiki_title: Body Swap
+effects: []
 ---
 
 Unfinished. could be a condition swap with target, a type swap with target, or even a species swap with target (altho' that would be pretty bizarre, it might be a lot of fun).

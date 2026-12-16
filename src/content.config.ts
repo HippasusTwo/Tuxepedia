@@ -96,12 +96,32 @@ const monsters = defineCollection({
   }),
 });
 
+// A rule as the game writes one: a type and its string parameters (YAML may
+// read "3" or 0.5 as numbers; the game keeps them as text).
+const rule = {
+  type: z.string(),
+  parameters: z.array(z.coerce.string()).nullish().transform((v) => v ?? []),
+};
+// stat_modifiers, as the game's StatModel: step (stages) or value + operation.
+const statModifier = z.object({
+  step: z.number().int().nullish(),
+  value: z.number().nullish(),
+  operation: z.preprocess((v) => (v === '' ? null : v), z.string().nullish()),
+  max_deviation: z.number().nullish(),
+  overridetofull: z.boolean().nullish(),
+  max_step_limit: z.number().nullish(),
+});
+
 // Techniques: Form:Technique / Template:Technique. Accuracy and potency are
-// fractions (0.8 = 80%), as in the game's own data.
+// fractions (0.8 = 80%), as in the game's own data. Effects, conditions and
+// stat_modifiers are the game's fields (mods/tuxemon/db/technique); see tools/techniques.py.
 const techniques = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/techniques' }),
   schema: z.object({
     title: z.string(),
+    // Used by the game itself (menus, lost turns, plagues), not learned by monsters:
+    // the game's sort "meta". Has a page, but stays out of the technique list.
+    internal: z.boolean().nullish(),
     txmn_id: z.number().nullish(),
     blurb: z.string().nullish(),
     completed: list,
@@ -113,14 +133,20 @@ const techniques = defineCollection({
     speed: z.string().nullish(),
     accuracy: z.number().nullish(),
     power: z.number().nullish(),
-    effects: list,
+    // What it does, in order (game: effects). The conditions it gives its user or
+    // target are its `give` effects: [status slug, own_monster / enemy_monster / ...].
+    effects: z.preprocess((v) => v ?? [], z.array(z.object(rule))),
+    // When it can be used (game: conditions), e.g. status noddingoff, operator is.
+    conditions: z.preprocess((v) => v ?? [], z.array(z.object({ ...rule, operator: z.enum(['is', 'not']) }))),
+    // For a statchange effect (game: stat_modifiers): { armour: { step: 1 } }.
+    // (The form saves stats left blank as null or all-null objects: dropped.)
+    stat_modifiers: z.preprocess((v) => Object.fromEntries(Object.entries((v ?? {}) as Record<string, any>)
+      .filter(([, m]) => m && Object.values(m).some((x) => x != null && x !== ''))),
+    z.record(z.string(), statModifier)),
     healing_power: z.number().nullish(),
     potency: z.number().nullish(),
     recharge: z.number().nullish(),
-    user_condition: list,
-    target_condition: list,
     animation_target: z.string().nullish(),
-    is_area: z.string().nullish(),
     tags: list,
     sources: list,
     source_explanation: z.string().nullish(),

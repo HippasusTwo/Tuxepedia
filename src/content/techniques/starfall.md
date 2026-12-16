@@ -16,11 +16,17 @@ speed: Normal
 accuracy: 1.0
 power: 1.25
 effects:
-- negate enemy monster's positive condition
+- type: remove
+  parameters:
+  - positive
+  - enemy_monster
+- type: damage
+- type: give
+  parameters:
+  - focused
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- focused
 animation_target: Middle of the screen
 tags:
 - Darkness

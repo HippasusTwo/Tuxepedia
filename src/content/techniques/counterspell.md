@@ -15,10 +15,12 @@ family:
 speed: Extremely Fast
 accuracy: 1.0
 effects:
-- Cooldown enemy_monster
-- '2'
-- melee
-- special
+- type: cooldown_modifier
+  parameters:
+  - enemy_monster
+  - '2'
+  - melee
+  - special
 recharge: 3
 animation_target: User
 tags:

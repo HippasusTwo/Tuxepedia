@@ -15,10 +15,14 @@ family:
 speed: Fast
 accuracy: 0.9
 power: 2.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - stuck
+  - enemy_monster
 potency: 0.8
 recharge: 3
-target_condition:
-- Stuck
 animation_target: Target
 tags:
 - Megafauna

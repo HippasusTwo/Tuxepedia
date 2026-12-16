@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 1.4
+effects:
+- type: damage
+- type: give
+  parameters:
+  - flinching
+  - enemy_monster
 potency: 0.2
 recharge: 1
-target_condition:
-- Flinching
 animation_target: Target
 tags:
 - Gadgets

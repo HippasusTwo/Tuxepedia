@@ -15,8 +15,10 @@ family:
 speed: Extremely Slow
 accuracy: 1.0
 effects:
-- heal user
-- 1/2
+- type: prop_healing
+  parameters:
+  - own_monster
+  - '0.5'
 recharge: 3
 animation_target: User
 tags:

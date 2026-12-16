@@ -12,10 +12,13 @@ family:
 - Condition imposer
 speed: Extremely Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - revenge
+  - own_monster
 potency: 1.0
 recharge: 1
-user_condition:
-- Revenge
 tags:
 - Soldier
 - Shielded

@@ -14,10 +14,15 @@ family:
 - Condition imposer
 speed: Extremely Fast
 accuracy: 1.0
+effects:
+- type: statchange
+  parameters:
+  - enemy_monster
+stat_modifiers:
+  speed:
+    step: -2
 potency: 1.0
 recharge: 5
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Food

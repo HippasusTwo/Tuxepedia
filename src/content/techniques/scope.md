@@ -15,11 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- scoping
+- type: scope
 potency: 1.0
 recharge: 1
 animation_target: Target
-is_area: 'False'
 tags:
 - Universal
 sources:

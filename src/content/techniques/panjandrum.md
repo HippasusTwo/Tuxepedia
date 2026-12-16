@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- damage = 25% of target's maximum HP
+- type: prop_damage
+  parameters:
+  - enemy_monster
+  - '0.25'
 recharge: 2
 animation_target: Target
 tags:

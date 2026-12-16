@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - stuck
+  - enemy_monster
 potency: 1.0
 recharge: 1
-target_condition:
-- Stuck
 tags:
 - Ghost
 - Mental

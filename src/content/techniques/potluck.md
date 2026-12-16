@@ -15,15 +15,23 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing target
-- healing user
+- type: give
+  parameters:
+  - exhausted
+  - own_monster
+- type: give
+  parameters:
+  - noddingoff
+  - enemy_monster
+- type: healing
+  parameters:
+  - own_monster
+- type: healing
+  parameters:
+  - enemy_monster
 healing_power: 1
 potency: 0.8
 recharge: 1
-user_condition:
-- Exhausted
-target_condition:
-- Nodding Off
 animation_target: User
 tags:
 - Food

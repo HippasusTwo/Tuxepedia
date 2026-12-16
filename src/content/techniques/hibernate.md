@@ -15,11 +15,16 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing = 66% of target's maximum HP
+- type: give
+  parameters:
+  - noddingoff
+  - own_monster
+- type: prop_healing
+  parameters:
+  - own_monster
+  - '0.66'
 potency: 1.0
 recharge: 3
-user_condition:
-- noddingoff
 animation_target: User
 tags:
 - Megafauna

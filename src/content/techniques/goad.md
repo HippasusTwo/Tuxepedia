@@ -15,10 +15,14 @@ family:
 speed: Very Fast
 accuracy: 0.8
 power: 1.75
+effects:
+- type: damage
+- type: give
+  parameters:
+  - enraged
+  - enemy_monster
 potency: 0.8
 recharge: 2
-target_condition:
-- enraged
 animation_target: Target
 tags:
 - Speed

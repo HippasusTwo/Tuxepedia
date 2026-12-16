@@ -14,12 +14,17 @@ family:
 - Exotic
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - diehard
+  - own_monster
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- diehard
-target_condition:
-- grabbed
 animation_target: Target
 tags:
 - Bite

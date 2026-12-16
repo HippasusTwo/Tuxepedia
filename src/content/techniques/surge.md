@@ -18,7 +18,11 @@ speed: Normal
 accuracy: 1.0
 power: 1.25
 effects:
-- negate own monster's positive condition
+- type: remove
+  parameters:
+  - positive
+  - own_monster
+- type: damage
 potency: 1.0
 recharge: 2
 animation_target: Middle of the screen

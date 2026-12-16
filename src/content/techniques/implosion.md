@@ -16,7 +16,9 @@ speed: Slow
 accuracy: 0.95
 power: 1
 effects:
-- Sacrifice
+- type: sacrifice
+  parameters:
+  - '1'
 recharge: 1
 animation_target: Middle of the screen
 tags:

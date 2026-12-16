@@ -15,10 +15,14 @@ family:
 speed: Extremely Fast
 accuracy: 1.0
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - blinded
+  - enemy_monster
 potency: 0.3
 recharge: 4
-target_condition:
-- Blinded
 animation_target: Target
 tags:
 - Machine

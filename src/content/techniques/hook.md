@@ -18,10 +18,14 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - harpooned
+  - enemy_monster
 potency: 0.25
 recharge: 1
-target_condition:
-- Harpooned
 animation_target: Both
 tags:
 - Water

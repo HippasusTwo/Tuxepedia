@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.85
 power: 2.8
+effects:
+- type: damage
+- type: give
+  parameters:
+  - harpooned
+  - enemy_monster
 potency: 0.9
 recharge: 2
-target_condition:
-- Harpooned
 animation_target: Middle of the screen
 tags:
 - Ice

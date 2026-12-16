@@ -14,10 +14,13 @@ family:
 - Special
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - elementalshield
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- Elemental Shield
 animation_target: User
 tags:
 - Darkness

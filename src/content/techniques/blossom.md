@@ -16,7 +16,10 @@ speed: Normal
 accuracy: 0.85
 power: 1.25
 effects:
-- healing user
+- type: damage
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 2
 potency: 1.0
 recharge: 2

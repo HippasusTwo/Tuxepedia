@@ -17,11 +17,15 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - blinded
+  - enemy_monster
 healing_power: 0
 potency: 0.5
 recharge: 4
-target_condition:
-- Blinded
 tags:
 - Celestial
 - Calamity

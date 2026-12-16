@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - diehard
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- diehard
 animation_target: Middle of the screen
 tags:
 - Soldier

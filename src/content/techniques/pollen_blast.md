@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - confused
+  - enemy_monster
 potency: 0.3
 recharge: 2
-target_condition:
-- Confused
 animation_target: Target
 tags:
 - Plant

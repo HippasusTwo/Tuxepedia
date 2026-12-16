@@ -18,7 +18,18 @@ speed: Normal
 accuracy: 0.8
 power: 1
 effects:
-- Disappear Hawk
+- type: disappear
+  parameters:
+  - hawk
+conditions:
+- type: status
+  parameters:
+  - grabbed
+  operator: not
+- type: status
+  parameters:
+  - stuck
+  operator: not
 potency: 1.0
 recharge: 4
 animation_target: User

@@ -197,6 +197,7 @@ collections:
     sortable_fields: [txmn_id, title]
     fields:
       - { name: title, label: Name, widget: string }
+      - { name: internal, label: Internal, hint: Used by the game itself (battle menu, lost turns, plagues), not learned by monsters. Kept out of the technique list., widget: boolean, required: false }
       - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
       - { name: blurb, label: Blurb, widget: text, required: false }
       - { name: completed, label: Completed, widget: select, multiple: true, required: false, options: [Complete] }
@@ -214,28 +215,62 @@ collections:
           options: [Extremely Slow, Very Slow, Slow, Normal, Fast, Very Fast, Extremely Fast] }
       - { name: accuracy, label: Accuracy, hint: 0 to 1 (0.8 = 80%), widget: number, value_type: float, min: 0, max: 1, required: false }
       - { name: power, label: Power, hint: 0.0 to 3.0, widget: number, value_type: float, required: false }
-      - { name: effects, label: Effects, widget: list, required: false }
+      # Effects, conditions and stat modifiers as the game stores them (see tools/techniques.py).
+      - name: effects
+        label: Effects
+        label_singular: Effect
+        hint: In order, as in the game's technique file. A condition the technique gives is a Give effect, e.g. noddingoff + enemy_monster.
+        widget: list
+        required: false
+        summary: "{{type}} {{parameters}}"
+        fields:
+          - { name: type, label: Type, widget: select, options: [damage, give, remove, transfer, plague, splash, multiattack, healing, prop_healing, prop_damage, photogenesis, sacrifice, statchange, switch, reverse, move_type, cooldown_modifier, foresight, disappear, appear, life_share, life_swap, swap, money, scope, empty, forfeit, run] }
+          - { name: parameters, label: Parameters, hint: "One per line, as in the game: e.g. exhausted, enemy_monster (see the effect's page)", widget: list, required: false }
+      - name: conditions
+        label: Usable only if
+        label_singular: Condition
+        hint: The target must (is) or must not (not) have the condition
+        widget: list
+        required: false
+        summary: "{{operator}} {{type}} {{parameters}}"
+        fields:
+          - { name: type, label: Type, widget: select, options: [status], default: status }
+          - { name: parameters, label: Parameters, hint: "The condition's game slug, e.g. noddingoff", widget: list }
+          - { name: operator, label: Operator, widget: select, options: [is, not], default: is }
+      - name: stat_modifiers
+        label: Stat modifiers
+        hint: For a Stat Change effect
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: speed, label: Speed, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+          - { name: armour, label: Armour, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+          - { name: melee, label: Melee, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+          - { name: ranged, label: Ranged, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+          - { name: dodge, label: Dodge, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
+          - { name: hp, label: HP, widget: object, required: false, collapsed: true, fields: [
+              { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
+              { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
+              { name: operation, label: Operation, widget: select, options: ["+", "-", "*", "/"], required: false } ] }
       - { name: healing_power, label: Healing power, hint: 0.0 to 3.0, widget: number, value_type: float, required: false }
       - { name: potency, label: Potency, hint: 0 to 1 (0.3 = 30%), widget: number, value_type: float, min: 0, max: 1, required: false }
       - { name: recharge, label: Recharge, widget: number, value_type: int, required: false }
-      - name: user_condition
-        label: User condition
-        widget: relation
-        collection: conditions
-        value_field: title
-        search_fields: [title]
-        display_fields: [title]
-        multiple: true
-        required: false
-      - name: target_condition
-        label: Target condition
-        widget: relation
-        collection: conditions
-        value_field: title
-        search_fields: [title]
-        display_fields: [title]
-        multiple: true
-        required: false
       - { name: animation_target, label: Animation target, widget: select, required: false,
           options: [User, Target, Both, Middle of the screen] }
       - { name: tags, label: Tags, widget: list, required: false }

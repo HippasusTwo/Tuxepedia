@@ -17,12 +17,18 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - revenge
+  - own_monster
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- Revenge
-target_condition:
-- Poisoned
 animation_target: Target
 tags:
 - Food

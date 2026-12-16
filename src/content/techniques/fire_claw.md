@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.75
 power: 1.75
+effects:
+- type: damage
+- type: give
+  parameters:
+  - burn
+  - enemy_monster
 potency: 0.2
 recharge: 2
-target_condition:
-- Burn
 animation_target: Middle of the screen
 tags:
 - Flame

@@ -17,10 +17,14 @@ family:
 speed: Very Slow
 accuracy: 0.7
 power: 2.8
+effects:
+- type: damage
+- type: give
+  parameters:
+  - festering
+  - enemy_monster
 potency: 0.2
 recharge: 2
-target_condition:
-- Festering
 animation_target: Target
 tags:
 - Bomber

@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 1.2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - burn
+  - enemy_monster
 potency: 0.8
 recharge: 1
-target_condition:
-- Burn
 animation_target: Target
 tags:
 - Plant

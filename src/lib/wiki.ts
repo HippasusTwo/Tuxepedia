@@ -1,6 +1,7 @@
 // Build-time "queries": the work SMW's #ask did at page-view time.
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { spritesOf } from './slots';
+import { givenConditions, statusPage } from './effects';
 
 export type Monster = CollectionEntry<'monsters'>;
 
@@ -291,16 +292,15 @@ export const icon = (c: { id: string }, size: '16px' | '9px' = '16px') => {
   return role ? url(spritesOf(c)[role]) : undefined;
 };
 
-/** Techniques that give each condition, to their user or their target. */
-export function causedBy(ts: Technique[]) {
+/** Techniques that give each condition (their `give` effects), to their user or their target. */
+export async function causedBy(ts: Technique[]) {
+  const page = statusPage((await getCollection('conditions')).map((c) => c.id));
   const map = new Map<string, { technique: Technique; to: 'user' | 'target' }[]>();
-  const add = (name: string, technique: Technique, to: 'user' | 'target') => {
-    const k = slugify(name);
-    map.set(k, [...(map.get(k) ?? []), { technique, to }]);
-  };
   for (const t of ts) {
-    for (const c of t.data.user_condition) add(c, t, 'user');
-    for (const c of t.data.target_condition) add(c, t, 'target');
+    for (const { status, to } of givenConditions(t.data.effects)) {
+      const k = page(status) ?? status;
+      map.set(k, [...(map.get(k) ?? []), { technique: t, to }]);
+    }
   }
   return (id: string) => map.get(id) ?? [];
 }

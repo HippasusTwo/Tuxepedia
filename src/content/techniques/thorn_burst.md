@@ -13,10 +13,14 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - stuck
+  - enemy_monster
 potency: 0.8
 recharge: 3
-target_condition:
-- Stuck
 animation_target: User
 tags:
 - Plant

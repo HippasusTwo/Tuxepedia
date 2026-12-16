@@ -18,7 +18,11 @@ speed: Normal
 accuracy: 1.0
 power: 1
 effects:
-- focused own_team:enemy_team
+- type: damage
+- type: give
+  parameters:
+  - focused
+  - own_team:enemy_team
 potency: 1.0
 recharge: 1
 animation_target: Middle of the screen

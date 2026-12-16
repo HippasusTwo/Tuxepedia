@@ -16,11 +16,16 @@ speed: Extremely Slow
 accuracy: 0.7
 power: 2.5
 effects:
-- foresight 3
+- type: foresight
+  parameters:
+  - '3'
+- type: damage
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
 potency: 0.1
 recharge: 5
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Summoner

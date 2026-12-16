@@ -15,12 +15,18 @@ family:
 speed: Very Slow
 accuracy: 0.8
 power: 1.9
+effects:
+- type: damage
+- type: give
+  parameters:
+  - elementalshield
+  - own_monster
+- type: give
+  parameters:
+  - burn
+  - enemy_monster
 potency: 0.8
 recharge: 3
-user_condition:
-- Elemental Shield
-target_condition:
-- Burn
 animation_target: Target
 tags:
 - Summoner

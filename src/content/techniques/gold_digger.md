@@ -16,7 +16,7 @@ speed: Very Slow
 accuracy: 0.8
 power: 1
 effects:
-- Money
+- type: money
 potency: 1.0
 recharge: 1
 animation_target: Target

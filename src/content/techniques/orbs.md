@@ -16,7 +16,11 @@ speed: Normal
 accuracy: 1.0
 power: 2
 effects:
-- Switch Random Target
+- type: damage
+- type: switch
+  parameters:
+  - enemy_monster
+  - random
 potency: 1.0
 recharge: 3
 animation_target: Target

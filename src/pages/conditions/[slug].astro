@@ -14,7 +14,7 @@ import { needsFixing } from '../../lib/slots';
 
 export async function getStaticPaths() {
   const [cs, ts] = await Promise.all([allConditions(), allTechniques()]);
-  const by = causedBy(ts);
+  const by = await causedBy(ts);
   return cs.map((c) => ({ params: { slug: c.id }, props: { c, causes: by(c.id) } }));
 }
 const { c, causes } = Astro.props;

@@ -14,6 +14,8 @@ family:
 - Special
 speed: Extremely Fast
 accuracy: 1.0
+effects:
+- type: empty
 recharge: 1
 animation_target: User
 tags:

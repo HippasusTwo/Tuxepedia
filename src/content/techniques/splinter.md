@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - blinded
+  - enemy_monster
 potency: 0.2
 recharge: 1
-target_condition:
-- blinded
 animation_target: Target
 tags:
 - Plant

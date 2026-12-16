@@ -15,10 +15,14 @@ family:
 speed: Very Fast
 accuracy: 0.8
 power: 2.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
 potency: 0.6
 recharge: 3
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Summoner

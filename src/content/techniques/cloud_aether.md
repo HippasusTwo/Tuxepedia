@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- Switch Random User & Target
+- type: switch
+  parameters:
+  - enemy_team:own_team
+  - random
 potency: 1.0
 recharge: 4
 animation_target: Target

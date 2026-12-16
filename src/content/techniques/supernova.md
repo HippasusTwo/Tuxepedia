@@ -15,10 +15,14 @@ family:
 speed: Extremely Slow
 accuracy: 0.75
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - chargedup
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- chargedup
 animation_target: Target
 tags:
 - Celestial

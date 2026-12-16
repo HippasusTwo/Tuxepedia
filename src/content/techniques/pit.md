@@ -15,10 +15,14 @@ family:
 speed: Very Slow
 accuracy: 0.8
 power: 2.1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - harpooned
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- Harpooned
 animation_target: Target
 tags:
 - Ground

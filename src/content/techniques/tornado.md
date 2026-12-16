@@ -17,10 +17,14 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2.9
+effects:
+- type: damage
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
 potency: 0.5
 recharge: 3
-target_condition:
-- Slow
 animation_target: Middle of the screen
 tags:
 - Weather

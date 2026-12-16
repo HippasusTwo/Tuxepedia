@@ -15,14 +15,20 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing user
+- type: give
+  parameters:
+  - recover
+  - own_monster
+- type: give
+  parameters:
+  - focused
+  - enemy_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 3
 potency: 1.0
 recharge: 4
-user_condition:
-- Recovering
-target_condition:
-- Focused
 animation_target: Target
 tags:
 - Healing

@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - hardshell
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- hardshell
 animation_target: User
 tags:
 - Summoner

@@ -14,10 +14,15 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: statchange
+  parameters:
+  - own_monster
+stat_modifiers:
+  armour:
+    step: 1
 potency: 1.0
 recharge: 2
-user_condition:
-- hardshell
 animation_target: User
 tags:
 - Rock

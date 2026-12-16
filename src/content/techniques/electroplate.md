@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- Switch Metal Target
+- type: switch
+  parameters:
+  - enemy_monster
+  - metal
 potency: 1.0
 recharge: 4
 animation_target: Target

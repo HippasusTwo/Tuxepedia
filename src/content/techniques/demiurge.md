@@ -15,12 +15,18 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - recover
+  - own_monster
+- type: give
+  parameters:
+  - confused
+  - enemy_monster
 potency: 0.8
 recharge: 2
-user_condition:
-- Recovering
-target_condition:
-- Confused
 animation_target: Target
 tags:
 - Reserved

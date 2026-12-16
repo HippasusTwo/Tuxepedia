@@ -13,6 +13,7 @@ import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import { variantsTeaching } from '../../lib/variants';
+import { effectLinks, describeEffect, describeCondition, givenConditions } from '../../lib/effects';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
@@ -23,10 +24,15 @@ export async function getStaticPaths() {
 const { t, users } = Astro.props;
 const d = t.data;
 const md = await markdown();
-const [cond, effect, typePage] = await Promise.all([linker('conditions'), linker('effects'), linker('types')]);
+const [typePage, links] = await Promise.all([linker('types'), effectLinks()]);
 const callSrc = sprite(t, 'call-main');
 const edit = url(`/admin/#/collections/techniques/entries/${t.id}`);
 const ln = (vals: string[], f: (v: string) => { href: string } | undefined) => vals.map((v) => ({ title: v, href: f(v)?.href }));
+// Effects and usage conditions, one per line; the conditions it gives, by whom they go to.
+const lines = (xs: string[]) => (xs.length ? { html: xs.join('<br />') } : undefined);
+const given = givenConditions(d.effects);
+const gives = (to: 'user' | 'target') => given.filter((g) => g.to === to)
+  .map((g) => links.condition(g.status) ?? { title: g.status });
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const taughtBy = await variantsTeaching(t.id);
@@ -36,6 +42,7 @@ const placeOf = await pageIndex();
 <Base title={d.title} description={d.blurb ?? undefined} image={animation(t)}>
   <h1>{d.title}</h1>
   <NeedsFixing items={needsFixing('techniques', t)} edit={edit} />
+  {d.internal && <p class="internal muted"><strong>Internal technique</strong> (not in the <a href={url('/techniques/')}>technique list</a>)</p>}
 
   <StatsBox title={`${d.title} (Tuxemon Episode 1)`} images={[{ src: animation(t), alt: `${d.title} animation` }]} rows={[
     ['ID', d.txmn_id],
@@ -50,12 +57,13 @@ const placeOf = await pageIndex();
     ['Is fast?', d.speed],
     ['Accuracy', pct(d.accuracy)],
     ['Power', d.power],
-    ['Effects', ln(d.effects, effect)],
+    ['Effects', lines(d.effects.map((e) => describeEffect(e, links, d.stat_modifiers)))],
     ['Healing Power', d.healing_power],
     ['Potency', pct(d.potency)],
     ['Recharge', d.recharge],
-    ['User Condition', ln(d.user_condition, cond)],
-    ['Target Condition', ln(d.target_condition, cond)],
+    ['User Condition', gives('user')],
+    ['Target Condition', gives('target')],
+    ['Usable only if', lines(d.conditions.map((c) => describeCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
@@ -86,5 +94,6 @@ const placeOf = await pageIndex();
 <style>
   h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
   .vicon { width:24px; height:24px; object-fit:contain; vertical-align:middle; margin-right:.35rem; }
+  .internal { border-left:3px solid var(--line); padding-left:.75rem; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
 </style>

@@ -14,7 +14,9 @@ family:
 speed: Fast
 accuracy: 1.0
 effects:
-- Sacrifice
+- type: sacrifice
+  parameters:
+  - '1'
 recharge: 5
 animation_target: Middle of the screen
 tags:

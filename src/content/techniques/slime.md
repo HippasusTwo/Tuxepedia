@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - festering
+  - enemy_monster
 potency: 0.2
 recharge: 2
-target_condition:
-- Festering
 animation_target: Target
 tags:
 - Pseudopod

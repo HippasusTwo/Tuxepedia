@@ -16,7 +16,10 @@ speed: Extremely Fast
 accuracy: 0.95
 power: 0.5
 effects:
-- foresight 2
+- type: foresight
+  parameters:
+  - '2'
+- type: damage
 recharge: 2
 animation_target: Target
 tags:

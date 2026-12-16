@@ -16,10 +16,12 @@ speed: Fast
 accuracy: 1.0
 power: 0
 effects:
-- Cooldown enemy_monster
-- '5'
-- sort
-- damage
+- type: cooldown_modifier
+  parameters:
+  - enemy_monster
+  - '5'
+  - sort
+  - damage
 recharge: 5
 animation_target: User
 tags:

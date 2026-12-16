@@ -14,10 +14,13 @@ family:
 speed: Fast
 accuracy: 1.0
 power: 0
+effects:
+- type: give
+  parameters:
+  - noddingoff
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- Nodding Off
 animation_target: User
 tags:
 - Love

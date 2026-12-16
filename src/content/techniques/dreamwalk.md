@@ -16,6 +16,13 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 2.8
+effects:
+- type: damage
+conditions:
+- type: status
+  parameters:
+  - noddingoff
+  operator: is
 recharge: 2
 animation_target: User
 tags:

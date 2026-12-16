@@ -16,11 +16,19 @@ speed: Normal
 accuracy: 1.0
 power: 1
 effects:
-- negate enemy monster's positive condition
+- type: remove
+  parameters:
+  - positive
+  - enemy_monster
+- type: damage
+- type: statchange
+  parameters:
+  - own_monster
+stat_modifiers:
+  dodge:
+    step: 1
 potency: 1.0
 recharge: 1
-user_condition:
-- focused
 animation_target: Middle of the screen
 tags:
 - Sharp

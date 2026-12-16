@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 2.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - flinching
+  - enemy_monster
 potency: 0.1
 recharge: 2
-target_condition:
-- Flinching
 animation_target: Target
 tags:
 - Rock

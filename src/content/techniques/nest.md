@@ -14,11 +14,17 @@ family:
 - Powerful
 speed: Normal
 accuracy: 0.8
+effects:
+- type: give
+  parameters:
+  - sniping
+  - own_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 2
 potency: 0.9
 recharge: 2
-user_condition:
-- Sniping
 animation_target: Target
 tags:
 - Bird

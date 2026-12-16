@@ -15,10 +15,14 @@ family:
 speed: Slow
 accuracy: 0.8
 power: 2.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - lifeleech
+  - enemy_monster
 potency: 0.5
 recharge: 3
-target_condition:
-- Lifeleech
 animation_target: Middle of the screen
 tags:
 - Light

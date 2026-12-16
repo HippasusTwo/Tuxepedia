@@ -16,10 +16,11 @@ speed: Fast
 accuracy: 0.6
 power: 2.5
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 3
 animation_target: Target
-is_area: 'True'
 tags:
 - Bomber
 - Steel

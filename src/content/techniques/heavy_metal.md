@@ -15,8 +15,11 @@ speed: Extremely Fast
 accuracy: 1.0
 power: 1
 effects:
-- remove both
-- all
+- type: damage
+- type: remove
+  parameters:
+  - all
+  - own_monster:enemy_monster
 recharge: 1
 animation_target: User
 tags:

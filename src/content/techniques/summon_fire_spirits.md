@@ -16,7 +16,10 @@ speed: Normal
 accuracy: 1.0
 power: 1
 effects:
-- foresight 3
+- type: foresight
+  parameters:
+  - '3'
+- type: damage
 recharge: 4
 animation_target: Middle of the screen
 tags:

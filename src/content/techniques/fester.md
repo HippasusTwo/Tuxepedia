@@ -18,8 +18,11 @@ speed: Normal
 accuracy: 1.0
 power: 2.25
 effects:
-- area
-- festering enemy_team:own_team
+- type: damage
+- type: give
+  parameters:
+  - festering
+  - own_team:enemy_team
 potency: 0.8
 recharge: 2
 animation_target: Both

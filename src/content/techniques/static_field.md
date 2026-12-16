@@ -14,12 +14,17 @@ family:
 - Powerful
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
+- type: give
+  parameters:
+  - hardshell
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- hardshell
-target_condition:
-- exhausted
 animation_target: Middle of the screen
 tags:
 - Shielded

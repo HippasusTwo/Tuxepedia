@@ -15,12 +15,16 @@ family:
 speed: Slow
 accuracy: 1.0
 power: 1
-potency: 1
 effects:
-- foresight 3
+- type: foresight
+  parameters:
+  - '3'
+- type: give
+  parameters:
+  - elementalshield
+  - own_monster
+potency: 1
 recharge: 3
-user_condition:
-- Elemental Shield
 animation_target: User
 tags:
 - Plant

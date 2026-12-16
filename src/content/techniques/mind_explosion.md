@@ -18,12 +18,18 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - exhausted
+  - own_monster
+- type: give
+  parameters:
+  - confused
+  - enemy_monster
 potency: 0.5
 recharge: 3
-user_condition:
-- Exhausted
-target_condition:
-- Confused
 animation_target: Target
 tags:
 - Mental

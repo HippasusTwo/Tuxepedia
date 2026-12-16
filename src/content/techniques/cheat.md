@@ -7,6 +7,7 @@ type_1:
 - Metal
 speed: Normal
 accuracy: 1.0
+effects: []
 sources:
 - ProfessorGreen
 source_explanation: <https://forum.tuxemon.org/thread.php?id=143>

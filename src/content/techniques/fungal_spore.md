@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.4
+effects:
+- type: damage
+- type: give
+  parameters:
+  - lifeleech
+  - enemy_monster
 potency: 0.25
 recharge: 1
-target_condition:
-- Lifeleech
 animation_target: User
 tags:
 - Spore

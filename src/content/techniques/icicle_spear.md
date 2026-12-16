@@ -18,10 +18,11 @@ speed: Normal
 accuracy: 0.75
 power: 2.25
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 2
 animation_target: Target
-is_area: 'True'
 tags:
 - Ice
 sources:

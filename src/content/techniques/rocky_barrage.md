@@ -14,7 +14,9 @@ speed: Normal
 accuracy: 0.9
 power: 1
 effects:
-- Multi attack 3
+- type: multiattack
+  parameters:
+  - '3'
 recharge: 3
 animation_target: Target
 tags:

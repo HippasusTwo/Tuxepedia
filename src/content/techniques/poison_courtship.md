@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 1.0
 recharge: 1
-target_condition:
-- Poisoned
 animation_target: Target
 tags:
 - Bug

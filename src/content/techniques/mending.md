@@ -15,7 +15,9 @@ family:
 speed: Extremely Fast
 accuracy: 1.0
 effects:
-- healing user
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 2
 potency: 1.0
 recharge: 1

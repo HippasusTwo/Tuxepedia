@@ -15,9 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- prop_damage own_monster
-- enemy_monster
-- '0.5'
+- type: prop_damage
+  parameters:
+  - own_monster
+  - '0.5'
+- type: prop_damage
+  parameters:
+  - enemy_monster
+  - '0.5'
 recharge: 3
 tags:
 - Reserved

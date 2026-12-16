@@ -16,10 +16,11 @@ speed: Normal
 accuracy: 0.8
 power: 1.8
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 1
 animation_target: Target
-is_area: 'True'
 tags:
 - Water
 sources:

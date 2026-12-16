@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - flinching
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- Flinching
 animation_target: Target
 tags:
 - Tongue

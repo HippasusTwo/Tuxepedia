@@ -13,10 +13,14 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - charging
+  - own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- Charging
 tags:
 - Bird
 sources:

@@ -17,10 +17,14 @@ family:
 speed: Slow
 accuracy: 1.0
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - softened
+  - enemy_monster
 potency: 1.0
 recharge: 2
-target_condition:
-- Softened
 animation_target: Target
 tags:
 - Weather

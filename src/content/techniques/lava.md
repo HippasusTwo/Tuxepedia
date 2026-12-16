@@ -16,8 +16,11 @@ speed: Very Slow
 accuracy: 0.8
 power: 2.9
 effects:
-- areas
-- burn own_team:enemy_team
+- type: damage
+- type: give
+  parameters:
+  - burn
+  - own_team:enemy_team
 potency: 1.0
 recharge: 2
 animation_target: Target

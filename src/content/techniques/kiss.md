@@ -15,7 +15,8 @@ family:
 speed: Extremely Slow
 accuracy: 1.0
 effects:
-- life_swap
+- type: life_swap
+- type: damage
 recharge: 2
 animation_target: Target
 tags:

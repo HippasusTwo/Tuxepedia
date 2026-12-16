@@ -18,7 +18,7 @@ speed: Extremely Slow
 accuracy: 0.75
 power: 2.7
 effects:
-- areas
+- type: damage
 recharge: 3
 animation_target: Target
 tags:

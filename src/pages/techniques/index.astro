@@ -5,7 +5,10 @@ import Base from '../../layouts/Base.astro';
 import SectionGuide from '../../components/SectionGuide.astro';
 import { allMonsters, allTechniques, learnedBy, techniqueUrl, url, pct, animation } from '../../lib/wiki';
 
-const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
+const [all, ms] = await Promise.all([allTechniques(), allMonsters()]);
+// Internal techniques (battle menu, lost turns, plagues) are listed apart, below the table.
+const ts = all.filter((t) => !t.data.internal);
+const internal = all.filter((t) => t.data.internal).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const users = learnedBy(ms);
 const opts = (f: (t: (typeof ts)[number]) => string[]) => [...new Set(ts.flatMap(f))].sort();
 const filters = [
@@ -37,7 +40,7 @@ const filters = [
           const anim = animation(t);
           return (
             <tr
-              data-q={`${d.title} ${d.tags.join(' ')} ${d.effects.join(' ')}`.toLowerCase()}
+              data-q={`${d.title} ${d.tags.join(' ')} ${d.effects.map((e) => [e.type, ...e.parameters].join(' ')).join(' ')}`.toLowerCase()}
               data-elements={d.sub_elements.join('|')}
               data-category={d.category.join('|')}
               data-family={d.family.join('|')}
@@ -53,7 +56,7 @@ const filters = [
               <td>{d.power ?? ''}</td>
               <td>{d.recharge ?? ''}</td>
               <td>{d.healing_power ?? ''}</td>
-              <td>{d.effects.join(', ')}</td>
+              <td>{[...new Set(d.effects.map((e) => e.type.replace(/_/g, ' ')))].join(', ')}</td>
               <td>{d.animation_target ?? ''}</td>
               <td>{users(t.id).length || ''}</td>
             </tr>
@@ -62,6 +65,10 @@ const filters = [
       </tbody>
     </table>
   </div>
+  {internal.length > 0 && <>
+    <h2>Internal techniques <span class="muted count">({internal.length})</span></h2>
+    <p>{internal.map((t, i) => <>{i > 0 && ', '}<a href={techniqueUrl(t.id)}>{t.data.title}</a></>)}</p>
+  </>}
   <p class="muted">As data: <a href={url('/data/techniques.json')}>techniques.json</a></p>
 </Base>
 <script>

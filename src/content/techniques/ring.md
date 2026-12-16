@@ -16,11 +16,15 @@ speed: Normal
 accuracy: 0.8
 power: 2
 effects:
-- splash
+- type: give
+  parameters:
+  - recover
+  - own_monster
+- type: splash
+  parameters:
+  - '8'
 potency: 1.0
 recharge: 2
-user_condition:
-- Recovering
 animation_target: Target
 tags:
 - Reserved

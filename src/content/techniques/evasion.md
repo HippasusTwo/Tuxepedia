@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Extremely Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - focused
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- Focused
 animation_target: Target
 tags:
 - Speed

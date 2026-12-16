@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- noddingoff enemy_team
+- type: give
+  parameters:
+  - noddingoff
+  - enemy_team
 potency: 0.8
 recharge: 3
 animation_target: Target

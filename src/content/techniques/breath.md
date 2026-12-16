@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - noddingoff
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- Nodding Off
 animation_target: Target
 tags:
 - Mental

@@ -15,7 +15,10 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- Switch Earth Target
+- type: switch
+  parameters:
+  - enemy_monster
+  - earth
 potency: 1.0
 recharge: 4
 animation_target: Target

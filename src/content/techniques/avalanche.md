@@ -16,13 +16,16 @@ speed: Extremely Slow
 accuracy: 0.8
 power: 2.25
 effects:
-- splash
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
+- type: splash
+  parameters:
+  - '8'
 potency: 0.8
 recharge: 3
-target_condition:
-- exhausted
 animation_target: Middle of the screen
-is_area: 'True'
 tags:
 - Calamity
 - Ice

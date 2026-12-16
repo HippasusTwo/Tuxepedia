@@ -14,12 +14,17 @@ family:
 - Powerful
 speed: Very Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - charging
+  - own_monster
+- type: give
+  parameters:
+  - exhausted
+  - enemy_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- charging
-target_condition:
-- exhausted
 animation_target: Middle of the screen
 tags:
 - Machine

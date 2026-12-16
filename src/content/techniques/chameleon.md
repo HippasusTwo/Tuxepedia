@@ -17,11 +17,16 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- Switch Wood User
+- type: give
+  parameters:
+  - hardshell
+  - own_monster
+- type: switch
+  parameters:
+  - own_monster
+  - wood
 potency: 1.0
 recharge: 4
-user_condition:
-- Hard Shell
 animation_target: Target
 tags:
 - Shapeshifter

@@ -15,6 +15,9 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 1.2
+effects:
+- type: appear
+- type: damage
 recharge: 1
 animation_target: Target
 tags:

@@ -15,6 +15,12 @@ family:
 speed: Fast
 accuracy: 0.95
 power: 0.4
+effects:
+- type: damage
+- type: prop_healing
+  parameters:
+  - own_monster
+  - '0.1'
 healing_power: 0.1
 recharge: 1
 animation_target: Target

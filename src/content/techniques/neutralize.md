@@ -15,11 +15,13 @@ family:
 speed: Fast
 accuracy: 1.0
 effects:
-- reverse both
-- '"remove all'
-- user"
-- '"remove all'
-- target"
+- type: remove
+  parameters:
+  - all
+  - own_monster:enemy_monster
+- type: reverse
+  parameters:
+  - enemy_team:own_team
 potency: 1.0
 recharge: 1
 animation_target: Target

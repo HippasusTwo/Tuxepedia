@@ -13,11 +13,16 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- Switch Cosmic User
+- type: switch
+  parameters:
+  - own_monster
+  - cosmic
+- type: give
+  parameters:
+  - recover
+  - own_monster
 potency: 1.0
 recharge: 4
-user_condition:
-- Recovering
 animation_target: User
 tags:
 - Shapeshifter

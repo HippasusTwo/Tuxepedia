@@ -14,10 +14,15 @@ family:
 - Condition imposer
 speed: Very Fast
 accuracy: 1.0
+effects:
+- type: statchange
+  parameters:
+  - enemy_monster
+stat_modifiers:
+  armour:
+    step: -1
 potency: 1.0
 recharge: 2
-target_condition:
-- softened
 animation_target: Target
 tags:
 - Gaze

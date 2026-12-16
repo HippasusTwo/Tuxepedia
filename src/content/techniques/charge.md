@@ -16,10 +16,15 @@ speed: Extremely Slow
 accuracy: 0.8
 power: 2.5
 effects:
-- foresight 3
+- type: foresight
+  parameters:
+  - '3'
+- type: damage
+- type: give
+  parameters:
+  - charging
+  - own_monster
 recharge: 5
-user_condition:
-- Charging
 animation_target: User
 tags:
 - Megafauna

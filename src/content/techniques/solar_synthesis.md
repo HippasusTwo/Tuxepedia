@@ -16,10 +16,11 @@ speed: Normal
 accuracy: 1.0
 power: 0
 effects:
-- Photogenesis user
-- '6'
-- '12'
-- '18'
+- type: photogenesis
+  parameters:
+  - '6'
+  - '12'
+  - '18'
 healing_power: 2
 potency: 1.0
 recharge: 2

@@ -17,10 +17,13 @@ family:
 speed: Normal
 accuracy: 0.8
 power: 3
+effects:
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 0.5
 recharge: 3
-target_condition:
-- poisoned
 animation_target: Target
 tags:
 - Bite

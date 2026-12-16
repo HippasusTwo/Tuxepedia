@@ -16,10 +16,12 @@ speed: Very Fast
 accuracy: 0.8
 power: 1.25
 effects:
-- splash
+- type: damage
+- type: splash
+  parameters:
+  - '2'
 recharge: 1
 animation_target: Target
-is_area: 'True'
 tags:
 - Darkness
 - Celestial

@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Very Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - wild
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- Wild
 animation_target: Target
 tags:
 - Speed

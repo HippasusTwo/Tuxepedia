@@ -15,6 +15,8 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 1.5
+effects:
+- type: damage
 recharge: 1
 tags:
 - Sharp

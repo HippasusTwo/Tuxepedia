@@ -15,10 +15,14 @@ family:
 speed: Slow
 accuracy: 0.95
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster
 potency: 0.5
 recharge: 3
-target_condition:
-- Grabbed
 animation_target: Target
 tags:
 - Plant

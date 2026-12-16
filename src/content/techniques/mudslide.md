@@ -15,10 +15,16 @@ family:
 speed: Extremely Slow
 accuracy: 0.8
 power: 2.25
+effects:
+- type: damage
+- type: statchange
+  parameters:
+  - enemy_monster
+stat_modifiers:
+  speed:
+    step: -1
 potency: 1.0
 recharge: 2
-target_condition:
-- softened
 animation_target: Target
 tags:
 - Ground

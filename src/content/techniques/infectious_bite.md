@@ -15,10 +15,14 @@ family:
 speed: Fast
 accuracy: 0.95
 power: 1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - festering
+  - enemy_monster
 potency: 0.3
 recharge: 2
-target_condition:
-- Festering
 animation_target: Target
 tags:
 - Bite

@@ -8,9 +8,11 @@ import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 export async function getStaticPaths() {
   const [es, ts, is] = await Promise.all([sorted('effects'), getCollection('techniques'), getCollection('items')]);
-  const using = <T extends { data: { effects: string[]; title: string } }>(list: T[], id: string) =>
-    list.filter((x) => x.data.effects.some((v) => slugify(v) === id)).sort((a, b) => a.data.title.localeCompare(b.data.title));
-  return es.map((e) => ({ params: { slug: e.id }, props: { e, techs: using(ts, e.id), items: using(is, e.id) } }));
+  const byTitle = (a: { data: { title: string } }, b: { data: { title: string } }) => a.data.title.localeCompare(b.data.title);
+  // Items name their effects in words; techniques store the game's effect type.
+  const items = (id: string) => is.filter((x) => x.data.effects.some((v) => slugify(v) === id)).sort(byTitle);
+  const techs = (id: string) => ts.filter((x) => x.data.effects.some((v) => v.type === id)).sort(byTitle);
+  return es.map((e) => ({ params: { slug: e.id }, props: { e, techs: techs(e.id), items: items(e.id) } }));
 }
 const { e, techs, items } = Astro.props;
 const md = await markdown();

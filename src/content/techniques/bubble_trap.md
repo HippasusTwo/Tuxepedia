@@ -17,12 +17,14 @@ family:
 speed: Normal
 accuracy: 0.75
 power: 2.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster:own_monster
 potency: 1.0
 recharge: 3
-user_condition:
-- grabbed
-target_condition:
-- grabbed
 animation_target: Both
 tags:
 - Summoner

@@ -15,6 +15,12 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 2
+effects:
+- type: transfer
+  parameters:
+  - poison
+  - user_to_target
+- type: damage
 potency: 1.0
 recharge: 1
 animation_target: Target

@@ -15,10 +15,14 @@ family:
 speed: Fast
 accuracy: 0.9
 power: 1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
 potency: 0.25
 recharge: 1
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Ice

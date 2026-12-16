@@ -16,7 +16,18 @@ speed: Normal
 accuracy: 0.8
 power: 0
 effects:
-- Disappear Fireball
+- type: disappear
+  parameters:
+  - fire_ball
+conditions:
+- type: status
+  parameters:
+  - grabbed
+  operator: not
+- type: status
+  parameters:
+  - stuck
+  operator: not
 potency: 1.0
 recharge: 4
 animation_target: User

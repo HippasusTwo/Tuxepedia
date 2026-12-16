@@ -16,10 +16,12 @@ speed: Extremely Fast
 accuracy: 0.95
 power: 0
 effects:
-- cooldown enemy_monster
-- '2'
-- ranged
-- special
+- type: cooldown_modifier
+  parameters:
+  - enemy_monster
+  - '2'
+  - ranged
+  - special
 potency: 1.0
 recharge: 3
 animation_target: User

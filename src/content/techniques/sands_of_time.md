@@ -16,10 +16,14 @@ family:
 speed: Fast
 accuracy: 0.9
 power: 2.4
+effects:
+- type: damage
+- type: give
+  parameters:
+  - slow
+  - enemy_monster
 potency: 1.0
 recharge: 2
-target_condition:
-- Slow
 animation_target: Target
 tags:
 - Mental

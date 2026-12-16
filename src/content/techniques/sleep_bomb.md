@@ -18,7 +18,11 @@ speed: Normal
 accuracy: 0.75
 power: 2.25
 effects:
-- noddingoff own_team:enemy_team
+- type: damage
+- type: give
+  parameters:
+  - noddingoff
+  - own_team:enemy_team
 potency: 1.0
 recharge: 2
 animation_target: Middle of the screen

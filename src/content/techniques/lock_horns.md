@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 0.95
 power: 1.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - harpooned
+  - enemy_monster
 potency: 1.0
 recharge: 1
-target_condition:
-- Harpooned
 animation_target: Target
 tags:
 - Megafauna

@@ -18,10 +18,14 @@ family:
 speed: Fast
 accuracy: 0.85
 power: 2.4
+effects:
+- type: damage
+- type: give
+  parameters:
+  - festering
+  - enemy_monster
 potency: 1.0
 recharge: 1
-target_condition:
-- Festering
 animation_target: Middle of the screen
 tags:
 - Weather

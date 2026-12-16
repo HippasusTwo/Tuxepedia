@@ -18,7 +18,9 @@ speed: Very Slow
 accuracy: 0.8
 power: 2.6
 effects:
-- splash
+- type: splash
+  parameters:
+  - '8'
 recharge: 2
 animation_target: Target
 tags:

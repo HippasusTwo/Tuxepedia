@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 3
+effects:
+- type: damage
+- type: give
+  parameters:
+  - exhausted
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- exhausted
 animation_target: Target
 tags:
 - Fury

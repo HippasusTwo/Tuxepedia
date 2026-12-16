@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - diehard
+  - own_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- Diehard
 animation_target: User
 tags:
 - Mental

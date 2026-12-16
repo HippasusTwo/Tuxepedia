@@ -14,11 +14,17 @@ family:
 - Condition imposer
 speed: Fast
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - charging
+  - own_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 0.5
 potency: 1.0
 recharge: 2
-user_condition:
-- Charging
 tags:
 - Food
 sources:

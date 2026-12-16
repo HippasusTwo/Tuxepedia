@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - enraged
+  - own_monster
 potency: 1.0
 recharge: 1
-user_condition:
-- enraged
 animation_target: User
 tags:
 - Fury

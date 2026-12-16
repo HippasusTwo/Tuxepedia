@@ -16,11 +16,16 @@ speed: Normal
 accuracy: 1.0
 power: 1
 effects:
-- move_type enemy_monster
+- type: move_type
+  parameters:
+  - enemy_monster
+- type: damage
+- type: give
+  parameters:
+  - softened
+  - enemy_monster
 potency: 0.5
 recharge: 1
-target_condition:
-- Softened
 animation_target: User
 tags:
 - Shapeshifter

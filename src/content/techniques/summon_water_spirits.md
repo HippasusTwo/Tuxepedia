@@ -16,11 +16,16 @@ speed: Slow
 accuracy: 0.9
 power: 2
 effects:
-- foresight 3
+- type: foresight
+  parameters:
+  - '3'
+- type: damage
+- type: give
+  parameters:
+  - stuck
+  - enemy_monster
 potency: 0.1
 recharge: 4
-target_condition:
-- Stuck
 animation_target: Target
 tags:
 - Summoner

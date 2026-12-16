@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { allConditions, allTechniques, causedBy, conditionUrl, icon } from '../../lib/wiki';
 
 const [cs, ts] = await Promise.all([allConditions(), allTechniques()]);
-const by = causedBy(ts);
+const by = await causedBy(ts);
 const plain = (s: string) => s.replace(/[#*_`>\[\]()]/g, '').replace(/\s+/g, ' ').trim();
 ---
 <Base title="Conditions">

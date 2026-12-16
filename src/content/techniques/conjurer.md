@@ -14,10 +14,13 @@ family:
 - Condition imposer
 speed: Normal
 accuracy: 1.0
+effects:
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster
 potency: 1.0
 recharge: 2
-target_condition:
-- Grabbed
 animation_target: Target
 tags:
 - Summoner

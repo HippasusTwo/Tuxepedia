@@ -17,12 +17,18 @@ family:
 speed: Slow
 accuracy: 0.95
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - enraged
+  - own_monster
+- type: give
+  parameters:
+  - grabbed
+  - enemy_monster
 potency: 1.0
 recharge: 2
-user_condition:
-- enraged
-target_condition:
-- grabbed
 animation_target: Middle of the screen
 tags:
 - Bite

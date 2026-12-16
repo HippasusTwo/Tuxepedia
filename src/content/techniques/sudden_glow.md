@@ -15,14 +15,22 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing user
+- type: statchange
+  parameters:
+  - own_monster
+- type: give
+  parameters:
+  - recover
+  - own_monster
+- type: healing
+stat_modifiers:
+  ranged:
+    step: -1
+  dodge:
+    step: -1
 healing_power: 2
 potency: 1.0
 recharge: 2
-user_condition:
-- recovering
-target_condition:
-- focused
 animation_target: Middle of the screen
 tags:
 - Light

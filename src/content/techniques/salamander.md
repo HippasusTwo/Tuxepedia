@@ -15,10 +15,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.25
+effects:
+- type: damage
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 0.2
 recharge: 2
-target_condition:
-- poisoned
 animation_target: Target
 tags:
 - Amphibian

@@ -15,10 +15,14 @@ family:
 speed: Very Fast
 accuracy: 0.9
 power: 0.5
+effects:
+- type: damage
+- type: give
+  parameters:
+  - poison
+  - enemy_monster
 potency: 1.0
 recharge: 3
-target_condition:
-- Poisoned
 animation_target: Target
 tags:
 - Bomber

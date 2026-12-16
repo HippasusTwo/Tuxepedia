@@ -17,10 +17,14 @@ family:
 speed: Normal
 accuracy: 1.0
 power: 1.2
+effects:
+- type: damage
+- type: give
+  parameters:
+  - flinching
+  - enemy_monster
 potency: 0.5
 recharge: 2
-target_condition:
-- Flinching
 animation_target: Target
 tags:
 - Electricity

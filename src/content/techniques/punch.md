@@ -17,6 +17,8 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 1.5
+effects:
+- type: damage
 recharge: 1
 tags:
 - Fists

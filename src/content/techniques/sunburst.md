@@ -17,10 +17,14 @@ family:
 speed: Normal
 accuracy: 0.9
 power: 1.1
+effects:
+- type: damage
+- type: give
+  parameters:
+  - blinded
+  - enemy_monster
 potency: 0.9
 recharge: 1
-target_condition:
-- Blinded
 animation_target: Target
 tags:
 - Celestial

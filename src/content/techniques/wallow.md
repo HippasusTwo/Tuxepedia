@@ -15,12 +15,16 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- healing user
+- type: give
+  parameters:
+  - focused
+  - own_monster
+- type: healing
+  parameters:
+  - own_monster
 healing_power: 2
 potency: 0.9
 recharge: 2
-user_condition:
-- focused
 animation_target: User
 tags:
 - Megafauna
