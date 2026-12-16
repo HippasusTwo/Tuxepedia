@@ -1,19 +1,31 @@
 file: /files/3-0.png
 illustrates:
   monsters:
-  - ninjasmine
+    - ninjasmine
+  items: []
+  item_variants: []
+  techniques: []
+  trainers: []
+  characters: []
+  conditions: []
+  types: []
+  body_shapes: []
+  environments: []
+  pages: []
 kinds:
-- Back Sprite
+  - Back Sprite
 sizes:
-- 112px
-status: main
+  - 112px
+status: alternative
+variant: false
 credits:
-- OPMon
+  - OPMon
 license: CC-BY-SA-3.0
 description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
+other_categories: []
+uploader: Sanglorian
+uploaded: 2018-07-08T01:28:04Z
 mime: image/png
 bytes: 2584
 width: 100
 height: 100
-uploader: Sanglorian
-uploaded: '2018-07-08T01:28:04Z'
