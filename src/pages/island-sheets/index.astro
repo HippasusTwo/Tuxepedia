@@ -8,8 +8,9 @@ const es = await sorted('island_sheets');
     q: e.data.title,
     cells: [
       { text: e.data.title, href: islandSheetUrl(e.id) },
-      { img: pick(e, 'front-island'), text: pick(e, 'front-island') ? '' : 'Missing' },
-      { img: pick(e, 'back-island'), text: pick(e, 'back-island') ? '' : 'Missing' },
+      // A sheet only the game has (no separate islands) isn't missing them.
+      { img: pick(e, 'front-island'), text: pick(e, 'front-island') || pick(e, 'island-sheet') ? '' : 'Missing' },
+      { img: pick(e, 'back-island'), text: pick(e, 'back-island') || pick(e, 'island-sheet') ? '' : 'Missing' },
       { img: pick(e, 'island-sheet'), text: pick(e, 'island-sheet') ? '' : 'Not in the game' },
       { text: e.data.sources.join(', '), small: true },
     ],

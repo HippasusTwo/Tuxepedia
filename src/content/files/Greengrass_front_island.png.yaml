@@ -1,7 +1,12 @@
 file: /files/Greengrass front island.png
+illustrates:
+  environments:
+  - valley
 kinds:
 - Front Island
 - Back Island
+- Island 1
+- Island 2
 sizes:
 - 96px
 status: main

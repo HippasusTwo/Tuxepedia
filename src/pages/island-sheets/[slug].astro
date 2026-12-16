@@ -36,12 +36,14 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <NeedsFixing items={needsFixing('island_sheets', e)} edit={edit} />
   <Fragment set:html={md(e.body)} />
   <h2>Sprites</h2>
+  {(front || back || !sheet) && <>
   <h3>Tuxemon Standard</h3>
   <table class="wikitable">
     <tr><th>96px</th>
       <td>{front ? <FileImg src={front} alt="Front island" /> : <a class="missing" href={edit}>Missing</a>}</td>
       <td>{back ? <FileImg src={back} alt="Back island" /> : <a class="missing" href={edit}>Missing</a>}</td></tr>
   </table>
+  </>}
   {sheet && <>
     <h3>In the game</h3>
     <p>One picture with both islands: the back island on the left, the front island on the right.</p>

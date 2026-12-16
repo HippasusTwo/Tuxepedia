@@ -283,8 +283,13 @@ class Importer:
             halves = [im.crop((0, 0, hw, im.height)), im.crop((hw, 0, im.width, im.height))]
             match = [[(n, d) for n, d in islands if same_art(h, pics[n])] for h in halves]
             sheets = sorted({s for m in match for _, d in m for s in ills(d, "island_sheets")})
+            name = f"{src.stem.replace('_', ' ').capitalize()}.png"
             if not all(match) or not sheets:
-                self.report.append(f"skipped {src.name}: no wiki island has the same art, so no credit to give it")
+                if meta_path(name).exists():   # credited by hand on the wiki: just keep it up to date
+                    self.file_entry(src, name, {}, [], [], [], None, "")
+                else:
+                    self.report.append(f"skipped {src.name}: no wiki island has the same art, so no credit to give it; "
+                                       f"add it to the wiki by hand as files/{name} and it will be kept up to date")
                 continue
             # The wiki island most like this one: one tagged with the sheet's own name, if any.
             pick = lambda m: sorted(m, key=lambda x: (not x[0].lower().startswith(src.stem.split("_island")[0].replace("_", " ")), x[0]))[0]
@@ -293,7 +298,6 @@ class Importer:
             lic = back[1].get("license") or front[1].get("license")
             if back[1].get("license") != front[1].get("license"):
                 self.report.append(f"check {src.name}: its islands have different licences; used {lic}")
-            name = f"{src.stem.replace('_', ' ').capitalize()}.png"
             desc = (f"{MARK}`mods/tuxemon/gfx/ui/island_sheet/{src.name}`. The back island (left) is the same art as "
                     f"[{back[0]}](/files/{quote(back[0])}), the front island (right) as [{front[0]}](/files/{quote(front[0])}); "
                     "credit and licence as for those.")
