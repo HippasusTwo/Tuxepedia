@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
-import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
+import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, AI_CATEGORY, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
 import LastEdited from '../../components/LastEdited.astro';
 import { spritesOf, galleryOf, slotConflicts } from '../../lib/slots';
 
@@ -56,6 +56,10 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
       {' '}— see the Needs fixing box there.</aside>
   )}
 
+  {d.ai_assisted && (
+    <aside class="ai">This file was <a href={cat(AI_CATEGORY)}>generated or assisted by AI</a>. See the summary for how.</aside>
+  )}
+
   <div class="media">
     {isImg ? <a href={src}><img class="px" src={src} alt={name} /></a>
       : isAudio ? <audio controls src={src}></audio>
@@ -95,6 +99,7 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
     {reverseOf && <tr><th>Reverse of</th><td><a href={reverseOf.page}>{reverseOf.name}</a></td></tr>}
     {reversedByPage && <tr><th>Reverse</th><td><a href={reversedByPage.page}>{reversedByPage.name}</a></td></tr>}
     <tr><th>Variant</th><td>{d.variant ? <a href={cat('Variant')}>Yes</a> : ''}</td></tr>
+    <tr><th>AI assisted or generated</th><td>{d.ai_assisted ? <a href={cat(AI_CATEGORY)}>Yes</a> : ''}</td></tr>
     {d.wiki_name && <tr><th>Name on the wiki</th><td>{d.wiki_name} <span class="muted">(saved under a new name: another file differs only in capitals)</span></td></tr>}
     <tr><th>Uploaded</th><td>{d.uploader}{d.uploaded && <span class="muted"> · {d.uploaded.slice(0, 10)}</span>}</td></tr>
   </table>
@@ -109,6 +114,7 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
   h1 { font-size:1.8rem; margin:.3rem 0 1rem; word-break:break-word; }
   .media img { box-sizing:content-box; max-width:calc(100% - 1rem - 2px); max-height:32rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; }
   .media audio { width:min(100%, 28rem); }
+  .ai { border:1px solid var(--line); background:var(--card); border-radius:8px; padding:.5rem .75rem; margin:0 0 1rem; }
   .nf { border:2px solid var(--red); border-radius:8px; padding:.5rem .75rem; margin:0 0 1rem; }
   .small { font-size:.85rem; }
   .wikitable { width:auto; border:1px solid var(--line); }

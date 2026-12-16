@@ -20,6 +20,8 @@ Images are added under **Files**, not on the page. Upload the file there and fil
 the pages it illustrates (monsters, items, techniques and so on), its kinds (Front Sprite,
 Art…), sizes and status: **main** puts it in its slot on the page, **alternative** puts it
 under Variations. A file can have several kinds and sizes, and fills a slot for each.
+If an AI tool generated the file or helped make it, tick **AI assisted or generated** and
+say how in the description.
 You don't need category links in the description: the fields replace them. Add the credit and licence
 (CC BY-SA compatible, or a fair use note) too; the build checks for this. If two main
 files compete for one slot, the page and the Needs fixing list say so.

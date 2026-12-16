@@ -412,6 +412,9 @@ export type FileEntry = CollectionEntry<'files'>;
 // assigned: the file illustrates at least one page (a monster, item…).
 export type FileInfo = { id: string; path: string; src: string; page: string; name: string; categories: string[]; assigned: boolean };
 
+// The category every file flagged ai_assisted is listed in.
+export const AI_CATEGORY = 'AI assisted or generated';
+
 export const filePageUrl = (id: string) => url(`/file/${encodeURIComponent(id)}/`);
 
 export function catsOf(d: FileEntry['data']): string[] {
@@ -419,6 +422,7 @@ export function catsOf(d: FileEntry['data']): string[] {
     ...d.kinds, ...d.sizes,
     d.status === 'main' ? 'Main' : d.status === 'alternative' ? 'Alternative' : undefined,
     d.variant ? 'Variant' : undefined,
+    d.ai_assisted ? AI_CATEGORY : undefined,
     ...d.credits, ...d.other_categories, ...d.categories,
   ].filter((c): c is string => !!c);
 }
@@ -514,6 +518,7 @@ export async function categoryIndex(): Promise<Map<string, FileCategory>> {
     d.sizes.forEach((s) => add(s, 'Sizes', f));
     add(d.status === 'main' ? 'Main' : d.status === 'alternative' ? 'Alternative' : null, 'Status', f);
     if (d.variant) add('Variant', 'Status', f);
+    if (d.ai_assisted) add(AI_CATEGORY, 'Status', f);
     d.credits.forEach((c) => add(c, 'Credits', f));
     [...d.other_categories, ...d.categories].forEach((c) => add(c, 'Other categories', f));
   }

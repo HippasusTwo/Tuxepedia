@@ -7,6 +7,7 @@ kinds:
 sizes:
 - 64px
 status: main
+ai_assisted: true
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

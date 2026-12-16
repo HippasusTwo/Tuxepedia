@@ -35,7 +35,7 @@ const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB`
               : d.mime?.includes('audio') || d.mime?.includes('ogg') ? <audio controls preload="none" src={url(d.file)}></audio> : null}</td>
             <td><a href={page}>{name}</a><br /><small class="muted">{d.mime} {kb(d.bytes)} {d.width && `${d.width}×${d.height}`}</small></td>
             <td>{d.illustrates.map((s, i) => { const pg = pages.get(s); return <>{i > 0 && ', '}{pg ? <a href={pg.href}>{pg.title}</a> : s}</>; })}</td>
-            <td><small>{[d.kinds.join(' + '), d.sizes.join(', '), d.status, d.variant ? 'variant' : null].filter(Boolean).join(' · ')}</small></td>
+            <td><small>{[d.kinds.join(' + '), d.sizes.join(', '), d.status, d.variant ? 'variant' : null, d.ai_assisted ? 'AI' : null].filter(Boolean).join(' · ')}</small></td>
             <td><small>{d.credits.join(', ')}</small></td>
             <td><small>{d.license ? (LICENCE_NAMES[d.license]?.[0] ?? d.license) : ''}</small></td>
           </tr>

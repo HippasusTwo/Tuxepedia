@@ -1129,6 +1129,11 @@ collections:
       hint: Shows a variant of the monster (a regional colouring, sub-species, alternate form or shiny). Lists it on the Variant page (Category:Variant).
       widget: boolean
       required: false
+    - name: ai_assisted
+      label: AI assisted or generated
+      hint: Tick if an AI tool generated the file or was used in making it, even if it was reworked by hand afterwards. Say how in the description. Lists it on the AI assisted or generated page.
+      widget: boolean
+      required: false
     - name: credits
       label: Credits
       widget: relation

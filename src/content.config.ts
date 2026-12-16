@@ -397,6 +397,7 @@ const files = defineCollection({
     reverse_of: z.string().nullish(),  // audio: the file this one is played backwards from ("/files/X.ogg"); used as a fainting sound
     sound_effect_slugs: list,          // audio: the game's slugs for this sound (mods/tuxemon/db/sounds), most specific first
     variant: z.boolean().nullish(),    // Category:Variant: shows a variant of the monster (colouring, sub-species, form)
+    ai_assisted: z.boolean().nullish(), // made wholly or partly with an AI tool (Category:AI assisted or generated)
     credits: list,                     // contributor names
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
     description: z.string().nullish(),
