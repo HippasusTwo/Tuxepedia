@@ -2,6 +2,8 @@
 title: Petrified Dung
 item_category:
 - Story Item
+monsters:
+- coproblight
 usable_in:
 - world
 description: It looks like, well, poo ... but it's hard as stone.

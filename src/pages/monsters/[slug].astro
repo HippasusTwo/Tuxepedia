@@ -11,7 +11,7 @@ import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
 import {
   allMonsters, allTechniques, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
-  call, faintCall, linker, filesWhere, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
+  call, faintCall, linker, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
@@ -43,6 +43,9 @@ const default64 = (x: Monster) => sprite(x, 'front-sprite-64px') ?? sprite(x, 'a
 const mainImage = sprite(m, 'art-main') ?? sprite(m, 'front-sprite-64px');
 const mainCall = call(m);
 const faint = await faintCall(m);
+// Items that come from this monster or turn into it (its fossil, its dung…), with their sprite.
+const relatedItems = (await getCollection('items')).filter((it) => it.data.monsters.includes(m.id))
+  .map((it) => ({ title: it.data.title, href: url(`/items/${it.id}/`), icon: mainSprite(it) }));
 
 // Infobox values link where the wiki links them.
 const valuePage = (v: string) => url(`/monsters/values/${slugify(v)}/`);
@@ -138,6 +141,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Sex(es)', links(d.sexes, valuePage)],
     ['Evolution Stage', links(d.stages, valuePage)],
     ['Tags', links([...new Set([...d.tags, 'Universal'])], tagHref)],
+    ['Items', relatedItems],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

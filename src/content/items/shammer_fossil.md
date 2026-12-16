@@ -2,6 +2,8 @@
 title: Shammer Fossil
 item_category:
 - Story Item
+monsters:
+- shammer
 usable_in:
 - world
 description: It looks like the skull of an ancient dog, but it's hard as stone.

@@ -2,6 +2,8 @@
 title: Rhincus Fossil
 item_category:
 - Story Item
+monsters:
+- rhincus
 usable_in:
 - world
 description: It looks like the skull of a toothed bird, but it's hard as stone.

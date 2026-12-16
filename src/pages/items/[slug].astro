@@ -23,6 +23,7 @@ const { it } = Astro.props;
 const d = it.data;
 const md = await markdown();
 const spyderHref = await wikiHref('The Spyder in the Cathedral');
+const monsterTitles = new Map((await getCollection('monsters')).map((m) => [m.id, m.data.title]));
 const effect = await linker('effects');
 const people = new Set((await getCollection('contributors')).map((c) => c.id));
 const yesno = (v?: boolean | null) => (v == null ? '' : v ? 'yes' : 'no');
@@ -46,6 +47,7 @@ const variants = await variantsOf(it);
       ['ID', d.txmn_id],
       ['Item Category', d.item_category.map((c) => ({ title: c, href: url(`/items/#${c.toLowerCase().replace(/[^a-z]+/g, '-')}`) }))],
       ['Effects', d.effects.map((e) => ({ title: e, href: effect(e)?.href }))],
+      ['Monsters', d.monsters.map((id) => ({ title: monsterTitles.get(id) ?? id, href: monsterTitles.has(id) ? url(`/monsters/${id}/`) : undefined }))],
       ['Target', d.target.join(', ')],
       ['Standard Retail Price', d.cost],
       ['Type', d.type],

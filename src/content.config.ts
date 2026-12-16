@@ -265,6 +265,9 @@ const items = defineCollection({
     txmn_id: z.number().nullish(),
     item_category: list,
     effects: list,
+    // Monsters the item comes from or turns into (Petrified Dung and Coproblight, a fossil and its
+    // monster). Each monster's page links back to the item.
+    monsters: list,
     target: list,
     cost: z.number().nullish(),
     type: z.string().nullish(),
