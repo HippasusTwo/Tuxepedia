@@ -1,12 +1,12 @@
 file: /files/Delichick brown-menu01.png
 illustrates:
-  monsters:
-  - delichick
+  monster_forms:
+  - delichick_eastern
 kinds:
 - Face Sprite 1
 sizes:
 - 24px
-status: alternative
+status: main
 variant: true
 credits:
 - Chairry-Art

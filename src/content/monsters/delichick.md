@@ -13,6 +13,10 @@ blurb: Oddly enough, the location of a Delichick's birth determines its personal
 catch_rate: 100
 fusion_first: Deli
 fusion_second: chick
+default_form: Western
+forms:
+- name: Eastern
+  description: Brown and aggressive. Western Delichick are blue and tricky.
 sources:
 - Chairry-Art
 - Jaskrendix

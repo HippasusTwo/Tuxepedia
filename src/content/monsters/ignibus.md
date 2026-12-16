@@ -34,6 +34,14 @@ tags:
 - Bomber
 fusion_first: Igni
 fusion_second: bus
+forms:
+- name: Water
+  types:
+  - Water
+  sub_elements:
+  - Water
+  description: A sea-dwelling sub-species, with different techniques.
+  in_game: false
 sources:
 - Cavalcadeur
 - HippasusTwo

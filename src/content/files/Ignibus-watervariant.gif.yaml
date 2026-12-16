@@ -1,12 +1,12 @@
 file: /files/Ignibus-watervariant.gif
 illustrates:
-  monsters:
-  - ignibus
+  monster_forms:
+  - ignibus_water
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 variant: true
 credits:
 - Sanglorian

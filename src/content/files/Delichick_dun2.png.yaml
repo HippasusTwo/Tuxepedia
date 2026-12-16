@@ -1,7 +1,7 @@
 file: /files/Delichick dun2.png
 illustrates:
-  monsters:
-  - herotint
+  monster_forms:
+  - herotint_eastern
 kinds:
 - Front Sprite
 sizes:

@@ -16,6 +16,10 @@ blurb: 'Eastern-originating Herotint have developed a strong set of aggressive t
 catch_rate: 70
 fusion_first: Hero
 fusion_second: tint
+default_form: Western
+forms:
+- name: Eastern
+  description: Brown and aggressive. Western Herotint are blue and tricky.
 sources:
 - Chairry-Art
 - Jaskrendix

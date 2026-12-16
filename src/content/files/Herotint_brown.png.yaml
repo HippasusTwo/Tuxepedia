@@ -1,12 +1,12 @@
 file: /files/Herotint brown.png
 illustrates:
-  monsters:
-  - herotint
+  monster_forms:
+  - herotint_eastern
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 variant: true
 credits:
 - Chairry-Art

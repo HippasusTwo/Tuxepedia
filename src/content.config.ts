@@ -49,6 +49,16 @@ const monsters = defineCollection({
     source_explanation: z.string().nullish(),
     first_url: z.string().nullish(),
     evolves_from: z.string().nullish(),
+    // Forms: shinies, colourings, regional forms, sub-species. The page itself is the default
+    // form; each form lists only what's different. Its sprites illustrate the form ("delichick_eastern").
+    default_form: z.string().nullish(),   // the page's own form's name, when it has forms ("Western")
+    forms: z.array(z.object({
+      name: z.string(),                   // "Eastern", "Water", "Shiny"
+      types: list,                        // when different from the page's
+      sub_elements: list,
+      description: z.string().nullish(),
+      in_game: z.boolean().nullish(),     // false: an idea, not in the game yet
+    })).default([]),
     name_origin: z.string().nullish(),
     design_origin: z.string().nullish(),
     spyder_campaign: z.string().nullish(),

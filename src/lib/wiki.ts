@@ -189,10 +189,12 @@ export async function pageIndex() {
   ];
   for (const [c, f] of more) for (const e of await getCollection(c) as any[]) idx.set(e.id, { title: e.data.title, href: f(e.id) });
   for (const p of await getCollection('pages')) if (!idx.has(p.id)) idx.set(p.id, { title: p.data.title, href: articleHref(p) });
-  // Variants of family items ("TM: Acid", "Fire Mantle"): their row on the item's page.
-  // (Imported here, not at the top: variants.ts imports this module.)
+  // Variants of family items ("TM: Acid", "Fire Mantle") and monster forms ("Delichick (Eastern)"): their row.
+  // (Imported here, not at the top: those modules import this one.)
   const { allVariants } = await import('./variants');
   for (const v of await allVariants()) if (!idx.has(v.anchor)) idx.set(v.anchor, { title: v.label, href: v.href });
+  const { allForms } = await import('./forms');
+  for (const f of await allForms()) if (!idx.has(f.anchor)) idx.set(f.anchor, { title: f.label, href: f.href });
   return idx;
 }
 

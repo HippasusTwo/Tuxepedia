@@ -65,6 +65,22 @@ collections:
           options: [Earth, Fire, Metal, Water, Wood] }
       - { name: sub_elements, label: Sub-elements, widget: select, multiple: true, required: false,
           options: [Earth, Fire, Frost, Heroic, Lightning, Cosmic, Metal, Normal, Shadow, Sky, Venom, Water, Wood] }
+      - { name: default_form, label: Default form, widget: string, required: false,
+          hint: 'Only if it has forms: the name of the form this page describes, e.g. "Western".' }
+      - name: forms
+        label: Forms
+        label_singular: Form
+        hint: Shinies, colourings, regional forms and sub-species of this monster. List only what's different from the page. A form's sprites illustrate it under Illustrates → Monster forms, e.g. delichick_eastern.
+        widget: list
+        required: false
+        summary: "{{fields.name}}"
+        fields:
+          - { name: name, label: Name, widget: string, hint: 'e.g. Eastern, Water, Shiny' }
+          - { name: types, label: Types, widget: select, multiple: true, required: false, options: [Earth, Fire, Metal, Water, Wood] }
+          - { name: sub_elements, label: Sub-elements, widget: select, multiple: true, required: false,
+              options: [Earth, Fire, Frost, Heroic, Lightning, Cosmic, Metal, Normal, Shadow, Sky, Venom, Water, Wood] }
+          - { name: description, label: How it differs, widget: text, required: false }
+          - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
       - { name: completed, label: Completed, widget: select, multiple: true, required: false,
           options: [Complete, Complete Threat] }
       - { name: body_shape, label: Body shape, widget: list, required: false }
@@ -926,6 +942,11 @@ collections:
         display_fields:
         - title
         multiple: true
+        required: false
+      - name: monster_forms
+        label: Monster forms
+        hint: 'A sprite of one form (see a monster page''s Forms table): the form''s address, e.g. delichick_eastern. Its kind, size and status fill that form''s slots.'
+        widget: list
         required: false
       - name: items
         label: Items

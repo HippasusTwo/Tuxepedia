@@ -11,6 +11,7 @@ import { sorted, sprite, url, slugify, typeUrl, monsterUrl, allMonsters, filesWh
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import { variantsForElement } from '../../lib/variants';
+import { allForms } from '../../lib/forms';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([sorted('types'), allMonsters()]);
@@ -34,6 +35,7 @@ const todo = members.filter((m) => m.data.completed.length === 0);
 const art = (m: Monster) => sprite(m, 'art-main');
 const front = (m: Monster) => sprite(m, 'front-sprite-64px');
 const items = await variantsForElement(t.id);
+const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugify(e) === t.id));
 ---
 <Base title={d.title} image={icons.at(-1)}>
   <h1>{d.title}</h1>
@@ -63,6 +65,8 @@ const items = await variantsForElement(t.id);
       ))}</tbody>
     </table>
   )}
+  {forms.length > 0 && <><h3>Forms of other monsters</h3>
+  <p>{forms.map((f, i) => <>{i > 0 && ' · '}<a href={f.href}>{f.label}</a>{f.in_game === false && <span class="muted"> (idea)</span>}</>)}</p></>}
   <h3>Not completed</h3>
   <p>There are {todo.length} incomplete {d.title}-element monsters.</p>
   {todo.length > 0 && (

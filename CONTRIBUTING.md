@@ -42,6 +42,9 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   TM: Blade…), keep one item page and list each game item under **Variants**. The page shows
   them in a table, and links to "Fire Mantle" or "TM: Acid" go to the right row. A sprite for one
   variant illustrates the variant itself (`fire_mantle`, `tm_acid`) instead of the item.
+- A monster's shinies, colourings and regional forms go under **Forms** on its page, which is the
+  default form: list only what's different. A form's sprites illustrate the form (`delichick_eastern`)
+  and fill its own slots. A form that the game treats as a separate monster gets a page of its own.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

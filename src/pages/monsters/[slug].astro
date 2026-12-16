@@ -17,6 +17,7 @@ import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { tagHref } from '../../lib/url';
+import { formsOf } from '../../lib/forms';
 
 export async function getStaticPaths() {
   const [ms, ts] = await Promise.all([allMonsters(), allTechniques()]);
@@ -106,11 +107,22 @@ const numLink = (n: number) => (byNum.get(n) ? monsterUrl(byNum.get(n)!.id) : un
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const hasTranslations = Object.values(d.translations).some((t) => Object.values(t ?? {}).some((v) => v && String(v).trim()));
 const nameParts = await wikiHref('Name Parts');
+// Forms: the page is the default; each form shows its own sprites where it has them.
+const forms = formsOf(m);
+const formRows = forms.length ? [
+  { anchor: undefined, name: d.default_form ?? d.title, front: sprite(m, 'front-sprite-64px'), back: sprite(m, 'back-sprite-64px'),
+    faces: [sprite(m, 'face-sprite-1-24px'), sprite(m, 'face-sprite-2-24px')],
+    elements: d.sub_elements, description: undefined, planned: false, isDefault: true },
+  ...forms.map((f) => ({ anchor: f.anchor, name: f.name, front: f.sprites['front-sprite-64px'] ?? f.sprites['art-main'],
+    back: f.sprites['back-sprite-64px'], faces: [f.sprites['face-sprite-1-24px'], f.sprites['face-sprite-2-24px']],
+    elements: f.elements, description: f.description, planned: f.in_game === false, isDefault: false })),
+] : [];
+const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixing('monsters', { id: f.anchor, data: {} }))];
 
 ---
 <Base title={d.title} description={d.blurb ?? undefined} image={mainImage}>
   <h1>{d.title}</h1>
-  <NeedsFixing items={needsFixing('monsters', m)} edit={edit} />
+  <NeedsFixing items={fixes} edit={edit} />
 
   <StatsBox title="Stats" images={[{ src: mainImage, alt: d.title }]} rows={[
     ['Element(s)', typeLinks(d.sub_elements, (v) => typePage(v)?.href)],
@@ -213,6 +225,21 @@ const nameParts = await wikiHref('Name Parts');
   ))}
   {fusionBlank && <p><FileImg class="px fusion" src={fusionBlank} alt={`${d.title} fusion blank`} /></p>}
 
+  {formRows.length > 0 && <><h2>Forms</h2>
+  <table class="wikitable forms">
+    <tr><th>Form</th><th>Front</th><th>Back</th><th>Face sprites</th><th>Element(s)</th><th>How it differs</th></tr>
+    {formRows.map((r) => (
+      <tr id={r.anchor}>
+        <th>{r.name}{r.isDefault && <span class="muted"> (this page)</span>}{r.planned && <><br /><span class="muted small">not yet in the game</span></>}</th>
+        <td>{r.front ? <FileImg src={r.front} alt={`${d.title} ${r.name} front`} loading="lazy" /> : <span class="muted">—</span>}</td>
+        <td>{r.back ? <FileImg src={r.back} alt={`${d.title} ${r.name} back`} loading="lazy" /> : <span class="muted">—</span>}</td>
+        <td>{r.faces.some(Boolean) ? r.faces.filter(Boolean).map((s, i) => <FileImg src={s} alt={`${d.title} ${r.name} face ${i + 1}`} loading="lazy" />) : <span class="muted">—</span>}</td>
+        <td>{typeLinks(r.elements, (v) => typePage(v)?.href).map((l, i) => <>{i > 0 && ', '}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)}</td>
+        <td class="desc">{r.description ? <Fragment set:html={md.inline(r.description)} /> : r.isDefault ? '' : <span class="muted">—</span>}</td>
+      </tr>
+    ))}
+  </table></>}
+
   {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
   {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
@@ -295,6 +322,9 @@ const nameParts = await wikiHref('Name Parts');
   .sprites td:has(img) { background:repeating-conic-gradient(color-mix(in srgb, var(--line) 45%, transparent) 0 25%, transparent 0 50%) 0 0 / 16px 16px; }
   .sprites img { max-width:96px; max-height:96px; }
   .missing { color:var(--red); }
+  .forms td.desc { text-align:left; max-width:28rem; }
+  .forms tr:target th, .forms tr:target td { outline:2px solid var(--accent); }
+  .small { font-size:.85rem; }
   .chip.warn { border-color:var(--red); color:var(--red); }
   .extra { clear:both; margin-top:2rem; }
   .fusion { width:128px; height:auto; }
