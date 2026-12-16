@@ -1,7 +1,7 @@
 file: /files/Exapode-molt.png
 illustrates:
-  monsters:
-  - exapode
+  items:
+  - exapode_molt
 kinds:
 - Main Sprite
 sizes:

@@ -2,6 +2,8 @@
 title: Ancient Egg
 item_category:
 - Story Item
+monsters:
+- chloragon
 description: A peculiar egg. If you plant it, maybe it will hatch.
 key_item: true
 spyder_campaign: Given by random event by Eliane in Candy Town
