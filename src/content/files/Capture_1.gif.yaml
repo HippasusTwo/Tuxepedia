@@ -1,7 +1,10 @@
 file: /files/Capture 1.gif
+illustrates:
+  items:
+  - tuxeball
 sizes:
 - 64px
-status: main
+status: alternative
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0
