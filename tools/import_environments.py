@@ -151,7 +151,10 @@ def attributions(game: Path) -> dict[str, dict]:
             continue
         flat = " ".join(entry.split())
         names = re.findall(r"[Aa]dapted by \[?([\w .-]+?)\]?(?= from|,| licensed| which)", flat)
-        names += re.findall(r"is by \[([^\]:]+)\]", flat)
+        # "is by [Leo](…)"; a site's user number ("[user: 22171](https://www.peakpx.com/…)") gets the site's name.
+        for who, link in re.findall(r"is by \[([^\]]+)\]\(([^)]*)\)", flat):
+            site = re.match(r"https?://(?:www\.)?([^/]+)", link)
+            names.append(f"{who} ({site.group(1)})" if ":" in who and site else who)
         names += re.findall(r'sprite by \["?([^\]"]+?)"?\]', flat)
         names += re.findall(r'from the \["([^"]+)"\]', flat)
         credits = list(dict.fromkeys(people.get(slugify(n), n.strip()) for n in names))
