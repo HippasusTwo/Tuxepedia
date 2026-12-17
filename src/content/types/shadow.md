@@ -6,6 +6,7 @@ more_damage_against:
 less_damage_against:
 - Earth
 - Heroic
+- Normal
 contributors:
 - Sanglorian
 wiki_title: Shadow

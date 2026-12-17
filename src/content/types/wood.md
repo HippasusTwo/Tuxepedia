@@ -13,6 +13,7 @@ more_damage_against:
 less_damage_against:
 - Fire
 - Venom
+- Wood
 contributors:
 - Sanglorian
 - ShadowApex
