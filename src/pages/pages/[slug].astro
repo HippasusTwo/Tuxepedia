@@ -35,6 +35,8 @@ const { p, redirect } = Astro.props;
 const d = p?.data;
 const md = await markdown();
 const html = md(p?.body);
+// The category's members go where the text has <x-category></x-category>, or else after it.
+const [before, after] = html.split(/<x-category\b[^>]*>(?:<\/x-category>)?/, 2);
 const edit = url(`/admin/#/collections/pages/entries/${p?.id}`);
 const cats = await categoryIndex();
 const queries = d?.old_templates.filter((t) => t.startsWith('#')) ?? [];
@@ -56,8 +58,9 @@ const ownFiles = p && !(d?.category && slugify(d.category) === p.id) ? cats.get(
       <a href={edit}>Edit this page</a>
     </aside>
   )}
-  <Fragment set:html={html} />
+  <Fragment set:html={before} />
   {d.category && cats.get(slugify(d.category)) && <CategoryMembers c={cats.get(slugify(d.category))!} heading={`In this category`} />}
+  {after && <Fragment set:html={after} />}
   {ownFiles > 0 && <p class="files-for"><FilesFor id={p.id} title={d.title} /></p>}
   {d.categories.length > 0 && (
     <p class="cats">Categories: {d.categories.map((c) => { const s = slugify(c);

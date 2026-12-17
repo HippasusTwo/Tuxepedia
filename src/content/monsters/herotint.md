@@ -28,9 +28,9 @@ first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back
 evolves_from: delichick
 evolutions:
 - to: blancron
-  note: If white Herotint
+  note: If Eastern Herotint
 - to: azuron
-  note: If blue Herotint
+  note: If Western Herotint
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -39,6 +39,6 @@ wiki_title: Herotint
 
 Based on <a href="Heronquak" class="wikilink" title="Heronquak">Heronquak</a> by <a href="Leo" class="wikilink" title="Leo">Leo</a>.
 
-Comes in two colours. White morphs into Blancron. Blue morphs into Azuron.
+Comes in two colours. Brown morphs into Blancron. Blue morphs into Azuron.
 
 <a href="Category:Variant" class="wikilink" title="Category:Variant">Category:Variant</a>

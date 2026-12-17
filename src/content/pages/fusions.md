@@ -2,8 +2,7 @@
 title: Fusions
 section: monsters
 subsection: groups
-categories:
-- Fusion
+category: Fusion
 contributors:
 - Sanglorian
 wiki_title: Fusions
@@ -79,7 +78,6 @@ Would create something like this:
 
 ### Resources
 
-- Manually-created fusions are collected in <a href=":Category:Fusion" class="wikilink" title=":Category:Fusion">:Category:Fusion</a>
 - The plan is for fusions to be created using a similar process to [Alex Onsager's Pokemon fusion site](http://pokemon.alexonsager.net/) ([more details on Onsager's blog](https://www.alexonsager.net/2013/06/04/behind-the-scenes-pokemon-fusion.html)).
 
 ## The Spyder in the Cathedral
@@ -138,6 +136,8 @@ No Fusions - only natural monsters allowed
 You can only fight with someone if you both agree on a ruleset.
 
 I think the general idea of fusions used as a plot device for the main antagonist is great, so long as we can work around those problems. Even making the fusions look somewhat grotesque would add to the feeling that fusing monsters might be morally wrong.
+
+<x-category></x-category>
 
 ## Fusion Names
 
