@@ -2,13 +2,16 @@
 title: Potato Casserole
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 800
 usable_in:
 - world
 description: Sweetroot and mistflour layers baked in zestsap. Warm and citrusy with a soft bite.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - zesty
+  - sweet
 sources:
 - Jaskrendix
 contributors:

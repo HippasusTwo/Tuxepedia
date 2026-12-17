@@ -2,13 +2,16 @@
 title: Pudding
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 900
 usable_in:
 - world
 description: Creamy sweetroot pudding with a tangy glow. Smooth and citrusy with a gentle shimmer.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - peppy
+  - sweet
 sources:
 - Jaskrendix
 contributors:

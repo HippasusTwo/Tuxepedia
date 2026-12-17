@@ -2,13 +2,16 @@
 title: Pie
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 800
 usable_in:
 - world
 description: Golden pie crust filled with beastmoss stew. Hearty, flaky, and deeply savory.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - hearty
+  - flakey
 sources:
 - Jaskrendix
 contributors:

@@ -10,6 +10,8 @@ usable_in:
 description: An inspiring weapon for an ancient tuxemon.
 consumable: true
 spyder_campaign: Sold at the Cotton Scoop tech counter
+effects:
+- type: evolve
 sources:
 - Chairry-Art
 - Sanglorian

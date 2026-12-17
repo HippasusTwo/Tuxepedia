@@ -2,8 +2,6 @@
 title: Antidote Grapes
 item_category:
 - Held Item
-effects:
-- immune Poison
 target:
 - player
 usable_in:
@@ -11,6 +9,8 @@ usable_in:
 - combat
 description: Pop a few of these and you'll laugh in the face of poison! Delicious and detoxifying all in one bite.
 spyder_campaign: Given randomly by Eliane in Candy Town
+immunity_to_status:
+- poison
 sources:
 - Sanglorian
 - Henrique Lazarini

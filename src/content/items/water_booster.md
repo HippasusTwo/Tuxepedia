@@ -2,12 +2,12 @@
 title: Water Booster
 item_category:
 - Morph Item
-effects:
-- evolve
 type: Water
 usable_in:
 - world
 description: It uses the power of Water to morph a tuxemon into a different form.
+effects:
+- type: evolve
 sources:
 - Sanglorian
 - Thekingphoenix

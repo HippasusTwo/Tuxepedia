@@ -3,12 +3,12 @@ title: Honey
 item_category:
 - Held Item
 - Food Item
-effects:
-- Lockdown
 usable_in:
 - combat
 description: Globs of honey sticks to a foe, making items difficult to use.
 consumable: true
+other_fields:
+  Effects: Lockdown
 contributors:
 - HippasusTwo
 wiki_title: Honey

@@ -2,13 +2,13 @@
 title: Crusher Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 400
 usable_in:
 - combat
 description: This Tuxeball breaks through defenses and increases the catch rate the higher the opposing Tuxemon's defense is. It will fail to catch if a protective condition is in place.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

@@ -7,6 +7,15 @@ response_to_negative_condition: Replace
 text_when_gained: NAME is blinded.
 speed_multiplier: 0.5
 dodge_multiplier: 0.5
+effects:
+- type: statchange
+stat_modifiers:
+  speed:
+    value: 0.5
+    operation: '*'
+  dodge:
+    value: 0.5
+    operation: '*'
 contributors:
 - Sanglorian
 wiki_title: Blinded

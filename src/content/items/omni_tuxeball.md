@@ -2,13 +2,18 @@
 title: Omni Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 250
 usable_in:
 - combat
 description: This odd Tuxeball increases the chance of succeeding if the opposing Tuxemon is the same type as yours, but has a decreased chance if they are different types.
 consumable: true
+effects:
+- type: capture_combined
+  parameters:
+  - monster
+  - omni
+  - '0.3'
+  - '1.4'
 sources:
 - Tamashihoshi
 - Jaskrendix

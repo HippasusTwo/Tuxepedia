@@ -2,13 +2,16 @@
 title: Mille-Feuille
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1200
 usable_in:
 - world
 description: Layered pastry made with mistflour and moo bloom cream. Rich, delicate, and stacked with sweetness.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - refined
+  - mild
 sources:
 - Jaskrendix
 contributors:

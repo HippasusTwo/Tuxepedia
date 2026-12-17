@@ -6,6 +6,11 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME is burned.
 end_of_round_text: NAME takes damage from burns.
+effects:
+- type: burnt
+  parameters:
+  - '8'
+  - weakest
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -13,3 +18,17 @@ wiki_title: Burn
 ---
 
 At End of Round, lose 1/8 of Max HP. Fire-element monsters take no damage from the Burned condition. Frost-element monsters take double damage from the Burned condition.
+
+## In the game's code
+
+Applies the burnt status to a target based on a calculated damage multiplier.
+
+**Parameters**
+
+- `divisor`: Determines how much HP is lost. Damage is calculated as
+  `target.hp / divisor`.
+- `mode`: Strategy used to evaluate modifiers against the target.
+  Must be one of: `first`, `weakest`, `strongest`, `average`,
+  or `cumulative`.
+
+*From the [Tuxemon](https://github.com/Tuxemon/Tuxemon) source code, `tuxemon/core/effects/burnt.py` (GPL-3.0).*

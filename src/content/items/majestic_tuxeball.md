@@ -2,14 +2,14 @@
 title: Majestic Tuxeball
 item_category:
 - Capture Item
-effects:
-- Capture
 cost: 600
 usable_in:
 - combat
 description: The ultimate choice for catching even the most elusive tuxemon.
 consumable: true
 spyder_campaign: Sold at Timber and Candy Scoop
+effects:
+- type: capture
 sources:
 - Jaskrendix
 contributors:

@@ -2,13 +2,16 @@
 title: Crepes
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1300
 usable_in:
 - world
 description: Thin meal dust crepes wrapped around shimmer filling. Graceful, sweet, and just a little peppery.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - refined
+  - flakey
 sources:
 - Jaskrendix
 contributors:

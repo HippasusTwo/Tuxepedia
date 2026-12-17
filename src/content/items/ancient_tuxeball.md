@@ -2,12 +2,12 @@
 title: Ancient Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 usable_in:
 - combat
 description: This Tuxeball was made a long time ago and is capable of catching any Tuxemon without fail.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 source_explanation: Sprite by tamashihoshi.

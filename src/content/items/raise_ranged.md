@@ -2,8 +2,6 @@
 title: Raise Ranged
 item_category:
 - Out of Combat Consumable
-effects:
-- Increase Ranged
 target:
 - player
 cost: 10000
@@ -12,6 +10,11 @@ usable_in:
 description: Learn the aim of the emerald. Train Ranged.
 consumable: true
 spyder_campaign: Found on Route 4 (box)
+effects:
+- type: give_tp
+  parameters:
+  - ranged
+  - '50'
 sources:
 - MELLE
 - Clint Bellanger

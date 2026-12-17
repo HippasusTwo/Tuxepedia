@@ -6,6 +6,8 @@ usable_in:
 - world
 description: Professional fishing rod.
 key_item: true
+effects:
+- type: fishing
 sources:
 - Catch Challenger
 source_explanation: Main sprite from Catch Challenger, art director Jordan Brule. Project developer Herman Brule. Recolored by Jaskrendix.

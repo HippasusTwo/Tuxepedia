@@ -2,13 +2,13 @@
 title: Salty Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 450
 usable_in:
 - combat
 description: Upon capture, the tuxemon's positive taste changes to salty.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

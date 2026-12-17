@@ -10,6 +10,8 @@ description: It looks like the skull of a toothed bird, but it's hard as stone.
 consumable: true
 key_item: true
 spyder_campaign: Found in Greenwash and the Tunnel Below (boxes); bring to the De-Fossilator in Greenwash to revive a Rhincus, or use directly to evolve Vivipere into Vividactil
+effects:
+- type: evolve
 sources:
 - Sanglorian
 - Redshrike

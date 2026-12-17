@@ -7,6 +7,15 @@ response_to_negative_condition: Replace
 text_when_gained: NAME is enraged.
 melee_multiplier: 2
 ranged_multiplier: 0.5
+effects:
+- type: statchange
+stat_modifiers:
+  melee:
+    value: 2
+    operation: '*'
+  ranged:
+    value: 0.5
+    operation: '*'
 contributors:
 - Sanglorian
 wiki_title: Enraged

@@ -2,8 +2,6 @@
 title: Raise Dodge
 item_category:
 - Out of Combat Consumable
-effects:
-- Increase Dodge
 target:
 - player
 cost: 10000
@@ -11,6 +9,11 @@ usable_in:
 - world
 description: Learn the iridescence of the opal. Train Dodge.
 consumable: true
+effects:
+- type: give_tp
+  parameters:
+  - dodge
+  - '50'
 sources:
 - MELLE
 - Clint Bellanger

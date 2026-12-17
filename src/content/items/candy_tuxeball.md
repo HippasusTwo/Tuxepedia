@@ -2,13 +2,13 @@
 title: Candy Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 usable_in:
 - combat
 description: Captures Tuxemon and increases its level by one upon capture.
 cost: 1000
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

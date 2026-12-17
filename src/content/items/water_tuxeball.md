@@ -2,14 +2,14 @@
 title: Water Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 250
 type: Water
 usable_in:
 - combat
 description: Captures more easily a Water Tuxemon.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

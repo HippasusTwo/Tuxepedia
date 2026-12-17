@@ -2,8 +2,6 @@
 title: Boost Melee
 item_category:
 - Combat Consumable
-effects:
-- statchange boost_melee2
 target:
 - player
 cost: 550
@@ -11,6 +9,11 @@ usable_in:
 - combat
 description: For the rest of the combat, increase Melee by two stages.
 consumable: true
+effects:
+- type: statchange
+stat_modifiers:
+  melee:
+    step: 2
 sources:
 - Sanglorian
 - Catch Challenger

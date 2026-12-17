@@ -2,14 +2,14 @@
 title: Toy Bear
 item_category:
 - Held Item
-effects:
-- immune to lifeleech
 target:
 - player
 usable_in:
 - world
 - combat
 description: Substitute this toy bear for yourself when your life energy is being sapped!
+immunity_to_status:
+- lifeleech
 sources:
 - Catch Challenger
 - StormtrooperJon

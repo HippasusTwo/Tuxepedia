@@ -2,8 +2,8 @@
 title: Ice Bomb
 item_category:
 - Held Item
-effects:
-- Slow
+other_fields:
+  Effects: Slow
 contributors:
 - HippasusTwo
 wiki_title: Ice Bomb

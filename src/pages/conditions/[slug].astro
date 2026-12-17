@@ -11,6 +11,7 @@ import { allConditions, allTechniques, causedBy, icon, url, linker, filesWhere, 
 import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
+import { effectLinks, describeEffect } from '../../lib/effects';
 
 export async function getStaticPaths() {
   const [cs, ts] = await Promise.all([allConditions(), allTechniques()]);
@@ -25,6 +26,8 @@ const edit = url(`/admin/#/collections/conditions/entries/${c.id}`);
 const i16 = icon(c, '16px');
 const i9 = icon(c, '9px');
 const allSprites = await filesWhere(c.id, ['Main Sprite']);
+const links = await effectLinks();
+const effects = d.effects.map((e) => describeEffect(e, links, d.stat_modifiers)).join('<br />');
 const rows: [string, string | number | null | undefined][] = [
   ['ID', d.txmn_id],
   ['Positive or Negative', d.positive_or_negative],
@@ -57,6 +60,7 @@ const rows: [string, string | number | null | undefined][] = [
         ? d.replacement_conditions.map((n, i) => { const l = cond(n); return <>{i > 0 && ', '}{l ? <a href={l.href}>{n}</a> : n}</>; })
         : v}</td></tr>
     ))}
+    {effects && <tr><th>Effects</th><td set:html={effects} /></tr>}
     {Object.entries(d.other_fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
     <tr><th>Details</th><td><Fragment set:html={md(c.body)} /></td></tr>
   </table>

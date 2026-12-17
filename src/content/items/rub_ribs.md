@@ -2,13 +2,16 @@
 title: Rub Ribs
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1000
 usable_in:
 - world
 description: Stonefruit bulb ribs coated in crackle spices. Meaty texture and satisfying pop.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - hearty
+  - dry
 sources:
 - Jaskrendix
 contributors:

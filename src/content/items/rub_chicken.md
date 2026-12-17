@@ -2,13 +2,16 @@
 title: Rub Chicken
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 700
 usable_in:
 - world
 description: Sky feather cutlets rubbed in starpepper mix. Light, crispy, and boldly seasoned.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - salty
+  - dry
 sources:
 - Jaskrendix
 contributors:

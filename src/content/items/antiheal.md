@@ -2,9 +2,9 @@
 title: Antiheal
 item_category:
 - Held Item
-effects:
-- Festering
 description: Prevents the opponent from healing by releasing noxious gases.
+other_fields:
+  Effects: Festering
 sources:
 - HippasusTwo
 contributors:

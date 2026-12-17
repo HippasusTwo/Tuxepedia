@@ -2,13 +2,16 @@
 title: Pastry
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1200
 usable_in:
 - world
 description: Flaky pastry filled with a spicy sweetroot swirl. Buttery folds with a firecracker heart.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - peppy
+  - flakey
 sources:
 - Jaskrendix
 contributors:

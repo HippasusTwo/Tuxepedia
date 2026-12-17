@@ -2,13 +2,13 @@
 title: Gambler Tuxeball
 item_category:
 - Capture Item
-effects:
-- Capture
 cost: 400
 usable_in:
 - combat
 description: This tuxeball is known for its unpredictable nature. Its catch rate fluctuates wildly, with the chance of capturing a tuxemon ranging from extremely low to exceptionally high.
 consumable: true
+effects:
+- type: capture
 sources:
 - Jaskrendix
 contributors:

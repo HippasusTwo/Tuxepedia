@@ -2,14 +2,14 @@
 title: Horseshoe
 item_category:
 - Held Item
-effects:
-- Restore
 target:
 - player
 usable_in:
 - world
 - combat
 description: On the wrong foot? Put a horseshoe on it!
+immunity_to_status:
+- all
 sources:
 - Sanglorian
 - Superpowers Asset Packs

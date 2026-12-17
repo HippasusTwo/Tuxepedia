@@ -2,8 +2,6 @@
 title: Boost Armor
 item_category:
 - Combat Consumable
-effects:
-- statchange boost_armor2
 target:
 - player
 cost: 550
@@ -11,6 +9,11 @@ usable_in:
 - combat
 description: For the rest of the combat, increase Armor by two stages.
 consumable: true
+effects:
+- type: statchange
+stat_modifiers:
+  armour:
+    step: 2
 sources:
 - Sanglorian
 - Catch Challenger

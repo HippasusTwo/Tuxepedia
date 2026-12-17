@@ -2,8 +2,6 @@
 title: Element Berry
 item_category:
 - Combat Consumable
-effects:
-- Switch (Element) Target
 cost: 450
 type: (Element)
 usable_in:
@@ -11,7 +9,7 @@ usable_in:
 description: It changes monster type to Cosmic/Earth/etc.
 consumable: true
 spyder_campaign: Metal Berry — Found in the Mansion top floor (box)
-variant_name: "{name} Berry"
+variant_name: '{name} Berry'
 variants:
 - element: cosmic
 - element: earth
@@ -26,6 +24,10 @@ variants:
 - element: venom
 - element: water
 - element: wood
+effects:
+- type: switch_type
+  parameters:
+  - '{name}'
 sources:
 - Sanglorian
 - Josepharaoh99

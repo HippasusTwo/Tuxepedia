@@ -2,13 +2,13 @@
 title: Hardened Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 350
 usable_in:
 - combat
 description: Captures Tuxemon and it doesn't break when it fails.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

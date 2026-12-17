@@ -7,6 +7,8 @@ usable_in:
 - world
 description: Rest as if you were at a proper healing center. Consumed on use.
 consumable: true
+effects:
+- type: bivouac
 sources:
 - OceansDream
 source_explanation: Sprite by OceansDream.

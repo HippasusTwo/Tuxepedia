@@ -2,13 +2,16 @@
 title: Cheesecake
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1000
 usable_in:
 - world
 description: Soft moo bloom cake with glowfat swirl. Creamy and luxurious with a mellow sparkle.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - refined
+  - soft
 sources:
 - Jaskrendix
 contributors:

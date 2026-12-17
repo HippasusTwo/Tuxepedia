@@ -2,13 +2,16 @@
 title: Rub Pork Chops
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 800
 usable_in:
 - world
 description: Root beast bark slices coated in crackle dust. Smoky, spicy, and fierce—seasoned like primal meat, but purely plant-powered.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - refined
+  - dry
 sources:
 - Jaskrendix
 contributors:

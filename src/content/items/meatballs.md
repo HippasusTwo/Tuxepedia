@@ -2,13 +2,16 @@
 title: Meatballs
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 700
 usable_in:
 - world
 description: Crumbled stonefruit bulb balls in zestsap glaze. Hearty, tangy, and magically satisfying.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - zesty
+  - mild
 sources:
 - Jaskrendix
 contributors:

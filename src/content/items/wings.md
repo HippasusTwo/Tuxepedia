@@ -2,13 +2,16 @@
 title: Wings
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 800
 usable_in:
 - world
 description: Crispy flying-beast style bites with magical heat. Bold, sizzling, and bite-sized bravery.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - peppy
+  - mild
 sources:
 - Jaskrendix
 contributors:

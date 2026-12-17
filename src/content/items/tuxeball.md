@@ -2,14 +2,14 @@
 title: Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 100
 usable_in:
 - combat
 description: Captures a monster.
 consumable: true
 spyder_campaign: Found in City Park (two boxes); given in bulk at the Cotton Scoop as part of the game intro; sold at Paper and Cotton Scoop
+effects:
+- type: capture
 sources:
 - Josepharaoh99
 - Tamashihoshi

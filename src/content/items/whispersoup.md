@@ -2,12 +2,15 @@
 title: Whispersoup
 item_category:
 - Food Item
-effects:
-- Heal
 usable_in:
 - world
 description: The ladle trembles as you serve. No one speaks of what happened next.
 consumable: true
+effects:
+- type: heal
+  parameters:
+  - '-500'
+  - fixed
 sources:
 - Jaskrendix
 contributors:

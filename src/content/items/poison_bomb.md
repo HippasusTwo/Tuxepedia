@@ -2,9 +2,9 @@
 title: Poison Bomb
 item_category:
 - Held Item
-effects:
-- grant move Poison Gas
 description: Releases a noxious gas to poison the enemy.
+other_fields:
+  Effects: grant move Poison Gas
 sources:
 - HippasusTwo
 contributors:

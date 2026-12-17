@@ -2,13 +2,16 @@
 title: Hash
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 500
 usable_in:
 - world
 description: Warm hash of root veggies and enchanted herbs. Earthy comfort with a peppery kick.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - hearty
+  - mild
 sources:
 - Jaskrendix
 contributors:

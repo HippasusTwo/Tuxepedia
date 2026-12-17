@@ -7,6 +7,8 @@ usable_in:
 - world
 description: Switch out one tuxemon on your team for one in storage.
 consumable: true
+effects:
+- type: drone
 sources:
 - OceansDream
 source_explanation: Sprite by OceansDream.

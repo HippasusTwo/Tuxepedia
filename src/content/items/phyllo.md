@@ -2,13 +2,16 @@
 title: Phyllo
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1400
 usable_in:
 - world
 description: Flaky wrap filled with tangy beastmoss. Delicate layers with a bold, earthy center.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - zesty
+  - flakey
 sources:
 - Jaskrendix
 contributors:

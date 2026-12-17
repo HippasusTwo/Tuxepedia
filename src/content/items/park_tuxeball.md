@@ -2,12 +2,14 @@
 title: Park Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 usable_in:
 - combat
 description: The official Park capture device. It only works inside the Park.
 consumable: true
+effects:
+- type: park
+  parameters:
+  - capture
 sources:
 - Tamashihoshi
 - Jaskrendix

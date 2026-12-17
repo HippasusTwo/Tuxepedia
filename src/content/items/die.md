@@ -8,6 +8,10 @@ usable_in:
 - world
 - combat
 description: Confused? Roll the die and do whatever it says!
+effects:
+- type: die
+  parameters:
+  - sniping:enraged
 sources:
 - Sanglorian
 - Superpowers Asset Packs

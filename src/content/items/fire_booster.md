@@ -2,12 +2,12 @@
 title: Fire Booster
 item_category:
 - Morph Item
-effects:
-- evolve
 type: Fire
 usable_in:
 - world
 description: It uses the power of Fire to morph a tuxemon into a different form.
+effects:
+- type: evolve
 sources:
 - Sanglorian
 - Thekingphoenix

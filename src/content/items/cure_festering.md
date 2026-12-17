@@ -2,8 +2,6 @@
 title: Cure Festering
 item_category:
 - Held Item
-effects:
-- Immune Festering
 target:
 - player
 usable_in:
@@ -11,6 +9,8 @@ usable_in:
 - combat
 description: Rinse out the wound and you'll be right.
 spyder_campaign: Given randomly by Eliane in Candy Town
+immunity_to_status:
+- festering
 sources:
 - Sanglorian
 - Henrique Lazarini

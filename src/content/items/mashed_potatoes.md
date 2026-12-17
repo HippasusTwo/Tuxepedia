@@ -2,13 +2,16 @@
 title: Mashed Potatoes
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 300
 usable_in:
 - world
 description: Soft root mash with crackle salt and moo bloom cream. Comforting with a fizzy edge.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - salty
+  - mild
 sources:
 - Jaskrendix
 contributors:

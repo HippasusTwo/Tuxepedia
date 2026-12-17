@@ -1,0 +1,4 @@
+from: Immune Fatigued
+to: Conditions
+to_slug: ''
+generated: conditions/

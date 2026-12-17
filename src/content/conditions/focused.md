@@ -7,6 +7,12 @@ response_to_negative_condition: Remove
 text_when_gained: NAME becomes focused.
 end_of_round_text: NAME is focused.
 dodge_multiplier: 1.5
+effects:
+- type: statchange
+stat_modifiers:
+  dodge:
+    value: 1.5
+    operation: '*'
 contributors:
 - Sanglorian
 wiki_title: Focused

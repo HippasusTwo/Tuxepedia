@@ -2,12 +2,15 @@
 title: Dread Omelette
 item_category:
 - Food Item
-effects:
-- Heal
 usable_in:
 - world
 description: It defies the laws of texture and taste. Even your utensils rebel.
 consumable: true
+effects:
+- type: heal
+  parameters:
+  - '-50'
+  - fixed
 sources:
 - Jaskrendix
 contributors:

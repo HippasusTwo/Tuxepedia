@@ -2,13 +2,16 @@
 title: Pancakes
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 700
 usable_in:
 - world
 description: Fluffy sky-grain cakes topped with shimmer zest. Soft, warm, and joyfully bright.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - peppy
+  - soft
 sources:
 - Jaskrendix
 contributors:

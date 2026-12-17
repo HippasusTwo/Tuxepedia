@@ -2,13 +2,16 @@
 title: Pretzels
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 900
 usable_in:
 - world
 description: Twisted field grain bites with starpepper hints. Salty, chewy, and playfully spicy.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - salty
+  - soft
 sources:
 - Jaskrendix
 contributors:

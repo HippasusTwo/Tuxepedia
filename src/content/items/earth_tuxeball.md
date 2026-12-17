@@ -2,14 +2,14 @@
 title: Earth Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 250
 type: Earth
 usable_in:
 - combat
 description: Captures more easily an Earth Tuxemon.
 consumable: true
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

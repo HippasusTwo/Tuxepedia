@@ -2,14 +2,14 @@
 title: Grand Tuxeball
 item_category:
 - Capture Item
-effects:
-- Capture
 cost: 500
 usable_in:
 - combat
 description: Offers an even higher capture rate than the Lavish Tuxeball.
 consumable: true
 spyder_campaign: Found in the Mansion basement (box); sold at Flower and Timber Scoop
+effects:
+- type: capture
 sources:
 - Jaskrendix
 contributors:

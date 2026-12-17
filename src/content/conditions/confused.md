@@ -6,9 +6,28 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 response_to_technique_use: '{target} gets muddled and does not use {name}!'
 text_when_gained: NAME is confused.
+effects:
+- type: confused
+  parameters:
+  - '0.5'
 contributors:
 - Sanglorian
 wiki_title: Confused
 ---
 
 Instead of the technique chosen, the Confused monster uses a random technique (from the ones they have available, other than the one chosen) 50% of the time.
+
+## In the game's code
+
+Applies the "confused" status to a monster.
+
+This effect causes the monster to sometimes ignore its chosen technique
+and instead use a random alternative. By default, there is a 50% chance
+of confusion occurring, but the probability can be configured.
+
+**Parameters**
+
+- `chance`: The probability of the confused effect occurring (float between 0 and 1).
+  Higher values increase the likelihood of confusion.
+
+*From the [Tuxemon](https://github.com/Tuxemon/Tuxemon) source code, `tuxemon/core/effects/confused.py` (GPL-3.0).*

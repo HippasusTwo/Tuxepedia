@@ -2,13 +2,16 @@
 title: Honey Cake
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1100
 usable_in:
 - world
 description: Moist sweetroot cake infused with shimmer dust. Sweet, spicy, and full of bounce.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - hearty
+  - sweet
 sources:
 - Jaskrendix
 contributors:

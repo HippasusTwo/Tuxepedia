@@ -2,8 +2,6 @@
 title: Repellent
 item_category:
 - Out of Combat Consumable
-effects:
-- repellent
 target:
 - player
 usable_in:
@@ -12,6 +10,10 @@ description: Deter wild encounters with this stinky spray.
 cost: 100
 consumable: true
 spyder_campaign: For sale in Cotton, Leather, Timber and Candy stores.
+effects:
+- type: repellent
+  parameters:
+  - '100'
 sources:
 - Sanglorian
 - JaskRendix

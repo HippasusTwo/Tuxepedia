@@ -2,13 +2,16 @@
 title: Shell Tacos
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 600
 usable_in:
 - world
 description: Field wrap tacos with zestroot fillings and moo bloom sauce. Fresh, springy, and packed with zip.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - zesty
+  - soft
 sources:
 - Jaskrendix
 contributors:

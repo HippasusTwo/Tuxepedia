@@ -2,13 +2,16 @@
 title: Soufflé
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1600
 usable_in:
 - world
 description: Airy glowfat soufflé puffed with zestsap. Light, tangy, and dreamlike on the tongue.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - hearty
+  - soft
 sources:
 - Jaskrendix
 contributors:

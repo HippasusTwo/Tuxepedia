@@ -62,6 +62,12 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   It updates the environments' game fields and adds the game's pictures with their credits from its
   `ATTRIBUTIONS.md`, and leaves alone anything people have written or corrected. Run it again whenever
   the game changes.
+- Effects, and the effects of items and conditions, are stored as the game stores them (`type` and
+  `parameters`, with `stat_modifiers` for a Stat Change). To bring in the game's, run
+  `npm run import:effects -- path/to/tuxemon` (add `--dry-run` first). It gives each effect that
+  techniques or items use a page with the description from the game's code, and sets items' and
+  conditions' effects from the game. An effect only conditions use (Burnt, Charging) is described on
+  the condition's page. A description already on a page is left alone, so correct it there.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

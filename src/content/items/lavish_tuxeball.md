@@ -2,14 +2,14 @@
 title: Lavish Tuxeball
 item_category:
 - Capture Item
-effects:
-- capture
 cost: 300
 usable_in:
 - combat
 description: Boasts a significantly higher capture rate than the Noble Tuxeball.
 consumable: true
 spyder_campaign: Sold at Leather and Flower Scoop
+effects:
+- type: capture
 sources:
 - Tamashihoshi
 - Jaskrendix

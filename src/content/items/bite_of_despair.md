@@ -2,12 +2,15 @@
 title: Bite Of Despair
 item_category:
 - Food Item
-effects:
-- Heal
 usable_in:
 - world
 description: Its scent hits first. Then the flavor finishes the job mercilessly.
 consumable: true
+effects:
+- type: heal
+  parameters:
+  - '-100'
+  - fixed
 sources:
 - Jaskrendix
 contributors:

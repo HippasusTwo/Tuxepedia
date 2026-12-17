@@ -6,6 +6,8 @@ usable_in:
 - world
 description: Cut down pesky logs with the Hatchet.
 key_item: true
+effects:
+- type: remove_entity
 sources:
 - thekingphoenix
 source_explanation: Sprite by thekingphoenix.

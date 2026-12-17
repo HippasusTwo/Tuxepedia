@@ -2,14 +2,14 @@
 title: Move Module
 item_category:
 - Technique Teaching Item
-effects:
-- learn MM
 type: (Element)
 usable_in:
 - world
 description: Technique Manual that teaches a random technique.
 consumable: true
 spyder_campaign: Not planned.
+other_fields:
+  Effects: learn MM
 sources:
 - Catch Challenger
 source_explanation: Sprites by Catch Challenger

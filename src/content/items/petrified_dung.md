@@ -10,6 +10,8 @@ description: It looks like, well, poo ... but it's hard as stone.
 consumable: true
 key_item: true
 spyder_campaign: Found in Cotton Tunnel (box); bring to the De-Fossilator in Greenwash to revive a Coproblight, or use directly to evolve Vivipere into Vividactil.
+effects:
+- type: evolve
 sources:
 - Tricoelacanth
 source_explanation: Sprite by Tricoelacanth.

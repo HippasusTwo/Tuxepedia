@@ -2,13 +2,16 @@
 title: Pita
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 600
 usable_in:
 - world
 description: Dry crispbread with a zesty spice dust spread. Simple, snappy, and full of flavor.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - peppy
+  - dry
 sources:
 - Jaskrendix
 contributors:

@@ -9,6 +9,8 @@ usable_in:
 - combat
 description: Never lose your marbles again!
 consumable: true
+immunity_to_status:
+- stuck
 sources:
 - OceansDream
 source_explanation: Sprite by OceansDream.

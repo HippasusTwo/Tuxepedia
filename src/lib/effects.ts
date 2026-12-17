@@ -30,8 +30,12 @@ export async function effectLinks() {
   const titles = (list: { id: string; data: { title: string } }[]) => new Map(list.map((x) => [x.id, x.data.title]));
   const [effects, conds, techs] = [titles(es), titles(cs), titles(ts)];
   const page = statusPage(conds.keys());
+  // An effect only conditions use (burnt, charging...) has no page: it's described on the condition's.
+  const onCondition = new Map<string, string>();
+  for (const c of cs) for (const e of c.data.effects) if (!effects.has(e.type) && !onCondition.has(e.type)) onCondition.set(e.type, c.id);
   return {
-    effect: (type: string) => effects.has(type) ? { title: effects.get(type)!, href: url(`/effects/${type}/`) } : undefined,
+    effect: (type: string) => effects.has(type) ? { title: effects.get(type)!, href: url(`/effects/${type}/`) }
+      : onCondition.has(type) ? { title: type, href: url(`/conditions/${onCondition.get(type)}/`) } : undefined,
     condition: (status: string) => {
       const id = page(status);
       return id && conds.has(id) ? { title: conds.get(id)!, href: url(`/conditions/${id}/`) } : undefined;

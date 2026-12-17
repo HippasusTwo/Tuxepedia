@@ -2,13 +2,16 @@
 title: Croissants
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1500
 usable_in:
 - world
 description: Buttery suncrust croissants with zesty dust. Crisp, golden, and lightly electrified.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - salty
+  - flakey
 sources:
 - Jaskrendix
 contributors:

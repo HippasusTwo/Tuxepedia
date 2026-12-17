@@ -139,6 +139,13 @@ const statModifier = z.object({
   overridetofull: z.boolean().nullish(),
   max_step_limit: z.number().nullish(),
 });
+// Effects as the game stores them, in order: [{ type, parameters }].
+const effectRules = z.preprocess((v) => v ?? [], z.array(z.object(rule)));
+// For a statchange effect (game: stat_modifiers): { armour: { step: 1 } }.
+// (The form saves stats left blank as null or all-null objects: dropped.)
+const statModifiers = z.preprocess((v) => Object.fromEntries(Object.entries((v ?? {}) as Record<string, any>)
+  .filter(([, m]) => m && Object.values(m).some((x) => x != null && x !== ''))),
+z.record(z.string(), statModifier));
 
 // Techniques: Form:Technique / Template:Technique. Accuracy and potency are
 // fractions (0.8 = 80%), as in the game's own data. Effects, conditions and
@@ -163,14 +170,10 @@ const techniques = defineCollection({
     power: z.number().nullish(),
     // What it does, in order (game: effects). The conditions it gives its user or
     // target are its `give` effects: [status slug, own_monster / enemy_monster / ...].
-    effects: z.preprocess((v) => v ?? [], z.array(z.object(rule))),
+    effects: effectRules,
     // When it can be used (game: conditions), e.g. status noddingoff, operator is.
     conditions: z.preprocess((v) => v ?? [], z.array(z.object({ ...rule, operator: z.enum(['is', 'not']) }))),
-    // For a statchange effect (game: stat_modifiers): { armour: { step: 1 } }.
-    // (The form saves stats left blank as null or all-null objects: dropped.)
-    stat_modifiers: z.preprocess((v) => Object.fromEntries(Object.entries((v ?? {}) as Record<string, any>)
-      .filter(([, m]) => m && Object.values(m).some((x) => x != null && x !== ''))),
-    z.record(z.string(), statModifier)),
+    stat_modifiers: statModifiers,
     // Who it is aimed at (game: target): an area attack is aimed at enemy_team.
     target: z.object({
       enemy_monster: z.boolean().nullish(), enemy_team: z.boolean().nullish(), enemy_trainer: z.boolean().nullish(),
@@ -247,6 +250,10 @@ const conditions = defineCollection({
     ranged_multiplier: z.number().nullish(),
     armour_multiplier: z.number().nullish(),
     dodge_multiplier: z.number().nullish(),
+    // What it does, as the game stores it (mods/tuxemon/db/status): its effects and, for a
+    // statchange effect, stat_modifiers. See tools/import_effects.py.
+    effects: effectRules,
+    stat_modifiers: statModifiers,
     translations,
     contributors: list,
     anonymous_edits: z.number().nullish(),
@@ -287,7 +294,11 @@ const items = defineCollection({
     title: z.string(),
     txmn_id: z.number().nullish(),
     item_category: list,
-    effects: list,
+    // As the game stores them (mods/tuxemon/db/item), see tools/import_effects.py. On a page for
+    // several game items, {name} stands for each one's element or technique, as in variant_name.
+    effects: effectRules,
+    stat_modifiers: statModifiers,
+    immunity_to_status: list,             // conditions it protects its holder from (game status slugs)
     // Monsters the item comes from or turns into (Petrified Dung and Coproblight, a fossil and its
     // monster). Each monster's page links back to the item.
     monsters: list,

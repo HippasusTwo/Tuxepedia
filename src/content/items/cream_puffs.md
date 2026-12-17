@@ -2,8 +2,6 @@
 title: Cream Puffs
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 1100
 usable_in:
 - world

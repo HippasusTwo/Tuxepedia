@@ -2,13 +2,16 @@
 title: Potato Fries
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 400
 usable_in:
 - world
 description: Sweetroot fries with magical salt blend. Crunchy, glowing, and surprisingly feisty.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - salty
+  - sweet
 sources:
 - Jaskrendix
 contributors:

@@ -2,14 +2,12 @@
 title: Technical Manual
 item_category:
 - Technique Teaching Item
-effects:
-- TM
 type: (Element)
 usable_in:
 - world
 description: Technique Manual that teaches the X technique.
 consumable: true
-variant_name: "TM: {name}"
+variant_name: 'TM: {name}'
 variants:
 - technique: all_in
   sprite: Generic
@@ -89,6 +87,10 @@ variants:
 - technique: solar_synthesis
   sprite: Wood
   cost: 2500
+effects:
+- type: learn_tm
+  parameters:
+  - '{name}'
 sources:
 - Tamashihoshi
 - Sanglorian

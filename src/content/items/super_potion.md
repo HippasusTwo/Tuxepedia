@@ -3,8 +3,6 @@ title: Super Potion
 txmn_id: 2
 item_category:
 - Medicine
-effects:
-- heal
 target:
 - player
 cost: 300
@@ -15,6 +13,11 @@ usable_in:
 description: Heals a monster by 100 HP.
 consumable: true
 spyder_campaign: Found on Route 4 and Route A (boxes); sold at Leather, Flower, and Timber Scoop
+effects:
+- type: heal
+  parameters:
+  - '100'
+  - fixed
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -2,14 +2,14 @@
 title: Noble Tuxeball
 item_category:
 - Capture Item
-effects:
-- Capture
 cost: 200
 usable_in:
 - combat
 description: A moderate upgrade to the standard Tuxeball.
 consumable: true
 spyder_campaign: Sold at Leather Scoop
+effects:
+- type: capture
 sources:
 - Jaskrendix
 contributors:

@@ -2,12 +2,15 @@
 title: Inferno Custard
 item_category:
 - Food Item
-effects:
-- Heal
 usable_in:
 - world
 description: Too hot to eat. Too cursed to ignore. The bowl crackles with regret.
 consumable: true
+effects:
+- type: heal
+  parameters:
+  - '-200'
+  - fixed
 sources:
 - Jaskrendix
 contributors:

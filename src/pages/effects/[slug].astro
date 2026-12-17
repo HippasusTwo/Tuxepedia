@@ -3,18 +3,18 @@
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
-import { sorted, url, slugify, techniqueUrl, itemUrl } from '../../lib/wiki';
+import { sorted, url, techniqueUrl, itemUrl } from '../../lib/wiki';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 export async function getStaticPaths() {
-  const [es, ts, is] = await Promise.all([sorted('effects'), getCollection('techniques'), getCollection('items')]);
+  const [es, ts, is, cs] = await Promise.all([sorted('effects'), getCollection('techniques'), getCollection('items'), getCollection('conditions')]);
   const byTitle = (a: { data: { title: string } }, b: { data: { title: string } }) => a.data.title.localeCompare(b.data.title);
-  // Items name their effects in words; techniques store the game's effect type.
-  const items = (id: string) => is.filter((x) => x.data.effects.some((v) => slugify(v) === id)).sort(byTitle);
-  const techs = (id: string) => ts.filter((x) => x.data.effects.some((v) => v.type === id)).sort(byTitle);
-  return es.map((e) => ({ params: { slug: e.id }, props: { e, techs: techs(e.id), items: items(e.id) } }));
+  // Techniques, items and conditions store the game's effect type.
+  const using = <T extends { data: { title: string; effects: { type: string }[] } }>(xs: T[], id: string) =>
+    xs.filter((x) => x.data.effects.some((v) => v.type === id)).sort(byTitle);
+  return es.map((e) => ({ params: { slug: e.id }, props: { e, techs: using(ts, e.id), items: using(is, e.id), conds: using(cs, e.id) } }));
 }
-const { e, techs, items } = Astro.props;
+const { e, techs, items, conds } = Astro.props;
 const md = await markdown();
 ---
 <Base title={e.data.title}>
@@ -28,6 +28,8 @@ const md = await markdown();
     <ul class="cols">{techs.map((t) => <li><a href={techniqueUrl(t.id)}>{t.data.title}</a></li>)}</ul></>}
   {items.length > 0 && <><h2>Items with this effect ({items.length})</h2>
     <ul class="cols">{items.map((i) => <li><a href={itemUrl(i.id)}>{i.data.title}</a></li>)}</ul></>}
+  {conds.length > 0 && <><h2>Conditions with this effect ({conds.length})</h2>
+    <ul class="cols">{conds.map((c) => <li><a href={url(`/conditions/${c.id}/`)}>{c.data.title}</a></li>)}</ul></>}
 
   <PageCategories body={e.body} files={e.id} />
   <footer class="page-meta muted"><a href={url(`/admin/#/collections/effects/entries/${e.id}`)}>Edit this page</a><div class="last-edited"><LastEdited file={e.filePath} /></div></footer>

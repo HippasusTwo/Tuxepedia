@@ -53,6 +53,8 @@ Other tools:
 - `tools/evolutions.py`: convert old evolution phrases ("Time Night,30") to fields.
 - `tools/check_links.py`: after a build, ask the old wiki about links with no page here.
 - `tools/migrate_export.py`: update exports made before 20 November 2026.
+- `tools/import_environments.py`, `tools/import_effects.py`: bring in the game's environments, and its
+  effects (`npm run import:environments` / `import:effects -- path/to/tuxemon`).
 
 ## Old addresses
 

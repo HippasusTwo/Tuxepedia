@@ -2,8 +2,6 @@
 title: Raise HP
 item_category:
 - Out of Combat Consumable
-effects:
-- Increase HP
 target:
 - player
 cost: 10000
@@ -11,6 +9,11 @@ usable_in:
 - world
 description: Learn the bulk and abundance of quartz. Train HP.
 consumable: true
+effects:
+- type: give_tp
+  parameters:
+  - hp
+  - '50'
 sources:
 - Sanglorian
 - Henrique Lazarini

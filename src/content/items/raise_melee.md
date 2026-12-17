@@ -2,8 +2,6 @@
 title: Raise Melee
 item_category:
 - Out of Combat Consumable
-effects:
-- Increase Melee
 target:
 - player
 cost: 10000
@@ -12,6 +10,11 @@ usable_in:
 description: Learn the anger of the ruby. Train Melee.
 consumable: true
 spyder_campaign: Found in Cotton Tunnel (box)
+effects:
+- type: give_tp
+  parameters:
+  - melee
+  - '50'
 sources:
 - Sanglorian
 - MELLE

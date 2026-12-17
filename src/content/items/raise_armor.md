@@ -2,8 +2,6 @@
 title: Raise Armor
 item_category:
 - Out of Combat Consumable
-effects:
-- increase Armor
 target:
 - player
 cost: 10000
@@ -11,6 +9,11 @@ usable_in:
 - world
 description: Learn the hardness of the diamond. Train Armor.
 consumable: true
+effects:
+- type: give_tp
+  parameters:
+  - armour
+  - '50'
 sources:
 - MELLE
 - Clint Bellanger

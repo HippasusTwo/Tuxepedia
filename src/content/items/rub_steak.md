@@ -2,13 +2,16 @@
 title: Rub Steak
 item_category:
 - Food Item
-effects:
-- Food Preference
 cost: 900
 usable_in:
 - world
 description: Flamehorn-style roast rubbed with spice crystals. Bold, seared, and humming with heat.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - zesty
+  - dry
 sources:
 - Jaskrendix
 contributors:

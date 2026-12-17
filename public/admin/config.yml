@@ -279,7 +279,7 @@ collections:
         widget: object
         required: false
         collapsed: true
-        fields:
+        fields: &stat_modifier_fields
           - { name: speed, label: Speed, widget: object, required: false, collapsed: true, fields: [
               { name: step, label: Step, hint: +1 or -1 stages, widget: number, value_type: int, required: false },
               { name: value, label: Value, hint: instead of a step, widget: number, value_type: float, required: false },
@@ -378,7 +378,24 @@ collections:
           options: [Story Item, Functional Item, Exploration Item, Capture Item, Morph Item, Held Item, Medicine,
                     Combat Consumable, Out of Combat Consumable, Technique Teaching Item, Crafting Item, Tool Item,
                     Ingredient Item, Food Item, No Current Use] }
-      - { name: effects, label: Effects, widget: list, required: false }
+      - name: effects
+        label: Effects
+        label_singular: Effect
+        hint: In order, as in the game's item file. On a page for several game items, {name} stands for each one's element or technique.
+        widget: list
+        required: false
+        summary: "{{type}} {{parameters}}"
+        fields:
+          - { name: type, label: Type, widget: select, options: [bivouac, bond, buff, capture, capture_combined, die, drone, evolve, fishing, food_preference, gain_xp, give_tp, heal, learn_mm, learn_tm, park, remove_entity, repellent, restore, statchange, switch_type, teleport_item] }
+          - { name: parameters, label: Parameters, hint: "One per line, as in the game (see the effect's page)", widget: list, required: false }
+      - name: stat_modifiers
+        label: Stat modifiers
+        hint: For a Stat Change effect
+        widget: object
+        required: false
+        collapsed: true
+        fields: *stat_modifier_fields
+      - { name: immunity_to_status, label: Immune to, hint: "Conditions it protects its holder from: the game's slugs, e.g. poison", widget: list, required: false }
       - { name: target, label: Target, widget: select, multiple: true, required: false, options: [player] }
       - { name: monsters, label: Monsters, widget: relation, collection: monsters, value_field: '{{slug}}', search_fields: [title], display_fields: [title], multiple: true, required: false,
           hint: Monsters this item comes from or turns into (a fossil and its monster). Their pages link back to it. }
@@ -482,6 +499,23 @@ collections:
       - { name: ranged_multiplier, label: Ranged multiplier, widget: number, value_type: float, required: false }
       - { name: armour_multiplier, label: Armour multiplier, widget: number, value_type: float, required: false }
       - { name: dodge_multiplier, label: Dodge multiplier, widget: number, value_type: float, required: false }
+      - name: effects
+        label: Effects
+        label_singular: Effect
+        hint: In order, as in the game's status file.
+        widget: list
+        required: false
+        summary: "{{type}} {{parameters}}"
+        fields:
+          - { name: type, label: Type, widget: select, options: [burnt, chargedup, charging, charmed, confused, diehard, elemental_shield, exhausted, feedback, festering, flinching, grabbed, harpooned, lifegift, lifeleech, lockdown, noddingoff, poisoned, prickly, recover, retaliate, revenge, spiky, statchange, stuck, wasting, wild] }
+          - { name: parameters, label: Parameters, hint: "One per line, as in the game (see the effect's page)", widget: list, required: false }
+      - name: stat_modifiers
+        label: Stat modifiers
+        hint: For a Stat Change effect
+        widget: object
+        required: false
+        collapsed: true
+        fields: *stat_modifier_fields
       - { name: body, label: Details, widget: markdown, required: false }
       - name: translations
         label: In other languages

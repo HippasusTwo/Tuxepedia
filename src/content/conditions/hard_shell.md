@@ -6,6 +6,12 @@ response_to_positive_condition: Replace
 response_to_negative_condition: Remove
 text_when_gained: NAME is covered in hard shell.
 armour_multiplier: 1.5
+effects:
+- type: statchange
+stat_modifiers:
+  armour:
+    value: 1.5
+    operation: '*'
 contributors:
 - Sanglorian
 wiki_title: Hard Shell

@@ -2,8 +2,6 @@
 title: Imperial Potion
 item_category:
 - Medicine
-effects:
-- heal
 target:
 - player
 cost: 1000
@@ -14,6 +12,11 @@ usable_in:
 description: Heals a monster by 500 HP.
 consumable: true
 spyder_campaign: Found in Cotton Tunnel (box); sold at Candy Scoop
+effects:
+- type: heal
+  parameters:
+  - '500'
+  - fixed
 translations:
   es:
     name: Poción Imperial

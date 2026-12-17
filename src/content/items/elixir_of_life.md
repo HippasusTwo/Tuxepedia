@@ -2,12 +2,17 @@
 title: Elixir of Life
 item_category:
 - Held Item
-effects:
-- block_evolution
-- buff dodge 0.5
-- buff armor 0.5
 requirements: has_evolution
 description: Holding this item keeps a monster in juvenile form indefinitely, increasing its Armor and Dodge stats.
+effects:
+- type: buff
+  parameters:
+  - armour
+  - '0.5'
+- type: buff
+  parameters:
+  - dodge
+  - '0.5'
 sources:
 - Sanglorian
 contributors:

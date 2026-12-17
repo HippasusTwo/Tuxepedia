@@ -2,9 +2,6 @@
 title: Revive
 item_category:
 - Medicine
-effects:
-- heal user 50%
-- revive
 target:
 - player
 cost: 1000
@@ -15,6 +12,12 @@ usable_in:
 description: Revives knocked out Tuxemon and restores half HP.
 consumable: true
 spyder_campaign: Sold at Paper, Cotton, Leather, Flower, Timber, and Candy Scoop
+effects:
+- type: restore
+- type: heal
+  parameters:
+  - '0.5'
+  - percentage
 sources:
 - ryanhanli
 source_explanation: Sprite by ryanhanli.
