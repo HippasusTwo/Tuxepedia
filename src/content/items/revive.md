@@ -18,6 +18,16 @@ effects:
   parameters:
   - '0.5'
   - percentage
+conditions:
+- type: current_hp
+  parameters:
+  - ==
+  - '0'
+  operator: is
+- type: status
+  parameters:
+  - faint
+  operator: is
 sources:
 - ryanhanli
 source_explanation: Sprite by ryanhanli.

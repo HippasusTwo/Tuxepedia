@@ -14,6 +14,11 @@ effects:
   parameters:
   - hp
   - '50'
+conditions:
+- type: has_tp_room
+  parameters:
+  - hp
+  operator: is
 sources:
 - Sanglorian
 - Henrique Lazarini

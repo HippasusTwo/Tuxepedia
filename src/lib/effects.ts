@@ -26,7 +26,8 @@ export function statusPage(ids: Iterable<string>) {
 
 /** Links for effect types, conditions and techniques, read once per build. */
 export async function effectLinks() {
-  const [es, cs, ts] = await Promise.all([getCollection('effects'), getCollection('conditions'), getCollection('techniques')]);
+  const [es, cs, ts, us] = await Promise.all([getCollection('effects'), getCollection('conditions'), getCollection('techniques'), getCollection('usage_conditions')]);
+  const usage = new Map(us.map((u) => [u.id, u.data.title]));
   const titles = (list: { id: string; data: { title: string } }[]) => new Map(list.map((x) => [x.id, x.data.title]));
   const [effects, conds, techs] = [titles(es), titles(cs), titles(ts)];
   const page = statusPage(conds.keys());
@@ -36,6 +37,7 @@ export async function effectLinks() {
   return {
     effect: (type: string) => effects.has(type) ? { title: effects.get(type)!, href: url(`/effects/${type}/`) }
       : onCondition.has(type) ? { title: type, href: url(`/conditions/${onCondition.get(type)}/`) } : undefined,
+    usage: (type: string) => usage.has(type) ? { title: usage.get(type)!, href: url(`/usage-conditions/${type}/`) } : undefined,
     condition: (status: string) => {
       const id = page(status);
       return id && conds.has(id) ? { title: conds.get(id)!, href: url(`/conditions/${id}/`) } : undefined;
@@ -73,7 +75,7 @@ export function describeEffect(e: Rule, links: EffectLinks, stats: StatModifiers
 /** A usage condition as HTML, as the game stores it: type, operator, parameters. */
 export function describeCondition(c: LogicRule, links: EffectLinks): string {
   const p = (c.parameters ?? []).map((v, i) => (c.type === 'status' && i === 0 ? a(links.condition(v), v) : `<code>${esc(v)}</code>`));
-  return [esc(c.type), esc(c.operator), ...p].join(' ');
+  return [a(links.usage(c.type), c.type), esc(c.operator), ...p].join(' ');
 }
 
 /** Statuses given by a technique's effects, and to whom. */

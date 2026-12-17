@@ -10,6 +10,16 @@ consumable: true
 spyder_campaign: Found in the Mansion basement (box); sold at Flower and Timber Scoop
 effects:
 - type: capture
+capture_device:
+  specific_capdev_modifier: 1.75
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Jaskrendix
 contributors:

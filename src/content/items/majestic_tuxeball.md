@@ -10,6 +10,16 @@ consumable: true
 spyder_campaign: Sold at Timber and Candy Scoop
 effects:
 - type: capture
+capture_device:
+  specific_capdev_modifier: 2.0
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Jaskrendix
 contributors:

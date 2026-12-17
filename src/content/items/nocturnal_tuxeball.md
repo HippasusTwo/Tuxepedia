@@ -10,6 +10,20 @@ consumable: true
 spyder_campaign: Sold at Timber and Candy Scoop (stocked only at night)
 effects:
 - type: capture
+capture_device:
+  specific_variables_modifiers:
+  - key: daytime
+    value: 'false'
+  fallback_variables_bonus: 1.5
+  fallback_variables_malus: 0.2
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Jaskrendix
 contributors:

@@ -9,6 +9,18 @@ description: Captures more easily a Male Tuxemon.
 consumable: true
 effects:
 - type: capture
+capture_device:
+  specific_gender_modifiers:
+    male: 1.5
+  fallback_gender_malus: 0.2
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

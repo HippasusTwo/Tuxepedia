@@ -14,13 +14,20 @@ Safe to run again whenever the game changes. What it does:
 - Conditions (src/content/conditions/): each game status's effects and stat_modifiers, as the game
   stores them. An effect that only conditions use (burnt, charging, noddingoff...) has no page of
   its own: its description from the code goes on the page of the condition that uses it.
-- Items (src/content/items/): each item's effects, stat_modifiers and immunity_to_status (the
-  conditions a held item protects from), as the game stores them.
+- Items (src/content/items/): each item's effects, stat_modifiers, conditions (when it can be used,
+  e.g. wild_monster is) and immunity_to_status (the conditions a held item protects from), as the
+  game stores them, and for a capture device its
+  entry in the game's mods/capture_devices.yaml (capture_device: modifiers, random bounds...).
   A page that stands for several game items (Element Berry, Technical Manual) gets their shared
-  effects, with the element or technique that differs written as {name}, as in variant_name.
+  effects and conditions, with the element or technique that differs written as {name}, as in
+  variant_name; a condition only some of them have (the tags a TM needs) goes on their variants.
   Items the game doesn't have keep the old wiki's effect phrases under other_fields.
 
-Effects nothing in the game's data uses yet are reported, not given pages.
+- Usage conditions (src/content/usage_conditions/): one for each of the game's condition types
+  (tuxemon/core/conditions) that a technique or item uses, the rules for when it can be used
+  (base, has_tech, wild_monster...), with the description from the game's code as for effects.
+
+Effects and condition types nothing in the game's data uses yet are reported, not given pages.
 """
 import argparse
 import re
@@ -33,12 +40,14 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "src/content"
 EFFECTS, CONDITIONS, ITEMS = CONTENT / "effects", CONTENT / "conditions", CONTENT / "items"
+USAGE = CONTENT / "usage_conditions"
 HEADING = "## In the game's code"
 
 # Game status slugs whose condition page isn't the slug with its underscores removed (as src/lib/effects.ts).
 STATUS_ALIASES = {"poison": "poisoned", "recover": "recovering", "spyderbite": "spyder_bite"}
 # Page titles that plain title case gets wrong.
-TITLES = {"learn_tm": "Learn TM", "learn_mm": "Learn MM", "give_tp": "Give TP", "gain_xp": "Gain XP"}
+TITLES = {"learn_tm": "Learn TM", "learn_mm": "Learn MM", "give_tp": "Give TP", "gain_xp": "Gain XP",
+          "current_hp": "Current HP", "has_tp_room": "Has TP Room"}
 # Front matter keys that stay at the end of a page, after the game's fields.
 TAIL = ("sources", "source_explanation", "translations", "contributors", "anonymous_edits", "wiki_title",
         "needs_fixing", "other_fields")
@@ -72,14 +81,22 @@ def put(fm: dict, key: str, value) -> dict:
 
 
 def rules(effects) -> list:
-    """Effects as the wiki stores them: {type, parameters} with the parameters as text."""
+    """Effects (or conditions) as the wiki stores them: {type, parameters} with the parameters as
+    text, and a condition's operator (is / not)."""
     out = []
     for e in effects or []:
         r = {"type": e["type"]}
         if e.get("parameters"):
             r["parameters"] = [str(p) for p in e["parameters"]]
+        if e.get("operator"):
+            r["operator"] = e["operator"]
         out.append(r)
     return out
+
+
+def named(rs: list, key: str) -> list:
+    """Rules of one of a family's game items, with the element or technique that names it as {name}."""
+    return [{a: (["{name}" if p == key else p for p in b] if a == "parameters" else b) for a, b in r.items()} for r in rs]
 
 
 # ------------------------------------------------------------------ the game's code
@@ -110,11 +127,11 @@ def docstring_markdown(doc: str) -> str:
 def code_section(name: str, effect: dict) -> str:
     return (f"{HEADING}\n\n{docstring_markdown(effect['doc'])}\n\n"
             f"*From the [Tuxemon](https://github.com/Tuxemon/Tuxemon) source code, "
-            f"`tuxemon/core/effects/{effect['file']}` (GPL-3.0).*\n")
+            f"`{effect['path']}` (GPL-3.0).*\n")
 
 
 def has_code_section(body: str, effect: dict) -> bool:
-    return f"tuxemon/core/effects/{effect['file']}`" in body
+    return f"{effect['path']}`" in body
 
 
 def with_section(body: str, section: str) -> str:
@@ -122,13 +139,13 @@ def with_section(body: str, section: str) -> str:
     return (body + "\n\n" if body.strip() else "\n") + section
 
 
-def game_effects(game: Path) -> dict:
-    """Effect name -> {file, doc} from tuxemon/core/effects."""
+def game_effects(game: Path, folder: str = "effects") -> dict:
+    """Effect (or condition type) name -> {path, doc} from tuxemon/core/<folder>."""
     out = {}
-    for f in sorted((game / "tuxemon/core/effects").glob("*.py")):
+    for f in sorted((game / "tuxemon/core" / folder).glob("*.py")):
         text = f.read_text(encoding="utf-8")
         for m in re.finditer(r'^class \w+\([^)]*\):\n(?:\s*"""(.*?)"""\n)?(.*?)^\s+name\s*=\s*"(\w+)"', text, re.S | re.M):
-            out[m.group(3)] = {"file": f.name, "doc": m.group(1)}
+            out[m.group(3)] = {"path": f"tuxemon/core/{folder}/{f.name}", "doc": m.group(1)}
     return out
 
 
@@ -164,13 +181,14 @@ class Run:
             path.write_text(text, encoding="utf-8", newline="\n")
 
 
-def effect_pages(run: Run, effects: dict, used: set):
+def effect_pages(run: Run, effects: dict, used: set, folder: Path = EFFECTS, what: str = "effect"):
+    folder.mkdir(exist_ok=True)
     for name in sorted(used):
         e = effects.get(name)
         if not e:
-            run.notes.append(f"effect {name}: used by the game's data but not in tuxemon/core/effects")
+            run.notes.append(f"{what} {name}: used by the game's data but not in the game's code")
             continue
-        path = EFFECTS / f"{name}.md"
+        path = folder / f"{name}.md"
         if path.exists():
             fm, body = read_page(path)
             if e["doc"] and not has_code_section(body, e) and HEADING not in body:
@@ -179,7 +197,7 @@ def effect_pages(run: Run, effects: dict, used: set):
             title = TITLES.get(name, name.replace("_", " ").title())
             run.write(path, page_text({"title": title}, "\n" + code_section(name, e) if e["doc"] else ""))
             if not e["doc"]:
-                run.notes.append(f"effect {name}: no description in the game's code, page has a title only")
+                run.notes.append(f"{what} {name}: no description in the game's code, page has a title only")
 
 
 def condition_pages(run: Run, effects: dict, statuses: dict, page_effects: set):
@@ -203,7 +221,15 @@ def condition_pages(run: Run, effects: dict, statuses: dict, page_effects: set):
         run.save(path, fm0, body0, fm, body)
 
 
-def item_pages(run: Run, items: dict, names: dict):
+def capture_devices(game: Path) -> dict:
+    """Item slug -> its capture rules (mods/capture_devices.yaml), without unset values."""
+    path = game / "mods/capture_devices.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return {k: {a: b for a, b in (v or {}).items() if b is not None}
+            for k, v in ((data or {}).get("items") or {}).items() if k != "example"}
+
+
+def item_pages(run: Run, items: dict, names: dict, capdev: dict):
     pages = {p.stem: read_page(p) for p in sorted(ITEMS.glob("*.md"))}
     by_title = {slugify(fm.get("title", "")): k for k, (fm, _) in pages.items()}
     # Game items a family page stands for, with the element or technique that names each one.
@@ -235,21 +261,34 @@ def item_pages(run: Run, items: dict, names: dict):
             continue
         found = []
         for g, key in members[k]:
-            rs = rules(g.get("effects"))
+            rs, cs = rules(g.get("effects")), rules(g.get("conditions"))
             if key:
-                for r in rs:
-                    r["parameters"] = ["{name}" if p == key else p for p in r.get("parameters", [])] or None
-                    if not r["parameters"]:
-                        del r["parameters"]
-            found.append((rs, g.get("stat_modifiers") or {}, list(g.get("immunity_to_status") or [])))
-        if any(f != found[0] for f in found):
+                rs, cs = named(rs, key), named(cs, key)
+            found.append((rs, g.get("stat_modifiers") or {}, list(g.get("immunity_to_status") or []),
+                          capdev.get(g["slug"]) or {}, cs))
+        # Conditions all of a family's items share go on the page, the rest on each one's variant.
+        shared = [c for c in found[0][4] if all(c in f[4] for f in found)]
+        extra = {key: [c for c in f[4] if c not in shared] for (g, key), f in zip(members[k], found)}
+        found = [f[:4] + (shared,) for f in found]
+        if any(f != found[0] for f in found) or (any(extra.values()) and None in extra):
             run.notes.append(f"item page {k}: its game items have different effects, left as it is")
             continue
+        variants = []
+        for v in fm.get("variants") or []:
+            key = v.get("element") or v.get("technique")
+            v = {a: b for a, b in v.items() if a != "conditions"}
+            if extra.get(key):
+                v["conditions"] = extra[key]
+            variants.append(v)
         if old:
             run.notes.append(f"item {k}: old effects {old} replaced by the game's")
         new = put(fm, "effects", found[0][0])
         new = put(new, "stat_modifiers", found[0][1])
         new = put(new, "immunity_to_status", found[0][2])
+        new = put(new, "capture_device", found[0][3])
+        new = put(new, "conditions", found[0][4])
+        if variants:
+            new = {a: (variants if a == "variants" else b) for a, b in new.items()}
         run.save(ITEMS / f"{k}.md", fm, body, new, body)
 
 
@@ -268,10 +307,15 @@ def main():
     run = Run(a.dry_run)
     effect_pages(run, effects, page_effects)
     condition_pages(run, effects, statuses, page_effects)
-    item_pages(run, items, game_names(a.game))
+    item_pages(run, items, game_names(a.game), capture_devices(a.game))
+    kinds = game_effects(a.game, "conditions")
+    used_kinds = {c["type"] for db in (techniques, items) for d in db.values() for c in d.get("conditions") or []}
+    effect_pages(run, kinds, used_kinds, USAGE, "condition type")
     unused = sorted(set(effects) - page_effects - uses(statuses))
     if unused:
         run.notes.append("effects nothing in the game's data uses (no page): " + ", ".join(unused))
+    if set(kinds) - used_kinds:
+        run.notes.append("condition types nothing in the game's data uses (no page): " + ", ".join(sorted(set(kinds) - used_kinds)))
 
     for p in run.changed:
         print(("would change " if a.dry_run else "changed ") + str(p))

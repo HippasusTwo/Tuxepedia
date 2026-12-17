@@ -9,6 +9,19 @@ description: Upon capture, the tuxemon's positive taste changes to zesty.
 consumable: true
 effects:
 - type: capture
+capture_device:
+  capdev_effects:
+  - target_attribute: taste_warm
+    operation: set
+    value: zesty
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

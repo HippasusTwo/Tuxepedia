@@ -3,16 +3,18 @@
 // element), grouped by where they're found when the page says.
 import type { NamedVariant } from '../lib/variants';
 import { pageIndex, techniqueUrl, typeUrl } from '../lib/wiki';
+import { effectLinks, describeCondition } from '../lib/effects';
 interface Props { variants: NamedVariant[] }
 const { variants } = Astro.props;
 const pages = await pageIndex();
+const links = await effectLinks();
 const has = (k: keyof NamedVariant) => variants.some((v) => v[k] != null && v[k] !== '');
 // A detail gets a column only where the variants differ. One they all share is said once, above.
 const val = (v: NamedVariant, k: 'sprite' | 'obtain' | 'cost') => (v[k] == null || v[k] === '' ? undefined : String(v[k]));
 const varies = (k: 'sprite' | 'obtain' | 'cost') => new Set(variants.map((v) => val(v, k))).size > 1;
 const shared = (k: 'sprite' | 'obtain' | 'cost') => (!varies(k) && variants.length > 1 ? val(variants[0], k) : undefined);
 const cols = { technique: has('technique'), element: has('element'), sprite: has('image') || varies('sprite'), obtain: varies('obtain'),
-  cost: varies('cost') };
+  cost: varies('cost'), conditions: variants.some((v) => v.conditions.length > 0) };
 const common = ([['Sprite', shared('sprite')], ['How to obtain', shared('obtain')], ['Price', shared('cost')]] as const)
   .filter(([, v]) => v != null);
 // Groups in page order: by place, then those not in the game yet.
@@ -40,6 +42,7 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
     {cols.sprite && <th>Sprite</th>}
     {cols.obtain && <th>How to obtain</th>}
     {cols.cost && <th>Price</th>}
+    {cols.conditions && <th>Also usable only if</th>}
   </tr></thead>
   <tbody>
     {groups.map((g) => <>
@@ -52,6 +55,7 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
           {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && varies('sprite') && <span>{v.sprite}</span>}</td>}
           {cols.obtain && <td>{v.obtain}</td>}
           {cols.cost && <td>{v.cost}</td>}
+          {cols.conditions && <td set:html={v.conditions.map((c) => describeCondition(c, links)).join('<br />')} />}
         </tr>
       ))}
     </>)}

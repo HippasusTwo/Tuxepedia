@@ -8,7 +8,7 @@ import FileGallery from '../../components/FileGallery.astro';
 import LangTable from '../../components/LangTable.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
 import { allItems, mainSprite, mainArt, itemAnimation, filePageFor, url, contributorUrl, slugify, filesWhere } from '../../lib/wiki';
-import { effectLinks, describeEffect } from '../../lib/effects';
+import { effectLinks, describeEffect, describeCondition } from '../../lib/effects';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
@@ -27,6 +27,11 @@ const spyderHref = await wikiHref('The Spyder in the Cathedral');
 const monsterTitles = new Map((await getCollection('monsters')).map((m) => [m.id, m.data.title]));
 const links = await effectLinks();
 const lines = (xs: string[]) => (xs.length ? { html: xs.join('<br />') } : undefined);
+// A capture device's rules as the game writes them, one per line: `random_bounds: 0.0, 2.0`.
+const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const plain = (v: unknown): string => Array.isArray(v) ? v.map(plain).join(v.some((x) => x && typeof x === 'object') ? '; ' : ' to ')
+  : v && typeof v === 'object' ? Object.entries(v).map(([k, x]) => `${k} ${plain(x)}`).join(', ') : String(v);
+const capture = Object.entries(d.capture_device ?? {}).map(([k, v]) => `<code>${esc(k)}: ${esc(plain(v))}</code>`);
 const people = new Set((await getCollection('contributors')).map((c) => c.id));
 const yesno = (v?: boolean | null) => (v == null ? '' : v ? 'yes' : 'no');
 const anim = itemAnimation(it);
@@ -49,6 +54,8 @@ const variants = await variantsOf(it);
       ['ID', d.txmn_id],
       ['Item Category', d.item_category.map((c) => ({ title: c, href: url(`/items/#${c.toLowerCase().replace(/[^a-z]+/g, '-')}`) }))],
       ['Effects', lines(d.effects.map((e) => describeEffect(e, links, d.stat_modifiers)))],
+      ['Usable only if', lines(d.conditions.map((c) => describeCondition(c, links)))],
+      ['Capture device', lines(capture)],
       ['Immune to', d.immunity_to_status.map((s) => links.condition(s) ?? { title: s })],
       ['Monsters', d.monsters.map((id) => ({ title: monsterTitles.get(id) ?? id, href: monsterTitles.has(id) ? url(`/monsters/${id}/`) : undefined }))],
       ['Target', d.target.join(', ')],

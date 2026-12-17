@@ -10,6 +10,9 @@ effects:
 - type: park
   parameters:
   - capture
+conditions:
+- type: wild_monster
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

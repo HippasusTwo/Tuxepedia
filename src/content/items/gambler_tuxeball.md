@@ -9,6 +9,18 @@ description: This tuxeball is known for its unpredictable nature. Its catch rate
 consumable: true
 effects:
 - type: capture
+capture_device:
+  random_bounds:
+  - 0.0
+  - 2.0
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Jaskrendix
 contributors:

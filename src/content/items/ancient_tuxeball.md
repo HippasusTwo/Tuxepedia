@@ -8,6 +8,16 @@ description: This Tuxeball was made a long time ago and is capable of catching a
 consumable: true
 effects:
 - type: capture
+capture_device:
+  specific_capdev_modifier: 99.0
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 source_explanation: Sprite by tamashihoshi.

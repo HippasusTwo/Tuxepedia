@@ -10,6 +10,16 @@ consumable: true
 spyder_campaign: Found in City Park (two boxes); given in bulk at the Cotton Scoop as part of the game intro; sold at Paper and Cotton Scoop
 effects:
 - type: capture
+capture_device:
+  specific_capdev_modifier: 1.0
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Josepharaoh99
 - Tamashihoshi

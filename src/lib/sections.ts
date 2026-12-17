@@ -50,6 +50,7 @@ export const SECTIONS: Section[] = [
       { key: 'mechanics', title: 'How techniques work', links: [
         { title: 'Effects', href: '/effects/' },
         { title: 'Conditions', href: '/conditions/', depth: 1 },
+        { title: 'Usage conditions', href: '/usage-conditions/' },
       ] },
       { key: 'properties', title: 'Properties', links: [
         { title: 'Elements', href: '/types/' },
@@ -151,6 +152,7 @@ const LISTS: [prefix: string, section: string, subsection: string, title: string
   ['/techniques/', 'techniques', 'browse', 'All techniques'],
   ['/effects/', 'techniques', 'mechanics', 'Effects'],
   ['/conditions/', 'techniques', 'mechanics', 'Conditions', '/effects/'],
+  ['/usage-conditions/', 'techniques', 'mechanics', 'Usage conditions'],
   ['/items/', 'items', 'browse', 'All items'],
   ['/trainers/', 'trainers', 'browse', 'All trainers'],
   ['/environments/', 'world', 'environments', 'Environments'],

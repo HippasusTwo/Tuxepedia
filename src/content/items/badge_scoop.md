@@ -5,6 +5,13 @@ item_category:
 usable_in:
 - world
 consumable: true
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - scoop_badge
+  operator: is
 sources:
 - Icycatelf
 - Sanglorian

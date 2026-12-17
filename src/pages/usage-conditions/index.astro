@@ -1,0 +1,15 @@
+---
+// The game's condition types: when a technique or item can be used ("Usable only if").
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, usageConditionUrl } from '../../lib/wiki';
+const us = await sorted('usage_conditions');
+const plain = (s: string) => s.replace(/^## In the game's code\s*/m, '').replace(/[#*_`>\[\]()]/g, '').replace(/\s+/g, ' ').trim();
+---
+<SimpleList title="Usage conditions" columns={['Condition', 'Details']}
+  rows={us.map((u) => ({
+    q: u.data.title,
+    cells: [
+      { text: u.data.title, href: usageConditionUrl(u.id) },
+      { text: plain(u.body ?? '').slice(0, 160), small: true },
+    ],
+  }))} />

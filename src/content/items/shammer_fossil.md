@@ -11,6 +11,13 @@ key_item: true
 spyder_campaign: Found in Greenwash and the Tunnel Below (boxes); bring to the De-Fossilator in Greenwash to revive a Shammer, or use directly to evolve Vivipere into Vividactil
 effects:
 - type: evolve
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - shammer_fossil
+  operator: is
 sources:
 - Sanglorian
 - Redshrike

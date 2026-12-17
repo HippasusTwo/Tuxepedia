@@ -8,6 +8,11 @@ description: Cut down pesky logs with the Hatchet.
 key_item: true
 effects:
 - type: remove_entity
+conditions:
+- type: facing_sprite
+  parameters:
+  - log
+  operator: is
 sources:
 - thekingphoenix
 source_explanation: Sprite by thekingphoenix.

@@ -344,6 +344,7 @@ export const bodyShapeUrl = (id: string) => url(`/body-shapes/${id}/`);
 export const environmentUrl = (id: string) => url(`/environments/#${id}`);
 export const islandSheetUrl = (id: string) => url(`/island-sheets/${id}/`);
 export const effectUrl = (id: string) => url(`/effects/${id}/`);
+export const usageConditionUrl = (id: string) => url(`/usage-conditions/${id}/`);
 
 type Collection = Parameters<typeof getCollection>[0];
 /** All entries of a collection, sorted by title. */

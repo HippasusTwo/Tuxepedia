@@ -14,6 +14,11 @@ effects:
   parameters:
   - speed
   - '50'
+conditions:
+- type: has_tp_room
+  parameters:
+  - speed
+  operator: is
 sources:
 - Clint Bellanger
 source_explanation: Sprite by Clint Bellanger.

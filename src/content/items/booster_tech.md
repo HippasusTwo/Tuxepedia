@@ -8,6 +8,13 @@ description: An open source technology that allows to morph tuxemon into a diffe
 consumable: true
 effects:
 - type: evolve
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - booster_tech
+  operator: is
 sources:
 - Catch Challenger
 source_explanation: A sprite from Catch Challenger (CC BY), art director Jordan Brule. Project developer Herman Brule.

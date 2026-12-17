@@ -12,6 +12,13 @@ key_item: true
 spyder_campaign: Found in Cotton Tunnel (box); bring to the De-Fossilator in Greenwash to revive a Coproblight, or use directly to evolve Vivipere into Vividactil.
 effects:
 - type: evolve
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - petrified_dung
+  operator: is
 sources:
 - Tricoelacanth
 source_explanation: Sprite by Tricoelacanth.

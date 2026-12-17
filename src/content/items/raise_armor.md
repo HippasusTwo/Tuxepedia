@@ -14,6 +14,11 @@ effects:
   parameters:
   - armour
   - '50'
+conditions:
+- type: has_tp_room
+  parameters:
+  - armour
+  operator: is
 sources:
 - MELLE
 - Clint Bellanger

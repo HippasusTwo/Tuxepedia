@@ -8,6 +8,13 @@ usable_in:
 description: It uses the power of Fire to morph a tuxemon into a different form.
 effects:
 - type: evolve
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - fire_booster
+  operator: is
 sources:
 - Sanglorian
 - Thekingphoenix

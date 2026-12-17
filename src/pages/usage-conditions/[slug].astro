@@ -1,0 +1,33 @@
+---
+// A usage condition (the game's condition type): when a technique or item can be used.
+import { markdown } from '../../lib/render';
+import Base from '../../layouts/Base.astro';
+import { sorted, url, techniqueUrl, itemUrl } from '../../lib/wiki';
+import { getCollection } from 'astro:content';
+import LastEdited from '../../components/LastEdited.astro';
+export async function getStaticPaths() {
+  const [us, ts, is] = await Promise.all([sorted('usage_conditions'), getCollection('techniques'), getCollection('items')]);
+  const byTitle = (a: { data: { title: string } }, b: { data: { title: string } }) => a.data.title.localeCompare(b.data.title);
+  const techs = (id: string) => ts.filter((t) => t.data.conditions.some((c) => c.type === id)).sort(byTitle);
+  // An item counts if the page or one of its variants (a TM's tags) has the condition.
+  const items = (id: string) => is.filter((i) => [...i.data.conditions, ...i.data.variants.flatMap((v) => v.conditions)]
+    .some((c) => c.type === id)).sort(byTitle);
+  return us.map((u) => ({ params: { slug: u.id }, props: { u, techs: techs(u.id), items: items(u.id) } }));
+}
+const { u, techs, items } = Astro.props;
+const md = await markdown();
+---
+<Base title={u.data.title}>
+  <h1>{u.data.title}</h1>
+  <Fragment set:html={md(u.body)} />
+  {techs.length > 0 && <><h2>Techniques with this condition ({techs.length})</h2>
+    <ul class="cols">{techs.map((t) => <li><a href={techniqueUrl(t.id)}>{t.data.title}</a></li>)}</ul></>}
+  {items.length > 0 && <><h2>Items with this condition ({items.length})</h2>
+    <ul class="cols">{items.map((i) => <li><a href={itemUrl(i.id)}>{i.data.title}</a></li>)}</ul></>}
+  <footer class="page-meta muted"><a href={url(`/admin/#/collections/usage_conditions/entries/${u.id}`)}>Edit this page</a><div class="last-edited"><LastEdited file={u.filePath} /></div></footer>
+</Base>
+<style>
+  h1 { font-size:2.1rem; margin:.2rem 0 1rem; }
+  .page-meta { margin-top:2.5rem; font-size:.82rem; }
+  .cols { columns:14rem; }
+</style>

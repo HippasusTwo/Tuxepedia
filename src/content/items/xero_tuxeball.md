@@ -14,6 +14,14 @@ effects:
   - xero
   - '0.3'
   - '1.4'
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

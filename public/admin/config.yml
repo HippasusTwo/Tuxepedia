@@ -395,7 +395,60 @@ collections:
         required: false
         collapsed: true
         fields: *stat_modifier_fields
+      - name: conditions
+        label: Usable only if
+        label_singular: Condition
+        hint: "As in the game's item file, e.g. wild_monster is. On a page for several game items, {name} stands for each one's element or technique."
+        widget: list
+        required: false
+        summary: "{{type}} {{operator}} {{parameters}}"
+        fields:
+          - { name: type, label: Type, widget: select, options: [base, can_evolve, current_hp, facing_sprite, facing_tile, has_evolution, has_path, has_status, has_tech, has_tp_room, status, wild_monster] }
+          - { name: parameters, label: Parameters, hint: "One per line, as in the game: e.g. species, !threat", widget: list, required: false }
+          - { name: operator, label: Operator, widget: select, options: [is, not], default: is }
       - { name: immunity_to_status, label: Immune to, hint: "Conditions it protects its holder from: the game's slugs, e.g. poison", widget: list, required: false }
+      - name: capture_device
+        label: Capture device
+        hint: "For a Tuxeball: its rules in the game's mods/capture_devices.yaml"
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: specific_capdev_modifier, label: Capture modifier, widget: number, value_type: float, required: false, hint: 'Multiplies the capture chance' }
+          - { name: positive_modifier, label: Positive condition modifier, widget: number, value_type: float, required: false }
+          - { name: negative_modifier, label: Negative condition modifier, widget: number, value_type: float, required: false }
+          - { name: specific_element_modifiers, label: Element modifiers, widget: object, required: false, collapsed: true, fields: [
+              { name: cosmic, label: Cosmic, widget: number, value_type: float, required: false },
+              { name: earth, label: Earth, widget: number, value_type: float, required: false },
+              { name: fire, label: Fire, widget: number, value_type: float, required: false },
+              { name: frost, label: Frost, widget: number, value_type: float, required: false },
+              { name: heroic, label: Heroic, widget: number, value_type: float, required: false },
+              { name: lightning, label: Lightning, widget: number, value_type: float, required: false },
+              { name: metal, label: Metal, widget: number, value_type: float, required: false },
+              { name: normal, label: Normal, widget: number, value_type: float, required: false },
+              { name: shadow, label: Shadow, widget: number, value_type: float, required: false },
+              { name: sky, label: Sky, widget: number, value_type: float, required: false },
+              { name: venom, label: Venom, widget: number, value_type: float, required: false },
+              { name: water, label: Water, widget: number, value_type: float, required: false },
+              { name: wood, label: Wood, widget: number, value_type: float, required: false } ] }
+          - { name: fallback_element_malus, label: Other elements, widget: number, value_type: float, required: false }
+          - { name: specific_gender_modifiers, label: Gender modifiers, widget: object, required: false, collapsed: true, fields: [
+              { name: male, label: Male, widget: number, value_type: float, required: false },
+              { name: female, label: Female, widget: number, value_type: float, required: false },
+              { name: neuter, label: Neuter, widget: number, value_type: float, required: false } ] }
+          - { name: fallback_gender_malus, label: Other genders, widget: number, value_type: float, required: false }
+          - { name: specific_variables_modifiers, label: Game variables, widget: list, required: false, summary: '{{key}} = {{value}}', fields: [
+              { name: key, label: Variable, widget: string },
+              { name: value, label: Value, widget: string } ] }
+          - { name: fallback_variables_bonus, label: When the variables match, widget: number, value_type: float, required: false }
+          - { name: fallback_variables_malus, label: When they don't, widget: number, value_type: float, required: false }
+          - { name: random_bounds, label: Random bounds, hint: lowest and highest multiplier, widget: list, required: false, field: { name: bound, label: Bound, widget: number, value_type: float } }
+          - { name: capdev_persistent_on_failure, label: Kept when the capture fails, widget: boolean, required: false }
+          - { name: capdev_persistent_on_success, label: Kept when the capture succeeds, widget: boolean, required: false }
+          - { name: capdev_effects, label: On capture, widget: list, required: false, summary: '{{operation}} {{target_attribute}} {{value}}', fields: [
+              { name: target_attribute, label: Attribute, widget: string },
+              { name: operation, label: Operation, widget: select, options: [increment, decrement, multiply, divide, set] },
+              { name: value, label: Value, widget: string } ] }
       - { name: target, label: Target, widget: select, multiple: true, required: false, options: [player] }
       - { name: monsters, label: Monsters, widget: relation, collection: monsters, value_field: '{{slug}}', search_fields: [title], display_fields: [title], multiple: true, required: false,
           hint: Monsters this item comes from or turns into (a fossil and its monster). Their pages link back to it. }
@@ -426,6 +479,17 @@ collections:
           - { name: obtain, label: How to obtain, widget: string, required: false }
           - { name: cost, label: Price, widget: number, value_type: int, required: false }
           - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
+          - name: conditions
+            label: Also usable only if
+            label_singular: Condition
+            hint: "What only this one needs, e.g. a TM's tags: base is tags, bird"
+            widget: list
+            required: false
+            summary: "{{type}} {{operator}} {{parameters}}"
+            fields:
+              - { name: type, label: Type, widget: select, options: [base, can_evolve, current_hp, facing_sprite, facing_tile, has_evolution, has_path, has_status, has_tech, has_tp_room, status, wild_monster] }
+              - { name: parameters, label: Parameters, hint: "One per line, as in the game: e.g. species, !threat", widget: list, required: false }
+              - { name: operator, label: Operator, widget: select, options: [is, not], default: is }
       - name: sources
         label: Sources
         widget: relation
@@ -972,6 +1036,25 @@ collections:
       required: false
       summary: '{{fields.issue}}'
       fields: *id004
+  - name: usage_conditions
+    label: Usage conditions
+    label_singular: Usage condition
+    description: "The game's condition types: when a technique or item can be used (Usable only if). Made by tools/import_effects.py."
+    folder: src/content/usage_conditions
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    slug: '{{title}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: body
+      label: Details
+      widget: markdown
+      required: false
   - name: effects
     label: Effects
     label_singular: Effect

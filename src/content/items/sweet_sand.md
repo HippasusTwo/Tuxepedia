@@ -9,6 +9,13 @@ description: In parts of the world, people clean themselves with this fragrant, 
 consumable: true
 effects:
 - type: evolve
+conditions:
+- type: can_evolve
+  operator: is
+- type: has_path
+  parameters:
+  - sweet_sand
+  operator: is
 contributors:
 - Jaskrendix
 - Sanglorian

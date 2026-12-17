@@ -17,6 +17,17 @@ effects:
   parameters:
   - '500'
   - fixed
+conditions:
+- type: current_hp
+  parameters:
+  - <
+  - '1.0'
+  operator: is
+- type: current_hp
+  parameters:
+  - '>'
+  - '0'
+  operator: is
 translations:
   es:
     name: Poción Imperial

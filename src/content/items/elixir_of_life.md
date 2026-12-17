@@ -13,6 +13,9 @@ effects:
   parameters:
   - dodge
   - '0.5'
+conditions:
+- type: has_evolution
+  operator: is
 sources:
 - Sanglorian
 contributors:

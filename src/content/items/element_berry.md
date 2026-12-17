@@ -28,6 +28,12 @@ effects:
 - type: switch_type
   parameters:
   - '{name}'
+conditions:
+- type: base
+  parameters:
+  - types
+  - '{name}'
+  operator: not
 sources:
 - Sanglorian
 - Josepharaoh99

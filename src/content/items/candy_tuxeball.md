@@ -9,6 +9,19 @@ cost: 1000
 consumable: true
 effects:
 - type: capture
+capture_device:
+  capdev_effects:
+  - target_attribute: level
+    operation: increment
+    value: 1
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

@@ -9,6 +9,14 @@ description: This Tuxeball breaks through defenses and increases the catch rate 
 consumable: true
 effects:
 - type: capture
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

@@ -68,6 +68,8 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   techniques or items use a page with the description from the game's code, and sets items' and
   conditions' effects from the game. An effect only conditions use (Burnt, Charging) is described on
   the condition's page. A description already on a page is left alone, so correct it there.
+  It also makes a page under Usage conditions for each of the game's condition types that
+  techniques or items use (the rules in their "Usable only if").
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

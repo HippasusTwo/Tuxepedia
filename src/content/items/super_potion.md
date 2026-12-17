@@ -18,6 +18,17 @@ effects:
   parameters:
   - '100'
   - fixed
+conditions:
+- type: current_hp
+  parameters:
+  - <
+  - '1.0'
+  operator: is
+- type: current_hp
+  parameters:
+  - '>'
+  - '0'
+  operator: is
 contributors:
 - Jaskrendix
 - Sanglorian

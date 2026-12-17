@@ -146,6 +146,8 @@ const effectRules = z.preprocess((v) => v ?? [], z.array(z.object(rule)));
 const statModifiers = z.preprocess((v) => Object.fromEntries(Object.entries((v ?? {}) as Record<string, any>)
   .filter(([, m]) => m && Object.values(m).some((x) => x != null && x !== ''))),
 z.record(z.string(), statModifier));
+// When a technique or item can be used, as the game stores it: [{ type, parameters, operator }].
+const conditionRules = z.preprocess((v) => v ?? [], z.array(z.object({ ...rule, operator: z.enum(['is', 'not']) })));
 
 // Techniques: Form:Technique / Template:Technique. Accuracy and potency are
 // fractions (0.8 = 80%), as in the game's own data. Effects, conditions and
@@ -172,7 +174,7 @@ const techniques = defineCollection({
     // target are its `give` effects: [status slug, own_monster / enemy_monster / ...].
     effects: effectRules,
     // When it can be used (game: conditions), e.g. status noddingoff, operator is.
-    conditions: z.preprocess((v) => v ?? [], z.array(z.object({ ...rule, operator: z.enum(['is', 'not']) }))),
+    conditions: conditionRules,
     stat_modifiers: statModifiers,
     // Who it is aimed at (game: target): an area attack is aimed at enemy_team.
     target: z.object({
@@ -299,6 +301,11 @@ const items = defineCollection({
     effects: effectRules,
     stat_modifiers: statModifiers,
     immunity_to_status: list,             // conditions it protects its holder from (game status slugs)
+    // When it can be used (game: conditions), e.g. wild_monster is; base species !threat is.
+    conditions: conditionRules,
+    // A capture device's rules, as in the game's mods/capture_devices.yaml: specific_capdev_modifier,
+    // element / gender / variable modifiers and their fallbacks, random_bounds, capdev_effects...
+    capture_device: z.record(z.string(), z.any()).nullish(),
     // Monsters the item comes from or turns into (Petrified Dung and Coproblight, a fossil and its
     // monster). Each monster's page links back to the item.
     monsters: list,
@@ -323,6 +330,7 @@ const items = defineCollection({
       obtain: z.string().nullish(),       // how ("Sold by Scoop vendor")
       cost: z.number().nullish(),
       in_game: z.boolean().nullish(),     // false: planned, not in the game yet
+      conditions: conditionRules,         // usable only if, as well as the page's (a TM's tags)
     })).default([]),
     sources: list,
     source_explanation: z.string().nullish(),
@@ -383,6 +391,9 @@ const island_sheets = page('island_sheets', { first_url: z.string().nullish(), .
 // for_techniques: listed in the table of technique effects (<x-ask query="effects">), whose
 // Details column is the page's text before its "In the game's code" section.
 const effects = page('effects', { txmn_id: z.number().nullish(), for_techniques: z.boolean().nullish() });
+// Usage conditions: the game's condition types (tuxemon/core/conditions), the rules for when a technique
+// or item can be used ("Usable only if"). Not the conditions monsters suffer (Poisoned...), which are `conditions`.
+const usage_conditions = page('usage_conditions', {});
 // Every other wiki article (Game Bible, guides, lore…): free-form Markdown.
 const pages = page('pages', {
   // Where the page sits in the site's topics (src/lib/sections.ts): e.g. world / settlements.
@@ -469,6 +480,6 @@ const files = defineCollection({
 
 export const collections = {
   monsters, techniques, contributors, conditions, items,
-  trainers, characters, types, body_shapes, island_sheets, effects,
+  trainers, characters, types, body_shapes, island_sheets, effects, usage_conditions,
   environments, pages, category_pages, redirects, files,
 };

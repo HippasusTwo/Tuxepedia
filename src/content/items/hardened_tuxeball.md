@@ -9,6 +9,16 @@ description: Captures Tuxemon and it doesn't break when it fails.
 consumable: true
 effects:
 - type: capture
+capture_device:
+  capdev_persistent_on_failure: true
+conditions:
+- type: wild_monster
+  operator: is
+- type: base
+  parameters:
+  - species
+  - '!threat'
+  operator: is
 sources:
 - Tamashihoshi
 - Jaskrendix

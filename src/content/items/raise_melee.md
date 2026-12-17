@@ -15,6 +15,11 @@ effects:
   parameters:
   - melee
   - '50'
+conditions:
+- type: has_tp_room
+  parameters:
+  - melee
+  operator: is
 sources:
 - Sanglorian
 - MELLE

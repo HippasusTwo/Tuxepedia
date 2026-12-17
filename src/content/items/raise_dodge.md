@@ -14,6 +14,11 @@ effects:
   parameters:
   - dodge
   - '50'
+conditions:
+- type: has_tp_room
+  parameters:
+  - dodge
+  operator: is
 sources:
 - MELLE
 - Clint Bellanger
