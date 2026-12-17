@@ -28,9 +28,9 @@ first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back
 evolves_from: delichick
 evolutions:
 - to: blancron
-  note: If Eastern Herotint
+  form: Eastern
 - to: azuron
-  note: If Western Herotint
+  form: Western
 contributors:
 - Jaskrendix
 - Sanglorian

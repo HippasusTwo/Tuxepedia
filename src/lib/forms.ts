@@ -43,3 +43,11 @@ export function evolvedForm(f: Form, to: Monster | undefined): NamedForm | undef
   if (want.toLowerCase() === 'default') return undefined;
   return formsOf(to).find((t) => t.name.toLowerCase() === want.toLowerCase());
 }
+
+/** Whether evolution `e` of monster `m` applies to its form `f` (undefined: the default form). */
+export function evolutionAppliesTo(e: { form?: string | null }, m: Monster, f?: { name: string }): boolean {
+  if (!e.form) return true;
+  const want = e.form.toLowerCase();
+  if (f) return f.name.toLowerCase() === want;
+  return want === 'default' || want === (m.data.default_form ?? '').toLowerCase();
+}

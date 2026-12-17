@@ -100,6 +100,7 @@ const monsters = defineCollection({
         than: z.string(),
       }).nullish(),
       steps: z.number().int().nullish(),
+      form: z.string().nullish(),         // only this form evolves this way (a form's name, or the default form's)
       note: z.string().nullish(),
     })).default([]),
     techniques: z.array(z.object({

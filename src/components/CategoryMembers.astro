@@ -3,6 +3,7 @@
 // (with a name filter). Shown on category pages and on a category's main page.
 import FileGallery from './FileGallery.astro';
 import { categoryIndex, categoryUrl, type FileCategory } from '../lib/wiki';
+import { allForms, type NamedForm } from '../lib/forms';
 // skip: addresses already linked elsewhere on the page (a section guide), left out here.
 interface Props { c: FileCategory; heading?: string; skipPages?: boolean; skip?: Set<string> }
 const { c: c0, heading, skipPages = false, skip } = Astro.props;
@@ -11,7 +12,15 @@ const c = skip ? { ...c0, children: c0.children.filter((s) => !skip.has(category
 const all = await categoryIndex();
 const name = (s: string) => all.get(s)?.label ?? s;
 const pages = skipPages ? [] : c.articles;
-const any = c.children.length + pages.length + c.files.length > 0;
+// Category:Variant also lists every monster form (from the monster pages), shinies apart.
+const forms = c.slug === 'variant' ? (await allForms()).sort((a, b) => a.label.localeCompare(b.label)) : [];
+const formGroups = [
+  { title: 'Forms', forms: forms.filter((f) => f.name.toLowerCase() !== 'shiny') },
+  { title: 'Shinies', forms: forms.filter((f) => f.name.toLowerCase() === 'shiny') },
+].filter((g) => g.forms.length);
+const formImage = (f: NamedForm) => f.sprites['front-sprite-64px']
+  ?? Object.entries(f.sprites).find(([k]) => k.startsWith('front-sprite-'))?.[1] ?? f.sprites['art-main'];
+const any = c.children.length + pages.length + c.files.length + forms.length > 0;
 // Categories whose files are shown in two groups: those not yet linked to any page, then the rest.
 const SPLIT_BY_ASSIGNED = new Set(['main_sprite']);
 const fileGroups = SPLIT_BY_ASSIGNED.has(c.slug)
@@ -32,6 +41,13 @@ const fileGroups = SPLIT_BY_ASSIGNED.has(c.slug)
     <ul class="cols">{pages.map((a) => <li><a href={a.href}>{a.title}</a></li>)}</ul>
   </>
 )}
+{formGroups.map((g) => (
+  <>
+    <h3>{g.title}</h3>
+    <div class="ask-gallery">{g.forms.map((f) => { const img = formImage(f);
+      return <a class="ask-card" href={f.href}>{img ? <img class="px" src={img} alt="" loading="lazy" /> : <span class="ask-noimg"></span>}<span>{f.label}</span></a>; })}</div>
+  </>
+))}
 {fileGroups ? fileGroups.map((g) => (
   <>
     <h3>{g.title}</h3>

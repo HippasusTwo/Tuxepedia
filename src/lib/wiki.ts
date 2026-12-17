@@ -65,6 +65,7 @@ export function describeEvolution(e: Evolution, nameOf: (slug: string) => string
   if (e.taste) parts.push(`if it has the ${e.taste} taste`);
   if (e.stats) parts.push(`if its ${statName(e.stats.stat)} is ${COMPARE[e.stats.comparison] ?? e.stats.comparison} its ${statName(e.stats.than)}`);
   if (e.steps != null) parts.push(`after walking ${e.steps.toLocaleString('en')} steps`);
+  if (e.form) parts.push(`from its ${e.form} form`);
   let out = parts.length ? ` ${parts.join(', ')}` : '';
   if (e.note) out += ` (${e.note})`;
   return out;

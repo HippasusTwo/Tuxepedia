@@ -170,6 +170,8 @@ collections:
               - { name: comparison, label: Is, widget: select, options: [greater_than, less_than, equals] }
               - { name: than, label: Than, widget: select, options: [hp, melee, ranged, armour, dodge, speed] }
           - { name: steps, label: Steps walked, widget: number, value_type: int, required: false }
+          - { name: form, label: Only this form, widget: string, required: false,
+              hint: 'The name of the form of this monster that evolves this way (e.g. "Eastern", or the default form''s name). Leave blank if every form does.' }
           - { name: note, label: Anything else, widget: string, required: false, hint: 'e.g. "To be defined"' }
 
       # --- TXMN techniques (repeatable, was {{Technique Allocation}}) ---

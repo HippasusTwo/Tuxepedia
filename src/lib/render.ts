@@ -117,13 +117,24 @@ export function resolveOldWikiUrls(html: string, resolve: (t: string) => Resolve
   });
 }
 
+const THUMBNAIL_OVER = 1000, THUMBNAIL_WIDTH = 300;
+
 /** A Markdown renderer for page text: files, wiki links, category tags and queries. */
 export async function markdown() {
   const resolve = await linkResolver();
   const ctx = await askContext();
   const base = import.meta.env.BASE_URL;
+  // Very large pictures were thumbnails on the old wiki (the export lost "|thumbnail"):
+  // shown at a thumbnail's width unless the text gives one.
+  const widths = new Map((await getCollection('files')).map((f) => [f.data.file, f.data.width ?? 0]));
+  const thumbnail = (html: string) => html.replace(/<img\b[^>]*>/g, (tag) => {
+    const src = tag.match(/\ssrc="(\/files\/[^"]+)"/)?.[1];
+    if (!src || /\swidth=/.test(tag)) return tag;
+    let path = src; try { path = decodeURIComponent(src); } catch { /* keep as is */ }
+    return (widths.get(path) ?? 0) > THUMBNAIL_OVER ? tag.replace(/^<img\b/, `<img width="${THUMBNAIL_WIDTH}"`) : tag;
+  });
   const finish = (html: string) => {
-    html = resolveFilesInHtml(stripCategoryTags(html), base);
+    html = resolveFilesInHtml(thumbnail(stripCategoryTags(html)), base);
     html = html.replace(/<x-ask\b([^>]*)>(?:<\/x-ask>)?/g, (_, attrs: string) => runAsk(ctx, attrs));
     return resolveWikiLinks(resolveOldWikiUrls(html, resolve), resolve);
   };

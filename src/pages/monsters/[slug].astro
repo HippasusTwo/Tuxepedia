@@ -17,7 +17,7 @@ import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { tagHref } from '../../lib/url';
-import { formsOf, evolvedForm, type NamedForm } from '../../lib/forms';
+import { formsOf, evolvedForm, evolutionAppliesTo, type NamedForm } from '../../lib/forms';
 
 export async function getStaticPaths() {
   const [ms, ts] = await Promise.all([allMonsters(), allTechniques()]);
@@ -61,7 +61,35 @@ const parents = g.from(m.id);
 const grandparents = [...new Set(parents.flatMap((p) => g.from(p)))];
 const children = g.into(m.id).map((e) => e.to);
 const grandchildren = [...new Set(children.flatMap((c) => g.into(c).map((e) => e.to)))];
-const chain = [grandparents, parents, [m.id], children, grandchildren].filter((step) => step.length);
+// One evolution path per form, up to two steps back and forward: a node is a monster in one
+// of its forms (no form: the default). The default form's path comes first; a form's path is
+// shown too when it goes through other monsters (Eastern Herotint -> Blancron).
+type Node = { id: string; form?: NamedForm };
+const nodeKey = (n: Node) => n.form?.anchor ?? n.id;
+const next = (n: Node): Node[] => { const x = byId.get(n.id);
+  return g.into(n.id).filter((e) => !x || evolutionAppliesTo(e, x, n.form))
+    .map((e) => ({ id: e.to, form: n.form ? evolvedForm(n.form, byId.get(e.to)) : undefined })); };
+const prev = (n: Node): Node[] => {
+  const found = g.from(n.id).flatMap((p) => { const x = byId.get(p);
+    const cands: Node[] = x ? [{ id: p }, ...formsOf(x).map((form) => ({ id: p, form }))] : [{ id: p }];
+    return cands.filter((c) => next(c).some((t) => nodeKey(t) === nodeKey(n))); });
+  // A form no parent form evolves into (a shiny of a monster whose parent has none) comes from the default's parents.
+  return found.length || !n.form ? found : prev({ id: n.id });
+};
+const uniq = (ns: Node[]) => [...new Map(ns.map((n) => [nodeKey(n), n])).values()];
+const pathOf = (n: Node) => { const ps = prev(n), cs = next(n);
+  return [uniq(ps.flatMap(prev)), ps, [n], cs, uniq(cs.flatMap(next))].filter((step) => step.length); };
+const shape = (path: Node[][]) => path.map((step) => step.map((n) => n.id).join(',')).join('>');
+const paths: { label?: string; path: Node[][] }[] = [];
+for (const n of [{ id: m.id } as Node, ...formsOf(m).map((form) => ({ id: m.id, form }))]) {
+  const path = pathOf(n);
+  if (!paths.some((p) => shape(p.path) === shape(path))) paths.push({ label: n.form?.name ?? d.default_form ?? undefined, path });
+}
+const chain = paths[0].path;
+const nodeImage = (n: Node) => { const x = byId.get(n.id); const f = n.form;
+  return (f && (f.sprites['front-sprite-64px'] ?? anySize(f, 'front-sprite-') ?? f.sprites['art-main'])) ?? (x && default64(x)); };
+const nodeName = (n: Node) => n.form?.label ?? nameOf(n.id);
+const nodeHref = (n: Node) => n.form?.href ?? (byId.has(n.id) ? monsterUrl(n.id) : undefined);
 // How it evolves, in words (see describeEvolution).
 const how = (e?: Evolution) => (e ? describeEvolution(e, nameOf) : '');
 const nameOf = (sid: string) => byId.get(sid)?.data.title ?? sid;
@@ -90,8 +118,12 @@ const others = [
 const fusionBlank = sprite(m, 'fusion-blank-64px');
 
 // Variations: the two category queries, plus anything added to the gallery by hand since.
-const otherArt = await filesWhere(m.id, ['Art', 'Alternative']);
-const altSprites = await filesWhere(m.id, ['Alternative'], SPRITE_KINDS_ALT);
+// A form's alternative files (they illustrate "delichick_eastern") count as the monster's.
+const ownIds = [m.id, ...formsOf(m).map((f) => f.anchor)];
+const whereAll = async (all: string[], any: string[] = []) =>
+  [...new Map((await Promise.all(ownIds.map((id) => filesWhere(id, all, any)))).flat().map((f) => [f.path, f])).values()];
+const otherArt = await whereAll(['Art', 'Alternative']);
+const altSprites = await whereAll(['Alternative'], SPRITE_KINDS_ALT);
 const queried = new Set([...otherArt, ...altSprites].map((f) => f.path));
 const extraGallery = await Promise.all(galleryOf(m).filter((p) => !queried.has(p)).map(async (p) => ({
   id: p, path: p, src: url(p), page: (await filePageFor(p)) ?? url(p), name: decodeURIComponent(p.split('/').pop() ?? p), categories: [],
@@ -130,7 +162,8 @@ function formLines(f: NamedForm): Line[] {
   if (dropped.length) lines.push({ label: "Doesn't learn", items: dropped.map(techLink) });
   const from = parents.flatMap((p) => byId.has(p) ? formsOf(byId.get(p)!).filter((pf) => evolvedForm(pf, m)?.anchor === f.anchor) : []);
   if (from.length) lines.push({ label: 'Evolves from', items: from.map((pf) => ({ title: pf.label, href: pf.href })) });
-  if (evolvesInto.length) lines.push({ label: 'Evolves into', items: evolvesInto.map((e) => formLink(evolvedForm(f, byId.get(e.to)), e.to)) });
+  const into = evolvesInto.filter((e) => evolutionAppliesTo(e, m, f));
+  if (into.length) lines.push({ label: 'Evolves into', items: into.map((e) => formLink(evolvedForm(f, byId.get(e.to)), e.to)) });
   return lines;
 }
 // Forms: the page is the default; each form shows its own sprites where it has them.
@@ -200,27 +233,29 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   <Fragment set:html={md(d.spyder_campaign)} /></>}
 
   {chain.length > 1 && <><h3>Evolution</h3>
+  {paths.filter((p) => p.path.length > 1).map(({ label, path }) => (<>
+  {paths.length > 1 && <p class="evo-form">{label ? `${label} form` : d.title}</p>}
   <table class="evo invisitable">
     <tr>
-      {chain.map((step, i) => (
+      {path.map((step, i) => (
         <>
           {i > 0 && <td><strong>→</strong></td>}
-          <td>{step.map((sid) => { const x = byId.get(sid); const img = x && default64(x);
+          <td>{step.map((n) => { const img = nodeImage(n);
             return img ? <img class="px e64" src={img} alt="" /> : <span class="e64 empty"></span>; })}</td>
         </>
       ))}
     </tr>
     <tr>
-      {chain.map((step, i) => (
+      {path.map((step, i) => (
         <>
           {i > 0 && <td></td>}
-          <td>{step.map((sid, j) => { const x = byId.get(sid);
-            const name = x ? x.data.title : sid;
-            return <>{j > 0 && ', '}{sid === m.id ? <b>{name}</b> : x ? <a href={monsterUrl(sid)}>{name}</a> : name}</>; })}</td>
+          <td>{step.map((n, j) => { const href = nodeHref(n);
+            return <>{j > 0 && ', '}{n.id === m.id ? <b>{nodeName(n)}</b> : href ? <a href={href}>{nodeName(n)}</a> : nodeName(n)}</>; })}</td>
         </>
       ))}
     </tr>
   </table>
+  </>))}
   {evolvesFrom.map((e) => (
     <p class="evo-how">Evolves from {byId.has(e.from) ? <a href={monsterUrl(e.from)}>{nameOf(e.from)}</a> : e.from}{how(e.evo)}.</p>
   ))}
@@ -347,6 +382,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   @keyframes facetwo { 0% { opacity:0; } 50% { opacity:1; } }
   .evo td { text-align:center; vertical-align:middle; }
   .evo-how { margin:.3rem 0; }
+  .evo-form { margin:.8rem 0 .2rem; font-weight:600; font-size:.9rem; }
   ul.evo-how { padding-left:1.4rem; }
   .e64 { width:64px; height:64px; display:inline-block; object-fit:contain; margin:0 .2rem; }
   .wikitable { width:auto; border:1px solid var(--line); margin-bottom:1rem; }

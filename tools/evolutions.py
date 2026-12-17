@@ -20,6 +20,7 @@ wiki now does too; the fields follow the game's own where they mean the same:
   taste           a taste it must have (title)               (game: tastes)
   stats           {stat, comparison, than}                   (game: stats)
   steps           steps walked                               (game: steps)
+  form            only this form of the monster evolves this way (a form's name)
   note            anything else, in words
 
 Run this file to convert monster pages that still have the old `condition:`
