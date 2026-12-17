@@ -94,6 +94,10 @@ Tech counter:
 
 <x-shop id="spyder_timber_tech"></x-shop>
 
+Berry counter:
+
+<x-shop id="spyder_timber_berry"></x-shop>
+
 ### <a href="Walled_Garden" class="wikilink" title="Walled Garden">Walled Garden</a>
 
 Outside, if the player has not yet defeated Midas in the <a href="Walled_Garden" class="wikilink" title="Walled Garden">Walled Garden</a>:

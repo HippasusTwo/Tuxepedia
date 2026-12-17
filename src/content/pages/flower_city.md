@@ -144,6 +144,10 @@ Tech counter:
 
 <x-shop id="spyder_flower_tech"></x-shop>
 
+Mantle counter:
+
+<x-shop id="spyder_flower_mantle"></x-shop>
+
 ### Dojo of the Elements
 
 <a href="Dojo_of_the_Elements" class="wikilink" title="Dojo of the Elements">Dojo of the Elements</a>
