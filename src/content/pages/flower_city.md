@@ -9,6 +9,13 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Flower City
+game_maps:
+- spyder_flower_center
+- spyder_flower_city
+- spyder_flower_house1
+- spyder_flower_house2
+- spyder_flower_petshop
+- spyder_flower_scoop
 ---
 
 <figure class="thumb">
@@ -33,11 +40,7 @@ After <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a>
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Rhinocarpe" class="wikilink" title="Rhinocarpe">Rhinocarpe</a>
-- <a href="Urcheedle" class="wikilink" title="Urcheedle">Urcheedle</a>
-- <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a>
+<x-encounters></x-encounters>
 
 ## Locations
 
@@ -141,22 +144,11 @@ if yes <a href="Flashbacks_Spyder#O_Captain!_My_Captain!" class="wikilink" title
 
 Stock:
 
-- <a href="Repellent" class="wikilink" title="Repellent">Repellent</a> — \$100
-- <a href="Super_Potion" class="wikilink" title="Super Potion">Super Potion</a> — \$300
-- <a href="Lavish_Tuxeball" class="wikilink" title="Lavish Tuxeball">Lavish Tuxeball</a> — \$300
-- <a href="Diurnal_Tuxeball" class="wikilink" title="Diurnal Tuxeball">Diurnal Tuxeball</a> — \$300 (daytime only)
-- <a href="Nocturnal_Tuxeball" class="wikilink" title="Nocturnal Tuxeball">Nocturnal Tuxeball</a> — \$300 (night only)
-- <a href="Restoration" class="wikilink" title="Restoration">Restoration</a> — \$400
-- <a href="Majestic_Tuxeball" class="wikilink" title="Majestic Tuxeball">Majestic Tuxeball</a> — \$600
-- <a href="Escape_Key" class="wikilink" title="Escape Key">Escape Key</a> — \$600
-- <a href="Revive" class="wikilink" title="Revive">Revive</a> — \$1,000
-- <a href="Cureall" class="wikilink" title="Cureall">Cureall</a> — \$1,500
+<x-shop id="spyder_flower_scoop"></x-shop>
 
 Tech counter:
 
-- <a href="Flintstone" class="wikilink" title="Flintstone">Flintstone</a> — \$2,000
-- <a href="Thunderstone" class="wikilink" title="Thunderstone">Thunderstone</a> — \$2,000
-- <a href="Grintot" class="wikilink" title="Grintot">Grintot</a> — \$4,000 (level 10)
+<x-shop id="spyder_flower_tech"></x-shop>
 
 ### Dojo of the Elements
 

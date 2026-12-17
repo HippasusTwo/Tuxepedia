@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 1
+game_maps:
+- spyder_route1
 ---
 
 <figure class="thumb">

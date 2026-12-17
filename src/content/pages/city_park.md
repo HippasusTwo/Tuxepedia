@@ -9,6 +9,9 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: City Park
+game_maps:
+- spyder_citypark
+- spyder_citypark_house1
 ---
 
 <figure class="thumb">

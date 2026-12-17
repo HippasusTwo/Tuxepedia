@@ -9,6 +9,12 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Timber Town
+game_maps:
+- spyder_timber_cafe
+- spyder_timber_center
+- spyder_timber_house
+- spyder_timber_scoop
+- spyder_timber_town
 ---
 
 <figure class="thumb">
@@ -82,31 +88,11 @@ Outside, an event just before the Protagonist can enter.
 
 Stock:
 
-- <a href="Repellent" class="wikilink" title="Repellent">Repellent</a> — \$100
-- <a href="Super_Potion" class="wikilink" title="Super Potion">Super Potion</a> — \$300
-- <a href="Lavish_Tuxeball" class="wikilink" title="Lavish Tuxeball">Lavish Tuxeball</a> — \$300
-- <a href="Restoration" class="wikilink" title="Restoration">Restoration</a> — \$400
-- <a href="Boost_Armor" class="wikilink" title="Boost Armor">Boost Armor</a> — \$550
-- <a href="Boost_Dodge" class="wikilink" title="Boost Dodge">Boost Dodge</a> — \$550
-- <a href="Boost_Melee" class="wikilink" title="Boost Melee">Boost Melee</a> — \$550
-- <a href="Boost_Ranged" class="wikilink" title="Boost Ranged">Boost Ranged</a> — \$550
-- <a href="Boost_Speed" class="wikilink" title="Boost Speed">Boost Speed</a> — \$550
-- <a href="Majestic_Tuxeball" class="wikilink" title="Majestic Tuxeball">Majestic Tuxeball</a> — \$600
-- <a href="Escape_Key" class="wikilink" title="Escape Key">Escape Key</a> — \$600
-- <a href="Revive" class="wikilink" title="Revive">Revive</a> — \$1,000
-- <a href="Cureall" class="wikilink" title="Cureall">Cureall</a> — \$1,500
-- <a href="Raise_HP" class="wikilink" title="Raise HP">Raise HP</a> — \$10,000
-- <a href="Raise_Armor" class="wikilink" title="Raise Armor">Raise Armor</a> — \$10,000
-- <a href="Raise_Dodge" class="wikilink" title="Raise Dodge">Raise Dodge</a> — \$10,000
-- <a href="Raise_Melee" class="wikilink" title="Raise Melee">Raise Melee</a> — \$10,000
-- <a href="Raise_Ranged" class="wikilink" title="Raise Ranged">Raise Ranged</a> — \$10,000
-- <a href="Raise_Speed" class="wikilink" title="Raise Speed">Raise Speed</a> — \$10,000
+<x-shop id="spyder_timber_scoop"></x-shop>
 
 Tech counter:
 
-- <a href="Sweet_Sand" class="wikilink" title="Sweet Sand">Sweet Sand</a> — \$2,000
-- <a href="Sea_Girdle" class="wikilink" title="Sea Girdle">Sea Girdle</a> — \$2,000
-- <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a> — \$4,000 (level 10)
+<x-shop id="spyder_timber_tech"></x-shop>
 
 ### <a href="Walled_Garden" class="wikilink" title="Walled Garden">Walled Garden</a>
 
@@ -133,8 +119,4 @@ Outside, if the player has defeated Midas:
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Rhinocarpe" class="wikilink" title="Rhinocarpe">Rhinocarpe</a>
-- <a href="Urcheedle" class="wikilink" title="Urcheedle">Urcheedle</a>
-- <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a>
+<x-encounters></x-encounters>

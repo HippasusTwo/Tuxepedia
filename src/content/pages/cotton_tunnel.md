@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Cotton Tunnel
+game_maps:
+- spyder_cotton_tunnel
 ---
 
 <figure class="thumb">

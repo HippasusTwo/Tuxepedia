@@ -9,6 +9,8 @@ categories:
 contributors:
 - Sanglorian
 wiki_title: Gaming Hall
+game_maps:
+- gaming_hall
 ---
 
 <figure class="thumb">

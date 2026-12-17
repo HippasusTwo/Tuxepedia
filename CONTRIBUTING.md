@@ -73,7 +73,11 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
 - Tastes, terrains, weather, flairs, wild encounters and shops are the game's own tables, one
   file per entry with the game's fields as the game has them. To bring in the game's, run
   `npm run import:game-tables -- path/to/tuxemon` (add `--dry-run` first). It keeps each entry's
-  title and notes, and lists the maps that use each encounter and shop.
+  title and notes, and lists the maps that use each encounter and shop. It also gives each place
+  page `game_maps`, the game's maps it is about (correct them on the page; it won't change them
+  again). A place page shows its maps' wild encounters and shops: where the text has
+  `<x-encounters></x-encounters>` and `<x-shops></x-shops>`, or else at the end. For one shop on
+  its own, use `<x-shop id="spyder_cotton_scoop"></x-shop>` (its id is in its page's address).
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

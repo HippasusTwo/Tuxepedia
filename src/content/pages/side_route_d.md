@@ -8,6 +8,8 @@ categories:
 contributors:
 - Sanglorian
 wiki_title: Side Route D
+game_maps:
+- spyder_routed
 ---
 
 <figure class="thumb">
@@ -24,8 +26,4 @@ wiki_title: Side Route D
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Rhinocarpe" class="wikilink" title="Rhinocarpe">Rhinocarpe</a>
-- <a href="Urcheedle" class="wikilink" title="Urcheedle">Urcheedle</a>
-- <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a>
+<x-encounters></x-encounters>

@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Datacenter
+game_maps:
+- spyder_datacenter
 ---
 
 <figure class="thumb">

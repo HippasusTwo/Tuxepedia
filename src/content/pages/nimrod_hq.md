@@ -6,6 +6,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Nimrod HQ
+game_maps:
+- spyder_nimrod_bottom
+- spyder_nimrod_middle
+- spyder_nimrod_room
+- spyder_nimrod_top
 ---
 
 # Connections

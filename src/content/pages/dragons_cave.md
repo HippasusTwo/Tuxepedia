@@ -9,6 +9,8 @@ categories:
 contributors:
 - Sanglorian
 wiki_title: Dragon's Cave
+game_maps:
+- spyder_dragonscave
 ---
 
 <figure class="thumb">

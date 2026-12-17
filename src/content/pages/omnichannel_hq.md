@@ -9,6 +9,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Omnichannel HQ
+game_maps:
+- spyder_omnichannel1
+- spyder_omnichannel2
+- spyder_omnichannel3
+- spyder_omnichannel4
 ---
 
 You reach the final pillar, Omnichannel HQ, to uncover the conspiracy once and for all. The HQ is suspiciously empty, but you do learn that SPYDER is run by the Pillar bosses with <a href="Omnichannel_CEO_Beaverbrook" class="wikilink" title="Omnichannel CEO Beaverbrook">Omnichannel CEO Beaverbrook</a> at their heart. The boss has retreated to the newly-constructed <a href="Radio_Tower" class="wikilink" title="Radio Tower">Radio Tower</a> next door to announce martial law.

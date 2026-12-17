@@ -9,6 +9,17 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Candy Town
+game_maps:
+- spyder_candy_cafe
+- spyder_candy_center
+- spyder_candy_house1
+- spyder_candy_house2
+- spyder_candy_house3
+- spyder_candy_inn1
+- spyder_candy_inn2
+- spyder_candy_port
+- spyder_candy_scoop
+- spyder_candy_town
 ---
 
 <figure class="thumb">
@@ -172,23 +183,11 @@ Choose one at random from:
 
 Stock:
 
-- <a href="Revive" class="wikilink" title="Revive">Revive</a> — \$1,000
-- <a href="Mega_Potion" class="wikilink" title="Mega Potion">Mega Potion</a> — \$500
-- <a href="Cureall" class="wikilink" title="Cureall">Cureall</a> — \$1,500
-- <a href="Diurnal_Tuxeball" class="wikilink" title="Diurnal Tuxeball">Diurnal Tuxeball</a> — \$300 (daytime only)
-- <a href="Nocturnal_Tuxeball" class="wikilink" title="Nocturnal Tuxeball">Nocturnal Tuxeball</a> — \$300 (night only)
-- <a href="Majestic_Tuxeball" class="wikilink" title="Majestic Tuxeball">Majestic Tuxeball</a> — \$600
-- <a href="Imperial_Potion" class="wikilink" title="Imperial Potion">Imperial Potion</a> — \$1,000
+<x-shop id="spyder_candy_scoop"></x-shop>
 
 Tech counter:
 
-- <a href="Peace_Lily" class="wikilink" title="Peace Lily">Peace Lily</a> — \$2,000
-- <a href="Lucky_Bamboo" class="wikilink" title="Lucky Bamboo">Lucky Bamboo</a> — \$2,000
-- <a href="TM:_Frostbite" class="wikilink" title="TM: Frostbite">TM: Frostbite</a> — \$2,000 (only one in stock)
-- <a href="TM:_Supernova" class="wikilink" title="TM: Supernova">TM: Supernova</a> — \$2,000 (only one in stock)
-- <a href="TM:_Vorpal" class="wikilink" title="TM: Vorpal">TM: Vorpal</a> — \$2,000 (only one in stock)
-- <a href="TM:_Acid" class="wikilink" title="TM: Acid">TM: Acid</a> — \$2,000 (only one in stock)
-- <a href="Budaye" class="wikilink" title="Budaye">Budaye</a> — \$4,000 (level 10)
+<x-shop id="spyder_candy_tech"></x-shop>
 
 ### Candy Port
 
@@ -274,12 +273,4 @@ the player gets stung
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Nudiflot_M" class="wikilink" title="Nudiflot M">Nudiflot M</a>
-- <a href="Nudiflot_F" class="wikilink" title="Nudiflot F">Nudiflot F</a>
-- <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind</a>
-- <a href="Nudikill" class="wikilink" title="Nudikill">Nudikill</a>
-- <a href="Nostray" class="wikilink" title="Nostray">Nostray</a>
-- <a href="Manosting" class="wikilink" title="Manosting">Manosting</a>
-- <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>
+<x-encounters></x-encounters>

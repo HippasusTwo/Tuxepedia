@@ -8,6 +8,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Park
+game_maps:
+- eclipse_park
+- eclipse_park_cabin
+- eclipse_park_cave
+- eclipse_park_south
 ---
 
 <figure class="thumb">

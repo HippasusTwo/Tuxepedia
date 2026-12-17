@@ -9,6 +9,9 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Wayfarer Inn
+game_maps:
+- spyder_wayfarer_inn1
+- spyder_wayfarer_inn2
 ---
 
 ## Events

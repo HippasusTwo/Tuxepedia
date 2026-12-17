@@ -8,6 +8,9 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Walled Garden
+game_maps:
+- spyder_timber_walledgarden1
+- spyder_timber_walledgarden2
 ---
 
 A post-game Elite Academy in <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a> you can break into.

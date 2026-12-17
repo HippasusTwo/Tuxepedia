@@ -6,6 +6,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Dojo of the Elements
+game_maps:
+- spyder_dojo1
+- spyder_dojo2
+- spyder_dojo3
+- spyder_dojo4
 ---
 
 The Dojo is based in <a href="Flower_City" class="wikilink" title="Flower City">Flower City</a>. The Dojo is mostly a chance to battle lots of <a href="Monk" class="wikilink" title="Monk">Monk</a> trainers, but it also teaches you the details of tuxemon battling - with diagrams of the different stats, how the types work, when to swap out moves, etc.

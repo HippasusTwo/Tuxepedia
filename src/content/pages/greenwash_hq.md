@@ -9,6 +9,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Greenwash HQ
+game_maps:
+- spyder_greenwash
+- spyder_greenwash_greenhouse
+- spyder_greenwash_level2
+- spyder_greenwash_level3
 ---
 
 <span class="thumb"><img src="/files/Spyder%20greenwash%20greenhouse.png" alt="" title="Spyder_greenwash_greenhouse.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash.png" alt="" title="Spyder_greenwash.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash%20level2.png" alt="" title="Spyder_greenwash_level2.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash%20level3.png" alt="" title="Spyder_greenwash_level3.png" width="300" /></span> <a href="Greenwash_HQ" class="wikilink" title="Greenwash HQ">Greenwash HQ</a> is in <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a>.

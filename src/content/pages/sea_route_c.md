@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Sea Route C
+game_maps:
+- spyder_routec
 ---
 
 <span class="thumb"><img src="/files/Sea%20Route%20C.png" alt="" title="Sea_Route_C.png" width="300" /></span> Slogan: Home is just over the horizon.

@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 2
+game_maps:
+- spyder_route2
 ---
 
 <figure class="thumb">

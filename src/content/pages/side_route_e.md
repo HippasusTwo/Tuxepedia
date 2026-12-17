@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Side Route E
+game_maps:
+- spyder_routee
 ---
 
 <figure class="thumb">
@@ -61,8 +63,4 @@ Sign:
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Rhinocarpe" class="wikilink" title="Rhinocarpe">Rhinocarpe</a>
-- <a href="Urcheedle" class="wikilink" title="Urcheedle">Urcheedle</a>
-- <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a>
+<x-encounters></x-encounters>

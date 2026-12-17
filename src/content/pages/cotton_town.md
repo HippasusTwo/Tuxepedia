@@ -9,6 +9,13 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Cotton Town
+game_maps:
+- spyder_cotton_artshop
+- spyder_cotton_cafe
+- spyder_cotton_house1
+- spyder_cotton_house2
+- spyder_cotton_scoop
+- spyder_cotton_town
 ---
 
 <figure class="thumb">
@@ -137,20 +144,11 @@ Event 4 occurs when you first enter this building.
 
 Stock:
 
-- <a href="Repellent" class="wikilink" title="Repellent">Repellent</a> — \$100
-- <a href="Potion" class="wikilink" title="Potion">Potion</a> — \$100
-- <a href="Tuxeball" class="wikilink" title="Tuxeball">Tuxeball</a> — \$100
-- <a href="Restoration" class="wikilink" title="Restoration">Restoration</a> — \$400
-- <a href="Escape_Key" class="wikilink" title="Escape Key">Escape Key</a> — \$600
+<x-shop id="spyder_cotton_scoop"></x-shop>
 
 Tech counter:
 
-- <a href="Miaow_Milk" class="wikilink" title="Miaow Milk">Miaow Milk</a> — \$2,000
-- <a href="Pyramidion" class="wikilink" title="Pyramidion">Pyramidion</a> — \$2,000
-- <a href="Ox_Stick" class="wikilink" title="Ox Stick">Ox Stick</a> — \$2,000
-- <a href="TM:_Avalanche" class="wikilink" title="TM: Avalanche">TM: Avalanche</a> — \$2,000 (only one in stock)
-- <a href="TM:_Blossom" class="wikilink" title="TM: Blossom">TM: Blossom</a> — \$1,000 (only one in stock)
-- <a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a> — \$4,000 (level 10)
+<x-shop id="spyder_cotton_tech"></x-shop>
 
 ### House 1
 

@@ -9,6 +9,9 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Tunnel B
+game_maps:
+- spyder_tunnel
+- spyder_tunnel_below
 ---
 
 <span class="thumb"><img src="/files/Tunnel%20Route%20B.png" alt="" title="Tunnel_Route_B.png" width="300" /></span> <span class="thumb"><img src="/files/Tunnel%20Route%20B%20-%20Below.png" alt="" title="Tunnel_Route_B_-_Below.png" width="300" /></span> Slogan: The dark expanse - watch your step!

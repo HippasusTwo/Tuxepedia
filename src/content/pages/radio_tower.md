@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Radio Tower
+game_maps:
+- spyder_radiotower
 ---
 
 ## Radio Tower

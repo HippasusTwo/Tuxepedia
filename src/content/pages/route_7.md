@@ -8,6 +8,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 7
+game_maps:
+- eclipse_route7
 ---
 
 <figure class="thumb">
@@ -143,9 +145,4 @@ Sign a:
 
 ## Encounters
 
-- <a href="Pairagrim" class="wikilink" title="Pairagrim">Pairagrim</a> (levels 15-20)
-- <a href="Aardart" class="wikilink" title="Aardart">Aardart</a> (levels 15-20)
-- <a href="Weavifly" class="wikilink" title="Weavifly">Weavifly</a> (levels 15-20)
-- <a href="Pantherafira" class="wikilink" title="Pantherafira">Pantherafira</a> (levels 15-20)
-- <a href="Flacono" class="wikilink" title="Flacono">Flacono</a> (levels 15-20)
-- <a href="Slichen" class="wikilink" title="Slichen">Slichen</a> (levels 15-20)
+<x-encounters></x-encounters>

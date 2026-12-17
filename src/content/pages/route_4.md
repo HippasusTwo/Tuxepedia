@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 4
+game_maps:
+- spyder_route4
 ---
 
 <span class="thumb"><img src="/files/Route%204.png" alt="" title="Route_4.png" width="300" /></span> Slogan: Up and down the road again.

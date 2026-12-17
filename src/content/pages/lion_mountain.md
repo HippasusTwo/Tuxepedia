@@ -8,6 +8,10 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Lion Mountain
+game_maps:
+- eclipse_lion_mountain_high
+- eclipse_lion_mountain_low
+- eclipse_lion_mountain_middle
 ---
 
 <figure class="thumb">
@@ -150,8 +154,4 @@ Event Snarlon Encounter (Lion Mountain - High):
 
 ## Encounters
 
-- <a href="Snowrilla" class="wikilink" title="Snowrilla">Snowrilla</a>
-- <a href="Tux" class="wikilink" title="Tux">Tux</a>
-- <a href="Chillimp" class="wikilink" title="Chillimp">Chillimp</a>
-- <a href="Tadcool" class="wikilink" title="Tadcool">Tadcool</a>
-- <a href="Bumbulus" class="wikilink" title="Bumbulus">Bumbulus</a>
+<x-encounters></x-encounters>

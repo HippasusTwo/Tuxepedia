@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 6
+game_maps:
+- spyder_route6
 ---
 
 <span class="thumb"><img src="/files/Route%206.png" alt="" title="Route_6.png" width="300" /></span> Slogan: A playful meander along the river.
@@ -100,12 +102,4 @@ H. <a href="Scientist" class="wikilink" title="Scientist">Scientist</a> Rigel
 
 ## Encounters
 
-- <a href="Dandicub" class="wikilink" title="Dandicub">Dandicub</a>
-- <a href="Dandylion" class="wikilink" title="Dandylion">Dandylion</a>
-- <a href="Capiti" class="wikilink" title="Capiti">Capiti</a>
-
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Skwib" class="wikilink" title="Skwib">Skwib</a>
-- <a href="Snaki" class="wikilink" title="Snaki">Snaki</a>
-- <a href="Flisces" class="wikilink" title="Flisces">Flisces</a>
+<x-encounters></x-encounters>

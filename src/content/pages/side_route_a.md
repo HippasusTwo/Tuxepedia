@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Side Route A
+game_maps:
+- spyder_routea
 ---
 
 <span class="thumb"><img src="/files/Mansion.png" alt="" title="Mansion.png" width="300" /></span> Slogan: A private grotto given over to the wilds.

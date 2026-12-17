@@ -8,6 +8,8 @@ categories:
 contributors:
 - Jaskrendix
 wiki_title: Brideswood
+game_maps:
+- spyder_brideswood
 ---
 
 <figure class="thumb">

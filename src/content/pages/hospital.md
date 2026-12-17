@@ -6,6 +6,10 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Hospital
+game_maps:
+- spyder_candy_hospital1
+- spyder_candy_hospital2
+- spyder_candy_hospital3
 ---
 
 The **Hospital** in <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a> is blocked off by a scanner attuned to human DNA and "all known tuxemon DNA". When the Protagonist has an <a href="Aardant" class="wikilink" title="Aardant">Aardant</a> from <a href="Greenwash_HQ" class="wikilink" title="Greenwash HQ">Greenwash HQ</a>, they can use it to cause the scanner to malfunction, and then enter.

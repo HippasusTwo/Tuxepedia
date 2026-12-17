@@ -9,6 +9,15 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Leather Town
+game_maps:
+- spyder_leather_gym
+- spyder_leather_house1
+- spyder_leather_house2
+- spyder_leather_museum
+- spyder_leather_scoop
+- spyder_leather_shaft1
+- spyder_leather_shaft2
+- spyder_leather_town
 ---
 
 <figure class="thumb">
@@ -29,11 +38,7 @@ After <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a>
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Rhinocarpe" class="wikilink" title="Rhinocarpe">Rhinocarpe</a>
-- <a href="Urcheedle" class="wikilink" title="Urcheedle">Urcheedle</a>
-- <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a>
+<x-encounters></x-encounters>
 
 ## Locations
 
@@ -279,6 +284,4 @@ Stock:
 
 Tech counter:
 
-- <a href="Stovepipe" class="wikilink" title="Stovepipe">Stovepipe</a> — \$2,000
-- <a href="Tectonic_Drill" class="wikilink" title="Tectonic Drill">Tectonic Drill</a> — \$2,000
-- <a href="Ignibus" class="wikilink" title="Ignibus">Ignibus</a> — \$4,000 (level 10)
+<x-shop id="spyder_leather_tech"></x-shop>

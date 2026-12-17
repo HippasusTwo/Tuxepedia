@@ -930,6 +930,11 @@ collections:
       hint: 'If this page is about a category (e.g. Variant), name it here: the page then lists everything in that category, and links to the category lead here'
       widget: string
       required: false
+    - name: game_maps
+      label: Game maps
+      hint: "For a place: its maps in the game (the .tmx names in mods/tuxemon/maps, e.g. spyder_route1). The page shows their wild encounters and shops, at <x-encounters></x-encounters> and <x-shops></x-shops> in the text (or one shop at <x-shop id=\"spyder_cotton_scoop\"></x-shop>), or else at the end."
+      widget: list
+      required: false
     - name: body
       label: Text
       widget: markdown

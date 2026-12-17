@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Side Route B
+game_maps:
+- spyder_routeb
 ---
 
 <figure class="thumb">

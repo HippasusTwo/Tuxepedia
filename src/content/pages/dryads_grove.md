@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Dryad's Grove
+game_maps:
+- spyder_dryadsgrove
 ---
 
 <figure class="thumb">

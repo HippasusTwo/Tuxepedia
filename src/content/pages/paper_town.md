@@ -9,6 +9,14 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Paper Town
+game_maps:
+- spyder_bedroom
+- spyder_downstairs
+- spyder_paper_daycare
+- spyder_paper_manor
+- spyder_paper_rival_downstairs
+- spyder_paper_scoop
+- spyder_paper_town
 ---
 
 <figure class="thumb">
@@ -288,9 +296,4 @@ Award (wall):
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Fluoresfin" class="wikilink" title="Fluoresfin">Fluoresfin</a>
-- <a href="Sheye" class="wikilink" title="Sheye">Sheye</a>
-- <a href="Nudiflot_M" class="wikilink" title="Nudiflot M">Nudiflot M</a>
-- <a href="Nudiflot_F" class="wikilink" title="Nudiflot F">Nudiflot F</a>
+<x-encounters></x-encounters>

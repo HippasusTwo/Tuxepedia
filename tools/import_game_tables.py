@@ -21,6 +21,10 @@ set_economy in mods/tuxemon/maps), each with the map's name from the game's Engl
 The wiki's own fields (title, description) are kept once set. A new entry's title is the
 game's English name (name, or the slug, looked up in base.po), or else its slug in words.
 Entries the game no longer has are reported, not deleted.
+
+Place pages (pages with section: world) get game_maps, the game's maps they are about, so they
+can show those maps' encounters and shops. A page that already has game_maps is left alone,
+so correct them on the page.
 """
 import argparse
 import re
@@ -63,7 +67,10 @@ def words(slug: str) -> str:
 def po_strings(game: Path) -> dict[str, str]:
     po = game / "mods/tuxemon/l18n/en_US/LC_MESSAGES/base.po"
     text = po.read_text(encoding="utf-8") if po.exists() else ""
-    return {m.group(1): m.group(2) for m in re.finditer(r'^msgid "([^"]*)"\nmsgstr "([^"]*)"', text, re.M)}
+    out = {}
+    for m in re.finditer(r'^msgid "([^"]*)"\nmsgstr "([^"]*)"', text, re.M):
+        out.setdefault(m.group(1), m.group(2))     # the first, where the game has one twice
+    return out
 
 
 def map_uses(game: Path, po: dict[str, str]) -> dict[str, dict[str, list[dict]]]:
@@ -87,6 +94,87 @@ def map_uses(game: Path, po: dict[str, str]) -> dict[str, dict[str, list[dict]]]
                 if entry not in uses[kind].setdefault(s, []):
                     uses[kind][s].append(entry)
     return uses
+
+
+def read_maps(game: Path, po: dict[str, str]) -> dict[str, dict]:
+    """Map file stem -> its name, scenario, type and the maps it leads to."""
+    out = {}
+    folder = game / "mods/tuxemon/maps"
+    for tmx in sorted(folder.glob("*.tmx")):
+        text = tmx.read_text(encoding="utf-8", errors="replace")
+        events = folder / f"{tmx.stem}.yaml"
+        if events.exists():
+            text += "\n" + events.read_text(encoding="utf-8", errors="replace")
+        prop = lambda k: (m.group(1) if (m := re.search(rf'name="{k}" value="([^"]*)"', text)) else None)
+        slug = prop("slug")
+        out[tmx.stem] = {"name": po.get(slug, slug) if slug else tmx.stem, "scenario": prop("scenario"), "type": prop("map_type"),
+                         "leads_to": sorted(set(re.findall(r"transition_teleport player,([\w-]+)\.tmx", text)) - {tmx.stem})}
+    return out
+
+
+# Campaigns the wiki's place pages describe; a map of another campaign is only matched to a
+# page none of these maps match.
+CAMPAIGNS = ("spyder", "eclipse")
+PLACES = ("regions", "settlements", "routes", "places")
+INSIDE = ("shop", "notype", "building", "interior", "center", "dungeon")
+
+
+def place_pages(game: Path, po: dict[str, str], dry_run: bool) -> int:
+    """Give each place page (section: world, a place's subsection) game_maps: the game's maps it is about, unless it has them.
+
+    A map goes with the page of the same name ("Route A" also with "Side Route A"), else the
+    page whose id starts with its name's first word (omnichannel2: Omnichannel HQ), else, for a
+    building, the one page among the maps it leads to (spyder_candy_scoop: Candy Town)."""
+    maps = read_maps(game, po)
+    pages = {}
+    for p in sorted((CONTENT / "pages").glob("*.md")):
+        text = p.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            continue
+        fm = yaml.safe_load(text.split("---")[1]) or {}
+        if fm.get("section") == "world" and fm.get("subsection") in PLACES and fm.get("title"):
+            pages[p.stem] = (p, fm, text)
+    by_title = {slugify(fm["title"]): k for k, (_, fm, _) in pages.items()}
+
+    def direct(stem: str):
+        name = slugify(maps[stem]["name"])
+        if name in by_title:
+            return by_title[name]
+        joined = [k for tt, k in by_title.items() if tt.replace("_", "") == name.replace("_", "")]   # radiotower
+        if len(joined) == 1:
+            return joined[0]
+        # "Route A" is "Side Route A"; a one-word name ("Tunnel") is too vague for this.
+        ends = [k for t, k in by_title.items() if "_" in name and t.endswith("_" + name)]
+        if len(ends) == 1:
+            return ends[0]
+        first = re.sub(r"\d+$", "", name.split("_")[0])
+        starts = [k for k in pages if len(first) > 3 and (k == first or k.startswith(first + "_"))]
+        return starts[0] if len(starts) == 1 else None
+
+    found: dict[str, list[str]] = {}
+    for stem, m in maps.items():
+        if "test" in stem:
+            continue
+        page = direct(stem)
+        if not page and (m["type"] or "notype") in INSIDE:
+            near = {direct(x) for x in m["leads_to"] if x in maps} - {None}
+            page = near.pop() if len(near) == 1 else None
+        if page:
+            found.setdefault(page, []).append(stem)
+    changed = 0
+    for page, stems in found.items():
+        ours = [s for s in stems if maps[s]["scenario"] in CAMPAIGNS]
+        stems = ours or stems
+        path, fm, text = pages[page]
+        if fm.get("game_maps"):
+            continue
+        changed += 1
+        print(("would set" if dry_run else "set"), f"game_maps on {path.relative_to(ROOT)}: {', '.join(stems)}")
+        if not dry_run:
+            head, rest = text[3:].split("\n---", 1)
+            add = "game_maps:\n" + "".join(f"- {s}\n" for s in sorted(stems))
+            path.write_text("---" + head.rstrip("\n") + "\n" + add + "---" + rest, encoding="utf-8")
+    return changed
 
 
 def slugify(s: str) -> str:
@@ -171,6 +259,7 @@ def main():
         gone = sorted(p.name for p in out.glob("*.yaml") if p.name not in seen) if out.exists() else []
         for g in gone:
             print(f"note: {wiki_folder}/{g} is not in the game any more (left as it is)")
+    changed += place_pages(game, po, args.dry_run)
     print(f"{changed} file(s) {'to change' if args.dry_run else 'changed'}")
 
 

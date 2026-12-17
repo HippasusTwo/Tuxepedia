@@ -6,6 +6,11 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Scoop HQ
+game_maps:
+- spyder_scoop1
+- spyder_scoop2
+- spyder_scoop3
+- spyder_scoop4
 ---
 
 ## Connections

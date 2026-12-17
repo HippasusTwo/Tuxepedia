@@ -8,6 +8,8 @@ categories:
 contributors:
 - Sanglorian
 wiki_title: Route 5
+game_maps:
+- spyder_route5
 ---
 
 <figure class="thumb">

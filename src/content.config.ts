@@ -404,6 +404,9 @@ const pages = page('pages', {
   value_of: z.enum(['terrains', 'stages', 'sexes']).nullish(),   // a value page: its list is made by the site
   // This page is the main page of that wiki category (e.g. "Variant").
   category: z.string().nullish(),
+  // A place's maps in the game (mods/tuxemon/maps/<name>.tmx): the page shows their wild
+  // encounters and shops. Set by tools/import_game_tables.py; correct them here.
+  game_maps: list,
 });
 // Text written on wiki category pages; categories = the categories it sits in (parents).
 const category_pages = page('category_pages', {

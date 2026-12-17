@@ -8,6 +8,8 @@ categories:
 contributors:
 - Jaskrendix
 wiki_title: Diamond Hill
+game_maps:
+- spyder_diamond_hill
 ---
 
 <figure class="thumb">

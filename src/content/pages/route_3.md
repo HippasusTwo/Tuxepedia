@@ -9,6 +9,8 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Route 3
+game_maps:
+- spyder_route3
 ---
 
 <figure class="thumb">

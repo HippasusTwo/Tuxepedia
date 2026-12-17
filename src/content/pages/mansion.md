@@ -9,6 +9,10 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Mansion
+game_maps:
+- spyder_mansion
+- spyder_mansion_basement
+- spyder_mansion_top
 ---
 
 A mansion that <a href="Team_Bazaar" class="wikilink" title="Team Bazaar">Team Bazaar</a> is using (there's no Team Bazaar presence in <a href="Flower_City" class="wikilink" title="Flower City">Flower City</a>, so if the trainers on this route wear you out, you'll have to pay for healing in Flower City from <a href="Nimrod" class="wikilink" title="Nimrod">Nimrod</a>).

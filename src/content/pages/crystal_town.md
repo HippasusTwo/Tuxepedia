@@ -8,6 +8,14 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Crystal Town
+game_maps:
+- eclipse_crystal_bank1
+- eclipse_crystal_bank2
+- eclipse_crystal_bank3
+- eclipse_crystal_center
+- eclipse_crystal_town
+- eclipse_crystal_town_cafe
+- eclipse_crystal_town_house
 ---
 
 <figure class="thumb">
