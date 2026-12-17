@@ -108,7 +108,10 @@ def docstring_markdown(doc: str) -> str:
     for line in lines[:cut]:
         line = re.sub(r"``([^`]+)``", r"`\1`", line.rstrip())
         indent = len(line) - len(line.lstrip())
-        if line.lstrip().startswith("- ") and indent >= 2:      # a nested bullet: Markdown wants four spaces
+        in_list = any(l.strip() for l in out) and next(l for l in reversed(out) if l.strip()).lstrip().startswith("- ")
+        if line.lstrip().startswith("- ") and indent >= 2 and not (in_list or nested) and not (out and out[-1].strip()):
+            line = line.lstrip()                                  # an indented list of its own: not a code block
+        elif line.lstrip().startswith("- ") and indent >= 2:      # a nested bullet: Markdown wants four spaces
             nested = (indent, indent * 2)
             line = " " * nested[1] + line.lstrip()
         elif nested and line.strip() and indent > nested[0]:      # its continuation lines

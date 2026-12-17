@@ -36,7 +36,7 @@ export async function effectLinks() {
   for (const c of cs) for (const e of c.data.effects) if (!effects.has(e.type) && !onCondition.has(e.type)) onCondition.set(e.type, c.id);
   return {
     effect: (type: string) => effects.has(type) ? { title: effects.get(type)!, href: url(`/effects/${type}/`) }
-      : onCondition.has(type) ? { title: type, href: url(`/conditions/${onCondition.get(type)}/`) } : undefined,
+      : onCondition.has(type) ? { title: conds.get(onCondition.get(type)!)!, href: url(`/conditions/${onCondition.get(type)}/`) } : undefined,
     usage: (type: string) => usage.has(type) ? { title: usage.get(type)!, href: url(`/usage-conditions/${type}/`) } : undefined,
     condition: (status: string) => {
       const id = page(status);

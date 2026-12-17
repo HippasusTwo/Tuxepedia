@@ -3,7 +3,8 @@
 // element), grouped by where they're found when the page says.
 import type { NamedVariant } from '../lib/variants';
 import { pageIndex, techniqueUrl, typeUrl } from '../lib/wiki';
-import { effectLinks, describeCondition } from '../lib/effects';
+import { effectLinks } from '../lib/effects';
+import { readCondition } from '../lib/readable';
 interface Props { variants: NamedVariant[] }
 const { variants } = Astro.props;
 const pages = await pageIndex();
@@ -55,7 +56,7 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
           {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && varies('sprite') && <span>{v.sprite}</span>}</td>}
           {cols.obtain && <td>{v.obtain}</td>}
           {cols.cost && <td>{v.cost}</td>}
-          {cols.conditions && <td set:html={v.conditions.map((c) => describeCondition(c, links)).join('<br />')} />}
+          {cols.conditions && <td set:html={v.conditions.map((c) => readCondition(c, links)).join('<br />')} />}
         </tr>
       ))}
     </>)}

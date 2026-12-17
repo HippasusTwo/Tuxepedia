@@ -11,7 +11,8 @@ import { allConditions, allTechniques, causedBy, icon, url, linker, filesWhere, 
 import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
-import { effectLinks, describeEffect } from '../../lib/effects';
+import { effectLinks } from '../../lib/effects';
+import { readEffect } from '../../lib/readable';
 
 export async function getStaticPaths() {
   const [cs, ts] = await Promise.all([allConditions(), allTechniques()]);
@@ -27,7 +28,7 @@ const i16 = icon(c, '16px');
 const i9 = icon(c, '9px');
 const allSprites = await filesWhere(c.id, ['Main Sprite']);
 const links = await effectLinks();
-const effects = d.effects.map((e) => describeEffect(e, links, d.stat_modifiers)).join('<br />');
+const effects = d.effects.map((e) => readEffect(e, links, d.stat_modifiers)).join('<br />');
 const rows: [string, string | number | null | undefined][] = [
   ['ID', d.txmn_id],
   ['Positive or Negative', d.positive_or_negative],
