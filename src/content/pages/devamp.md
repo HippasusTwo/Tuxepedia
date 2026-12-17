@@ -7,9 +7,8 @@ contributors:
 wiki_title: Devamp
 ---
 
-<figure>
-<img src="/files/TXMN%20Arcade.gif" title="TXMN_Arcade.gif" />
-<figcaption>TXMN_Arcade.gif</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/TXMN%20Arcade.gif" title="TXMN_Arcade.gif" />
 </figure>
 
 Files described as devamped:

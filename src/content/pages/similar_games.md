@@ -13,9 +13,8 @@ wiki_title: Similar Games
 
 ### EvoCreo
 
-<figure>
-<img src="/files/Screenshot%2020180328-180334.png" title="Screenshot_20180328-180334.png" />
-<figcaption>Screenshot_20180328-180334.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Screenshot%2020180328-180334.png" title="Screenshot_20180328-180334.png" />
 </figure>
 
 [Original thread](https://forum.tuxemon.org/thread.php?id=212)
@@ -51,9 +50,8 @@ On top of the "elements" (Normal, Air, Water, Earth, Fire, Electric, Nature, Lig
 
 ### Dynamons World
 
-<figure>
-<img src="/files/Dynamons.png" title="Dynamons.png" />
-<figcaption>Dynamons.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Dynamons.png" title="Dynamons.png" />
 </figure>
 
 [Original thread](https://forum.tuxemon.org/thread.php?id=228)
@@ -132,9 +130,8 @@ If we ever make a mobile-focused follow up to Tuxemon, I think there's a lot tha
 
 #### Types
 
-<figure>
-<img src="/files/Type-chart.png" title="Type-chart.png" />
-<figcaption>Type-chart.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Type-chart.png" title="Type-chart.png" />
 </figure>
 
 They use a type pentagram like us! Although their system is that you resist damage against the same elements that you do extra damage against, and you resist two elements and do extra damage against two elements. That leaves just skills of your own element and skills with no element ("Normal") that do the standard amount of damage. However, every monster has lots of Normal skills, so you will be doing unmodified damage most of the time. Monsters only ever learn skills from their own element and Normal skills.
@@ -147,9 +144,8 @@ With every type resisting the two in front of it and weak to the two behind it (
 
 ### Neo Monsters
 
-<figure>
-<img src="/files/Screenshot%2020180328-180711.png" title="Screenshot_20180328-180711.png" />
-<figcaption>Screenshot_20180328-180711.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Screenshot%2020180328-180711.png" title="Screenshot_20180328-180711.png" />
 </figure>
 
 [Original thread](https://forum.tuxemon.org/thread.php?id=242)
@@ -220,7 +216,7 @@ Someone's done a [Let's Play on YouTube](https://www.youtube.com/watch?v=yAbdGqf
 
 ### Curio Quest
 
-![](/files/Curio%20Quest.png "Curio_Quest.png") ![](/files/Curio%20Quest%203.png "Curio_Quest_3.png")
+<span class="thumb"><img src="/files/Curio%20Quest.png" alt="" title="Curio_Quest.png" width="300" /></span> <span class="thumb"><img src="/files/Curio%20Quest%203.png" alt="" title="Curio_Quest_3.png" width="300" /></span>
 
 Curio Quest is a mobile game that's great fun, with a gloriously silly but satisfying plot.
 
@@ -262,9 +258,8 @@ A monster collecting game without combat. When obstacles and monsters are encoun
 
 ### Pokemon
 
-<figure>
-<img src="/files/PKMN%20Red.png" title="PKMN_Red.png" />
-<figcaption>PKMN_Red.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/PKMN%20Red.png" title="PKMN_Red.png" />
 </figure>
 
 ### Temtem

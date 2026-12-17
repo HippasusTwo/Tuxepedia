@@ -8,7 +8,7 @@ contributors:
 wiki_title: Capturing
 ---
 
-![Example capture animation](/files/Image--022.jpg "Example capture animation")When the player faces a wild tuxemon (one without a <a href="trainer" class="wikilink" title="trainer">trainer</a>) in combat, the player can use a device to catch it - which makes the tuxemon belong to the player.
+<span class="thumb"><img src="/files/Image--022.jpg" alt="Example capture animation" title="Example capture animation" width="300" /><span class="caption">Example capture animation</span></span>When the player faces a wild tuxemon (one without a <a href="trainer" class="wikilink" title="trainer">trainer</a>) in combat, the player can use a device to catch it - which makes the tuxemon belong to the player.
 
 # Purpose
 

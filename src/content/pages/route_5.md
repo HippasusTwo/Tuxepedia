@@ -10,9 +10,8 @@ contributors:
 wiki_title: Route 5
 ---
 
-<figure>
-<img src="/files/Route%205.png" title="Route_5.png" />
-<figcaption>Route_5.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Route%205.png" title="Route_5.png" />
 </figure>
 
 ## Connections

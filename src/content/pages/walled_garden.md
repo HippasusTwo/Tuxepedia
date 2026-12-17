@@ -16,9 +16,8 @@ This is where all the <a href="Gold_Pass" class="wikilink" title="Gold Pass">Gol
 
 ## Room 1
 
-<figure>
-<img src="/files/Spyder%20timber%20walledgarden1.png" title="Spyder_timber_walledgarden1.png" />
-<figcaption>Spyder_timber_walledgarden1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20timber%20walledgarden1.png" title="Spyder_timber_walledgarden1.png" />
 </figure>
 
 ### Characters
@@ -65,9 +64,8 @@ This is where all the <a href="Gold_Pass" class="wikilink" title="Gold Pass">Gol
 
 ## Room 2
 
-<figure>
-<img src="/files/Spyder%20timber%20walledgarden2.png" title="Spyder_timber_walledgarden2.png" />
-<figcaption>Spyder_timber_walledgarden2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20timber%20walledgarden2.png" title="Spyder_timber_walledgarden2.png" />
 </figure>
 
 ### Characters

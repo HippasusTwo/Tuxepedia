@@ -11,9 +11,8 @@ contributors:
 wiki_title: Dragon's Cave
 ---
 
-<figure>
-<img src="/files/Dragon%26%2339%3Bs%20Cave.png" title="Dragon&#39;s_Cave.png" />
-<figcaption>Dragon's_Cave.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Dragon's%20Cave.png" title="Dragon&#39;s_Cave.png" />
 </figure>
 
 ## Connections

@@ -10,9 +10,8 @@ contributors:
 wiki_title: Route 7
 ---
 
-<figure>
-<img src="/files/Route7.png" title="Route7.png" />
-<figcaption>Route7.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Route7.png" title="Route7.png" />
 </figure>
 
 ## Connections

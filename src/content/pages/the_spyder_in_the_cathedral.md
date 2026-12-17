@@ -21,9 +21,8 @@ Scoop, the fast food and retail empire, will transmit a disease, the Spyder viru
 
 # Main Story
 
-<figure>
-<img src="/files/New%20spyder%20map.png" title="New_spyder_map.png" />
-<figcaption>New_spyder_map.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/New%20spyder%20map.png" title="New_spyder_map.png" />
 </figure>
 
 The main story of *The Spyder in the Cathedral* follows the player’s journey through the <a href="Fondent_region" class="wikilink" title="Fondent region">Fondent region</a>, traveling from town to town, catching and battling tuxemon, and gradually uncovering a corporate conspiracy. This section describes the \*gameplay progression\* and \*region layout\*, not the plot details (see <a href="#Plot" class="wikilink" title="Plot">Plot</a> for the narrative).
@@ -32,8 +31,8 @@ The main story of *The Spyder in the Cathedral* follows the player’s journey t
 
 The protagonist begins in <a href="Paper_Town" class="wikilink" title="Paper Town">Paper Town</a> and travels through the region in roughly this order:
 
-<figure>
-<img src="/files/Map%20-%20Reminagined.png" title="Full map" />
+<figure class="thumb">
+<img width="300" src="/files/Map%20-%20Reminagined.png" title="Full map" />
 <figcaption><a href="https://wiki.tuxemon.org/index.php?title=File:Compiled_map.png">Full map</a></figcaption>
 </figure>
 

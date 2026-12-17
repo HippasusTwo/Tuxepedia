@@ -11,9 +11,8 @@ contributors:
 wiki_title: Dryad's Grove
 ---
 
-<figure>
-<img src="/files/Dryad%26%2339%3Bs%20Grove.png" title="Dryad&#39;s_Grove.png" />
-<figcaption>Dryad's_Grove.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Dryad's%20Grove.png" title="Dryad&#39;s_Grove.png" />
 </figure>
 
 ## Connections

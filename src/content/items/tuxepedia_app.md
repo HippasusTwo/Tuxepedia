@@ -19,6 +19,6 @@ anonymous_edits: 1
 wiki_title: Tuxepedia App
 ---
 
-![](/files/Tuxepedia%20mockup.png "Tuxepedia_mockup.png") ![](/files/Tuxepedia%20GUI%20Mockup%202.png "Tuxepedia_GUI_Mockup_2.png") ![](/files/Tuxepedia%20GUI%20Index.png "Tuxepedia_GUI_Index.png")
+<span class="thumb"><img src="/files/Tuxepedia%20mockup.png" alt="" title="Tuxepedia_mockup.png" width="300" /></span> <span class="thumb"><img src="/files/Tuxepedia%20GUI%20Mockup%202.png" alt="" title="Tuxepedia_GUI_Mockup_2.png" width="300" /></span> <span class="thumb"><img src="/files/Tuxepedia%20GUI%20Index.png" alt="" title="Tuxepedia_GUI_Index.png" width="300" /></span>
 
 An open source project to create an encyclopedia of tuxemon, open for anyone to contribute to.

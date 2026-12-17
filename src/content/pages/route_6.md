@@ -11,7 +11,7 @@ contributors:
 wiki_title: Route 6
 ---
 
-![](/files/Route%206.png "Route_6.png") Slogan: A playful meander along the river.
+<span class="thumb"><img src="/files/Route%206.png" alt="" title="Route_6.png" width="300" /></span> Slogan: A playful meander along the river.
 
 ## Connections
 

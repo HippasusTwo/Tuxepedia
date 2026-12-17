@@ -25,9 +25,8 @@ Can go into the basement for a dungeon, or up the stairs for a trainers-in-rooms
 
 # Mansion
 
-<figure>
-<img src="/files/Abandoned%20Mansion.png" title="Abandoned_Mansion.png" />
-<figcaption>Abandoned_Mansion.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Abandoned%20Mansion.png" title="Abandoned_Mansion.png" />
 </figure>
 
 ## Characters
@@ -84,9 +83,8 @@ If you speak to her again:
 
 # Mansion: Basement
 
-<figure>
-<img src="/files/Abandoned%20Mansion%20Basement.png" title="Abandoned_Mansion_Basement.png" />
-<figcaption>Abandoned_Mansion_Basement.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Abandoned%20Mansion%20Basement.png" title="Abandoned_Mansion_Basement.png" />
 </figure>
 
 ## Items
@@ -151,9 +149,8 @@ If you speak to her again:
 
 # Mansion: Top
 
-<figure>
-<img src="/files/Abandoned%20Mansion%2C%20Top%20Floor.png" title="Abandoned_Mansion,_Top_Floor.png" />
-<figcaption>Abandoned_Mansion,_Top_Floor.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Abandoned%20Mansion%2C%20Top%20Floor.png" title="Abandoned_Mansion,_Top_Floor.png" />
 </figure>
 
 ## Characters

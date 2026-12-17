@@ -11,9 +11,8 @@ contributors:
 wiki_title: Timber Town
 ---
 
-<figure>
-<img src="/files/Timber%20Town.png" title="Timber_Town.png" />
-<figcaption>Timber_Town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Timber%20Town.png" title="Timber_Town.png" />
 </figure>
 
 ## Connections

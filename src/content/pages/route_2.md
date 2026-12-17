@@ -11,9 +11,8 @@ contributors:
 wiki_title: Route 2
 ---
 
-<figure>
-<img src="/files/Route%202.png" title="Route_2.png" />
-<figcaption>Route_2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Route%202.png" title="Route_2.png" />
 </figure>
 
 ## Connections

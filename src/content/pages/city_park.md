@@ -11,9 +11,8 @@ contributors:
 wiki_title: City Park
 ---
 
-<figure>
-<img src="/files/City%20park.png" title="City_park.png" />
-<figcaption>City_park.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/City%20park.png" title="City_park.png" />
 </figure>
 
 ## Connections

@@ -11,9 +11,8 @@ contributors:
 wiki_title: Route 3
 ---
 
-<figure>
-<img src="/files/Route%203.png" title="Route_3.png" />
-<figcaption>Route_3.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Route%203.png" title="Route_3.png" />
 </figure>
 
 Slogan: Enjoy the scenic beauty of this "artificial canyon".

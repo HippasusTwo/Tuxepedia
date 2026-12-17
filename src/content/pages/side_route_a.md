@@ -11,7 +11,7 @@ contributors:
 wiki_title: Side Route A
 ---
 
-![](/files/Mansion.png "Mansion.png") Slogan: A private grotto given over to the wilds.
+<span class="thumb"><img src="/files/Mansion.png" alt="" title="Mansion.png" width="300" /></span> Slogan: A private grotto given over to the wilds.
 
 ## Connections
 

@@ -11,7 +11,7 @@ contributors:
 wiki_title: Tunnel B
 ---
 
-![](/files/Tunnel%20Route%20B.png "Tunnel_Route_B.png") ![](/files/Tunnel%20Route%20B%20-%20Below.png "Tunnel_Route_B_-_Below.png") Slogan: The dark expanse - watch your step!
+<span class="thumb"><img src="/files/Tunnel%20Route%20B.png" alt="" title="Tunnel_Route_B.png" width="300" /></span> <span class="thumb"><img src="/files/Tunnel%20Route%20B%20-%20Below.png" alt="" title="Tunnel_Route_B_-_Below.png" width="300" /></span> Slogan: The dark expanse - watch your step!
 
 ## Connections
 

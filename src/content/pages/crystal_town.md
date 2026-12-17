@@ -10,9 +10,8 @@ contributors:
 wiki_title: Crystal Town
 ---
 
-<figure>
-<img src="/files/Sphalian%20town.png" title="Sphalian_town.png" />
-<figcaption>Sphalian_town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Sphalian%20town.png" title="Sphalian_town.png" />
 </figure>
 
 ## Connections

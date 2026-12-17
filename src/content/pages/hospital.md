@@ -12,9 +12,8 @@ The **Hospital** in <a href="Candy_Town" class="wikilink" title="Candy Town">Can
 
 ## Hospital Ground Floor
 
-<figure>
-<img src="/files/Spyder%20candy%20center.png" title="Spyder_candy_center.png" />
-<figcaption>Spyder_candy_center.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20candy%20center.png" title="Spyder_candy_center.png" />
 </figure>
 
 ### Characters
@@ -23,9 +22,8 @@ The **Hospital** in <a href="Candy_Town" class="wikilink" title="Candy Town">Can
 
 ## Hospital 1st Floor
 
-<figure>
-<img src="/files/Spyder%20candy%20hospital1.png" title="Spyder_candy_hospital1.png" />
-<figcaption>Spyder_candy_hospital1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20candy%20hospital1.png" title="Spyder_candy_hospital1.png" />
 </figure>
 
 ### Characters
@@ -85,9 +83,8 @@ Email 5: Researcher 2 to Researcher 1
 
 ## Hospital 2nd Floor
 
-<figure>
-<img src="/files/Spyder%20candy%20hospital2.png" title="Spyder_candy_hospital2.png" />
-<figcaption>Spyder_candy_hospital2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20candy%20hospital2.png" title="Spyder_candy_hospital2.png" />
 </figure>
 
 ### Characters
@@ -166,9 +163,8 @@ Email 11: Robot Assistant to Dr. Lee
 
 ## Hospital 3rd Floor
 
-<figure>
-<img src="/files/Spyder%20candy%20hospital3.png" title="Spyder_candy_hospital3.png" />
-<figcaption>Spyder_candy_hospital3.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20candy%20hospital3.png" title="Spyder_candy_hospital3.png" />
 </figure>
 
 ### Characters

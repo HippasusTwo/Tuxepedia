@@ -8,7 +8,6 @@ contributors:
 wiki_title: Leo
 ---
 
-<figure>
-<img src="/files/Design%20doc%20cover.jpg" title="Design_doc_cover.jpg" />
-<figcaption>Design_doc_cover.jpg</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Design%20doc%20cover.jpg" title="Design_doc_cover.jpg" />
 </figure>

@@ -11,9 +11,8 @@ contributors:
 wiki_title: The World
 ---
 
-<figure>
-<img src="/files/Misc-10.jpg" title="Misc-10.jpg" />
-<figcaption>Misc-10.jpg</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Misc-10.jpg" title="Misc-10.jpg" />
 </figure>
 
 # Regions
@@ -136,9 +135,8 @@ Tuxemon begins in the small town of Taba. One day our hero decides to visit the 
 
 The hero of Tuxemon was raised in a small Bazaar town just outside one of the great pillars.
 
-<figure>
-<img src="/files/Misc-8.jpg" title="Misc-8.jpg" />
-<figcaption>Misc-8.jpg</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Misc-8.jpg" title="Misc-8.jpg" />
 </figure>
 
 ### Dameon

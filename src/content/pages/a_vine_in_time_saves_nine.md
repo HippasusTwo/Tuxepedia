@@ -10,7 +10,7 @@ contributors:
 wiki_title: A Vine in Time Saves Nine
 ---
 
-![](/files/AVITSN.png "AVITSN.png")A short story by Sanglorian.
+<span class="thumb"><img src="/files/AVITSN.png" alt="" title="AVITSN.png" width="300" /></span>A short story by Sanglorian.
 
 Adapted to a web comic by Emmanuel Charles:
 

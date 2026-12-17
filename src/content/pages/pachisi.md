@@ -9,9 +9,8 @@ contributors:
 wiki_title: Pachisi
 ---
 
-<figure>
-<img src="/files/Gaming%20Hall.png" title="Gaming_Hall.png" />
-<figcaption>Gaming_Hall.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Gaming%20Hall.png" title="Gaming_Hall.png" />
 </figure>
 
 A <a href="Shopkeeper" class="wikilink" title="Shopkeeper">Shopkeeper</a> blocks the path to the Pachisi tiles. When you talk to them, you have the opportunity to pay \$200. They move out of the way, you step forward, then they close you off again so you have to pass through the Pachisi tiles. After paying the \$200, you get \$200 worth of credits (displayed in the top right of the screen).

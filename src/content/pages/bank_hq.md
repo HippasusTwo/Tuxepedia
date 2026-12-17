@@ -50,9 +50,8 @@ Event 1:
 
 ## Bank Ground Floor
 
-<figure>
-<img src="/files/Spyder%20crystal%20bank1.png" title="Spyder_crystal_bank1.png" />
-<figcaption>Spyder_crystal_bank1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20crystal%20bank1.png" title="Spyder_crystal_bank1.png" />
 </figure>
 
 ### Characters
@@ -78,9 +77,8 @@ Event 1:
 
 ## Bank 1st Floor
 
-<figure>
-<img src="/files/Spyder%20crystal%20bank2.png" title="Spyder_crystal_bank2.png" />
-<figcaption>Spyder_crystal_bank2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20crystal%20bank2.png" title="Spyder_crystal_bank2.png" />
 </figure>
 
 ### Characters
@@ -112,9 +110,8 @@ Event 1:
 
 ## Bank 2nd Floor
 
-<figure>
-<img src="/files/Spyder%20crystal%20bank3.png" title="Spyder_crystal_bank3.png" />
-<figcaption>Spyder_crystal_bank3.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20crystal%20bank3.png" title="Spyder_crystal_bank3.png" />
 </figure>
 
 ### Characters

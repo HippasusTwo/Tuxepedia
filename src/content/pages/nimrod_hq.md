@@ -14,7 +14,7 @@ wiki_title: Nimrod HQ
 
 # Bottom
 
-![](/files/Nimrod%20bottom.png "Nimrod_bottom.png") PC
+<span class="thumb"><img src="/files/Nimrod%20bottom.png" alt="" title="Nimrod_bottom.png" width="300" /></span> PC
 
 - E-mail from Bowie to Tru 'I need your help in locating the missing prototype. It was last seen in the testing room.'
 - E-mail from Maverick to Tru 'Are you up for a guitar jam session tonight? I'll bring my axe and we can rock out.'
@@ -65,9 +65,8 @@ then:
 
 # Middle
 
-<figure>
-<img src="/files/Nimrod%20middle.png" title="Nimrod_middle.png" />
-<figcaption>Nimrod_middle.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Nimrod%20middle.png" title="Nimrod_middle.png" />
 </figure>
 
 <a href="Enforcer" class="wikilink" title="Enforcer">Enforcer</a> Thatcher
@@ -153,9 +152,8 @@ if draw:
 
 # Top
 
-<figure>
-<img src="/files/Nimrod%20top.png" title="Nimrod_top.png" />
-<figcaption>Nimrod_top.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Nimrod%20top.png" title="Nimrod_top.png" />
 </figure>
 
 PC
@@ -193,7 +191,6 @@ PC
 
 # Room
 
-<figure>
-<img src="/files/Nimrod%20room.png" title="Nimrod_room.png" />
-<figcaption>Nimrod_room.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Nimrod%20room.png" title="Nimrod_room.png" />
 </figure>

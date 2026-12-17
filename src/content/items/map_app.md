@@ -14,4 +14,4 @@ anonymous_edits: 1
 wiki_title: Map App
 ---
 
-![](/files/World%20map.png "World_map.png") ![](/files/New%20spyder%20map.png "New_spyder_map.png")
+<span class="thumb"><img src="/files/World%20map.png" alt="" title="World_map.png" width="300" /></span> <span class="thumb"><img src="/files/New%20spyder%20map.png" alt="" title="New_spyder_map.png" width="300" /></span>

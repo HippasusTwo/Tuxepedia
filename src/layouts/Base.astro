@@ -111,6 +111,12 @@ const menus = await sectionMenus();
     th[aria-sort=ascending] button.sort::after { content:'▲'; opacity:.8; }
     th[aria-sort=descending] button.sort::after { content:'▼'; opacity:.8; }
     /* Results of <x-ask> queries in page text (src/lib/ask.ts). */
+    /* Thumbnails, as on the old wiki: framed, floated right, with any caption beneath. */
+    main .thumb { display:block; float:right; clear:right; width:fit-content; max-width:min(calc(300px + .8rem), 50%);
+      margin:.2rem 0 1rem 1.2rem; padding:.4rem; border:1px solid var(--line); border-radius:6px; background:var(--card); }
+    main .thumb img { display:block; max-width:100%; height:auto; }
+    main .thumb .caption, main .thumb figcaption { display:block; margin-top:.3rem; font-size:.85rem; line-height:1.35; }
+    @media (max-width: 640px) { main .thumb { float:none; max-width:100%; margin:.5rem 0; } }
     .ask-gallery { display:flex; flex-wrap:wrap; gap:.6rem; margin:.6rem 0 1rem; }
     .ask-card { flex:0 0 7.5rem; min-height:7rem; display:flex; flex-direction:column; align-items:center; gap:.25rem; padding:.45rem;
       background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; text-align:center; }

@@ -10,9 +10,8 @@ contributors:
 wiki_title: Lion Mountain
 ---
 
-<figure>
-<img src="/files/Buddha%20mountain.png" title="Buddha_mountain.png" />
-<figcaption>Buddha_mountain.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Buddha%20mountain.png" title="Buddha_mountain.png" />
 </figure>
 
 3 sub-maps: low, middle, high

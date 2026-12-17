@@ -10,9 +10,8 @@ contributors:
 wiki_title: Side Route D
 ---
 
-<figure>
-<img src="/files/Spyder%20routed.png" title="Spyder_routed.png" />
-<figcaption>Spyder_routed.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20routed.png" title="Spyder_routed.png" />
 </figure>
 
 ## Connections

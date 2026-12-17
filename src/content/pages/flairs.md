@@ -7,7 +7,7 @@ contributors:
 wiki_title: Flairs
 ---
 
-![](/files/Stars.png "Stars.png")**Flairs** are cosmetic sprite overlays for monsters.
+<span class="thumb"><img src="/files/Stars.png" alt="" title="Stars.png" width="300" /></span>**Flairs** are cosmetic sprite overlays for monsters.
 
 An individual monster can be given flairs (one per category, with any number of categories able to be defined), or have them removed or replaced, by an event action.
 

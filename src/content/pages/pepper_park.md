@@ -10,9 +10,8 @@ contributors:
 wiki_title: Park
 ---
 
-<figure>
-<img src="/files/Spyder%20park.png" title="Spyder_park.png" />
-<figcaption>Spyder_park.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20park.png" title="Spyder_park.png" />
 </figure>
 
 ## Connections
@@ -35,9 +34,8 @@ Sign a:
 
 ## Entrance
 
-<figure>
-<img src="/files/Spyder%20park%20entrance.png" title="Spyder_park_entrance.png" />
-<figcaption>Spyder_park_entrance.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20park%20entrance.png" title="Spyder_park_entrance.png" />
 </figure>
 
 ### Characters
@@ -61,7 +59,7 @@ Sign a:
 
 ## Cave
 
-![](/files/Spyder%20park%20cave.png "Spyder_park_cave.png") The cave will allow the player to reach 3 additional piece of grass.
+<span class="thumb"><img src="/files/Spyder%20park%20cave.png" alt="" title="Spyder_park_cave.png" width="300" /></span> The cave will allow the player to reach 3 additional piece of grass.
 
 ### Characters
 
@@ -95,7 +93,7 @@ The main zone where the park experience is played.
 
 ## Park (South)
 
-![](/files/Spyder%20park%20south.png "Spyder_park_south.png") The secondary zone (south side).
+<span class="thumb"><img src="/files/Spyder%20park%20south.png" alt="" title="Spyder_park_south.png" width="300" /></span> The secondary zone (south side).
 
 ### Old Cabin
 

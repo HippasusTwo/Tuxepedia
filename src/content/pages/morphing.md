@@ -9,9 +9,8 @@ contributors:
 wiki_title: Morphing
 ---
 
-<figure>
-<img src="/files/Jl2ESeg.gif" title="Jl2ESeg.gif" />
-<figcaption>Jl2ESeg.gif</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Jl2ESeg.gif" title="Jl2ESeg.gif" />
 </figure>
 
 Most monsters can **morph** or **evolve**, turning from one variety to another. This morphing is typically one-way and permanent, but that does not have to be the case. No monster permanently morphs more than twice; some monsters only morph once or never.

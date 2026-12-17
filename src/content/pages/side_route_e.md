@@ -11,9 +11,8 @@ contributors:
 wiki_title: Side Route E
 ---
 
-<figure>
-<img src="/files/Spyder%20routee.png" title="Spyder_routee.png" />
-<figcaption>Spyder_routee.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20routee.png" title="Spyder_routee.png" />
 </figure>
 
 ## Connections

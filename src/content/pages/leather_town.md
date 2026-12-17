@@ -11,9 +11,8 @@ contributors:
 wiki_title: Leather Town
 ---
 
-<figure>
-<img src="/files/Leather%20Town.png" title="Leather_Town.png" />
-<figcaption>Leather_Town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Leather%20Town.png" title="Leather_Town.png" />
 </figure>
 
 ## Connections

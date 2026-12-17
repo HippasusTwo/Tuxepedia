@@ -7,14 +7,12 @@ contributors:
 wiki_title: Tuxemon Chimera and Uroboros
 ---
 
-<figure>
-<img src="/files/Txmn%20uroboros.png" title="Txmn_uroboros.png" />
-<figcaption>Txmn_uroboros.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Txmn%20uroboros.png" title="Txmn_uroboros.png" />
 </figure>
 
-<figure>
-<img src="/files/Txmn%20chimera.png" title="Txmn_chimera.png" />
-<figcaption>Txmn_chimera.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Txmn%20chimera.png" title="Txmn_chimera.png" />
 </figure>
 
   

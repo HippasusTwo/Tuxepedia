@@ -17,9 +17,8 @@ Once you defeat the CEO himself, you can use the radio station to reveal the con
 
 ## Omnichannel Ground Floor
 
-<figure>
-<img src="/files/Omnichannel%20HQ.png" title="Omnichannel_HQ.png" />
-<figcaption>Omnichannel_HQ.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Omnichannel%20HQ.png" title="Omnichannel_HQ.png" />
 </figure>
 
 ### Characters
@@ -53,9 +52,8 @@ If possible, the room in the bottom-left should be blocked by a screen, like the
 
 ## Omnichannel 1st Floor
 
-<figure>
-<img src="/files/Omnichannel%20HQ%20Level%202.png" title="Omnichannel_HQ_Level_2.png" />
-<figcaption>Omnichannel_HQ_Level_2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Omnichannel%20HQ%20Level%202.png" title="Omnichannel_HQ_Level_2.png" />
 </figure>
 
 ### Characters
@@ -96,9 +94,8 @@ Interacting with the computer:
 
 ## Omnichannel 2nd Floor
 
-<figure>
-<img src="/files/Omnichannel%20HQ%20Level%203.png" title="Omnichannel_HQ_Level_3.png" />
-<figcaption>Omnichannel_HQ_Level_3.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Omnichannel%20HQ%20Level%203.png" title="Omnichannel_HQ_Level_3.png" />
 </figure>
 
 ### Characters
@@ -127,9 +124,8 @@ Interacting with the computer:
 
 ## Omnichannel 3rd Floor
 
-<figure>
-<img src="/files/Omnichannel%20HQ%20Level%204.png" title="Omnichannel_HQ_Level_4.png" />
-<figcaption>Omnichannel_HQ_Level_4.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Omnichannel%20HQ%20Level%204.png" title="Omnichannel_HQ_Level_4.png" />
 </figure>
 
 PC 1:

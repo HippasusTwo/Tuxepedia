@@ -11,7 +11,7 @@ contributors:
 wiki_title: Fondent region
 ---
 
-![](/files/Map%20-%20Reminagined.png "Map_-_Reminagined.png") ![](/files/New%20spyder%20map.png "New_spyder_map.png")
+<span class="thumb"><img src="/files/Map%20-%20Reminagined.png" alt="" title="Map_-_Reminagined.png" width="300" /></span> <span class="thumb"><img src="/files/New%20spyder%20map.png" alt="" title="New_spyder_map.png" width="300" /></span>
 
 The **Fondent region** is a small coastal country in the <a href="The_World" class="wikilink" title="The World">The World</a>, dominated by mega-corporations, called Pillars. Of these, the most prominent and powerful is the news and entertainment media monopoly Omnichannel.
 
@@ -44,4 +44,4 @@ see <a href="The_Classic" class="wikilink" title="The Classic">The Classic</a>
 
 ## Original layout
 
-![](/files/World%20map.png "World_map.png") ![](/files/Compiled%20map%20%28sized%20down).png "Compiled_map_(sized_down).png")
+<span class="thumb"><img src="/files/World%20map.png" alt="" title="World_map.png" width="300" /></span> ![](/files/Compiled%20map%20%28sized%20down).png "Compiled_map_(sized_down).png")

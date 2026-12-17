@@ -10,9 +10,8 @@ contributors:
 wiki_title: Farming
 ---
 
-<figure>
-<img src="/files/Tuxemon%20harvest.png" title="Tuxemon_harvest.png" />
-<figcaption>Tuxemon_harvest.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Tuxemon%20harvest.png" title="Tuxemon_harvest.png" />
 </figure>
 
 [Original thread](https://forum.tuxemon.org/thread.php?id=117)

@@ -11,9 +11,8 @@ contributors:
 wiki_title: Datacenter
 ---
 
-<figure>
-<img src="/files/Spyder%20datacenter.png" title="Spyder_datacenter.png" />
-<figcaption>Spyder_datacenter.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20datacenter.png" title="Spyder_datacenter.png" />
 </figure>
 
 Datacenter is a physical facility that Cathedral uses to store monsters and items. It can be accessed from <a href="Side_Route_B" class="wikilink" title="Side Route B">Side Route B</a>.

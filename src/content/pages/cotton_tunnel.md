@@ -11,9 +11,8 @@ contributors:
 wiki_title: Cotton Tunnel
 ---
 
-<figure>
-<img src="/files/Spyder%20cotton%20tunnel.png" title="Spyder_cotton_tunnel.png" />
-<figcaption>Spyder_cotton_tunnel.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20cotton%20tunnel.png" title="Spyder_cotton_tunnel.png" />
 </figure>
 
 ## Connections

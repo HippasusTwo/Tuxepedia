@@ -11,9 +11,8 @@ contributors:
 wiki_title: Route 1
 ---
 
-<figure>
-<img src="/files/Route%201.png" title="Route_1.png" />
-<figcaption>Route_1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Route%201.png" title="Route_1.png" />
 </figure>
 
 ## Connections

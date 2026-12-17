@@ -11,9 +11,8 @@ contributors:
 wiki_title: Cotton Town
 ---
 
-<figure>
-<img src="/files/Cotton%20town.png" title="Cotton_town.png" />
-<figcaption>Cotton_town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Cotton%20town.png" title="Cotton_town.png" />
 </figure>
 
 ## Connections
@@ -126,9 +125,8 @@ Sign h
 
 ### <a href="Scoop_Store" class="wikilink" title="Scoop Store">Scoop Store</a>
 
-<figure>
-<img src="/files/Scoop%20Store%20-%20Cotton%20Town.png" title="Scoop_Store_-_Cotton_Town.png" />
-<figcaption>Scoop_Store_-_Cotton_Town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20Store%20-%20Cotton%20Town.png" title="Scoop_Store_-_Cotton_Town.png" />
 </figure>
 
 Event 4 occurs when you first enter this building.
@@ -184,7 +182,7 @@ Tech counter:
 
 ### Cafe
 
-![](/files/Cafe%20-%20Cotton%20Town.png "Cafe_-_Cotton_Town.png") Events 5 and 6 happen here.
+<span class="thumb"><img src="/files/Cafe%20-%20Cotton%20Town.png" alt="" title="Cafe_-_Cotton_Town.png" width="300" /></span> Events 5 and 6 happen here.
 
 <a href="Magician" class="wikilink" title="Magician">Magician</a>:
 
@@ -233,9 +231,8 @@ The statues are scattered, removed or tipped over. The Monk is not present. You 
 
 ### Cathedral Center
 
-<figure>
-<img src="/files/Healing%20center.png" title="Healing_center.png" />
-<figcaption>Healing_center.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Healing%20center.png" title="Healing_center.png" />
 </figure>
 
 #### After Event 3

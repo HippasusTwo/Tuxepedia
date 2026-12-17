@@ -56,9 +56,8 @@ Each of the five pillars is a different business, responsible for a different se
 
 ### Omnichannel
 
-<figure>
-<img src="/files/Omnichannel%20badge.png" title="Omnichannel_badge.png" />
-<figcaption>Omnichannel_badge.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Omnichannel%20badge.png" title="Omnichannel_badge.png" />
 </figure>
 
 - HQ in <a href="Cotton_Town" class="wikilink" title="Cotton Town">Cotton Town</a> - <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel HQ</a>
@@ -72,9 +71,8 @@ Each of the five pillars is a different business, responsible for a different se
 
 ### Nimrod
 
-<figure>
-<img src="/files/Nimrod%20badge.png" title="Nimrod_badge.png" />
-<figcaption>Nimrod_badge.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Nimrod%20badge.png" title="Nimrod_badge.png" />
 </figure>
 
 - HQ in <a href="Flower_City" class="wikilink" title="Flower City">Flower City</a> - <a href="Nimrod_HQ" class="wikilink" title="Nimrod HQ">Nimrod HQ</a>
@@ -88,9 +86,8 @@ Each of the five pillars is a different business, responsible for a different se
 
 ### Greenwash
 
-<figure>
-<img src="/files/Bug%20gym%20badge.png" title="Bug_gym_badge.png" />
-<figcaption>Bug_gym_badge.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Bug%20gym%20badge.png" title="Bug_gym_badge.png" />
 </figure>
 
 - HQ in <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a> - <a href="Greenwash_HQ" class="wikilink" title="Greenwash HQ">Greenwash HQ</a>
@@ -104,9 +101,8 @@ Each of the five pillars is a different business, responsible for a different se
 
 ### Shaft
 
-<figure>
-<img src="/files/Shaft%20with%20shading.png" title="Shaft_with_shading.png" />
-<figcaption>Shaft_with_shading.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Shaft%20with%20shading.png" title="Shaft_with_shading.png" />
 </figure>
 
 - HQ in <a href="Leather_Town" class="wikilink" title="Leather Town">Leather Town</a> - <a href="Leather_Town#Shaft_HQ:_Mining_Division" class="wikilink" title="Leather Town#Shaft HQ: Mining Division">Leather Town#Shaft HQ: Mining Division</a> and <a href="Leather_Town#Shaft_HQ:_Mining_Division" class="wikilink" title="Leather Town#Shaft HQ: Mining Division">Leather Town#Shaft HQ: Mining Division</a>
@@ -121,9 +117,8 @@ Each of the five pillars is a different business, responsible for a different se
 
 ### Scoop
 
-<figure>
-<img src="/files/Scoop.png" title="Scoop.png" />
-<figcaption>Scoop.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop.png" title="Scoop.png" />
 </figure>
 
 - HQ in <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a> - <a href="Scoop_HQ" class="wikilink" title="Scoop HQ">Scoop HQ</a>

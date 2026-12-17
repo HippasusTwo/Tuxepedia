@@ -70,7 +70,7 @@ Emerge at birth but do not reflect genetic variation, like different monsters in
 
 ### Psychological changes
 
-![](/files/Patheak%20I.png "Patheak_I.png") <a href="Patheak" class="wikilink" title="Patheak">Patheak</a> takes a new form when its confidence increases.
+<span class="thumb"><img src="/files/Patheak%20I.png" alt="" title="Patheak_I.png" width="300" /></span> <a href="Patheak" class="wikilink" title="Patheak">Patheak</a> takes a new form when its confidence increases.
 
 ### Permanent changes based on environment
 

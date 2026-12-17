@@ -11,9 +11,8 @@ contributors:
 wiki_title: Flower City
 ---
 
-<figure>
-<img src="/files/Flower%20City.png" title="Flower_City.png" />
-<figcaption>Flower_City.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Flower%20City.png" title="Flower_City.png" />
 </figure>
 
 ## Connections

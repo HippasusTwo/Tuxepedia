@@ -11,9 +11,8 @@ contributors:
 wiki_title: Candy Town
 ---
 
-<figure>
-<img src="/files/Candy%20Town.png" title="Candy_Town.png" />
-<figcaption>Candy_Town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Candy%20Town.png" title="Candy_Town.png" />
 </figure>
 
 Slogan: Pushing the bounds of possibility - with biology.
@@ -193,7 +192,7 @@ Tech counter:
 
 ### Candy Port
 
-![](/files/Spyder%20candy%20port.png "Spyder_candy_port.png") The port is the furthermost south-western hub located on the Sea coast and acts as a central turntable for the traffic between the Fondent region and the other continents as well as the Archipelago. Here the player can find the <a href="Riverboat_Station" class="wikilink" title="Riverboat Station">Riverboat Station</a>.
+<span class="thumb"><img src="/files/Spyder%20candy%20port.png" alt="" title="Spyder_candy_port.png" width="300" /></span> The port is the furthermost south-western hub located on the Sea coast and acts as a central turntable for the traffic between the Fondent region and the other continents as well as the Archipelago. Here the player can find the <a href="Riverboat_Station" class="wikilink" title="Riverboat Station">Riverboat Station</a>.
 
 <a href="Monk" class="wikilink" title="Monk">Monk</a>
 
@@ -204,7 +203,7 @@ Tech counter:
 
 #### Downstairs
 
-![](/files/Spyder%20candy%20inn1.png "Spyder_candy_inn1.png") <a href="Shopkeeper" class="wikilink" title="Shopkeeper">Shopkeeper</a>
+<span class="thumb"><img src="/files/Spyder%20candy%20inn1.png" alt="" title="Spyder_candy_inn1.png" width="300" /></span> <a href="Shopkeeper" class="wikilink" title="Shopkeeper">Shopkeeper</a>
 
 - Welcome to Cott's Candy Inn. My name is Cott.
 
@@ -226,9 +225,8 @@ Tech counter:
 
 #### Upstairs
 
-<figure>
-<img src="/files/Spyder%20candy%20inn2.png" title="Spyder_candy_inn2.png" />
-<figcaption>Spyder_candy_inn2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20candy%20inn2.png" title="Spyder_candy_inn2.png" />
 </figure>
 
 <a href="Goth" class="wikilink" title="Goth">Goth</a>

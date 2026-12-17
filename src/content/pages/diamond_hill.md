@@ -10,9 +10,8 @@ contributors:
 wiki_title: Diamond Hill
 ---
 
-<figure>
-<img src="/files/Spyder%20diamond%20hill.png" title="Spyder_diamond_hill.png" />
-<figcaption>Spyder_diamond_hill.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20diamond%20hill.png" title="Spyder_diamond_hill.png" />
 </figure>
 
 ## Connections

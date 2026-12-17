@@ -34,9 +34,8 @@ When the protagonist gets into the storeroom, they will have to fight the escape
 
 ### Scoop 1
 
-<figure>
-<img src="/files/Scoop%20HQ.png" title="Scoop_HQ.png" />
-<figcaption>Scoop_HQ.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20HQ.png" title="Scoop_HQ.png" />
 </figure>
 
 B. <a href="Professor" class="wikilink" title="Professor">Professor</a> Lanth
@@ -71,9 +70,8 @@ G. <a href="Enforcer" class="wikilink" title="Enforcer">Enforcer</a> Turner
 
 ### Scoop 2
 
-<figure>
-<img src="/files/Scoop%20HQ%202.png" title="Scoop_HQ_2.png" />
-<figcaption>Scoop_HQ_2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20HQ%202.png" title="Scoop_HQ_2.png" />
 </figure>
 
 <a href="Scientist" class="wikilink" title="Scientist">Scientist</a> Asta
@@ -89,9 +87,8 @@ G. <a href="Enforcer" class="wikilink" title="Enforcer">Enforcer</a> Turner
 
 ### Scoop 3
 
-<figure>
-<img src="/files/Scoop%20HQ%203.png" title="Scoop_HQ_3.png" />
-<figcaption>Scoop_HQ_3.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20HQ%203.png" title="Scoop_HQ_3.png" />
 </figure>
 
 PC
@@ -120,9 +117,8 @@ K. <a href="Scoop_Boss_Donald" class="wikilink" title="Scoop Boss Donald">Scoop 
 
 ### Scoop 4
 
-<figure>
-<img src="/files/Scoop%20HQ%204.png" title="Scoop_HQ_4.png" />
-<figcaption>Scoop_HQ_4.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20HQ%204.png" title="Scoop_HQ_4.png" />
 </figure>
 
 L. <a href="Spyder_Agent" class="wikilink" title="Spyder Agent">Spyder Agent</a> Orba

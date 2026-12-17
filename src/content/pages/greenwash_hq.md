@@ -11,7 +11,7 @@ contributors:
 wiki_title: Greenwash HQ
 ---
 
-![](/files/Spyder%20greenwash%20greenhouse.png "Spyder_greenwash_greenhouse.png") ![](/files/Spyder%20greenwash.png "Spyder_greenwash.png") ![](/files/Spyder%20greenwash%20level2.png "Spyder_greenwash_level2.png") ![](/files/Spyder%20greenwash%20level3.png "Spyder_greenwash_level3.png") <a href="Greenwash_HQ" class="wikilink" title="Greenwash HQ">Greenwash HQ</a> is in <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a>.
+<span class="thumb"><img src="/files/Spyder%20greenwash%20greenhouse.png" alt="" title="Spyder_greenwash_greenhouse.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash.png" alt="" title="Spyder_greenwash.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash%20level2.png" alt="" title="Spyder_greenwash_level2.png" width="300" /></span> <span class="thumb"><img src="/files/Spyder%20greenwash%20level3.png" alt="" title="Spyder_greenwash_level3.png" width="300" /></span> <a href="Greenwash_HQ" class="wikilink" title="Greenwash HQ">Greenwash HQ</a> is in <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a>.
 
 When you leave, the blockade of <a href="Route_6" class="wikilink" title="Route 6">Route 6</a> ends, because "We've gathered all the remaining lab tuxemon and either released them into the wild or taken them as pets. There's nothing that the ENFORCERS can do!"
 

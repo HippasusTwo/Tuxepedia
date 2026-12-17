@@ -10,9 +10,8 @@ contributors:
 wiki_title: Brideswood
 ---
 
-<figure>
-<img src="/files/Spyder%20brideswood.png" title="Spyder_brideswood.png" />
-<figcaption>Spyder_brideswood.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20brideswood.png" title="Spyder_brideswood.png" />
 </figure>
 
 ## Connections

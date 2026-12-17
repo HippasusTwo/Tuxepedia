@@ -293,7 +293,7 @@ At this time, there are no palette swaps, like for shiny and genetically enginee
 
 *Main article:* <a href="Capturing" class="wikilink" title="Capturing">Capturing</a>
 
-![](/files/Capture%201.gif "Capture_1.gif") ![](/files/Capture%203.gif "Capture_3.gif") <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a> can be used in battle to attempt to capture the tuxemon you are fighting (only if the tuxemon does not currently have a trainer). The device is consumed regardless of whether the capture is successful.
+<span class="thumb"><img src="/files/Capture%201.gif" alt="" title="Capture_1.gif" width="300" /></span> <span class="thumb"><img src="/files/Capture%203.gif" alt="" title="Capture_3.gif" width="300" /></span> <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a> can be used in battle to attempt to capture the tuxemon you are fighting (only if the tuxemon does not currently have a trainer). The device is consumed regardless of whether the capture is successful.
 
 ## Fusions
 

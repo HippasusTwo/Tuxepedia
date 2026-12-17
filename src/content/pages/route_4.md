@@ -11,7 +11,7 @@ contributors:
 wiki_title: Route 4
 ---
 
-![](/files/Route%204.png "Route_4.png") Slogan: Up and down the road again.
+<span class="thumb"><img src="/files/Route%204.png" alt="" title="Route_4.png" width="300" /></span> Slogan: Up and down the road again.
 
 ## Connections
 

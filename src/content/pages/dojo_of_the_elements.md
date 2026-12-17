@@ -12,9 +12,8 @@ The Dojo is based in <a href="Flower_City" class="wikilink" title="Flower City">
 
 ## Bottom Floor
 
-<figure>
-<img src="/files/Dojo%20Level%201.png" title="Dojo_Level_1.png" />
-<figcaption>Dojo_Level_1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Dojo%20Level%201.png" title="Dojo_Level_1.png" />
 </figure>
 
 <a href="Maniac" class="wikilink" title="Maniac">Maniac</a>
@@ -72,7 +71,7 @@ d\. Blackboard
 
 ## Second Floor (Types)
 
-![](/files/Dojo%20Upper%20Level%20%285%20People).png "Dojo_Upper_Level_(5_People).png") *(When you first enter, the <a href="Master" class="wikilink" title="Master">Master</a> approaches.)*
+<span class="thumb"><img src="/files/Dojo%20Upper%20Level%20%285%20People).png" alt="" title="Dojo_Upper_Level_(5_People).png" width="300" /></span> *(When you first enter, the <a href="Master" class="wikilink" title="Master">Master</a> approaches.)*
 
 1\. <a href="Master" class="wikilink" title="Master">Master</a> Wan
 
@@ -121,7 +120,7 @@ E. <a href="Monk" class="wikilink" title="Monk">Monk</a> Iroh
 
 ## Third Floor (Stats)
 
-![](/files/Dojo%20Upper%20Level%20%285%20People).png "Dojo_Upper_Level_(5_People).png") *(When you first enter, the <a href="Master" class="wikilink" title="Master">Master</a> approaches.)*
+<span class="thumb"><img src="/files/Dojo%20Upper%20Level%20%285%20People).png" alt="" title="Dojo_Upper_Level_(5_People).png" width="300" /></span> *(When you first enter, the <a href="Master" class="wikilink" title="Master">Master</a> approaches.)*
 
 1\. <a href="Master" class="wikilink" title="Master">Master</a> Tu
 
@@ -166,7 +165,7 @@ E. <a href="Monk" class="wikilink" title="Monk">Monk</a> Saturn
 
 ## Top Floor
 
-![](/files/Dojo%20Top%20Level.png "Dojo_Top_Level.png") A. <a href="Riddler" class="wikilink" title="Riddler">Riddler</a> Thri
+<span class="thumb"><img src="/files/Dojo%20Top%20Level.png" alt="" title="Dojo_Top_Level.png" width="300" /></span> A. <a href="Riddler" class="wikilink" title="Riddler">Riddler</a> Thri
 
 - Congratulations, you have proven yourself an excellent trainer. You will face only one further adversary: me!
 - <a href="Sampsage" class="wikilink" title="Sampsage">Sampsage</a> level 35, <a href="Sampsack" class="wikilink" title="Sampsack">Sampsack</a> level 35

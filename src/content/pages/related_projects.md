@@ -98,9 +98,8 @@ An art project with numbered monsters.
 
 ## Color Monster
 
-<figure>
-<img src="/files/Colormonster%20paint.png" title="Colormonster_paint.png" />
-<figcaption>Colormonster_paint.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Colormonster%20paint.png" title="Colormonster_paint.png" />
 </figure>
 
 <a href="Color_Monster" class="wikilink" title="Color Monster">Color Monster</a> is a GPL game under development by Tuxemon contributor <a href="Dulsi" class="wikilink" title="Dulsi">Dulsi</a> in which you colour the monsters that you catch.
@@ -110,9 +109,8 @@ An art project with numbered monsters.
 
 ## Catch Challenger
 
-<figure>
-<img src="/files/Mix-catchchallenger.png" title="Mix-catchchallenger.png" />
-<figcaption>Mix-catchchallenger.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Mix-catchchallenger.png" title="Mix-catchchallenger.png" />
 </figure>
 
 <a href="Catch_Challenger" class="wikilink" title="Catch Challenger">Catch Challenger</a> is a contributor to the Tuxemon project, as we are using some of their open source assets.
@@ -133,9 +131,8 @@ An art project with numbered monsters.
 
 ## OPMon
 
-<figure>
-<img src="/files/Titlescreen.png" title="Titlescreen.png" />
-<figcaption>Titlescreen.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Titlescreen.png" title="Titlescreen.png" />
 </figure>
 
 <a href="OPMon" class="wikilink" title="OPMon">OPMon</a> is a contributor to the Tuxemon project, as we use some of their open source assets.
@@ -218,7 +215,7 @@ An auto-battler under the MIT License.
 
 ### Juxemon
 
-![](/files/Sc61gh.jpg "Sc61gh.jpg") Juxemon is a vaporware project that was apparently on Steam at some point. It used Tuxemon assets.
+<span class="thumb"><img src="/files/Sc61gh.jpg" alt="" title="Sc61gh.jpg" width="300" /></span> Juxemon is a vaporware project that was apparently on Steam at some point. It used Tuxemon assets.
 
 ## MK Starter Kit
 

@@ -11,9 +11,8 @@ contributors:
 wiki_title: Side Route B
 ---
 
-<figure>
-<img src="/files/Spyder%20routeb.png" title="Spyder_routeb.png" />
-<figcaption>Spyder_routeb.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20routeb.png" title="Spyder_routeb.png" />
 </figure>
 
 ## Connections

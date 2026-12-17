@@ -11,9 +11,8 @@ contributors:
 wiki_title: Paper Town
 ---
 
-<figure>
-<img src="/files/Paper%20town.png" title="Paper_town.png" />
-<figcaption>Paper_town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Paper%20town.png" title="Paper_town.png" />
 </figure>
 
 ## Connections
@@ -117,7 +116,7 @@ Sign d:
 
 ### Home
 
-![](/files/Bedroom%20test.png "Bedroom_test.png") ![](/files/Downstairs%20test.png "Downstairs_test.png")
+<span class="thumb"><img src="/files/Bedroom%20test.png" alt="" title="Bedroom_test.png" width="300" /></span> <span class="thumb"><img src="/files/Downstairs%20test.png" alt="" title="Downstairs_test.png" width="300" /></span>
 
 #### Bedroom
 
@@ -138,7 +137,7 @@ Your bed is in your Bedroom. Interact with it to heal all tuxemon to full health
 
 ### Daycare Center
 
-![](/files/Daycare%20Centre.png "Daycare_Centre.png") <a href="Granny" class="wikilink" title="Granny">Granny</a>:
+<span class="thumb"><img src="/files/Daycare%20Centre.png" alt="" title="Daycare_Centre.png" width="300" /></span> <a href="Granny" class="wikilink" title="Granny">Granny</a>:
 
 - *(First conversation)* Oh hello NAME, I didn't see you there among all this hustle and debris! I can't wait till the Daycare Center is installed!
 - *(Otherwise)* You know, we made our fortune in the daycare business! I've been retired for ten years and I'm getting bored. I want to get back into it!
@@ -164,9 +163,8 @@ There are pamphlets on the table:
 
 ### <a href="Scoop_Store" class="wikilink" title="Scoop Store">Scoop Store</a>
 
-<figure>
-<img src="/files/Scoop%20Store%20-%20Paper%20Town.png" title="Scoop_Store_-_Paper_Town.png" />
-<figcaption>Scoop_Store_-_Paper_Town.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Scoop%20Store%20-%20Paper%20Town.png" title="Scoop_Store_-_Paper_Town.png" />
 </figure>
 
 #### Introduction
@@ -221,7 +219,7 @@ Approaching the Bins for the first time activates Event 1.
 
 ### Manor
 
-![](/files/Spyder%20paper%20manor.png "Spyder_paper_manor.png") <a href="Maniac" class="wikilink" title="Maniac">Maniac</a>
+<span class="thumb"><img src="/files/Spyder%20paper%20manor.png" alt="" title="Spyder_paper_manor.png" width="300" /></span> <a href="Maniac" class="wikilink" title="Maniac">Maniac</a>
 
 - I have two sons and a niece. The first is a sailor, and last year he went to the Archipelago.
 - The second is a Captain and he transports people. My niece is playing outside.
@@ -230,7 +228,7 @@ Approaching the Bins for the first time activates Event 1.
 
 #### Bedroom
 
-![](/files/Spyder%20paper%20rival%20bedroom.png "Spyder_paper_rival_bedroom.png") Library / Books:
+<span class="thumb"><img src="/files/Spyder%20paper%20rival%20bedroom.png" alt="" title="Spyder_paper_rival_bedroom.png" width="300" /></span> Library / Books:
 
 - The bookshelf is filled with tuxemon strategy guides and training manuals.
 
@@ -252,7 +250,7 @@ Bed:
 
 #### Downstairs
 
-![](/files/Spyder%20paper%20rival%20downstairs.png "Spyder_paper_rival_downstairs.png") TV:
+<span class="thumb"><img src="/files/Spyder%20paper%20rival%20downstairs.png" alt="" title="Spyder_paper_rival_downstairs.png" width="300" /></span> TV:
 
 - A group of schoolboys stranded on a deserted island, and of their struggles to overcome adversity.
 - Watch something else? A recorded episode of Tuxemon League is available. (Y/N)
@@ -268,7 +266,7 @@ if yes <a href="Flashbacks_Spyder#Echoes_of_Understanding:_A_Grandmother&#39;s_W
 
 #### Office
 
-![](/files/Spyder%20paper%20rival%20office.png "Spyder_paper_rival_office.png") Papers 1:
+<span class="thumb"><img src="/files/Spyder%20paper%20rival%20office.png" alt="" title="Spyder_paper_rival_office.png" width="300" /></span> Papers 1:
 
 - It's a haiku: From Rock to Kitten, Evolution's dance unfolds, Transformation blooms.
 

@@ -13,9 +13,8 @@ wiki_title: Radio Tower
 
 ## Radio Tower
 
-<figure>
-<img src="/files/Spyder%20radiotower.png" title="Spyder_radiotower.png" />
-<figcaption>Spyder_radiotower.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Spyder%20radiotower.png" title="Spyder_radiotower.png" />
 </figure>
 
 ### Trainers

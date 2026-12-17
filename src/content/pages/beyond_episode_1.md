@@ -74,9 +74,8 @@ There is a calendar counting the days, so players can measure their progress aga
 
 ### Tuxemon Run
 
-<figure>
-<img src="/files/Screenshot.png" title="Screenshot.png" />
-<figcaption>Screenshot.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Screenshot.png" title="Screenshot.png" />
 </figure>
 
 A shell of a game created by <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a> in GDevelop. Inspired by <a href="Monster_Racers" class="wikilink" title="Monster Racers">Monster Racers</a>.
@@ -91,9 +90,8 @@ Take cues from 4X, tower defence, football manager, Dungeon Keeper and sim games
 
 ### Tuxemon Darkest
 
-<figure>
-<img src="/files/Tuxemon%20Darkest.png" title="Tuxemon_Darkest.png" />
-<figcaption>Tuxemon_Darkest.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Tuxemon%20Darkest.png" title="Tuxemon_Darkest.png" />
 </figure>
 
 Inspired by roguelikes and **Darkest Dungeons**.

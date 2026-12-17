@@ -25,9 +25,8 @@ The tuxemon of everyone in this building - except the <a href="Enforcer" class="
 
 ## Ground Floor
 
-<figure>
-<img src="/files/Wayfarer%20Inn%2C%20Level%201.png" title="Wayfarer_Inn,_Level_1.png" />
-<figcaption>Wayfarer_Inn,_Level_1.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Wayfarer%20Inn%2C%20Level%201.png" title="Wayfarer_Inn,_Level_1.png" />
 </figure>
 
 Guestbook:
@@ -94,9 +93,8 @@ if yes <a href="Flashbacks_Spyder#Quarantine_Protocol:_The_Tuxemon_Outbreak" cla
 
 ## First Floor
 
-<figure>
-<img src="/files/Wayfarer%20Inn%2C%20Level%202.png" title="Wayfarer_Inn,_Level_2.png" />
-<figcaption>Wayfarer_Inn,_Level_2.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Wayfarer%20Inn%2C%20Level%202.png" title="Wayfarer_Inn,_Level_2.png" />
 </figure>
 
 TV:

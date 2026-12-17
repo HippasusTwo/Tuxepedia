@@ -11,9 +11,8 @@ contributors:
 wiki_title: Gaming Hall
 ---
 
-<figure>
-<img src="/files/Gaming%20Hall.png" title="Gaming_Hall.png" />
-<figcaption>Gaming_Hall.png</figcaption>
+<figure class="thumb">
+<img width="300" src="/files/Gaming%20Hall.png" title="Gaming_Hall.png" />
 </figure>
 
 The Gaming Hall could be a place for arcade games.
