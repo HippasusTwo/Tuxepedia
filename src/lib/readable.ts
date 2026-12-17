@@ -272,6 +272,17 @@ export function readWhen(vars?: { key: string; value: string }[] | null): string
       : `${cap(key)}: ${cap(value)}`).join(', ');
 }
 
+/** A sun or moon for when an entry shows up ('' at any time), with readWhen's words as its
+ *  tooltip. A condition that isn't the time of day stays as words. */
+export function whenMark(vars?: { key: string; value: string }[] | null): { mark: string; title: string } {
+  const stage: Record<string, string> = { dawn: '🌅', morning: '☀️', afternoon: '☀️', dusk: '🌇', night: '🌙' };
+  const mark = (vars ?? []).map(({ key, value }) =>
+    key === 'daytime' ? (value === 'true' ? '☀️' : '🌙')
+      : key === 'stage_of_day' ? (stage[value] ?? cap(value))
+      : `${cap(key)}: ${cap(value)}`).join(' ');
+  return { mark, title: readWhen(vars) };
+}
+
 /** A level range, "2–4" (or "5"). */
 export const readLevels = (r: number[] = []) => (r.length > 1 && r[0] !== r[1] ? `${r[0]}–${r[1]}` : String(r[0] ?? ''));
 

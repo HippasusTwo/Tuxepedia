@@ -2,8 +2,8 @@
 // One shop (mods/tuxemon/db/economy/<file>): its maps and what it sells.
 import Base from '../../layouts/Base.astro';
 import { sorted, url } from '../../lib/wiki';
-import { tableLinks } from '../../lib/gameTables';
-import { readWhen, readChance } from '../../lib/readable';
+import { tableLinks, stockMark } from '../../lib/gameTables';
+import { whenMark, readChance } from '../../lib/readable';
 export async function getStaticPaths() {
   return (await sorted('shops')).map((s) => ({ params: { slug: s.id }, props: { s } }));
 }
@@ -11,7 +11,6 @@ const { s } = Astro.props;
 const d = s.data;
 const links = await tableLinks();
 const edit = url(`/admin/#/collections/shops/entries/${s.id}`);
-const stock = (n?: number | null) => (n == null || n < 0 ? 'Unlimited' : String(n));
 ---
 <Base title={d.title}>
   <h1>{d.title}</h1>
@@ -25,10 +24,11 @@ const stock = (n?: number | null) => (n == null || n < 0 ? 'Unlimited' : String(
     <>
       <h2>Items</h2>
       <div class="scroll"><table class="wikitable">
-        <thead><tr><th>Item</th><th>Price</th><th>Stock</th><th>When</th></tr></thead>
+        <thead><tr><th>Item</th><th>Price</th></tr></thead>
         <tbody>{d.items.map((it) => {
           const l = links.item(it);
-          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}</td><td>{it.price}</td><td>{stock(it.inventory)}</td><td>{readWhen(it.variables) || 'Any time'}</td></tr>;
+          const w = whenMark(it.variables);
+          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}{stockMark(it.inventory)}</td><td>{w.mark && <><span title={w.title}>{w.mark}</span>{' '}</>}{it.price}</td></tr>;
         })}</tbody>
       </table></div>
     </>
@@ -37,10 +37,10 @@ const stock = (n?: number | null) => (n == null || n < 0 ? 'Unlimited' : String(
     <>
       <h2>Monsters</h2>
       <div class="scroll"><table class="wikitable">
-        <thead><tr><th>Monster</th><th>Level</th><th>Price</th><th>Stock</th></tr></thead>
+        <thead><tr><th>Monster</th><th>Level</th><th>Price</th></tr></thead>
         <tbody>{d.monsters.map((m) => {
           const l = links.monster(m.slug);
-          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}</td><td>{m.level}</td><td>{m.price}</td><td>{m.inventory ?? 1}</td></tr>;
+          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}{stockMark(m.inventory ?? 1)}</td><td>{m.level}</td><td>{m.price}</td></tr>;
         })}</tbody>
       </table></div>
     </>

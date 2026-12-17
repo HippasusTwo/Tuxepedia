@@ -3,7 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import { sorted, url } from '../../lib/wiki';
 import { tableLinks } from '../../lib/gameTables';
-import { readLevels, readWhen, readChance, readWord } from '../../lib/readable';
+import { readLevels, whenMark, readChance, readWord } from '../../lib/readable';
 export async function getStaticPaths() {
   return (await sorted('encounters')).map((e) => ({ params: { slug: e.id }, props: { e } }));
 }
@@ -28,15 +28,15 @@ const groups = [
     <>
       <h2>{g.title}</h2>
       <div class="scroll"><table class="wikitable">
-        <thead><tr><th>Monster</th><th>Level</th><th>Encounter rate</th><th>When</th><th>Held items</th><th>XP needed</th></tr></thead>
+        <thead><tr><th>Monster</th><th>Level</th><th>Encounter rate</th><th>Held items</th><th>XP needed</th></tr></thead>
         <tbody>{g.list.map((m) => {
           const mon = links.monster(m.monster);
+          const w = whenMark(m.variables);
           return (
             <tr>
               <td>{mon.href ? <a href={mon.href}>{mon.text}</a> : mon.text}</td>
               <td>{readLevels(m.level_range)}</td>
-              <td>{m.encounter_rate}</td>
-              <td>{readWhen(m.variables) || 'Any time'}</td>
+              <td>{m.encounter_rate}{w.mark && <>{' '}<span title={w.title}>{w.mark}</span></>}</td>
               <td>{m.held_items.map((h) => `${readWord(h.item_slug)} (${readChance(h.probability)})`).join(', ')}</td>
               <td>{m.exp_req_mod != null ? `×${m.exp_req_mod}` : ''}</td>
             </tr>
