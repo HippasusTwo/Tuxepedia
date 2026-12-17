@@ -13,7 +13,8 @@ import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import { variantsTeaching } from '../../lib/variants';
-import { effectLinks, describeEffect, describeCondition, givenConditions } from '../../lib/effects';
+import { effectLinks, givenConditions } from '../../lib/effects';
+import { readEffect, readCondition, readTarget } from '../../lib/readable';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
@@ -57,14 +58,14 @@ const placeOf = await pageIndex();
     ['Is fast?', d.speed],
     ['Accuracy', pct(d.accuracy)],
     ['Power', d.power],
-    ['Effects', lines(d.effects.map((e) => describeEffect(e, links, d.stat_modifiers)))],
+    ['Effects', lines(d.effects.map((e) => readEffect(e, links, d.stat_modifiers)))],
     ['Healing Power', d.healing_power],
     ['Potency', pct(d.potency)],
     ['Recharge', d.recharge],
     ['User Condition', gives('user')],
     ['Target Condition', gives('target')],
-    ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => `<code>${k}</code>`))],
-    ['Usable only if', lines(d.conditions.map((c) => describeCondition(c, links)))],
+    ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => readTarget(k)))],
+    ['Usable only if', lines(d.conditions.map((c) => readCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />

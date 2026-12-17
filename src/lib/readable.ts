@@ -1,4 +1,4 @@
-// The game's rules in plain words, for item and condition pages: effects, usage conditions
+// The game's rules in plain words, for technique, item and condition pages: effects, usage conditions
 // ("Usable only if"), stat modifiers and capture device rules. Each line keeps the game's own form
 // as its tooltip. All the wording is here: change a phrase in this file and every page follows.
 // A rule this file has no words for is shown as the game writes it (describeEffect / describeCondition).
@@ -21,6 +21,17 @@ const fraction = (d: string) => `1/${d}`;
 const list = (xs: string[], or = 'or') => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${or} ${xs.at(-1)}`);
 const ranges = (s: string) => list(s.split(':').map(cap));
 const times = (x: number | string) => `×${Number(x)}`;
+const turns = (n: string | number) => `${Number(n)} turn${Number(n) === 1 ? '' : 's'}`;
+const hour = (h: string) => `${String(Number(h)).padStart(2, '0')}:00`;
+
+// Who a technique's effect reaches (its "objectives", joined by ":").
+const WHO: Record<string, string> = { own_monster: 'the user', enemy_monster: 'the target', own_team: "the user's team",
+  enemy_team: "the target's team", own_trainer: "the user's party", enemy_trainer: "the target's party" };
+const who = (objectives?: string, fallback = 'its targets') => (objectives ? list(objectives.split(':').map((o) => WHO[o] ?? cap(o)), 'and') : fallback);
+const Who = (objectives?: string, fallback?: string) => cap(who(objectives, fallback));
+
+/** A technique's Target field in words. */
+export const readTarget = (target: string) => line(Who(target), target, undefined);
 
 /** A line: the words, the game's form as a tooltip, linked to its page when the words hold no other link. */
 function line(words: string, raw: string, page: Link) {
@@ -32,7 +43,7 @@ const rawRule = (r: Rule | LogicRule) => [r.type, 'operator' in r ? r.operator :
 /** Stat modifiers as "Armour +2 stages", "Melee ×0.5". */
 export function readStats(stats: StatModifiers = {}): string[] {
   return Object.entries(stats).map(([s, m]) => {
-    if (m.step != null) return `${stat(s)} ${m.step > 0 ? '+' : ''}${m.step} stage${Math.abs(m.step) === 1 ? '' : 's'}`;
+    if (m.step != null) return `${stat(s)} ${m.step > 0 ? '+' : '−'}${Math.abs(m.step)} stage${Math.abs(m.step) === 1 ? '' : 's'}`;
     if (m.value != null) {
       const op = m.operation ?? '+';
       return op === '*' ? `${stat(s)} ${times(m.value)}` : op === '/' ? `${stat(s)} ÷${m.value}`
@@ -74,7 +85,50 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
     case 'restore': return p[0] === 'positive' ? 'Removes its positive conditions' : p[0] === 'negative' ? 'Removes its negative conditions' : 'Removes all its conditions';
     case 'remove_entity': return 'Removes what you are facing';
     case 'teleport_item': return p[0] === 'center' ? 'Takes you back to where you last recovered' : `Takes you to ${esc(p[0])}`;
-    case 'statchange': { const s = readStats(stats); return s.length ? s.join(', ') : undefined; }
+    case 'statchange': {
+      const s = readStats(stats);
+      return !s.length ? undefined : p[0] ? `${Who(p[0])}: ${s.join(', ')}` : s.join(', ');
+    }
+    // Techniques
+    case 'damage': return 'Deals damage';
+    case 'give': return `Gives ${cond(p[0])} to ${who(p[1], 'the target')}`;
+    case 'remove': {
+      const what = p[0] === 'all' ? 'all conditions' : p[0] === 'positive' ? 'positive conditions' : p[0] === 'negative' ? 'negative conditions' : cond(p[0]);
+      return `Removes ${what} from ${who(p[1], 'the target')}`;
+    }
+    case 'transfer': return p[1] === 'target_to_user' ? `Moves ${cond(p[0])} from the target to the user` : `Moves ${cond(p[0])} from the user to the target`;
+    case 'plague': return `Infects the target with ${cond(p[0])}`;
+    case 'healing': return `Heals ${who(p[0])} by its healing power`;
+    case 'prop_damage': return `Damages ${who(p[0], 'the target')}: ${pct(p[1])} of their max HP`;
+    case 'prop_healing': return `Heals ${who(p[0], 'the user')}: ${pct(p[1])} of the user's max HP`;
+    case 'photogenesis': return `Heals the user outdoors from ${hour(p[0])} to ${hour(p[2])}, most at ${hour(p[1])}`;
+    case 'life_share': {
+      const avg = p[1] === 'weighted' ? 'weighted average' : p[1] === 'geometric' ? 'geometric mean' : 'average';
+      return p[0] === 'target_to_user' ? `Shares the target's HP with the user (${avg})` : `Shares the user's HP with the target (${avg})`;
+    }
+    case 'life_swap': return "Swaps the user's and the target's HP";
+    case 'sacrifice': return Number(p[0]) === 1 ? 'The user faints, dealing its HP as damage'
+      : `The user faints, dealing ${pct(p[0])} of its HP as damage`;
+    case 'money': return 'Earns money equal to its damage; on a miss the user takes the damage';
+    case 'multiattack': return `Can hit up to ${Number(p[0])} times in a turn`;
+    case 'splash': return `Hits several targets; damage ÷${p[0]} on a miss`;
+    case 'foresight': return `Used again after ${turns(p[0])}`;
+    case 'disappear': return `Leaves the battle, then comes back with ${a(links.technique(p[0]), cap(p[0]))}`;
+    case 'appear': return 'Comes back into battle';
+    case 'move_type': return p[0] === 'enemy_monster' ? "Takes on the target's element" : "Takes on the user's element";
+    case 'switch': return `Changes the element of ${who(p[0], 'the target')} to ${p[1] === 'random' ? 'a random one' : cap(p[1])}`;
+    case 'reverse': return `Returns ${who(p[0], 'the target')} to their own element`;
+    case 'cooldown_modifier': {
+      const vals = list((p[3] ?? '').split(':').map(cap));
+      const which = p[2] === 'types' ? `${vals} techniques` : p[2] === 'sort' ? `techniques that aren't ${vals} techniques` : `techniques that aren't ${vals}`;
+      const n = Number(p[1]);
+      return `${cap(who(p[0], 'the target'))}'s ${which}: ${n ? `can't be used for ${turns(n)}` : 'ready to use again'}`;
+    }
+    case 'swap': return 'Swaps the user for another monster';
+    case 'run': return 'Tries to flee the battle';
+    case 'forfeit': return 'Gives up the battle';
+    case 'scope': return "Shows the target's stats";
+    case 'empty': return 'Shows its animation only';
     // Conditions
     case 'burnt': case 'poisoned': return `Takes damage: ${fraction(p[0])} of its max HP`;
     case 'wasting': return `Takes damage each turn: ${fraction(p[0])} of its max HP × turns so far`;
@@ -121,7 +175,7 @@ function conditionWords(c: LogicRule, links: EffectLinks, named: Named): string 
     case 'status': {
       const l = links.condition(p[0]);
       const name = p[0] === 'faint' ? 'fainted' : a(l, cap(p[0]));
-      return p[0] === 'faint' ? yes('The monster has fainted', "The monster hasn't fainted") : yes(`The monster is ${name}`, `The monster isn't ${name}`);
+      return p[0] === 'faint' ? yes('The monster has fainted', "The monster hasn't fainted") : yes(`Only while ${name}`, `Not while ${name}`);
     }
     case 'has_tech': {
       const t = p[0] === '{name}' ? `the item's ${named ?? 'technique'}` : a(links.technique(p[0]), cap(p[0]));
