@@ -250,17 +250,11 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
       {path.map((step, i) => (
         <>
           {i > 0 && <td><strong>→</strong></td>}
-          <td>{step.map((n) => { const img = nodeImage(n);
-            return img ? <img class="px e64" src={img} alt="" /> : <span class="e64 empty"></span>; })}</td>
-        </>
-      ))}
-    </tr>
-    <tr>
-      {path.map((step, i) => (
-        <>
-          {i > 0 && <td></td>}
-          <td>{step.map((n, j) => { const href = nodeHref(n);
-            return <>{j > 0 && ', '}{n.id === m.id ? <b>{nodeName(n)}</b> : href ? <a href={href}>{nodeName(n)}</a> : nodeName(n)}</>; })}</td>
+          <td><div class="evo-step">{step.map((n) => { const img = nodeImage(n); const href = nodeHref(n);
+            return <figure class="evo-mon">
+              {img ? <img class="px e64" src={img} alt="" /> : <span class="e64 empty"></span>}
+              <figcaption>{n.id === m.id ? <b>{nodeName(n)}</b> : href ? <a href={href}>{nodeName(n)}</a> : nodeName(n)}</figcaption>
+            </figure>; })}</div></td>
         </>
       ))}
     </tr>
@@ -391,6 +385,9 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   @keyframes faceone { 0% { opacity:1; } 50% { opacity:0; } }
   @keyframes facetwo { 0% { opacity:0; } 50% { opacity:1; } }
   .evo td { text-align:center; vertical-align:middle; }
+  .evo-step { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem .4rem; }
+  .evo-mon { margin:0; display:flex; flex-direction:column; align-items:center; min-width:72px; }
+  .evo-mon figcaption { margin-top:.2rem; }
   .evo-how { margin:.3rem 0; }
   .evo-form { margin:.8rem 0 .2rem; font-weight:600; font-size:.9rem; }
   ul.evo-how { padding-left:1.4rem; }
