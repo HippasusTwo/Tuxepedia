@@ -1,0 +1,37 @@
+title: Spyder Datacenter
+game_slug: spyder_datacenter
+game_file: spyder_datacenter.yaml
+monsters:
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 45
+  - 50
+  monster: pythwire
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 45
+  - 50
+  monster: ouroboutlet
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 40
+  - 45
+  monster: sockeserp
+  variables:
+  - key: daytime
+    value: 'true'
+maps:
+- map: spyder_datacenter
+  name: Datacenter

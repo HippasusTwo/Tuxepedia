@@ -1,0 +1,22 @@
+title: Spyder Timber Tech
+game_slug: spyder_timber_tech
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 1000
+  slug: sweet_sand
+  price: 2000
+  wiki_name: Sweet Sand
+- cost: 1000
+  slug: sea_girdle
+  price: 2000
+  wiki_name: Sea Girdle
+monsters:
+- cost: 2000
+  slug: dollfin
+  price: 4000
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_timber_scoop
+  name: Timber Scoop

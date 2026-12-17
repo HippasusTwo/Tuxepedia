@@ -1,0 +1,20 @@
+---
+// The game's tastes (mods/tuxemon/db/taste). Rows are anchored by id (/tastes/#mild).
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted } from '../../lib/wiki';
+import { readModifier, readWord, readChance } from '../../lib/readable';
+const ts = await sorted('tastes');
+---
+<SimpleList title="Tastes" columns={['Taste', 'Warm or cold', 'Effect', 'How common']}
+  filters={[{ key: 'type', label: 'Warm or cold', values: ['Warm', 'Cold'] }]}
+  rows={ts.map((t) => ({
+    id: t.id,
+    q: t.data.title,
+    facets: { type: [readWord(t.data.taste_type)] },
+    cells: [
+      { text: t.data.title },
+      { text: readWord(t.data.taste_type) },
+      { text: t.data.modifiers.map(readModifier).join(', ') },
+      { text: readChance(t.data.rarity_score) },
+    ],
+  }))} />

@@ -1,0 +1,90 @@
+title: Spyder Timber Scoop
+game_slug: spyder_timber_scoop
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 50
+  slug: repellent
+  price: 100
+  wiki_name: Repellent
+- cost: 500
+  slug: revive
+  price: 1000
+  wiki_name: Revive
+- cost: 150
+  slug: super_potion
+  price: 300
+  wiki_name: Super Potion
+- cost: 150
+  slug: tuxeball_lavish
+  price: 300
+  wiki_name: Lavish Tuxeball
+  wiki_page: lavish_tuxeball
+- cost: 300
+  slug: tuxeball_majestic
+  price: 600
+  wiki_name: Majestic Tuxeball
+  wiki_page: majestic_tuxeball
+- cost: 200
+  slug: restoration
+  price: 400
+  wiki_name: Restoration
+- cost: 750
+  slug: cureall
+  price: 1500
+  wiki_name: Cureall
+- cost: 300
+  slug: escape_key
+  price: 600
+  wiki_name: Escape Key
+- cost: 275
+  slug: boost_armour
+  price: 550
+  wiki_name: Boost Armor
+  wiki_page: boost_armor
+- cost: 275
+  slug: boost_dodge
+  price: 550
+  wiki_name: Boost Dodge
+- cost: 275
+  slug: boost_melee
+  price: 550
+  wiki_name: Boost Melee
+- cost: 275
+  slug: boost_ranged
+  price: 550
+  wiki_name: Boost Ranged
+- cost: 275
+  slug: boost_speed
+  price: 550
+  wiki_name: Boost Speed
+- cost: 5000
+  slug: raise_hp
+  price: 10000
+  wiki_name: Raise HP
+- cost: 5000
+  slug: raise_armour
+  price: 10000
+  wiki_name: Raise Armor
+  wiki_page: raise_armor
+- cost: 5000
+  slug: raise_dodge
+  price: 10000
+  wiki_name: Raise Dodge
+- cost: 5000
+  slug: raise_melee
+  price: 10000
+  wiki_name: Raise Melee
+- cost: 5000
+  slug: raise_ranged
+  price: 10000
+  wiki_name: Raise Ranged
+- cost: 5000
+  slug: raise_speed
+  price: 10000
+  wiki_name: Raise Speed
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_timber_scoop
+  name: Timber Scoop

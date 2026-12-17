@@ -1,0 +1,75 @@
+title: Spyder Water Mid
+game_slug: spyder_water_mid
+game_file: spyder_water_mid.yaml
+monsters:
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 14
+  monster: rhinocarpe
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 15
+  monster: urcheedle
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 15
+  monster: drashimi
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 14
+  monster: rhinocarpe
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 15
+  monster: urcheedle
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 12
+  - 15
+  monster: drashimi
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_flower_city
+  name: Flower City
+- map: spyder_leather_town
+  name: Leather Town
+- map: spyder_routed
+  name: Route D
+- map: spyder_routee
+  name: Route E
+- map: spyder_timber_town
+  name: Timber Town

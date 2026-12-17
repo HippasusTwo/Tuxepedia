@@ -1,0 +1,22 @@
+title: Cotton Scoop
+game_slug: cotton_scoop
+game_file: cotton_scoop.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 5
+  slug: potion
+  price: 20
+  wiki_name: Potion
+- cost: 20
+  slug: revive
+  price: 100
+  wiki_name: Revive
+- cost: 10
+  slug: tuxeball
+  price: 50
+  wiki_name: Tuxeball
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: cotton_scoop
+  name: Cotton Scoop

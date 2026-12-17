@@ -1,0 +1,5 @@
+title: Grassland
+game_slug: grassland
+game_file: terrains.yaml
+modifiers: []
+name: terrain_grassland

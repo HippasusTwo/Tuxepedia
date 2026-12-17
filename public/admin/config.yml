@@ -1036,6 +1036,508 @@ collections:
       required: false
       summary: '{{fields.issue}}'
       fields: *id004
+  - name: tastes
+    label: Tastes
+    label_singular: Taste
+    description: The game's tastes (mods/tuxemon/db/taste), listed under Tastes. Made by tools/import_game_tables.py.
+    folder: src/content/tastes
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: name
+      label: Game text ID
+      widget: string
+      required: false
+      hint: e.g. taste_mild
+    - name: taste_type
+      label: Warm or cold
+      widget: select
+      required: false
+      options:
+      - warm
+      - cold
+    - name: rarity_score
+      label: How common (0 to 1)
+      widget: number
+      required: false
+      value_type: float
+    - name: modifiers
+      label: Modifiers
+      widget: list
+      required: false
+      summary: '{{fields.attribute}} {{fields.values}} ×{{fields.multiplier}}'
+      fields:
+      - name: attribute
+        label: Attribute
+        widget: string
+        required: false
+        hint: e.g. stat
+      - name: values
+        label: Values
+        widget: list
+        required: false
+        hint: e.g. speed
+      - name: multiplier
+        label: Multiplier
+        widget: number
+        required: false
+        value_type: float
+  - name: terrains
+    label: Terrains
+    label_singular: Terrain
+    description: The game's terrains (mods/tuxemon/db/terrain). Made by tools/import_game_tables.py.
+    folder: src/content/terrains
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: name
+      label: Game text ID
+      widget: string
+      required: false
+    - name: modifiers
+      label: Modifiers
+      widget: list
+      required: false
+      summary: '{{fields.attribute}} {{fields.values}} ×{{fields.multiplier}}'
+      fields:
+      - name: attribute
+        label: Attribute
+        widget: string
+        required: false
+        hint: e.g. stat
+      - name: values
+        label: Values
+        widget: list
+        required: false
+        hint: e.g. speed
+      - name: multiplier
+        label: Multiplier
+        widget: number
+        required: false
+        value_type: float
+  - name: weather
+    label: Weather
+    label_singular: Weather
+    description: The game's weather (mods/tuxemon/db/weather). Made by tools/import_game_tables.py.
+    folder: src/content/weather
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: name
+      label: Game text ID
+      widget: string
+      required: false
+    - name: temperature
+      label: Temperature
+      widget: select
+      required: false
+      options:
+      - freezing
+      - cold
+      - mild
+      - warm
+      - hot
+      - scorching
+    - name: wind
+      label: Wind
+      widget: select
+      required: false
+      options:
+      - calm
+      - breezy
+      - windy
+      - gusty
+      - stormy
+    - name: modifiers
+      label: Modifiers
+      widget: list
+      required: false
+      summary: '{{fields.attribute}} {{fields.values}} ×{{fields.multiplier}}'
+      fields:
+      - name: attribute
+        label: Attribute
+        widget: string
+        required: false
+        hint: e.g. stat
+      - name: values
+        label: Values
+        widget: list
+        required: false
+        hint: e.g. speed
+      - name: multiplier
+        label: Multiplier
+        widget: number
+        required: false
+        value_type: float
+  - name: flairs
+    label: Flairs
+    label_singular: Flair
+    description: 'The game''s flairs (mods/tuxemon/db/flair): extra pictures drawn on monster sprites. Made by tools/import_game_tables.py.'
+    folder: src/content/flairs
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: category
+      label: Category
+      widget: string
+      required: false
+    - name: weight
+      label: Weight
+      widget: number
+      required: false
+      value_type: float
+    - name: layer
+      label: Layer
+      widget: number
+      required: false
+    - name: layer_order
+      label: Order in layer
+      widget: number
+      required: false
+    - name: x_offset
+      label: X offset
+      widget: number
+      required: false
+    - name: y_offset
+      label: Y offset
+      widget: number
+      required: false
+    - name: sprite_type
+      label: Sprite types
+      widget: list
+      required: false
+      hint: 'e.g. front. Empty: all.'
+    - name: sprite_type_override
+      label: Sprite folder
+      widget: string
+      required: false
+  - name: encounters
+    label: Wild encounters
+    label_singular: Wild encounter
+    description: The game's wild encounters (mods/tuxemon/db/encounter). Made by tools/import_game_tables.py.
+    folder: src/content/encounters
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: encounter_type
+      label: Type
+      widget: select
+      required: false
+      options:
+      - single
+      - horde
+    - name: monsters
+      label: Monsters
+      widget: list
+      required: false
+      summary: '{{fields.monster}} ({{fields.level_range}})'
+      fields:
+      - name: monster
+        label: Monster (game slug)
+        widget: string
+      - name: level_range
+        label: Levels (lowest, highest)
+        widget: list
+        required: false
+        field:
+          name: level
+          label: Level
+          widget: number
+      - name: encounter_rate
+        label: Encounter rate
+        widget: number
+        required: false
+        value_type: float
+      - name: exp_req_mod
+        label: XP needed ×
+        widget: number
+        required: false
+        value_type: float
+      - name: held_items
+        label: Held items
+        widget: list
+        required: false
+        fields:
+        - name: item_slug
+          label: Item (game slug)
+          widget: string
+          required: false
+        - name: probability
+          label: Chance (0 to 1)
+          widget: number
+          required: false
+          value_type: float
+      - name: variables
+        label: Only when
+        widget: list
+        required: false
+        summary: '{{fields.key}} = {{fields.value}}'
+        fields:
+        - name: key
+          label: Game variable
+          widget: string
+          required: false
+          hint: e.g. daytime
+        - name: value
+          label: Value
+          widget: string
+          required: false
+          hint: e.g. true
+    - name: maps
+      label: Maps
+      widget: list
+      required: false
+      hint: Filled in by tools/import_game_tables.py from the maps that use it.
+      summary: '{{fields.name}}'
+      fields:
+      - name: map
+        label: Map file
+        widget: string
+        required: false
+        hint: e.g. spyder_route1
+      - name: name
+        label: Name
+        widget: string
+        required: false
+  - name: shops
+    label: Shops
+    label_singular: Shop
+    description: The game's shops (mods/tuxemon/db/economy). Made by tools/import_game_tables.py.
+    folder: src/content/shops
+    create: true
+    extension: yaml
+    format: yaml
+    identifier_field: title
+    slug: '{{fields.game_slug}}'
+    summary: '{{title}}'
+    fields:
+    - name: title
+      label: Name
+      widget: string
+    - name: description
+      label: Notes
+      widget: string
+      required: false
+    - name: game_slug
+      label: Game slug
+      widget: string
+      hint: The entry's slug in the game. It also names the file.
+    - name: game_file
+      label: Game file
+      widget: string
+      required: false
+      hint: The file in the game's db folder that holds it (several entries can share one).
+    - name: background
+      label: Game background file
+      widget: string
+      required: false
+    - name: resale_multiplier
+      label: Buys back at (0 to 1)
+      widget: number
+      required: false
+      value_type: float
+    - name: items
+      label: Items
+      widget: list
+      required: false
+      summary: '{{fields.wiki_name}} ({{fields.price}})'
+      fields:
+      - name: slug
+        label: Game slug
+        widget: string
+      - name: wiki_name
+        label: Name
+        widget: string
+        required: false
+      - name: wiki_page
+        label: Wiki page
+        widget: string
+        required: false
+        hint: The item's page, when it isn't the game slug (e.g. technical_manual for tm_acid).
+      - name: price
+        label: Price
+        widget: number
+      - name: cost
+        label: Cost (the game's internal value)
+        widget: number
+        required: false
+      - name: inventory
+        label: Stock (-1 = unlimited)
+        widget: number
+        required: false
+      - name: variables
+        label: Only when
+        widget: list
+        required: false
+        summary: '{{fields.key}} = {{fields.value}}'
+        fields:
+        - name: key
+          label: Game variable
+          widget: string
+          required: false
+          hint: e.g. daytime
+        - name: value
+          label: Value
+          widget: string
+          required: false
+          hint: e.g. true
+    - name: monsters
+      label: Monsters
+      widget: list
+      required: false
+      summary: '{{fields.slug}} ({{fields.price}})'
+      fields:
+      - name: slug
+        label: Monster (game slug)
+        widget: string
+      - name: level
+        label: Level
+        widget: number
+        required: false
+      - name: price
+        label: Price
+        widget: number
+        required: false
+      - name: cost
+        label: Cost
+        widget: number
+        required: false
+      - name: inventory
+        label: Stock
+        widget: number
+        required: false
+      - name: variables
+        label: Only when
+        widget: list
+        required: false
+        summary: '{{fields.key}} = {{fields.value}}'
+        fields:
+        - name: key
+          label: Game variable
+          widget: string
+          required: false
+          hint: e.g. daytime
+        - name: value
+          label: Value
+          widget: string
+          required: false
+          hint: e.g. true
+    - name: maps
+      label: Maps
+      widget: list
+      required: false
+      hint: Filled in by tools/import_game_tables.py from the maps that use it.
+      summary: '{{fields.name}}'
+      fields:
+      - name: map
+        label: Map file
+        widget: string
+        required: false
+        hint: e.g. spyder_route1
+      - name: name
+        label: Name
+        widget: string
+        required: false
   - name: usage_conditions
     label: Usage conditions
     label_singular: Usage condition

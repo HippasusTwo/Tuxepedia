@@ -1,0 +1,155 @@
+title: Route C
+game_slug: spyder_routec
+game_file: spyder_routec.yaml
+monsters:
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: nudiflot_male
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: nudiflot_female
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: nudimind
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: nudikill
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: manosting
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: tweesher
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 26
+  monster: nostray
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: nudiflot_male
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: nudiflot_female
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: nudimind
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: nudikill
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: manosting
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: tweesher
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 29
+  monster: nostray
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_candy_port
+  name: Candy Port
+- map: spyder_candy_town
+  name: Candy Town
+- map: spyder_dryadsgrove
+  name: Dryad's Grove
+- map: spyder_route1
+  name: Route 1
+- map: spyder_routec
+  name: Route C

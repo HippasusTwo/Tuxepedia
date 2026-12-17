@@ -16,6 +16,7 @@ import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import VariantTable from '../../components/VariantTable.astro';
 import { variantsOf } from '../../lib/variants';
+import { shopUrl } from '../../lib/gameTables';
 
 export async function getStaticPaths() {
   const is = await allItems();
@@ -38,6 +39,9 @@ const altSprites = await filesWhere(it.id, ['Main Sprite', 'Alternative']);
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const variants = await variantsOf(it);
+// Shops (the game's db/economy) that sell this item, or one of its variants.
+const soldAt = (await getCollection('shops')).filter((s) => s.data.items.some((x) => (x.wiki_page ?? x.slug) === it.id))
+  .map((s) => ({ title: s.data.title, href: shopUrl(s.id) }));
 
 ---
 <Base title={d.title} description={d.description ?? undefined} image={mainArt(it) ?? mainSprite(it)}>
@@ -56,6 +60,7 @@ const variants = await variantsOf(it);
       ['Monsters', d.monsters.map((id) => ({ title: monsterTitles.get(id) ?? id, href: monsterTitles.has(id) ? url(`/monsters/${id}/`) : undefined }))],
       ['Target', d.target.join(', ')],
       ['Standard Retail Price', d.cost],
+      ['Sold at', soldAt],
       ['Type', d.type],
       ['Requirements', d.requirements],
       ['Usable In', d.usable_in.join(', ')],

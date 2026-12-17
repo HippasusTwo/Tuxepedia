@@ -1,0 +1,75 @@
+title: Spyder Flower Mantle
+game_slug: spyder_flower_mantle
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 1000
+  slug: cosmic_mantle
+  price: 2000
+  wiki_name: Cosmic Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: earth_mantle
+  price: 2000
+  wiki_name: Earth Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: fire_mantle
+  price: 2000
+  wiki_name: Fire Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: frost_mantle
+  price: 2000
+  wiki_name: Frost Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: heroic_mantle
+  price: 2000
+  wiki_name: Heroic Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: lightning_mantle
+  price: 2000
+  wiki_name: Lightning Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: metal_mantle
+  price: 2000
+  wiki_name: Metal Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: normal_mantle
+  price: 2000
+  wiki_name: Normal Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: shadow_mantle
+  price: 2000
+  wiki_name: Shadow Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: sky_mantle
+  price: 2000
+  wiki_name: Sky Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: venom_mantle
+  price: 2000
+  wiki_name: Venom Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: water_mantle
+  price: 2000
+  wiki_name: Water Mantle
+  wiki_page: element_mantle
+- cost: 1000
+  slug: wood_mantle
+  price: 2000
+  wiki_name: Wood Mantle
+  wiki_page: element_mantle
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_flower_scoop
+  name: Flower Scoop

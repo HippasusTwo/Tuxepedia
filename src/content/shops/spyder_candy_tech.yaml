@@ -1,0 +1,48 @@
+title: Spyder Candy Tech
+game_slug: spyder_candy_tech
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 1000
+  slug: peace_lily
+  price: 2000
+  wiki_name: Peace Lily
+- cost: 1000
+  slug: lucky_bamboo
+  price: 2000
+  wiki_name: Lucky Bamboo
+- cost: 400
+  inventory: 1
+  slug: tm_frostbite
+  price: 2000
+  wiki_name: 'TM: Frostbite'
+  wiki_page: technical_manual
+- cost: 400
+  inventory: 1
+  slug: tm_supernova
+  price: 2000
+  wiki_name: 'TM: Supernova'
+  wiki_page: technical_manual
+- cost: 400
+  inventory: 1
+  slug: tm_vorpal
+  price: 2000
+  wiki_name: 'TM: Vorpal'
+  wiki_page: technical_manual
+- cost: 400
+  inventory: 1
+  slug: tm_acid
+  price: 2000
+  wiki_name: 'TM: Acid'
+  wiki_page: technical_manual
+monsters:
+- cost: 2000
+  slug: budaye
+  price: 4000
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_candy_scoop
+  name: Candy Scoop
+- map: spyder_test_map
+  name: Cotton Town

@@ -9,7 +9,8 @@
     "export": "python3 tools/export_wiki.py",
     "export:fixtures": "python3 tools/export_wiki.py --fixtures tools/fixtures",
     "import:environments": "python3 tools/import_environments.py",
-    "import:effects": "python3 tools/import_effects.py"
+    "import:effects": "python3 tools/import_effects.py",
+    "import:game-tables": "python3 tools/import_game_tables.py"
   },
   "dependencies": {
     "@fontsource/fredoka": "^5.3.1",

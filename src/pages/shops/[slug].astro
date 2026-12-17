@@ -1,0 +1,49 @@
+---
+// One shop (mods/tuxemon/db/economy/<file>): its maps and what it sells.
+import Base from '../../layouts/Base.astro';
+import { sorted, url } from '../../lib/wiki';
+import { tableLinks } from '../../lib/gameTables';
+import { readWhen, readChance } from '../../lib/readable';
+export async function getStaticPaths() {
+  return (await sorted('shops')).map((s) => ({ params: { slug: s.id }, props: { s } }));
+}
+const { s } = Astro.props;
+const d = s.data;
+const links = await tableLinks();
+const edit = url(`/admin/#/collections/shops/entries/${s.id}`);
+const stock = (n?: number | null) => (n == null || n < 0 ? 'Unlimited' : String(n));
+---
+<Base title={d.title}>
+  <h1>{d.title}</h1>
+  {d.description && <p>{d.description}</p>}
+  <table class="wikitable">
+    <tr><th>Maps</th><td>{d.maps.length ? d.maps.map((m) => m.name).join(', ') : '—'}</td></tr>
+    {d.resale_multiplier != null && <tr><th>Buys back at</th><td>{readChance(d.resale_multiplier)} of the price</td></tr>}
+    <tr><th>Game file</th><td><code>mods/tuxemon/db/economy/{d.game_file}</code></td></tr>
+  </table>
+  {d.items.length > 0 && (
+    <>
+      <h2>Items</h2>
+      <div class="scroll"><table class="wikitable">
+        <thead><tr><th>Item</th><th>Price</th><th>Stock</th><th>When</th></tr></thead>
+        <tbody>{d.items.map((it) => {
+          const l = links.item(it);
+          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}</td><td>{it.price}</td><td>{stock(it.inventory)}</td><td>{readWhen(it.variables) || 'Any time'}</td></tr>;
+        })}</tbody>
+      </table></div>
+    </>
+  )}
+  {d.monsters.length > 0 && (
+    <>
+      <h2>Monsters</h2>
+      <div class="scroll"><table class="wikitable">
+        <thead><tr><th>Monster</th><th>Level</th><th>Price</th><th>Stock</th></tr></thead>
+        <tbody>{d.monsters.map((m) => {
+          const l = links.monster(m.slug);
+          return <tr><td>{l.href ? <a href={l.href}>{l.text}</a> : l.text}</td><td>{m.level}</td><td>{m.price}</td><td>{m.inventory ?? 1}</td></tr>;
+        })}</tbody>
+      </table></div>
+    </>
+  )}
+  <footer class="page-meta muted"><a href={edit}>Edit this page</a></footer>
+</Base>

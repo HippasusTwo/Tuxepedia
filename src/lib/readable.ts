@@ -254,3 +254,29 @@ export function readImmunity(statuses: string[], links: EffectLinks): string[] {
   return statuses.map((s) => (s === 'all' ? line('All conditions', 'immunity_to_status: all', { title: 'Conditions', href: url('/conditions/') })
     : line(a(links.condition(s), cap(s)), `immunity_to_status: ${s}`, undefined)));
 }
+
+// ---- Game tables (tastes, weather, encounters, shops) ----
+
+/** A taste's or weather's modifier, e.g. "Speed ×0.9". */
+export function readModifier(m: Record<string, any>): string {
+  const vals = (m.values ?? []).map((v: string) => (m.attribute === 'stat' ? stat(v) : cap(v)));
+  const what = m.attribute === 'stat' || m.attribute === 'type' ? list(vals, 'and') : `${cap(m.attribute ?? '')} ${list(vals, 'and')}`.trim();
+  return `${what} ${times(m.multiplier ?? 1)}`;
+}
+
+/** When an encounter or a shop's entry applies (its game variables), or '' for always. */
+export function readWhen(vars?: { key: string; value: string }[] | null): string {
+  return (vars ?? []).map(({ key, value }) =>
+    key === 'daytime' ? (value === 'true' ? 'By day' : 'At night')
+      : key === 'stage_of_day' ? cap(value)
+      : `${cap(key)}: ${cap(value)}`).join(', ');
+}
+
+/** A level range, "2–4" (or "5"). */
+export const readLevels = (r: number[] = []) => (r.length > 1 && r[0] !== r[1] ? `${r[0]}–${r[1]}` : String(r[0] ?? ''));
+
+/** A chance, "25%". */
+export const readChance = (x: number) => pct(x);
+
+/** Labels for the game's taste types, temperatures and so on. */
+export const readWord = (s?: string | null) => (s ? cap(s) : '');

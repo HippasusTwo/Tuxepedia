@@ -1,0 +1,18 @@
+---
+// The game's wild encounters (mods/tuxemon/db/encounter): which monsters appear where.
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted } from '../../lib/wiki';
+import { tableLinks, encounterUrl } from '../../lib/gameTables';
+const [es, links] = await Promise.all([sorted('encounters'), tableLinks()]);
+const monsters = (e: (typeof es)[number]) => [...new Set([...e.data.monsters, ...(e.data.horde?.monsters ?? [])].map((m) => links.monster(m.monster).text))];
+---
+<SimpleList title="Wild encounters" columns={['Encounter', 'Maps', 'Monsters']}
+  rows={es.map((e) => ({
+    id: e.id,
+    q: `${e.data.title} ${e.data.maps.map((m) => m.name).join(' ')} ${monsters(e).join(' ')}`,
+    cells: [
+      { text: e.data.title, href: encounterUrl(e.id) },
+      { text: e.data.maps.map((m) => m.name).join(', '), small: true },
+      { text: monsters(e).join(', '), small: true },
+    ],
+  }))} />

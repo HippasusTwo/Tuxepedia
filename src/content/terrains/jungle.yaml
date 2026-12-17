@@ -1,0 +1,5 @@
+title: Jungle
+game_slug: jungle
+game_file: terrains.yaml
+modifiers: []
+name: terrain_jungle

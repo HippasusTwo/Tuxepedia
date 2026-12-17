@@ -1,0 +1,53 @@
+title: Spyder Omnichannel
+game_slug: spyder_omnichannel
+game_file: spyder_omnichannel.yaml
+monsters:
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 30
+  - 31
+  monster: dark_robo
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 30
+  - 31
+  monster: xeon_2
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 30
+  - 31
+  monster: mk01_proto
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 30
+  - 31
+  monster: mk01_alpha
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 30
+  - 31
+  monster: mk01_beta
+  variables: []
+maps:
+- map: spyder_omnichannel1
+  name: Omnichannel1
+- map: spyder_omnichannel2
+  name: Omnichannel2
+- map: spyder_omnichannel3
+  name: Omnichannel3
+- map: spyder_omnichannel4
+  name: Omnichannel4

@@ -1,0 +1,11 @@
+title: Savory
+game_slug: savory
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 1.05
+  values:
+  - hp
+name: taste_savory
+rarity_score: 0.4
+taste_type: warm

@@ -1,0 +1,7 @@
+title: Sunny
+game_slug: sunny
+game_file: weathers.yaml
+name: weather_sunny
+temperature: warm
+wind: calm
+modifiers: []

@@ -1,0 +1,49 @@
+title: Spyder Candy Scoop
+game_slug: spyder_candy_scoop
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 250
+  slug: mega_potion
+  price: 500
+  wiki_name: Mega Potion
+- cost: 500
+  slug: imperial_potion
+  price: 1000
+  wiki_name: Imperial Potion
+- cost: 500
+  slug: revive
+  price: 1000
+  wiki_name: Revive
+- cost: 750
+  slug: cureall
+  price: 1500
+  wiki_name: Cureall
+- cost: 300
+  slug: tuxeball_majestic
+  price: 600
+  wiki_name: Majestic Tuxeball
+  wiki_page: majestic_tuxeball
+- cost: 150
+  slug: tuxeball_diurnal
+  price: 300
+  variables:
+  - key: daytime
+    value: 'true'
+  wiki_name: Diurnal Tuxeball
+  wiki_page: diurnal_tuxeball
+- cost: 150
+  slug: tuxeball_nocturnal
+  price: 300
+  variables:
+  - key: daytime
+    value: 'false'
+  wiki_name: Nocturnal Tuxeball
+  wiki_page: nocturnal_tuxeball
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_candy_scoop
+  name: Candy Scoop
+- map: spyder_test_map
+  name: Cotton Town

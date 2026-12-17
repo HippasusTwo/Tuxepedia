@@ -1,0 +1,51 @@
+title: Example Horde Encounter
+game_slug: example-horde-encounter
+game_file: example_horde.yaml
+encounter_type: horde
+horde:
+  monsters:
+  - monster: pairagrin
+    encounter_rate: 0.5
+    held_items:
+    - item_slug: potion
+      probability: 0.4
+    level_range:
+    - 2
+    - 4
+    variables:
+    - key: stage_of_day
+      value: night
+    exp_req_mod: 1.0
+  - monster: nut
+    encounter_rate: 0.3
+    held_items:
+    - item_slug: potion
+      probability: 0.2
+    level_range:
+    - 3
+    - 5
+    variables:
+    - key: stage_of_day
+      value: night
+    exp_req_mod: 1.5
+  - monster: rockitten
+    encounter_rate: 0.2
+    held_items:
+    - item_slug: potion
+      probability: 0.1
+    level_range:
+    - 5
+    - 7
+    variables:
+    - key: stage_of_day
+      value: night
+    exp_req_mod: 2.0
+  horde_level_range:
+  - 3
+  - 6
+  horde_exp_mod: 1.3
+scaling_zone: false
+scale_offset_range: null
+scale_multiplier: 1.0
+override_level_range: false
+maps: []

@@ -1,0 +1,5 @@
+title: Mountains
+game_slug: mountains
+game_file: terrains.yaml
+modifiers: []
+name: terrain_mountains

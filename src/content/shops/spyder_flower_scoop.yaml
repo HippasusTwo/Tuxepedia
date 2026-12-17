@@ -1,0 +1,60 @@
+title: Spyder Flower Scoop
+game_slug: spyder_flower_scoop
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 50
+  slug: repellent
+  price: 100
+  wiki_name: Repellent
+- cost: 500
+  slug: revive
+  price: 1000
+  wiki_name: Revive
+- cost: 150
+  slug: super_potion
+  price: 300
+  wiki_name: Super Potion
+- cost: 150
+  slug: tuxeball_lavish
+  price: 300
+  wiki_name: Lavish Tuxeball
+  wiki_page: lavish_tuxeball
+- cost: 300
+  slug: tuxeball_majestic
+  price: 600
+  wiki_name: Majestic Tuxeball
+  wiki_page: majestic_tuxeball
+- cost: 200
+  slug: restoration
+  price: 400
+  wiki_name: Restoration
+- cost: 750
+  slug: cureall
+  price: 1500
+  wiki_name: Cureall
+- cost: 300
+  slug: escape_key
+  price: 600
+  wiki_name: Escape Key
+- cost: 150
+  slug: tuxeball_diurnal
+  price: 300
+  variables:
+  - key: daytime
+    value: 'true'
+  wiki_name: Diurnal Tuxeball
+  wiki_page: diurnal_tuxeball
+- cost: 150
+  slug: tuxeball_nocturnal
+  price: 300
+  variables:
+  - key: daytime
+    value: 'false'
+  wiki_name: Nocturnal Tuxeball
+  wiki_page: nocturnal_tuxeball
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_flower_scoop
+  name: Flower Scoop

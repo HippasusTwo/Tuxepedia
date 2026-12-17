@@ -15,6 +15,8 @@ import {
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
+import { encounterUrl } from '../../lib/gameTables';
+import { readLevels, readWhen } from '../../lib/readable';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { tagHref } from '../../lib/url';
 import { formsOf, evolvedForm, evolutionAppliesTo, type NamedForm } from '../../lib/forms';
@@ -48,6 +50,13 @@ const relatedItems = (await getCollection('items')).filter((it) => it.data.monst
   .map((it) => ({ title: it.data.title, href: url(`/items/${it.id}/`), icon: mainSprite(it) }));
 
 // Infobox values link where the wiki links them.
+// Wild encounters (the game's db/encounter) this monster is in, with its levels there.
+// Only those a map uses: the game's example files aren't played.
+const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.length).flatMap((e) => {
+  const here = [...e.data.monsters, ...(e.data.horde?.monsters ?? [])].filter((x) => x.monster === m.id);
+  const levels = [...new Set(here.map((x) => `level ${readLevels(x.level_range)}${readWhen(x.variables) ? ` ${readWhen(x.variables).toLowerCase()}` : ''}`))];
+  return here.length ? [{ title: `${e.data.title} (${levels.join(', ')})`, href: encounterUrl(e.id) }] : [];
+});
 const valuePage = (v: string) => url(`/monsters/values/${slugify(v)}/`);
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
 // Types and elements show their icon, as in the game.
@@ -202,6 +211,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Evolution Stage', links(d.stages, valuePage)],
     ['Tags', links([...new Set([...d.tags, 'Universal'])], tagHref)],
     ['Items', relatedItems],
+    ['Wild encounters', encounters],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

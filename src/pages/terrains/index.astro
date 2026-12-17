@@ -1,0 +1,18 @@
+---
+// The game's terrains (mods/tuxemon/db/terrain). Rows are anchored by id (/terrains/#swamp).
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted, url, allMonsters } from '../../lib/wiki';
+import { readModifier } from '../../lib/readable';
+const [ts, ms] = await Promise.all([sorted('terrains'), allMonsters()]);
+const count = (title: string) => ms.filter((m) => m.data.terrains.includes(title)).length;
+---
+<SimpleList title="Terrains" columns={['Terrain', 'Monsters', 'Effect']}
+  rows={ts.map((t) => ({
+    id: t.id,
+    q: t.data.title,
+    cells: [
+      { text: t.data.title },
+      { text: String(count(t.data.title)), href: count(t.data.title) ? url(`/monsters/?terrains=${encodeURIComponent(t.data.title)}`) : undefined },
+      { text: t.data.modifiers.map(readModifier).join(', ') },
+    ],
+  }))} />

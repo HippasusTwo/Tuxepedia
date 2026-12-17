@@ -1,0 +1,11 @@
+title: Salty
+game_slug: salty
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 1.1
+  values:
+  - melee
+name: taste_salty
+rarity_score: 1.0
+taste_type: warm

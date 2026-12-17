@@ -1,0 +1,7 @@
+title: Freezing
+game_slug: freezing
+game_file: weathers.yaml
+name: weather_freezing
+temperature: freezing
+wind: breezy
+modifiers: []

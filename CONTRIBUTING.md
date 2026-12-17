@@ -70,6 +70,10 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   the condition's page. A description already on a page is left alone, so correct it there.
   It also makes a page under Usage conditions for each of the game's condition types that
   techniques or items use (the rules in their "Usable only if").
+- Tastes, terrains, weather, flairs, wild encounters and shops are the game's own tables, one
+  file per entry with the game's fields as the game has them. To bring in the game's, run
+  `npm run import:game-tables -- path/to/tuxemon` (add `--dry-run` first). It keeps each entry's
+  title and notes, and lists the maps that use each encounter and shop.
 - Don't edit the `contributors` field: it records who worked on the page on the old wiki.
 - Text exported from the wiki still contains wiki links such as
   `<a href="Nudiflot_♀" class="wikilink">` and category tags such as

@@ -1,0 +1,7 @@
+title: Foggy
+game_slug: foggy
+game_file: weathers.yaml
+name: weather_foggy
+temperature: cold
+wind: calm
+modifiers: []

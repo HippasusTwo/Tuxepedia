@@ -1,0 +1,11 @@
+title: Dry
+game_slug: dry
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 0.9
+  values:
+  - dodge
+name: taste_dry
+rarity_score: 1.0
+taste_type: cold

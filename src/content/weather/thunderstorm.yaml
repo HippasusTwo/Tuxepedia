@@ -1,0 +1,7 @@
+title: Thunderstorm
+game_slug: thunderstorm
+game_file: weathers.yaml
+name: weather_thunderstorm
+temperature: warm
+wind: stormy
+modifiers: []

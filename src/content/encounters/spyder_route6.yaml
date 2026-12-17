@@ -1,0 +1,67 @@
+title: Route 6
+game_slug: spyder_route6
+game_file: spyder_route6.yaml
+monsters:
+- encounter_rate: 10
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 19
+  - 20
+  monster: dandicub
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 21
+  - 23
+  monster: dandylion
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 10
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 19
+  - 22
+  monster: capiti
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 10
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 20
+  - 24
+  monster: dandicub
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 22
+  - 24
+  monster: dandylion
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 10
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 20
+  - 24
+  monster: capiti
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_route6
+  name: Route 6

@@ -1,0 +1,7 @@
+title: Windy
+game_slug: windy
+game_file: weathers.yaml
+name: weather_windy
+temperature: mild
+wind: windy
+modifiers: []

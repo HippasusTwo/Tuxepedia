@@ -1,0 +1,75 @@
+title: Spyder Timber Berry
+game_slug: spyder_timber_berry
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 450
+  slug: cosmic_berry
+  price: 900
+  wiki_name: Cosmic Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: earth_berry
+  price: 900
+  wiki_name: Earth Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: fire_berry
+  price: 900
+  wiki_name: Fire Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: frost_berry
+  price: 900
+  wiki_name: Frost Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: heroic_berry
+  price: 900
+  wiki_name: Heroic Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: lightning_berry
+  price: 900
+  wiki_name: Lightning Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: metal_berry
+  price: 900
+  wiki_name: Metal Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: normal_berry
+  price: 900
+  wiki_name: Normal Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: shadow_berry
+  price: 900
+  wiki_name: Shadow Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: sky_berry
+  price: 900
+  wiki_name: Sky Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: venom_berry
+  price: 900
+  wiki_name: Venom Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: water_berry
+  price: 900
+  wiki_name: Water Berry
+  wiki_page: element_berry
+- cost: 450
+  slug: wood_berry
+  price: 900
+  wiki_name: Wood Berry
+  wiki_page: element_berry
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_timber_scoop
+  name: Timber Scoop

@@ -1,0 +1,22 @@
+title: Spyder Flower Tech
+game_slug: spyder_flower_tech
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 1000
+  slug: flintstone
+  price: 2000
+  wiki_name: Flintstone
+- cost: 1000
+  slug: thunderstone
+  price: 2000
+  wiki_name: Thunderstone
+monsters:
+- cost: 2000
+  slug: grintot
+  price: 4000
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_flower_scoop
+  name: Flower Scoop

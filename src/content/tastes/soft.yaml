@@ -1,0 +1,11 @@
+title: Soft
+game_slug: soft
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 0.9
+  values:
+  - armour
+name: taste_soft
+rarity_score: 1.0
+taste_type: cold

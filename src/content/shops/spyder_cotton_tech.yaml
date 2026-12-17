@@ -1,0 +1,38 @@
+title: Spyder Cotton Tech
+game_slug: spyder_cotton_tech
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 400
+  slug: miaow_milk
+  price: 2000
+  wiki_name: Miaow Milk
+- cost: 400
+  slug: pyramidion
+  price: 2000
+  wiki_name: Pyramidion
+- cost: 400
+  slug: ox_stick
+  price: 2000
+  wiki_name: Ox Stick
+- cost: 400
+  inventory: 1
+  slug: tm_avalanche
+  price: 2000
+  wiki_name: 'TM: Avalanche'
+  wiki_page: technical_manual
+- cost: 200
+  inventory: 1
+  slug: tm_blossom
+  price: 1000
+  wiki_name: 'TM: Blossom'
+  wiki_page: technical_manual
+monsters:
+- cost: 2000
+  slug: memnomnom
+  price: 4000
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_cotton_scoop
+  name: Cotton Scoop

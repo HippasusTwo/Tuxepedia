@@ -1,0 +1,5 @@
+title: Coastal
+game_slug: coastal
+game_file: terrains.yaml
+modifiers: []
+name: terrain_coastal

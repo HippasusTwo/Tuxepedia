@@ -1,0 +1,11 @@
+title: Mild
+game_slug: mild
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 0.9
+  values:
+  - speed
+name: taste_mild
+rarity_score: 1.0
+taste_type: cold

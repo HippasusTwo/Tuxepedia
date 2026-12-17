@@ -1,0 +1,11 @@
+title: Bland
+game_slug: bland
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 0.95
+  values:
+  - hp
+name: taste_bland
+rarity_score: 0.4
+taste_type: cold

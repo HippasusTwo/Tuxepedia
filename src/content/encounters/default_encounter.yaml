@@ -1,0 +1,111 @@
+title: Default Encounter
+game_slug: default_encounter
+game_file: default_encounter.yaml
+monsters:
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 2
+  - 4
+  monster: eyenemy
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 2
+  - 4
+  monster: dandicub
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 2
+  - 4
+  monster: cardiling
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 2
+  - 4
+  monster: budaye
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 2
+  - 4
+  monster: cataspike
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 3
+  - 6
+  monster: elofly
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 3
+  - 6
+  monster: aardorn
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 3
+  - 6
+  monster: nut
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 3
+  - 6
+  monster: grimachin
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 3
+  - 6
+  monster: spighter
+  variables: []
+maps:
+- map: citypark
+  name: City Park
+- map: route1
+  name: Route 1
+- map: route1_sanglorian
+  name: Sanglorian Avenue
+- map: route2
+  name: Route 2
+- map: rubberduck_route_01
+  name: Rubberduck Route 01
+- map: taba_town
+  name: Taba
+- map: water_end_of_desert
+  name: Water End Of Desert
+- map: water_lower_village
+  name: Water Lower Village
+- map: water_outskirts
+  name: Water Outskirts
+- map: water_route_grass
+  name: Water Route Grass
+- map: water_route_ice
+  name: Water Route Ice
+- map: water_underwater
+  name: Water Underwater
+- map: water_volcano_path
+  name: Water Volcano Path

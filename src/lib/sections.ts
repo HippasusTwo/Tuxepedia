@@ -33,6 +33,8 @@ export const SECTIONS: Section[] = [
       { key: 'properties', title: 'Properties', links: [
         { title: 'Elements', href: '/types/' },
         { title: 'Body shapes', href: '/body-shapes/' },
+        { title: 'Tastes', href: '/tastes/' },
+        { title: 'Flairs', href: '/flairs/' },
         { title: 'Monster Maths', href: '/pages/monster_maths/', menu: false },
       ] },
       { key: 'groups', title: 'Groups', links: [
@@ -62,7 +64,7 @@ export const SECTIONS: Section[] = [
   {
     key: 'items', title: 'Items', home: '/items/', homeTitle: 'All items',
     subsections: [
-      { key: 'using', title: 'Using and buying items' },
+      { key: 'using', title: 'Using and buying items', links: [{ title: 'Shops', href: '/shops/' }] },
       { key: 'art', title: 'Art', links: [{ title: 'Unused main sprites', href: '/unused/main-sprites/' }] },
     ],
   },
@@ -84,7 +86,7 @@ export const SECTIONS: Section[] = [
       { key: 'settlements', title: 'Towns and cities' },
       { key: 'routes', title: 'Routes and tunnels' },
       { key: 'places', title: 'Buildings and landmarks' },
-      { key: 'environments', title: 'Environments', links: [{ title: 'All environments', href: '/environments/' }, { title: 'Island sheets', href: '/island-sheets/' }] },
+      { key: 'environments', title: 'Environments', links: [{ title: 'All environments', href: '/environments/' }, { title: 'Island sheets', href: '/island-sheets/' }, { title: 'Wild encounters', href: '/encounters/' }, { title: 'Terrains', href: '/terrains/' }, { title: 'Weather', href: '/weather/' }] },
       { key: 'factions', title: 'Factions' },
       { key: 'story', title: 'Story', links: [{ title: 'Characters', href: '/characters/' }] },
     ],
@@ -156,6 +158,12 @@ const LISTS: [prefix: string, section: string, subsection: string, title: string
   ['/items/', 'items', 'browse', 'All items'],
   ['/trainers/', 'trainers', 'browse', 'All trainers'],
   ['/environments/', 'world', 'environments', 'Environments'],
+  ['/encounters/', 'world', 'environments', 'Wild encounters'],
+  ['/terrains/', 'world', 'environments', 'Terrains'],
+  ['/weather/', 'world', 'environments', 'Weather'],
+  ['/shops/', 'items', 'using', 'Shops'],
+  ['/tastes/', 'monsters', 'properties', 'Tastes'],
+  ['/flairs/', 'monsters', 'properties', 'Flairs'],
   ['/island-sheets/', 'world', 'environments', 'Island sheets'],
   ['/characters/', 'world', 'story', 'Characters'],
   ['/types/', 'monsters', 'properties', 'Elements'],

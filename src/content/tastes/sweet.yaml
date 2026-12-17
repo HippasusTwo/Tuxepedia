@@ -1,0 +1,11 @@
+title: Sweet
+game_slug: sweet
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 0.9
+  values:
+  - melee
+name: taste_sweet
+rarity_score: 1.0
+taste_type: cold

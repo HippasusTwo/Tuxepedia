@@ -1,0 +1,91 @@
+title: Lion Mountain
+game_slug: eclipse_lion_mountain
+game_file: eclipse_lion_mountain.yaml
+monsters:
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 55
+  - 65
+  monster: snowrilla
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 65
+  - 75
+  monster: snowrilla
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 55
+  - 65
+  monster: tadcool
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 65
+  - 75
+  monster: bumbulus
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 55
+  - 65
+  monster: chillimp
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 65
+  - 75
+  monster: bumbulus
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 55
+  - 65
+  monster: tux
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 65
+  - 75
+  monster: tux
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: eclipse_lion_mountain_high
+  name: Lion Mountain
+- map: eclipse_lion_mountain_low
+  name: Lion Mountain
+- map: eclipse_lion_mountain_middle
+  name: Lion Mountain

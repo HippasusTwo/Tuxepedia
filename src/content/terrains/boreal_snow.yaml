@@ -1,0 +1,5 @@
+title: Boreal / Snow
+game_slug: boreal_snow
+game_file: terrains.yaml
+modifiers: []
+name: terrain_boreal_snow

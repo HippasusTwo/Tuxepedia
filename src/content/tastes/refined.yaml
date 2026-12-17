@@ -1,0 +1,11 @@
+title: Refined
+game_slug: refined
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 1.1
+  values:
+  - dodge
+name: taste_refined
+rarity_score: 1.0
+taste_type: warm

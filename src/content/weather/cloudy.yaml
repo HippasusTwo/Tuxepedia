@@ -1,0 +1,7 @@
+title: Cloudy
+game_slug: cloudy
+game_file: weathers.yaml
+name: weather_cloudy
+temperature: mild
+wind: breezy
+modifiers: []

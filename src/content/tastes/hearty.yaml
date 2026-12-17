@@ -1,0 +1,11 @@
+title: Hearty
+game_slug: hearty
+game_file: taste.yaml
+modifiers:
+- attribute: stat
+  multiplier: 1.1
+  values:
+  - armour
+name: taste_hearty
+rarity_score: 1.0
+taste_type: warm

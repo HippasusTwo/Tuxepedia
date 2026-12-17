@@ -1,0 +1,39 @@
+title: 37707 Town Missing
+game_slug: 37707_town_missing
+game_file: 37707_town_missing.yaml
+monsters:
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 1
+  - 100
+  monster: f7u1t3ra
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 1
+  - 100
+  monster: d0llf1n
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 1
+  - 100
+  monster: l3gk0
+  variables: []
+- encounter_rate: 0.5
+  exp_req_mod: 1
+  held_items: []
+  level_range:
+  - 13
+  - 37
+  monster: r0ck1tt3n
+  variables: []
+maps:
+- map: 37707_town_missing
+  name: 37707 Town Missing

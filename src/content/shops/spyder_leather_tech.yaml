@@ -1,0 +1,22 @@
+title: Spyder Leather Tech
+game_slug: spyder_leather_tech
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 1000
+  slug: stovepipe
+  price: 2000
+  wiki_name: Stovepipe
+- cost: 1000
+  slug: tectonic_drill
+  price: 2000
+  wiki_name: Tectonic Drill
+monsters:
+- cost: 2000
+  slug: ignibus
+  price: 4000
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_leather_scoop
+  name: Leather Scoop

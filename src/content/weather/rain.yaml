@@ -1,0 +1,7 @@
+title: Rain
+game_slug: rain
+game_file: weathers.yaml
+name: weather_rain
+temperature: mild
+wind: gusty
+modifiers: []

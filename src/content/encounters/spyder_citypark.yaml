@@ -1,0 +1,91 @@
+title: City Park
+game_slug: spyder_citypark
+game_file: spyder_citypark.yaml
+monsters:
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 5
+  - 8
+  monster: cardiling
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 8
+  - 11
+  monster: cardiwing
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 6
+  - 9
+  monster: cataspike
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 5
+  - 8
+  monster: eyenemy
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 8
+  - 12
+  monster: axolightl
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 8
+  - 12
+  monster: tourbidi
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 8
+  - 12
+  monster: squabbit
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 9
+  - 14
+  monster: puparmor
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: classic_route_1
+  name: Classic Route 1
+- map: spyder_citypark
+  name: City Park
+- map: spyder_test_map
+  name: Cotton Town

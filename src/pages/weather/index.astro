@@ -1,0 +1,18 @@
+---
+// The game's weather (mods/tuxemon/db/weather). Rows are anchored by id (/weather/#misty).
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted } from '../../lib/wiki';
+import { readModifier, readWord } from '../../lib/readable';
+const ws = await sorted('weather');
+---
+<SimpleList title="Weather" columns={['Weather', 'Temperature', 'Wind', 'Effect']}
+  rows={ws.map((w) => ({
+    id: w.id,
+    q: w.data.title,
+    cells: [
+      { text: w.data.title },
+      { text: readWord(w.data.temperature) },
+      { text: readWord(w.data.wind) },
+      { text: w.data.modifiers.map(readModifier).join(', ') },
+    ],
+  }))} />

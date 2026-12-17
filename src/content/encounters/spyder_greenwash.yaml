@@ -1,0 +1,57 @@
+title: Spyder Greenwash
+game_slug: spyder_greenwash
+game_file: spyder_greenwash.yaml
+monsters:
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 15
+  - 25
+  monster: cochini
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 15
+  - 25
+  monster: cateye
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 15
+  - 25
+  monster: sclairus
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 20
+  - 25
+  monster: bursa
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 20
+  - 25
+  monster: nut
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_greenwash_greenhouse
+  name: Greenwash Greenhouse

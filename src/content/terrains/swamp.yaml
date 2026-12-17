@@ -1,0 +1,5 @@
+title: Swamp
+game_slug: swamp
+game_file: terrains.yaml
+modifiers: []
+name: terrain_swamp

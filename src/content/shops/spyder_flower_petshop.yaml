@@ -1,0 +1,30 @@
+title: Spyder Flower Petshop
+game_slug: spyder_flower_petshop
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items: []
+monsters:
+- cost: 50
+  slug: squink
+  price: 500
+  level: 10
+- cost: 50
+  slug: potturmeist
+  price: 500
+  level: 10
+- cost: 50
+  slug: fuzzlet
+  price: 500
+  level: 10
+- cost: 50
+  slug: woodoor
+  price: 500
+  level: 10
+- cost: 50
+  slug: ziggurat
+  price: 500
+  level: 10
+resale_multiplier: 0.5
+maps:
+- map: spyder_flower_petshop
+  name: Flower Petshop

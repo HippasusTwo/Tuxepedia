@@ -1,0 +1,7 @@
+title: Snow
+game_slug: snow
+game_file: weathers.yaml
+name: weather_snow
+temperature: cold
+wind: breezy
+modifiers: []

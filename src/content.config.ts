@@ -478,8 +478,58 @@ const files = defineCollection({
   }),
 });
 
+// Game tables (tools/import_game_tables.py): one yaml file per entry of the game's
+// mods/tuxemon/db/<folder>, with the game's fields as the game has them, so they can be written
+// back. game_slug is the game's slug, game_file the file it is in; title and description are
+// the wiki's. Encounters and shops also list the maps that use them.
+const gameTable = (folder: string, fields: Record<string, z.ZodTypeAny>) => defineCollection({
+  loader: glob({ pattern: '*.yaml', base: `./src/content/${folder}`, generateId: ({ entry }) => entry.replace(/\.yaml$/, '') }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().nullish(),
+    game_slug: z.coerce.string(),
+    game_file: z.string().nullish(),
+    ...fields,
+  }).passthrough(),
+});
+const modifiers = z.array(z.record(z.string(), z.any())).default([]);
+const maps = z.array(z.object({ map: z.string(), name: z.string() })).default([]);
+const variables = z.array(z.object({ key: z.string(), value: z.coerce.string() })).nullish();
+const tastes = gameTable('tastes', { name: z.string().nullish(), taste_type: z.string(), rarity_score: z.number(), modifiers });
+const terrains = gameTable('terrains', { name: z.string().nullish(), modifiers });
+const weather = gameTable('weather', { name: z.string().nullish(), temperature: z.string().nullish(), wind: z.string().nullish(), modifiers });
+const flairs = gameTable('flairs', {
+  category: z.string().nullish(), weight: z.number().nullish(), layer: z.number().nullish(), layer_order: z.number().nullish(),
+  x_offset: z.number().nullish(), y_offset: z.number().nullish(), sprite_type: z.array(z.string()).nullish(),
+  sprite_type_override: z.string().nullish(), color: z.any().nullish(),
+});
+const encounterMonster = z.object({
+  monster: z.string(),
+  encounter_rate: z.number(),
+  level_range: z.array(z.number()),
+  held_items: z.array(z.object({ item_slug: z.string(), probability: z.number() })).default([]),
+  variables,
+  exp_req_mod: z.number().nullish(),
+}).passthrough();
+const encounters = gameTable('encounters', {
+  encounter_type: z.string().nullish(),
+  monsters: z.array(encounterMonster).default([]),
+  horde: z.object({ monsters: z.array(encounterMonster).default([]) }).passthrough().nullish(),
+  maps,
+});
+const forSale = z.object({ slug: z.string(), price: z.number(), cost: z.number().nullish(), inventory: z.number().nullish(),
+  level: z.number().nullish(), variables, wiki_name: z.string().nullish(), wiki_page: z.string().nullish() }).passthrough();
+const shops = gameTable('shops', {
+  background: z.string().nullish(),
+  resale_multiplier: z.number().nullish(),
+  items: z.array(forSale).default([]),
+  monsters: z.array(forSale).default([]),
+  maps,
+});
+
 export const collections = {
   monsters, techniques, contributors, conditions, items,
   trainers, characters, types, body_shapes, island_sheets, effects, usage_conditions,
   environments, pages, category_pages, redirects, files,
+  tastes, terrains, weather, flairs, encounters, shops,
 };

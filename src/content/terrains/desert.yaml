@@ -1,0 +1,5 @@
+title: Desert
+game_slug: desert
+game_file: terrains.yaml
+modifiers: []
+name: terrain_desert

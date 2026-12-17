@@ -1,0 +1,7 @@
+title: Hot
+game_slug: hot
+game_file: weathers.yaml
+name: weather_hot
+temperature: hot
+wind: calm
+modifiers: []

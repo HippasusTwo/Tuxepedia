@@ -1,0 +1,69 @@
+title: Spyder Water Late
+game_slug: spyder_water_late
+game_file: spyder_water_late.yaml
+monsters:
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: skwib
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: snaki
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: flisces
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: skwib
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: snaki
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3.5
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 14
+  - 16
+  monster: flisces
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_route6
+  name: Route 6
+- map: spyder_routeb
+  name: Route B

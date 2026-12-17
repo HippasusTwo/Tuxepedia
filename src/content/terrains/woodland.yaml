@@ -1,0 +1,5 @@
+title: Woodland
+game_slug: woodland
+game_file: terrains.yaml
+modifiers: []
+name: terrain_woodland

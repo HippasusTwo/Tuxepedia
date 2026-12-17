@@ -1,0 +1,7 @@
+title: Misty
+game_slug: misty
+game_file: weathers.yaml
+name: weather_misty
+temperature: mild
+wind: calm
+modifiers: []

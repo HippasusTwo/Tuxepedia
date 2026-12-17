@@ -1,0 +1,5 @@
+title: Extraterrestrial
+game_slug: extraterrestrial
+game_file: terrains.yaml
+modifiers: []
+name: terrain_extraterrestrial

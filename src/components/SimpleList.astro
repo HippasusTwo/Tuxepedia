@@ -7,7 +7,7 @@ interface Props {
   title: string;
   intro?: string;
   columns: string[];
-  rows: { cells: Cell[]; q: string; facets?: Record<string, string[]> }[];
+  rows: { cells: Cell[]; q: string; id?: string; facets?: Record<string, string[]> }[];
   filters?: { key: string; label: string; values: string[] }[];
 }
 const { title, intro, columns, rows, filters = [] } = Astro.props;
@@ -32,7 +32,7 @@ const { title, intro, columns, rows, filters = [] } = Astro.props;
       <thead><tr>{columns.map((c) => <th>{c}</th>)}</tr></thead>
       <tbody>
         {rows.map((r) => (
-          <tr data-q={r.q.toLowerCase()} {...Object.fromEntries(Object.entries(r.facets ?? {}).map(([k, v]) => [`data-${k}`, v.join('|')]))}>
+          <tr id={r.id} data-q={r.q.toLowerCase()} {...Object.fromEntries(Object.entries(r.facets ?? {}).map(([k, v]) => [`data-${k}`, v.join('|')]))}>
             {r.cells.map((c) => (
               <td class:list={{ small: c.small }}>
                 {c.img && <img src={c.img} alt="" loading="lazy" />}

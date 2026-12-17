@@ -1,0 +1,20 @@
+---
+// The game's flairs (mods/tuxemon/db/flair): extra pictures drawn on a monster's sprites.
+// Rows are anchored by id (/flairs/#stars).
+import SimpleList from '../../components/SimpleList.astro';
+import { sorted } from '../../lib/wiki';
+import { readWord } from '../../lib/readable';
+const fs = await sorted('flairs');
+---
+<SimpleList title="Flairs" columns={['Flair', 'Category', 'Weight', 'On sprites', 'Layer']}
+  rows={fs.map((f) => ({
+    id: f.id,
+    q: f.data.title,
+    cells: [
+      { text: f.data.title },
+      { text: readWord(f.data.category) },
+      { text: String(f.data.weight ?? '') },
+      { text: f.data.sprite_type?.length ? f.data.sprite_type.map(readWord).join(', ') : 'All' },
+      { text: String(f.data.layer ?? '') },
+    ],
+  }))} />

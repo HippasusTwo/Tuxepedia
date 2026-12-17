@@ -1,0 +1,67 @@
+title: Dryad's Grove
+game_slug: spyder_dryadsgrove
+game_file: spyder_dryadsgrove.yaml
+monsters:
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 28
+  monster: coleorus
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 20
+  - 25
+  monster: tourbidi
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 28
+  monster: shybulb
+  variables:
+  - key: daytime
+    value: 'true'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 28
+  monster: narcileaf
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 3
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 28
+  - 30
+  monster: sapsnap
+  variables:
+  - key: daytime
+    value: 'false'
+- encounter_rate: 1
+  exp_req_mod: 3
+  held_items: []
+  level_range:
+  - 25
+  - 28
+  monster: lambert
+  variables:
+  - key: daytime
+    value: 'false'
+maps:
+- map: spyder_dryadsgrove
+  name: Dryad's Grove

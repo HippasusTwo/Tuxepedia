@@ -1,0 +1,30 @@
+title: Spyder Cotton Scoop
+game_slug: spyder_cotton_scoop
+game_file: spyder_scoops.yaml
+background: gfx/ui/item/item_menu_bg.png
+items:
+- cost: 50
+  slug: repellent
+  price: 100
+  wiki_name: Repellent
+- cost: 50
+  slug: potion
+  price: 100
+  wiki_name: Potion
+- cost: 50
+  slug: tuxeball
+  price: 100
+  wiki_name: Tuxeball
+- cost: 200
+  slug: restoration
+  price: 400
+  wiki_name: Restoration
+- cost: 300
+  slug: escape_key
+  price: 600
+  wiki_name: Escape Key
+monsters: []
+resale_multiplier: 0.5
+maps:
+- map: spyder_cotton_scoop
+  name: Cotton Scoop
