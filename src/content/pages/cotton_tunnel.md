@@ -80,7 +80,4 @@ then, no matter the result
 
 ## Encounters
 
-- Dinoflop (levels 35-40)
-- Metesaur (levels 30-35)
-- Furnursus (levels 30-35)
-- Boltnu (levels 25-35)
+<x-encounters></x-encounters>

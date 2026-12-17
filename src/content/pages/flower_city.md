@@ -89,13 +89,7 @@ If player does not:
 
 - Each for \$500
 
-<!-- -->
-
-- <a href="Ziggurat" class="wikilink" title="Ziggurat">Ziggurat</a> (level 10)
-- <a href="Woodoor" class="wikilink" title="Woodoor">Woodoor</a> (level 10)
-- <a href="Fuzzlet" class="wikilink" title="Fuzzlet">Fuzzlet</a> (level 10)
-- <a href="Potturmeist" class="wikilink" title="Potturmeist">Potturmeist</a> (level 10)
-- <a href="Squink" class="wikilink" title="Squink">Squink</a> (level 10)
+<x-shop id="spyder_flower_petshop"></x-shop>
 
 <a href="Shopkeeper" class="wikilink" title="Shopkeeper">Shopkeeper</a>
 

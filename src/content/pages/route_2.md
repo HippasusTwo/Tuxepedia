@@ -54,11 +54,9 @@ Signs c:
 
 ## Encounters
 
-- <a href="Cardiling" class="wikilink" title="Cardiling">Cardiling</a>
-- <a href="Aardorn" class="wikilink" title="Aardorn">Aardorn</a>
-- <a href="Cataspike" class="wikilink" title="Cataspike">Cataspike</a>
-- <a href="Eyenemy" class="wikilink" title="Eyenemy">Eyenemy</a> (first appearance)
-- <a href="Axolightl" class="wikilink" title="Axolightl">Axolightl</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Eyenemy" class="wikilink" title="Eyenemy">Eyenemy</a>, <a href="Axolightl" class="wikilink" title="Axolightl">Axolightl</a>
 
 ## Characters
 

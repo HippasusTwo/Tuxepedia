@@ -66,11 +66,9 @@ When you leave, the blockade of <a href="Route_6" class="wikilink" title="Route 
 
 ### Encounters
 
-- <a href="Cochini" class="wikilink" title="Cochini">Cochini</a> (first appearance)
-- <a href="Cateye" class="wikilink" title="Cateye">Cateye</a> (first appearance)
-- <a href="Sclairus" class="wikilink" title="Sclairus">Sclairus</a> (first appearance)
-- <a href="Bursa" class="wikilink" title="Bursa">Bursa</a> (first appearance)
-- <a href="Nut" class="wikilink" title="Nut">Nut</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Cochini" class="wikilink" title="Cochini">Cochini</a>, <a href="Cateye" class="wikilink" title="Cateye">Cateye</a>, <a href="Sclairus" class="wikilink" title="Sclairus">Sclairus</a>, <a href="Bursa" class="wikilink" title="Bursa">Bursa</a>, <a href="Nut" class="wikilink" title="Nut">Nut</a>
 
 ## Ground Floor
 

@@ -273,14 +273,7 @@ Two tuxemon are battling, with their trainers also in the ring.
 
 Stock:
 
-- <a href="Repellent" class="wikilink" title="Repellent">Repellent</a> — \$100
-- <a href="Potion" class="wikilink" title="Potion">Potion</a> — \$100
-- <a href="Super_Potion" class="wikilink" title="Super Potion">Super Potion</a> — \$300
-- <a href="Tuxeball" class="wikilink" title="Tuxeball">Tuxeball</a> — \$300
-- <a href="Lavish_Tuxeball" class="wikilink" title="Lavish Tuxeball">Lavish Tuxeball</a> — \$300
-- <a href="Restoration" class="wikilink" title="Restoration">Restoration</a> — \$400
-- <a href="Escape_Key" class="wikilink" title="Escape Key">Escape Key</a> — \$600
-- <a href="Revive" class="wikilink" title="Revive">Revive</a> — \$1,000
+<x-shop id="spyder_leather_scoop"></x-shop>
 
 Tech counter:
 

@@ -30,11 +30,9 @@ game_maps:
 
 ## Encounters
 
-- <a href="Foofle" class="wikilink" title="Foofle">Foofle</a> (first appearance)
-- <a href="Vamporm" class="wikilink" title="Vamporm">Vamporm</a>
-- <a href="Dracune" class="wikilink" title="Dracune">Dracune</a>
-- <a href="Anoleaf" class="wikilink" title="Anoleaf">Anoleaf</a>
-- <a href="Gectile" class="wikilink" title="Gectile">Gectile</a>
+<x-encounters></x-encounters>
+
+First appearance: <a href="Foofle" class="wikilink" title="Foofle">Foofle</a>
 
 ## Trainers
 

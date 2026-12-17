@@ -31,10 +31,9 @@ c\. <a href="Tea" class="wikilink" title="Tea">Tea</a>
 
 ## Encounters
 
-- <a href="Elofly" class="wikilink" title="Elofly">Elofly</a>
-- <a href="Caper" class="wikilink" title="Caper">Caper</a> (first appearance)
-- <a href="Trapsnap" class="wikilink" title="Trapsnap">Trapsnap</a> (first appearance)
-- <a href="Katapill" class="wikilink" title="Katapill">Katapill</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Caper" class="wikilink" title="Caper">Caper</a>, <a href="Trapsnap" class="wikilink" title="Trapsnap">Trapsnap</a>, <a href="Katapill" class="wikilink" title="Katapill">Katapill</a>
 
 ## Trainers
 

@@ -25,10 +25,9 @@ game_maps:
 
 ## Encounters
 
-- <a href="Agnite" class="wikilink" title="Agnite">Agnite</a> (first appearance)
-- <a href="Agnigon" class="wikilink" title="Agnigon">Agnigon</a> (first appearance)
-- <a href="Embra" class="wikilink" title="Embra">Embra</a> (first appearance)
-- <a href="Ruption" class="wikilink" title="Ruption">Ruption</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Agnite" class="wikilink" title="Agnite">Agnite</a>, <a href="Agnidon" class="wikilink" title="Agnidon">Agnidon</a>, <a href="Embra" class="wikilink" title="Embra">Embra</a>, <a href="Ruption" class="wikilink" title="Ruption">Ruption</a>
 
 ## Events
 

@@ -37,16 +37,6 @@ Sign a:
 
 ## Encounters
 
-- <a href="Cardiling" class="wikilink" title="Cardiling">Cardiling</a> (first appearance)
-- <a href="Aardorn" class="wikilink" title="Aardorn">Aardorn</a> (first appearance)
-- <a href="Cataspike" class="wikilink" title="Cataspike">Cataspike</a> (first appearance)
+<x-encounters></x-encounters>
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Nudiflot_M" class="wikilink" title="Nudiflot M">Nudiflot M</a>
-- <a href="Nudiflot_F" class="wikilink" title="Nudiflot F">Nudiflot F</a>
-- <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind</a>
-- <a href="Nudikill" class="wikilink" title="Nudikill">Nudikill</a>
-- <a href="Nostray" class="wikilink" title="Nostray">Nostray</a>
-- <a href="Manosting" class="wikilink" title="Manosting">Manosting</a>
-- <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>
+First appearance: <a href="Aardorn" class="wikilink" title="Aardorn">Aardorn</a>, <a href="Cardiling" class="wikilink" title="Cardiling">Cardiling</a>, <a href="Cataspike" class="wikilink" title="Cataspike">Cataspike</a>

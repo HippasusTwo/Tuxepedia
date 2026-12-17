@@ -109,19 +109,6 @@ if N
 
 ## Encounters
 
-- <a href="Coleorus" class="wikilink" title="Coleorus">Coleorus</a> (first appearance)
-- <a href="Tourbidi" class="wikilink" title="Tourbidi">Tourbidi</a>
-- <a href="Shybulb" class="wikilink" title="Shybulb">Shybulb</a>
-- <a href="Narcileaf" class="wikilink" title="Narcileaf">Narcileaf</a>
-- <a href="Sapsnap" class="wikilink" title="Sapsnap">Sapsnap</a>
-- <a href="Lambert" class="wikilink" title="Lambert">Lambert</a> (first appearance)
+<x-encounters></x-encounters>
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Nudiflot_M" class="wikilink" title="Nudiflot M">Nudiflot M</a>
-- <a href="Nudiflot_F" class="wikilink" title="Nudiflot F">Nudiflot F</a>
-- <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind</a>
-- <a href="Nudikill" class="wikilink" title="Nudikill">Nudikill</a>
-- <a href="Nostray" class="wikilink" title="Nostray">Nostray</a>
-- <a href="Manosting" class="wikilink" title="Manosting">Manosting</a>
-- <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>
+First appearance: <a href="Coleorus" class="wikilink" title="Coleorus">Coleorus</a>, <a href="Lambert" class="wikilink" title="Lambert">Lambert</a>

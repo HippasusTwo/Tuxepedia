@@ -80,21 +80,9 @@ When you defeat the <a href="Shaft_Boss" class="wikilink" title="Shaft Boss">Sha
 
 ## Encounters
 
-### Grass
+<x-encounters></x-encounters>
 
-- <a href="Elofly" class="wikilink" title="Elofly">Elofly</a> (first appearance)
-- <a href="Shybulb" class="wikilink" title="Shybulb">Shybulb</a> (first appearance)
-- <a href="Cardiling" class="wikilink" title="Cardiling">Cardiling</a>
-- <a href="Squabbit" class="wikilink" title="Squabbit">Squabbit</a>
-
-### Sand
-
-- <a href="Pawsand" class="wikilink" title="Pawsand">Pawsand</a> (first appearance)
-- <a href="Seirein" class="wikilink" title="Seirein">Seirein</a> (first appearance)
-- <a href="Tumblequill" class="wikilink" title="Tumblequill">Tumblequill</a> (first appearance)
-- <a href="Baoby" class="wikilink" title="Baoby">Baoby</a> (first appearance, night)
-- <a href="Imbrickcile" class="wikilink" title="Imbrickcile">Imbrickcile</a> (first appearance, night)
-- <a href="Selket" class="wikilink" title="Selket">Selket</a> (first appearance, night)
+First appearance: <a href="Elofly" class="wikilink" title="Elofly">Elofly</a>, <a href="Shybulb" class="wikilink" title="Shybulb">Shybulb</a>, <a href="Pawsand" class="wikilink" title="Pawsand">Pawsand</a>, <a href="Seirein" class="wikilink" title="Seirein">Seirein</a>, <a href="Tumblequill" class="wikilink" title="Tumblequill">Tumblequill</a>, <a href="Baoby" class="wikilink" title="Baoby">Baoby</a>, <a href="Imbrickcile" class="wikilink" title="Imbrickcile">Imbrickcile</a>, <a href="Selket" class="wikilink" title="Selket">Selket</a>
 
 ## Characters
 

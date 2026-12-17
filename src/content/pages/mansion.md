@@ -146,10 +146,9 @@ If you speak to her again:
 
 ## Encounters
 
-- <a href="Cairfrey" class="wikilink" title="Cairfrey">Cairfrey</a> (first appearance)
-- <a href="Polyrock" class="wikilink" title="Polyrock">Polyrock</a> (first appearance)
-- <a href="Djinnbo" class="wikilink" title="Djinnbo">Djinnbo</a> (first appearance)
-- <a href="Pigabyte" class="wikilink" title="Pigabyte">Pigabyte</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Cairfrey" class="wikilink" title="Cairfrey">Cairfrey</a>, <a href="Polyrock" class="wikilink" title="Polyrock">Polyrock</a>, <a href="Djinnbo" class="wikilink" title="Djinnbo">Djinnbo</a>, <a href="Pigabyte" class="wikilink" title="Pigabyte">Pigabyte</a>
 
 # Mansion: Top
 

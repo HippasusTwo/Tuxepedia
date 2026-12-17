@@ -76,14 +76,9 @@ G. <a href="Picnicker" class="wikilink" title="Picnicker">Picnicker</a> Edith
 
 ### Encounters
 
-- <a href="Cardiling" class="wikilink" title="Cardiling">Cardiling</a>
-- <a href="Cardiwing" class="wikilink" title="Cardiwing">Cardiwing</a>
-- <a href="Cataspike" class="wikilink" title="Cataspike">Cataspike</a>
-- <a href="Puparmor" class="wikilink" title="Puparmor">Puparmor</a>
-- <a href="Eyenemy" class="wikilink" title="Eyenemy">Eyenemy</a>
-- <a href="Axolightl" class="wikilink" title="Axolightl">Axolightl</a>
-- <a href="Squabbit" class="wikilink" title="Squabbit">Squabbit</a> (first appearance)
-- <a href="Tourbidi" class="wikilink" title="Tourbidi">Tourbidi</a> (first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Squabbit" class="wikilink" title="Squabbit">Squabbit</a>, <a href="Tourbidi" class="wikilink" title="Tourbidi">Tourbidi</a>
 
 ### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
 

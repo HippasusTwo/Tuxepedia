@@ -25,15 +25,9 @@ game_maps:
 
 ## Encounters
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
+<x-encounters></x-encounters>
 
-- <a href="Nudiflot_M" class="wikilink" title="Nudiflot M">Nudiflot M</a>
-- <a href="Nudiflot_F" class="wikilink" title="Nudiflot F">Nudiflot F</a>
-- <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind</a> (first appearance)
-- <a href="Nudikill" class="wikilink" title="Nudikill">Nudikill</a> (first appearance)
-- <a href="Nostray" class="wikilink" title="Nostray">Nostray</a>
-- <a href="Manosting" class="wikilink" title="Manosting">Manosting</a> (first appearance)
-- <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a> (first appearance)
+First appearance: <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind</a>, <a href="Nudikill" class="wikilink" title="Nudikill">Nudikill</a>, <a href="Manosting" class="wikilink" title="Manosting">Manosting</a>, <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>
 
 ## Trainers
 

@@ -105,11 +105,9 @@ c\. <a href="Tea" class="wikilink" title="Tea">Tea</a>
 
 ## Encounters
 
-- <a href="Shybulb" class="wikilink" title="Shybulb">Shybulb</a>
-- <a href="Katapill" class="wikilink" title="Katapill">Katapill</a>
-- <a href="Vamporm" class="wikilink" title="Vamporm">Vamporm</a> (first appearance)
-- <a href="Anoleaf" class="wikilink" title="Anoleaf">Anoleaf</a> (first appearance)
-- <a href="Wolffsky" class="wikilink" title="Wolffsky">Wolffsky</a> (night, first appearance)
+<x-encounters></x-encounters>
+
+First appearance: <a href="Vamporm" class="wikilink" title="Vamporm">Vamporm</a>, <a href="Anoleaf" class="wikilink" title="Anoleaf">Anoleaf</a>, <a href="Wolffsky" class="wikilink" title="Wolffsky">Wolffsky</a>
 
 ## <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
 

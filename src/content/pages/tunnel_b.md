@@ -12,6 +12,7 @@ wiki_title: Tunnel B
 game_maps:
 - spyder_tunnel
 - spyder_tunnel_below
+- spyder_routeb
 ---
 
 <span class="thumb"><img src="/files/Tunnel%20Route%20B.png" alt="" title="Tunnel_Route_B.png" width="300" /></span> <span class="thumb"><img src="/files/Tunnel%20Route%20B%20-%20Below.png" alt="" title="Tunnel_Route_B_-_Below.png" width="300" /></span> Slogan: The dark expanse - watch your step!
@@ -37,20 +38,9 @@ At first the way is blocked by a <a href="Sludgehog" class="wikilink" title="Slu
 
 ## Encounters
 
-- <a href="Toufigel" class="wikilink" title="Toufigel">Toufigel</a> (first appearance)
-- <a href="Pipis" class="wikilink" title="Pipis">Pipis</a> (first appearance)
-- <a href="Strella" class="wikilink" title="Strella">Strella</a> (first appearance)
-- <a href="Noctula" class="wikilink" title="Noctula">Noctula</a> (first appearance)
-- <a href="Noctalo" class="wikilink" title="Noctalo">Noctalo</a> (first appearance)
-- <a href="Cairfrey" class="wikilink" title="Cairfrey">Cairfrey</a>
-- <a href="Possessun" class="wikilink" title="Possessun">Possessun</a>
-- <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> (first appearance)
+<x-encounters></x-encounters>
 
-### <a href="Fishing" class="wikilink" title="Fishing">Fishing</a>/Surfing
-
-- <a href="Skwib" class="wikilink" title="Skwib">Skwib</a>
-- <a href="Snaki" class="wikilink" title="Snaki">Snaki</a>
-- <a href="Flisces" class="wikilink" title="Flisces">Flisces</a>
+First appearance: <a href="Toufigel" class="wikilink" title="Toufigel">Toufigel</a>, <a href="Pipis" class="wikilink" title="Pipis">Pipis</a>, <a href="Strella" class="wikilink" title="Strella">Strella</a>, <a href="Noctula" class="wikilink" title="Noctula">Noctula</a>, <a href="Noctalo" class="wikilink" title="Noctalo">Noctalo</a>, <a href="Rockat" class="wikilink" title="Rockat">Rockat</a>
 
 ## Trainers
 
