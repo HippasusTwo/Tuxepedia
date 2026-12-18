@@ -1,9 +1,12 @@
 file: /files/Sleeping-small.png
+illustrates:
+  conditions:
+  - nodding_off
 kinds:
 - Main Sprite
 sizes:
 - 9px
-status: main
+status: alternative
 credits:
 - Sanglorian
 - OwlishMedia
@@ -12,8 +15,6 @@ description: '## Summary
 
 
   Adapted from [CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
-other_categories:
-- Dozing
 mime: image/png
 bytes: 158
 width: 9

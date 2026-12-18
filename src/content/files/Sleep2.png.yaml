@@ -1,4 +1,7 @@
 file: /files/Sleep2.png
+illustrates:
+  conditions:
+  - nodding_off
 kinds:
 - Main Sprite
 sizes:
@@ -7,8 +10,6 @@ status: alternative
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0
-other_categories:
-- Dozing
 mime: image/png
 bytes: 157
 width: 16
