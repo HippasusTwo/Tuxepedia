@@ -19,10 +19,13 @@ export const UNUSED_KINDS: UnusedKind[] = [
     intro: 'Main sprites that no item or other page uses yet.' },
   { slug: 'technique-animations', kind: 'Technique Animation', title: 'Unused technique animations', section: 'techniques',
     intro: 'Technique animations that no technique page uses yet.' },
+  { slug: 'sound-effects', kind: 'Call', title: 'Unused sound effects', section: 'techniques',
+    intro: 'Sound effects that no technique or monster page uses yet.' },
 ];
 
-/** Kinds with a page of their own, which "Files to sort" leaves out. */
-export const HOMED_KINDS = new Set(UNUSED_KINDS.map((k) => k.kind));
+/** Kinds with a page of their own, which "Files to sort" leaves out: the unused lists above,
+ *  and tilesheets, all of which are on the Tilesheets page. */
+export const HOMED_KINDS = new Set([...UNUSED_KINDS.map((k) => k.kind), 'Tilesheet']);
 
 /** Files of one kind that nothing uses. */
 export async function unusedOfKind(k: UnusedKind): Promise<FileInfo[]> {

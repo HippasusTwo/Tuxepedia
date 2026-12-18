@@ -24,11 +24,15 @@ const isAudio = (n: string) => /\.(ogg|wav|mp3|flac)$/i.test(n);
     ) : format === 'tiles' ? (
       <div class="tiles">
         {files.map((f) => (
-          <a class="tile" href={f.page} title={f.name}>
-            {isImg(f.name) ? <img class="px" src={f.src} alt={f.name} loading="lazy" />
-              : isAudio(f.name) ? <audio controls preload="none" src={f.src}></audio> : null}
-            <span>{f.name}</span>
-          </a>
+          isAudio(f.name) ? (
+            // A player inside a link would follow the link when played, so only the name links.
+            <div class="tile sound"><audio controls preload="none" src={f.src}></audio><a href={f.page}><span>{f.name}</span></a></div>
+          ) : (
+            <a class="tile" href={f.page} title={f.name}>
+              {isImg(f.name) && <img class="px" src={f.src} alt={f.name} loading="lazy" />}
+              <span>{f.name}</span>
+            </a>
+          )
         ))}
       </div>
     ) : (
@@ -46,6 +50,8 @@ const isAudio = (n: string) => /\.(ogg|wav|mp3|flac)$/i.test(n);
   .tile { flex:0 0 8rem; min-height:8rem; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; gap:.3rem;
     padding:.5rem; background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; }
   .tile img { margin:auto 0; max-width:100%; }
+  .tile.sound { flex-basis:16rem; min-height:0; }
+  .tile.sound audio { width:100%; }
   .tile span { font-size:.72rem; text-align:center; word-break:break-word; }
   .list { list-style:none; padding:0; }
   .list li { display:flex; gap:.5rem; align-items:center; margin:.2rem 0; font-size:.9rem; }

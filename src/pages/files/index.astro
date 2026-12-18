@@ -8,7 +8,8 @@ import { UNUSED_KINDS, HOMED_KINDS } from '../../lib/unused';
 const files = (await getCollection('files')).sort((a, b) => a.data.file.localeCompare(b.data.file));
 const pages = await pageIndex();
 // Not linked to any page and in no category of its own: needs sorting. Overland sprites,
-// main sprites and technique animations are left out: each has its own list of unused ones.
+// main sprites, technique animations and sound effects are left out: each has its own list
+// of unused ones. So are tilesheets, which have a page of their own.
 const unsorted = (d: (typeof files)[number]['data']) => !d.illustrates.length && !d.other_categories.length
   && !d.kinds.some((k) => HOMED_KINDS.has(k));
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
@@ -20,7 +21,8 @@ const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB`
     · <a href={url('/category/')}>Browse by category</a></p>
   <p><label><input id="unsorted" type="checkbox" /> Only files with no page and no category ({unsortedCount})</label>
     <small class="muted">· Unused ones of these kinds have lists of their own:
-      {UNUSED_KINDS.map((k, i) => <>{i > 0 && ', '}<a href={url(`/unused/${k.slug}/`)}>{k.kind.toLowerCase()}s</a></>)}</small></p>
+      {UNUSED_KINDS.map((k, i) => <>{i > 0 && ', '}<a href={url(`/unused/${k.slug}/`)}>{k.title.replace(/^Unused /, '')}</a></>)}.
+      Tilesheets are on <a href={url('/pages/tilesheets/')}>their own page</a>.</small></p>
   <table id="files" class="cards" data-title-col="1">
     <thead><tr><th></th><th>File</th><th>Illustrates</th><th>Kind / size</th><th>Credits</th><th>Licence</th></tr></thead>
     <tbody>

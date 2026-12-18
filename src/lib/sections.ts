@@ -58,7 +58,10 @@ export const SECTIONS: Section[] = [
         { title: 'Elements', href: '/types/' },
       ] },
       { key: 'categories', title: 'Attack categories' },
-      { key: 'art', title: 'Art', links: [{ title: 'Unused technique animations', href: '/unused/technique-animations/' }] },
+      { key: 'art', title: 'Art', links: [
+        { title: 'Unused technique animations', href: '/unused/technique-animations/' },
+        { title: 'Unused sound effects', href: '/unused/sound-effects/' },
+      ] },
     ],
   },
   {
@@ -174,6 +177,7 @@ const LISTS: [prefix: string, section: string, subsection: string, title: string
   ['/unused/overland-sprites/', 'trainers', 'art', 'Unused overland sprites'],
   ['/unused/main-sprites/', 'items', 'art', 'Unused main sprites'],
   ['/unused/technique-animations/', 'techniques', 'art', 'Unused technique animations'],
+  ['/unused/sound-effects/', 'techniques', 'art', 'Unused sound effects'],
   ['/contributors/', 'about', 'community', 'Contributors'],
   ['/category/', 'about', 'index', 'Categories'],
   ['/pages/', 'about', 'index', 'All pages'],
