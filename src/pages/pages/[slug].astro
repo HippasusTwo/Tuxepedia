@@ -25,11 +25,9 @@ export async function getStaticPaths() {
       : index.get(d.to_slug)?.href ?? resolve(d.to).href;
     return { params: { slug: r.id }, props: { p: undefined, redirect: { from: d.from, to: index.get(d.to_slug)?.title ?? d.to, href } } };
   });
-  // Value pages (Desert, Stage1…) now live with their list of monsters.
-  const toValue = (p: any) => ({ from: p.data.title, to: p.data.title, href: url(`/monsters/values/${p.id}/`) });
   // The main page of a list-backed category (Category:Type) is shown on that list (/types/).
   const toList = (p: any) => ({ from: p.data.title, to: p.data.title, href: articleHref(p) });
-  const moved = (p: any) => p.data.value_of ? toValue(p) : articleHref(p) !== articleUrl(p.id) ? toList(p) : undefined;
+  const moved = (p: any) => articleHref(p) !== articleUrl(p.id) ? toList(p) : undefined;
   return [...pages.map((p) => ({ params: { slug: p.id }, props: moved(p) ? { p: undefined, redirect: moved(p) } : { p, redirect: undefined } })), ...redirects];
 }
 const { p, redirect } = Astro.props;

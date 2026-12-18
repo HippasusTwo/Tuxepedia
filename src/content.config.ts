@@ -401,7 +401,6 @@ const pages = page('pages', {
   subsection: z.string().nullish(),
   categories: list,
   old_templates: list,   // templates / #ask queries the old page used, not rebuilt yet
-  value_of: z.enum(['terrains', 'stages', 'sexes']).nullish(),   // a value page: its list is made by the site
   // This page is the main page of that wiki category (e.g. "Variant").
   category: z.string().nullish(),
   // A place's maps in the game (mods/tuxemon/maps/<name>.tmx): the page shows their wild

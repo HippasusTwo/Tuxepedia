@@ -1,7 +1,6 @@
 ---
 // Technique page (Template:Technique).
 import { markdown } from '../../lib/render';
-import { tagHref } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import StatsBox from '../../components/StatsBox.astro';
@@ -50,11 +49,10 @@ const placeOf = await pageIndex();
     ['Blurb', d.blurb],
     ['Is completed?', d.completed.join(', ')],
     ['Technique Category', d.category.join(', ')],
-    ['Types', [...ln(d.type_1, typePage), ...ln(d.type_2, typePage)]],
     ['Element(s)', ln(d.sub_elements, typePage)],
     ['Call', callSrc ? { html: `<audio controls preload="none" src="${callSrc}"></audio>` } : ''],
     ['Technique Family', d.family.join(', ')],
-    ['Tags', d.tags.map((t) => ({ title: t, href: tagHref(t) }))],
+    [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Is fast?', d.speed],
     ['Accuracy', pct(d.accuracy)],
     ['Power', d.power],

@@ -203,7 +203,7 @@ function conditionWords(c: LogicRule, links: EffectLinks, named: Named): string 
       const all = ['true', '1', 'yes'].includes((p[2] ?? '').toLowerCase());
       const parts = [
         wanted.length ? (wanted.length === 1 ? `has the ${one} ${wanted[0]}` : `has ${all ? 'all of' : 'one of'} the ${many} ${list(wanted, all ? 'and' : 'or')}`) : '',
-        unwanted.length ? (p[0] === 'species' && unwanted.join() === 'Threat' ? "isn't a threat" : `doesn't have the ${one} ${list(unwanted)}`) : '',
+        unwanted.length ? (p[0] === 'species' && unwanted.join() === 'Threat' ? "isn't a Threat" : `doesn't have the ${one} ${list(unwanted)}`) : '',
       ].filter(Boolean);
       const s = `The monster ${list(parts, 'and')}`;
       return not ? `Not if: ${s.charAt(0).toLowerCase()}${s.slice(1)}` : s;

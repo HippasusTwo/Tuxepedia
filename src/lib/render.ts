@@ -9,6 +9,7 @@ import {
 export { categoryTags } from './wiki';
 import { askContext, runAsk } from './ask';
 import { allVariants } from './variants';
+import { MONSTER_OPTIONS } from '../content.config';
 import { resolveTitle, oldWikiTitle, fileKey, type LinkTables, type Resolved } from './resolve';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -33,10 +34,11 @@ export function linkTables() {
     const cats = await categoryIndex();
     const href = new Map<string, string>();
     for (const [id, p] of pages) href.set(id, p.href);
-    for (const p of await getCollection('pages')) {
-      if (p.data.value_of) href.set(p.id, url(`/monsters/values/${p.id}/`));
-      else if (!href.has(p.id)) href.set(p.id, articleUrl(p.id));
-    }
+    for (const p of await getCollection('pages')) if (!href.has(p.id)) href.set(p.id, articleUrl(p.id));
+    // A monster's sexes, stages and terrains ("Male", "Stage1", "Desert"): the one page about each.
+    for (const v of MONSTER_OPTIONS.sexes) href.set(slugify(v), url('/pages/sex/'));
+    for (const v of MONSTER_OPTIONS.stages) href.set(slugify(v), url('/pages/stage/'));
+    for (const t of await getCollection('terrains')) href.set(slugify(t.data.title), url(`/terrains/#${t.id}`));
     for (const c of await getCollection('contributors')) if (!href.has(c.id)) href.set(c.id, contributorUrl(c.id));
     // Former and alternative names ("Birdbot" for AV8R): pages renamed on the wiki
     // without a redirect left behind are still linked under the old name.

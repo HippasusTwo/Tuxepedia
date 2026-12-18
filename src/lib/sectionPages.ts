@@ -9,7 +9,7 @@ export type Group = { key: string; title: string; intro?: string; links: Link[];
 
 export async function sectionGroups(key: string): Promise<Group[]> {
   const s = sectionByKey.get(key)!;
-  const all = (await getCollection('pages')).filter((p) => !p.data.value_of)
+  const all = (await getCollection('pages'))
     .sort((a, b) => a.data.title.localeCompare(b.data.title));
   const entry = (p: (typeof all)[number]) => ({ title: p.data.title, href: articleHref(p), proposed: isProposed(p.data.categories) });
   const mine = all.filter((p) => p.data.section === s.key);

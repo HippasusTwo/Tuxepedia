@@ -18,7 +18,6 @@ import LastEdited from '../../components/LastEdited.astro';
 import { encounterUrl } from '../../lib/gameTables';
 import { readLevels, readWhen } from '../../lib/readable';
 import { galleryOf, needsFixing } from '../../lib/slots';
-import { tagHref } from '../../lib/url';
 import { formsOf, evolvedForm, evolutionAppliesTo, type NamedForm } from '../../lib/forms';
 
 export async function getStaticPaths() {
@@ -36,7 +35,7 @@ const spyderHref = await wikiHref('The Spyder in the Cathedral');
 const byId = new Map(all.map((x) => [x.id, x]));
 // An ID of 0 means the monster hasn't been given one yet.
 const byNum = new Map(all.filter((x) => (x.data.txmn_id ?? 0) > 0).map((x) => [x.data.txmn_id!, x]));
-const [typePage, shapePage] = await Promise.all([linker('types'), linker('body_shapes')]);
+const typePage = await linker('types');
 const edit = url(`/admin/#/collections/monsters/entries/${m.id}`);
 
 // "Default64px": the 64px front sprite, or the main art if there isn't one.
@@ -57,7 +56,6 @@ const encounters = (await getCollection('encounters')).filter((e) => e.data.maps
   const levels = [...new Set(here.map((x) => `level ${readLevels(x.level_range)}${readWhen(x.variables) ? ` ${readWhen(x.variables).toLowerCase()}` : ''}`))];
   return here.length ? [{ title: `${e.data.title} (${levels.join(', ')})`, href: encounterUrl(e.id) }] : [];
 });
-const valuePage = (v: string) => url(`/monsters/values/${slugify(v)}/`);
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
 // Types and elements show their icon, as in the game.
 const typeIcons = new Map((await getCollection('types')).map((t) => [t.id, sprite(t, 'main-sprite-24px') ?? sprite(t, 'main-sprite-12px')]));
@@ -164,7 +162,7 @@ const formLink = (f: NamedForm | undefined, to: string) =>
 function formLines(f: NamedForm): Line[] {
   const lines: Line[] = [];
   const val = (label: string, v: unknown) => { if (v != null && v !== '') lines.push({ label, items: [{ title: String(v) }] }); };
-  if (f.body_shape.length) lines.push({ label: 'Body shape', items: links(f.body_shape, (v) => shapePage(v)?.href) });
+  if (f.body_shape.length) lines.push({ label: 'Body shape', items: f.body_shape.map((title) => ({ title })) });
   val('Height (cm)', f.height_cm); val('Weight (kg)', f.weight_kg); val('Catch rate', f.catch_rate);
   if (f.techniques.length) lines.push({ label: 'Also learns', items: f.techniques.map(techLink) });
   const dropped = d.techniques.filter((t) => f.drops_techniques.map(slugify).includes(slugify(t.technique)));
@@ -201,15 +199,15 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
     ['Faint call', faint ? { html: `<audio controls preload="none" src="${faint}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
-    ['Body Shape', links(d.body_shape, (v) => shapePage(v)?.href)],
+    [{ title: 'Body Shape', href: url('/body-shapes/') }, d.body_shape.join(', ')],
     ['Blurb', d.blurb],
     ['Height/Length (centimetres)', d.height_cm],
     ['Weight (kilograms)', d.weight_kg],
     ['Catch Rate', d.catch_rate],
-    ['Terrain(s)', links(d.terrains, valuePage)],
-    ['Sex(es)', links(d.sexes, valuePage)],
-    ['Evolution Stage', links(d.stages, valuePage)],
-    ['Tags', links([...new Set([...d.tags, 'Universal'])], tagHref)],
+    [{ title: 'Terrain(s)', href: url('/terrains/') }, d.terrains.join(', ')],
+    [{ title: 'Sex(es)', href: url('/pages/sex/') }, d.sexes.join(', ')],
+    [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
+    [{ title: 'Tags', href: url('/pages/tags/') }, [...new Set([...d.tags, 'Universal'])].join(', ')],
     ['Items', relatedItems],
     ['Wild encounters', encounters],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),

@@ -7,7 +7,7 @@ const where = (sec?: string | null, sub?: string | null) => {
   const s = sec ? sectionByKey.get(sec) : undefined;
   return s ? [s.title, s.subsections.find((x) => x.key === sub)?.title].filter(Boolean).join(' › ') : '';
 };
-const ps = (await getCollection('pages')).filter((p) => !p.data.value_of).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const ps = (await getCollection('pages')).sort((a, b) => a.data.title.localeCompare(b.data.title));
 ---
 <SimpleList title="All pages" intro="Guides, lore, design notes and everything else from the old wiki. Each section's overview groups these by topic."
   columns={['Page', 'Section', 'Categories', 'Still to rebuild']}
