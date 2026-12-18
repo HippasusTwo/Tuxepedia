@@ -487,7 +487,7 @@ const CATEGORY_LISTS: Record<string, [string, string]> = {
   character: ['All characters', '/characters/'], contributor: ['All contributors', '/contributors/'],
   condition: ['All conditions', '/conditions/'], type: ['All types', '/types/'],
   body_shape: ['All body shapes', '/body-shapes/'], environment: ['All environments', '/environments/'],
-  effect: ['All effects', '/effects/'],
+  effect: ['All effects', '/effects/'], taste: ['All tastes', '/tastes/'],
 };
 let _cats: Map<string, FileCategory> | undefined;
 export async function categoryIndex(): Promise<Map<string, FileCategory>> {

@@ -6,7 +6,8 @@
 //   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
-//        effects | environments | files | source_counts | monster_maths
+//        effects | environments | files | source_counts | monster_maths | sexes
+// sexes: a table of which monsters are male and female, male only, female only or neuter.
 // environments: the game's environments, each a row (anchor = its id) with its
 //   background and islands. Filter: unused (yes | no).
 // effects: the technique effects (effect pages with for_techniques), with each page's own
@@ -272,6 +273,23 @@ function monstersBySource(ctx: AskContext, a: Record<string, string>) {
     + showMonsters(g.ms, { format: a.format ?? 'gallery' })).join('\n');
 }
 
+// Which monsters have which sexes: one row for each combination of sexes.
+function sexes(ctx: AskContext) {
+  const order = ['Male, Female', 'Male', 'Female', 'Neuter', ''];
+  const label: Record<string, string> = { 'Male, Female': 'Male and female', Male: 'Male only', Female: 'Female only', Neuter: 'Neuter', '': 'Not set' };
+  const by = new Map<string, Monster[]>();
+  for (const m of [...ctx.monsters].sort(byTitle)) {
+    const k = ['Male', 'Female', 'Neuter'].filter((x) => m.data.sexes.includes(x)).join(', ');
+    by.set(k, [...(by.get(k) ?? []), m]);
+  }
+  const keys = [...by.keys()].sort((x, y) => (order.indexOf(x) + 1 || 99) - (order.indexOf(y) + 1 || 99));
+  return table(['Sexes', 'Number', 'Monsters'], keys.map((k) => {
+    const ms = by.get(k)!;
+    const names = ms.map((m) => link(monsterUrl(m.id), m.data.title)).join(', ');
+    return [esc(label[k] ?? k), String(ms.length), ms.length > 20 ? `<details><summary>Show all</summary>${names}</details>` : names];
+  }));
+}
+
 // How completed monsters spread across types, body shapes and stages.
 function monsterMaths(ctx: AskContext) {
   const done = ctx.monsters.filter(isComplete);
@@ -306,6 +324,7 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'files': return showFiles(ctx, a);
     case 'source_counts': return sourceCounts(ctx, a);
     case 'monster_maths': return monsterMaths(ctx);
+    case 'sexes': return sexes(ctx);
     default: return `<p class="missing">Unknown query “${esc(a.query)}”.</p>`;
   }
 }

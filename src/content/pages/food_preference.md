@@ -1,5 +1,6 @@
 ---
-title: Food Preference
+title: Taste
+category: Taste
 section: monsters
 subsection: properties
 contributors:

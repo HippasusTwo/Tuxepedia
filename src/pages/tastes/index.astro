@@ -1,6 +1,7 @@
 ---
 // The game's tastes (mods/tuxemon/db/taste). Rows are anchored by id (/tastes/#mild).
 import SimpleList from '../../components/SimpleList.astro';
+import ListCategoryText from '../../components/ListCategoryText.astro';
 import { sorted } from '../../lib/wiki';
 import { readModifier, readWord, readChance } from '../../lib/readable';
 const ts = await sorted('tastes');
@@ -17,4 +18,6 @@ const ts = await sorted('tastes');
       { text: t.data.modifiers.map(readModifier).join(', ') },
       { text: readChance(t.data.rarity_score) },
     ],
-  }))} />
+  }))}>
+  <ListCategoryText slot="before" category="Taste" />
+</SimpleList>
