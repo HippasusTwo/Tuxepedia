@@ -29,6 +29,60 @@ The comparison yields one of five outcomes:
 | One tag is the opposite | **Bad** | -5 |
 | Neither match nor oppose | **Average** | 0 |
 
-Opposite taste relationships are defined by the effect and can be viewed on <a href="Taste_Food" class="wikilink" title="Taste Food">Taste Food</a>.
+Opposite taste relationships are defined by the effect and can be viewed on <a href="#Taste_Food">Taste Food</a>.
 
 Feeding the right dish creates a strong emotional bond. Feeding the wrong dish… not so much.
+
+## Taste Food
+
+### Info
+
+A tuxemon's tastes could determine what foods it likes if we implement food.
+
+All foods are associated with one warm taste and one cold one.
+
+If both tastes match, the tuxemon has a Great preference for the food. If one matches, a Good preference. If no matches, an Average preference.
+
+If the tastes are the opposite (for example, a Peppy and Dry tuxemon eats a Dull and Refined meal), it is a Bad or Terrible preference depending on whether both tastes are opposite, or just one.
+
+## Dishes (25 combinations)
+
+### Peppy
+
+- **Peppy - Mild: <a href="Wings" class="wikilink" title="Wings">Wings</a>**
+- **Peppy - Soft: <a href="Pancakes" class="wikilink" title="Pancakes">Pancakes</a>**
+- **Peppy - Sweet: <a href="Pudding" class="wikilink" title="Pudding">Pudding</a>**
+- **Peppy - Flakey: <a href="Pastry" class="wikilink" title="Pastry">Pastry</a>**
+- **Peppy - Dry: <a href="Pita" class="wikilink" title="Pita">Pita</a>**
+
+### Hearty
+
+- **Hearty - Mild: <a href="Hash" class="wikilink" title="Hash">Hash</a>**
+- **Hearty - Soft: <a href="Soufflé" class="wikilink" title="Soufflé">Soufflé</a>**
+- **Hearty - Sweet: <a href="Honey_Cake" class="wikilink" title="Honey Cake">Honey Cake</a>**
+- **Hearty - Flakey: <a href="Pie" class="wikilink" title="Pie">Pie</a>**
+- **Hearty - Dry: <a href="Rub_Ribs" class="wikilink" title="Rub Ribs">Rub Ribs</a>**
+
+### Salty
+
+- **Salty - Mild: <a href="Mashed_Potatoes" class="wikilink" title="Mashed Potatoes">Mashed Potatoes</a>**
+- **Salty - Soft: <a href="Pretzels" class="wikilink" title="Pretzels">Pretzels</a>**
+- **Salty - Sweet: <a href="Potato_Fries" class="wikilink" title="Potato Fries">Potato Fries</a>**
+- **Salty - Flakey: <a href="Croissants" class="wikilink" title="Croissants">Croissants</a>**
+- **Salty - Dry: <a href="Rub_Chicken" class="wikilink" title="Rub Chicken">Rub Chicken</a>**
+
+### Zesty
+
+- **Zesty - Mild: <a href="Meatballs" class="wikilink" title="Meatballs">Meatballs</a>**
+- **Zesty - Soft: <a href="Shell_Tacos" class="wikilink" title="Shell Tacos">Shell Tacos</a>**
+- **Zesty - Sweet: <a href="Potato_Casserole" class="wikilink" title="Potato Casserole">Potato Casserole</a>**
+- **Zesty - Flakey: <a href="Phyllo" class="wikilink" title="Phyllo">Phyllo</a>**
+- **Zesty - Dry: <a href="Rub_Steak" class="wikilink" title="Rub Steak">Rub Steak</a>**
+
+### Refined
+
+- **Refined - Mild: <a href="Mille-Feuille" class="wikilink" title="Mille-Feuille">Mille-Feuille</a>**
+- **Refined - Soft: <a href="Cheesecake" class="wikilink" title="Cheesecake">Cheesecake</a>**
+- **Refined - Sweet: <a href="Cream_Puffs" class="wikilink" title="Cream Puffs">Cream Puffs</a>**
+- **Refined - Flakey: <a href="Crepes" class="wikilink" title="Crepes">Crepes</a>**
+- **Refined - Dry: <a href="Rub_Pork_Chops" class="wikilink" title="Rub Pork Chops">Rub Pork Chops</a>**

@@ -7,7 +7,7 @@ contributors:
 wiki_title: Shopping
 ---
 
-What shops can buy and sell, and the prices they charge and pay, are set in "economy" files. These are yaml files, which can contain the entries for multiple shops. For example, spyder_scoops.yaml has the inventories of all the <a href="Scoop_Store" class="wikilink" title="Scoop Store">Scoop Stores</a> in <a href="The_Spyder_in_the_Cathedral" class="wikilink" title="The Spyder in the Cathedral">The Spyder in the Cathedral</a> campaign.
+What shops can buy and sell, and the prices they charge and pay, are set in "economy" files. These are yaml files, which can contain the entries for multiple shops. For example, spyder_scoops.yaml has the inventories of all the <a href="Shops" class="wikilink" title="Shops">Scoop Stores</a> in <a href="The_Spyder_in_the_Cathedral" class="wikilink" title="The Spyder in the Cathedral">The Spyder in the Cathedral</a> campaign.
 
 ## Example store
 

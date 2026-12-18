@@ -17,7 +17,19 @@ export async function tableLinks() {
 }
 
 export const encounterUrl = (id: string) => url(`/encounters/${id}/`);
-export const shopUrl = (id: string) => url(`/shops/${id}/`);
+/** Where each shop is shown: on the place page whose game maps include one of the shop's maps,
+ *  at the shop's own heading (#shop-<id>). A shop on no place's maps has none. */
+let _shopHrefs: Promise<Map<string, { href: string; place: string }>> | undefined;
+export const shopHrefs = () => (_shopHrefs ??= (async () => {
+  const [pages, shops] = await Promise.all([getCollection('pages'), getCollection('shops')]);
+  const places = pages.filter((p) => p.data.game_maps?.length).sort((a, b) => a.id.localeCompare(b.id));
+  const out = new Map<string, { href: string; place: string }>();
+  for (const s of shops) {
+    const p = places.find((p) => s.data.maps.some((m) => p.data.game_maps!.includes(m.map)));
+    if (p) out.set(s.id, { href: url(`/pages/${p.id}/#shop-${s.id}`), place: p.data.title });
+  }
+  return out;
+})());
 
 const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const link = (l: { text: string; href?: string }) => (l.href ? `<a href="${l.href}">${esc(l.text)}</a>` : esc(l.text));
@@ -87,7 +99,7 @@ export async function placeTables(gameMaps: string[]) {
     }), caption) : '')
     + (s.data.monsters.length ? table(['Monster', 'Level', 'Price'], s.data.monsters.map((m) => [
       link(links.monster(m.slug)) + stockMark(m.inventory ?? 1), String(m.level ?? ''), String(m.price)]), s.data.items.length ? '' : caption) : '');
-  const shops = placeShops.map((s) => `<h3><a href="${shopUrl(s.id)}">${esc(s.data.title)}</a>${where(s.data.maps)}</h3>` + tablesOf(s)).join('');
-  const shop = Object.fromEntries(placeShops.map((s) => [s.id, tablesOf(s, `<a href="${shopUrl(s.id)}">${esc(s.data.title)}</a>`)]));
+  const shops = placeShops.map((s) => `<h3 id="shop-${s.id}">${esc(s.data.title)}${where(s.data.maps)}</h3>` + tablesOf(s)).join('');
+  const shop = Object.fromEntries(placeShops.map((s) => [s.id, `<div id="shop-${s.id}">${tablesOf(s, esc(s.data.title))}</div>`]));
   return { encounters, shops, shop, shopIds: placeShops.map((s) => s.id) };
 }

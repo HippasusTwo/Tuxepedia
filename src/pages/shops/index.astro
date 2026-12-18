@@ -1,16 +1,17 @@
 ---
-// The game's shops (mods/tuxemon/db/economy): what each one sells.
+// The game's shops (mods/tuxemon/db/economy), each linked to the place page it is shown on.
 import SimpleList from '../../components/SimpleList.astro';
 import { sorted } from '../../lib/wiki';
-import { shopUrl } from '../../lib/gameTables';
+import { shopHrefs } from '../../lib/gameTables';
 const ss = await sorted('shops');
+const at = await shopHrefs();
 ---
 <SimpleList title="Shops" columns={['Shop', 'Maps', 'Items', 'Monsters']}
   rows={ss.map((s) => ({
     id: s.id,
     q: `${s.data.title} ${s.data.maps.map((m) => m.name).join(' ')} ${s.data.items.map((i) => i.wiki_name ?? i.slug).join(' ')}`,
     cells: [
-      { text: s.data.title, href: shopUrl(s.id) },
+      { text: s.data.title, href: at.get(s.id)?.href },
       { text: s.data.maps.map((m) => m.name).join(', '), small: true },
       { text: String(s.data.items.length) },
       { text: String(s.data.monsters.length) },

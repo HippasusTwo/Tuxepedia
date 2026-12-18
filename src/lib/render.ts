@@ -20,6 +20,7 @@ const GENERATED: Record<string, string> = {
   monsters: '/monsters/', items: '/items/', trainers: '/trainers/',
   characters: '/characters/', conditions: '/conditions/', types: '/types/', contributors: '/contributors/',
   body_shapes: '/body-shapes/', environments: '/environments/', island_sheets: '/island-sheets/', effects: '/effects/', needs_fixing: '/needs-fixing/',
+  shops: '/shops/', tastes: '/tastes/',
 };
 
 export type { Resolved } from './resolve';

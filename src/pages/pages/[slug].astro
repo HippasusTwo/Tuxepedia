@@ -51,7 +51,7 @@ body = body.replace(/(?:<p>)?<x-shop\b[^>]*\bid="([^"]+)"[^>]*>(?:<\/x-shop>)?(?
 if (tables.shopIds.length && tables.shopIds.every((id) => placedShops.has(id))) placed.shops = true;
 // Shops not placed one by one, for the end of the page.
 const restShops = tables.shops.split(/(?=<h3>)/)
-  .filter((h) => !tables.shopIds.some((id) => placedShops.has(id) && h.includes(`/shops/${id}/"`))).join('');
+  .filter((h) => !tables.shopIds.some((id) => placedShops.has(id) && h.includes(`id="shop-${id}"`))).join('');
 for (const k of ['encounters', 'shops'] as const) {
   const tag = new RegExp(`(?:<p>)?<x-${k}\\b[^>]*>(?:</x-${k}>)?(?:</p>)?`, 'g');
   if (tag.test(body)) { placed[k] = true; body = body.replace(tag, tables[k]); }
