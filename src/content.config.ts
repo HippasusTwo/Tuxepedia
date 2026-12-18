@@ -464,6 +464,15 @@ const files = defineCollection({
     status: z.enum(['main', 'alternative']).nullish(),
     reverse_of: z.string().nullish(),  // audio: the file this one is played backwards from ("/files/X.ogg"); used as a fainting sound
     sound_effect_slugs: list,          // audio: the game's slugs for this sound (mods/tuxemon/db/sounds), most specific first
+    // A sprite sheet: its grid of frames, each row played as an animation on the file's page.
+    // sequence: the frames of a row in the order played, counted from 0 (default: left to right).
+    animation: z.object({
+      columns: z.number().int().positive().nullish(),   // none: no animation
+      rows: z.number().int().positive().nullish(),
+      sequence: z.union([z.string(), z.array(z.number().int())]).nullish()
+        .transform((v) => (typeof v === 'string' ? v.split(/[\s,]+/).filter(Boolean).map(Number) : v ?? undefined)),
+      fps: z.number().positive().nullish(),
+    }).nullish(),
     variant: z.boolean().nullish(),    // Category:Variant: shows a variant of the monster (colouring, sub-species, form)
     ai_assisted: z.boolean().nullish(), // made wholly or partly with an AI tool (Category:AI assisted or generated)
     credits: list,                     // contributor names

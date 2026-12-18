@@ -6,7 +6,10 @@ import { markdown } from '../lib/render';
 import CategoryMembers from './CategoryMembers.astro';
 import { sectionGroups } from '../lib/sectionPages';
 // section: the section guide shown on the same page; its links aren't repeated here.
-interface Props { category: string; section?: string }
+// upTo / from: a "## heading" of the text. upTo shows the text before it (with the rest of the box);
+// from shows that heading and what follows, on its own, e.g. below the list.
+interface Props { category: string; section?: string; upTo?: string; from?: string }
+const { upTo, from } = Astro.props;
 const slug = slugify(Astro.props.category);
 const skip = Astro.props.section
   ? new Set((await sectionGroups(Astro.props.section)).flatMap((g) => [...g.links.map((l) => l.href), ...g.pages.map((p) => p.href)]))
@@ -14,9 +17,15 @@ const skip = Astro.props.section
 const page = await listCategoryText(slug);
 const c = (await categoryIndex()).get(slug);
 const md = await markdown();
-const html = md(page?.body);
+// The text split at its "## heading" line: [before, heading and after].
+const cut = (body: string | undefined, heading: string) => {
+  const m = body?.match(new RegExp(`^## +${heading.replace(/[^\w ]/g, '\\$&')} *$`, 'm'));
+  return m?.index == null ? [body, undefined] : [body!.slice(0, m.index), body!.slice(m.index)];
+};
+const body = upTo ? cut(page?.body, upTo)[0] : from ? cut(page?.body, from)[1] : page?.body;
+const html = md(body);
 ---
-{(html || c) && (
+{from ? (html && <section class="about-list after"><Fragment set:html={html} /></section>) : (html || c) && (
   <section class="about-list">
     {html && <><h2 class="about">About {page!.data.title.toLowerCase()}s</h2><Fragment set:html={html} /></>}
     {c && <CategoryMembers c={c} heading="Related" skip={skip} />}
@@ -26,5 +35,6 @@ const html = md(page?.body);
 <style>
   .about-list { margin:0 0 1.5rem; border-bottom:1px solid var(--line); padding-bottom:1rem; }
   .about-list h2.about { margin-top:0; }
+  .about-list.after { margin:1.5rem 0 0; border-bottom:0; }
   .small { font-size:.82rem; }
 </style>

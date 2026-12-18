@@ -46,6 +46,14 @@ const cat = (c: string) => categoryUrl(slugify(c));
 const kb = (n?: number | null) => (n ? (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`) : '');
 const conflicts = uses.filter((u) => u.where.startsWith('competes'));
 const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}`);
+// A sprite sheet with a grid set: each row is played as an animation, enlarged to whole pixels.
+const anim = isImg && d.animation?.columns && d.width && d.height ? (() => {
+  const cols = d.animation!.columns!, rows = d.animation!.rows ?? 1;
+  const w = Math.floor(d.width! / cols), h = Math.floor(d.height! / rows);
+  const seq = d.animation!.sequence?.filter((n) => n >= 0 && n < cols);
+  return { cols, rows, w, h, scale: Math.max(1, Math.floor(96 / Math.max(w, h))),
+    seq: seq?.length ? seq : [...Array(cols).keys()], fps: d.animation!.fps ?? 6 };
+})() : undefined;
 ---
 <Base title={name} search={false}>
   <p class="muted crumbs"><a href={url('/files/')}>Files</a></p>
@@ -65,6 +73,11 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
       : isAudio ? <audio controls src={src}></audio>
       : <a href={src}>Download</a>}
   </div>
+  {anim && (
+    <div class="anim" data-src={src} data-w={anim.w} data-h={anim.h} data-seq={anim.seq.join(',')} data-fps={anim.fps}>
+      {[...Array(anim.rows).keys()].map((r) => <canvas class="px" data-row={r} width={anim.w * anim.scale} height={anim.h * anim.scale}></canvas>)}
+    </div>
+  )}
   <p class="muted small"><a href={src}>Original file</a>
     {d.width ? ` · ${d.width} × ${d.height} pixels` : ''}{d.bytes ? ` · ${kb(d.bytes)}` : ''}{d.mime ? ` · ${d.mime}` : ''}</p>
 
@@ -109,7 +122,33 @@ const edit = url(`/admin/#/collections/files/entries/${encodeURIComponent(f.id)}
 
   <footer class="page-meta muted"><a href={edit}>Edit this file's details</a><div class="last-edited"><LastEdited file={f.filePath} /></div></footer>
 </Base>
+<script>
+  // Plays each row of a sprite sheet: the frames named in data-seq, in turn, data-fps a second.
+  for (const box of document.querySelectorAll<HTMLElement>('.anim')) {
+    const { src, w, h, seq, fps } = box.dataset;
+    const fw = Number(w), fh = Number(h), order = seq!.split(',').map(Number);
+    const canvases = [...box.querySelectorAll<HTMLCanvasElement>('canvas')];
+    const img = new Image();
+    img.onload = () => {
+      let i = 0;
+      const draw = () => {
+        for (const c of canvases) {
+          const g = c.getContext('2d')!;
+          g.imageSmoothingEnabled = false;
+          g.clearRect(0, 0, c.width, c.height);
+          g.drawImage(img, order[i] * fw, Number(c.dataset.row) * fh, fw, fh, 0, 0, c.width, c.height);
+        }
+        i = (i + 1) % order.length;
+      };
+      draw();
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(draw, 1000 / Number(fps));
+    };
+    img.src = src!;
+  }
+</script>
 <style>
+  .anim { display:flex; flex-wrap:wrap; gap:.5rem; margin:.5rem 0; }
+  .anim canvas { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; image-rendering:pixelated; }
   .crumbs { margin:0; }
   h1 { font-size:1.8rem; margin:.3rem 0 1rem; word-break:break-word; }
   .media img { box-sizing:content-box; max-width:calc(100% - 1rem - 2px); max-height:32rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.5rem; }

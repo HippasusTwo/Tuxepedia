@@ -1836,6 +1836,37 @@ collections:
       options:
       - main
       - alternative
+    - name: animation
+      label: Animation
+      hint: For a sprite sheet. Its grid of frames; each row is played as an animation on the file's page.
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: columns
+        label: Columns (frames across)
+        widget: number
+        value_type: int
+        min: 1
+        required: false
+      - name: rows
+        label: Rows
+        widget: number
+        value_type: int
+        min: 1
+        required: false
+      - name: sequence
+        label: Order of frames
+        hint: The frames of each row in the order played, counted from 0 left to right, e.g. 1, 0, 2, 0. Leave empty to play them left to right.
+        widget: string
+        required: false
+      - name: fps
+        label: Frames per second
+        hint: Default 6.
+        widget: number
+        value_type: float
+        min: 0.1
+        required: false
     - name: variant
       label: Variant
       hint: Shows a variant of the monster (a regional colouring, sub-species, alternate form or shiny). Lists it on the Variant page (Category:Variant).

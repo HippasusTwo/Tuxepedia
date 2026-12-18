@@ -4,6 +4,10 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence: 1, 0, 2, 0
 credits:
 - Isaiah658
 license: CC-BY-SA-3.0
