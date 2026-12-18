@@ -26,6 +26,26 @@ const when = (w: { mark: string; title: string }) => (w.mark ? `<span title="${e
 /** "×3" after a name for a limited stock, '' for an unlimited one. */
 export const stockMark = (n?: number | null) => (n == null || n < 0 ? '' : ` ×${n}`);
 
+type Var = { key: string; value: string };
+type EncounterMonster = { monster: string; variables?: Var[] | null; held_items?: unknown; exp_req_mod?: number | null };
+/** An encounter's monsters, one row each, with the day and night entries of a monster side by
+ *  side: `day` and `night` are the entries for each time (the same entry for one with no time).
+ *  `split` is false when no entry in the list depends on the time of day. */
+export function dayNightRows<M extends EncounterMonster>(list: M[]) {
+  const time = (m: M) => m.variables?.find((v) => v.key === 'daytime')?.value;
+  // Everything but the time of day, which a day entry and its night entry must share.
+  const rest = (m: M) => JSON.stringify([m.monster, m.held_items, m.exp_req_mod, (m.variables ?? []).filter((v) => v.key !== 'daytime')]);
+  const split = list.some((m) => time(m) != null);
+  const rows: { monster: M; day?: M; night?: M }[] = [];
+  for (const m of list) {
+    const slot = { true: 'day', false: 'night' }[time(m) ?? ''] as 'day' | 'night' | undefined;
+    const row = slot && rows.find((r) => !r[slot] && time(r.monster) != null && rest(r.monster) === rest(m));
+    if (row && slot) row[slot] = m;
+    else rows.push({ monster: m, ...(slot ? { [slot]: m } : { day: m, night: m }) });
+  }
+  return { split, rows };
+}
+
 /** A place page's wild encounters and shops, worked out from its game maps: HTML for each,
  *  '' when its maps have none. Each encounter or shop is a table under its name. `shop` has
  *  each shop on its own, a table captioned with its name, and `shopIds` the shops in `shops`. */
@@ -41,13 +61,24 @@ export async function placeTables(gameMaps: string[]) {
   const table = (head: string[], rows: string[][], caption = '') =>
     `<div class="scroll"><table class="wikitable">${caption && `<caption>${caption}</caption>`}<thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>`
     + rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('') + '</tbody></table></div>';
-  const encounters = es.filter((e) => here(e.data.maps)).sort((a, b) => a.data.title.localeCompare(b.data.title)).map((e) =>
-    `<h3><a href="${encounterUrl(e.id)}">${esc(e.data.title)}</a>${where(e.data.maps)}</h3>`
-    + table(['Monster', 'Level', 'Encounter rate'],
-      [...e.data.monsters, ...(e.data.horde?.monsters ?? [])].map((m) => {
-        const w = when(whenMark(m.variables));
-        return [link(links.monster(m.monster)), readLevels(m.level_range), String(m.encounter_rate) + (w && ` ${w}`)];
-      }))).join('');
+  const encounters = es.filter((e) => here(e.data.maps)).sort((a, b) => a.data.title.localeCompare(b.data.title)).map((e) => {
+    const { split, rows } = dayNightRows([...e.data.monsters, ...(e.data.horde?.monsters ?? [])]);
+    const rate = (m?: (typeof rows)[number]['day']) => {
+      if (!m) return '—';
+      const w = when(whenMark(split ? m.variables?.filter((v) => v.key !== 'daytime') : m.variables));
+      return String(m.encounter_rate) + (w && ` ${w}`);
+    };
+    const title = `<h3><a href="${encounterUrl(e.id)}">${esc(e.data.title)}</a>${where(e.data.maps)}</h3>`;
+    if (!split) return title + table(['Monster', 'Level', 'Encounter rate'],
+      rows.map((r) => [link(links.monster(r.monster.monster)), readLevels(r.monster.level_range), rate(r.monster)]));
+    return title + `<div class="scroll"><table class="wikitable"><thead>`
+      + `<tr><th rowspan="2">Monster</th><th colspan="2">☀️ Day</th><th colspan="2">🌙 Night</th></tr>`
+      + `<tr><th>Level</th><th>Rate</th><th>Level</th><th>Rate</th></tr></thead><tbody>`
+      + rows.map((r) => `<tr><td>${link(links.monster(r.monster.monster))}</td>`
+        + `<td>${r.day ? readLevels(r.day.level_range) : '—'}</td><td>${rate(r.day)}</td>`
+        + `<td>${r.night ? readLevels(r.night.level_range) : '—'}</td><td>${rate(r.night)}</td></tr>`).join('')
+      + '</tbody></table></div>';
+  }).join('');
   const placeShops = ss.filter((s) => here(s.data.maps)).sort((a, b) => a.data.title.localeCompare(b.data.title));
   const tablesOf = (s: (typeof ss)[number], caption = '') =>
     (s.data.items.length ? table(['Item', 'Price'], s.data.items.map((it) => {

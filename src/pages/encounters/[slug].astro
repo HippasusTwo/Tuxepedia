@@ -2,7 +2,7 @@
 // One wild encounter (mods/tuxemon/db/encounter/<file>): its maps and the monsters in it.
 import Base from '../../layouts/Base.astro';
 import { sorted, url } from '../../lib/wiki';
-import { tableLinks } from '../../lib/gameTables';
+import { tableLinks, dayNightRows } from '../../lib/gameTables';
 import { readLevels, whenMark, readChance, readWord } from '../../lib/readable';
 export async function getStaticPaths() {
   return (await sorted('encounters')).map((e) => ({ params: { slug: e.id }, props: { e } }));
@@ -14,7 +14,14 @@ const edit = url(`/admin/#/collections/encounters/entries/${e.id}`);
 const groups = [
   { title: 'Monsters', list: d.monsters },
   { title: 'Horde', list: d.horde?.monsters ?? [] },
-].filter((g) => g.list.length);
+].filter((g) => g.list.length).map((g) => ({ ...g, ...dayNightRows(g.list) }));
+type Entry = (typeof d.monsters)[number];
+// The time of day goes in the columns when the table is split by it, so only other conditions are marked.
+const rate = (m: Entry | undefined, split: boolean) => {
+  if (!m) return { text: '—', mark: '', title: '' };
+  const w = whenMark(split ? m.variables?.filter((v) => v.key !== 'daytime') : m.variables);
+  return { text: String(m.encounter_rate), ...w };
+};
 ---
 <Base title={d.title}>
   <h1>{d.title}</h1>
@@ -28,15 +35,30 @@ const groups = [
     <>
       <h2>{g.title}</h2>
       <div class="scroll"><table class="wikitable">
-        <thead><tr><th>Monster</th><th>Level</th><th>Encounter rate</th><th>Held items</th><th>XP needed</th></tr></thead>
-        <tbody>{g.list.map((m) => {
+        {g.split ? (
+          <thead>
+            <tr><th rowspan="2">Monster</th><th colspan="2">☀️ Day</th><th colspan="2">🌙 Night</th><th rowspan="2">Held items</th><th rowspan="2">XP needed</th></tr>
+            <tr><th>Level</th><th>Rate</th><th>Level</th><th>Rate</th></tr>
+          </thead>
+        ) : (
+          <thead><tr><th>Monster</th><th>Level</th><th>Encounter rate</th><th>Held items</th><th>XP needed</th></tr></thead>
+        )}
+        <tbody>{g.rows.map((r) => {
+          const m = r.monster;
           const mon = links.monster(m.monster);
-          const w = whenMark(m.variables);
+          const times = g.split ? [r.day, r.night] : [m];
           return (
             <tr>
               <td>{mon.href ? <a href={mon.href}>{mon.text}</a> : mon.text}</td>
-              <td>{readLevels(m.level_range)}</td>
-              <td>{m.encounter_rate}{w.mark && <>{' '}<span title={w.title}>{w.mark}</span></>}</td>
+              {times.map((t) => {
+                const w = rate(t, g.split);
+                return (
+                  <>
+                    <td>{t ? readLevels(t.level_range) : '—'}</td>
+                    <td>{w.text}{w.mark && <>{' '}<span title={w.title}>{w.mark}</span></>}</td>
+                  </>
+                );
+              })}
               <td>{m.held_items.map((h) => `${readWord(h.item_slug)} (${readChance(h.probability)})`).join(', ')}</td>
               <td>{m.exp_req_mod != null ? `×${m.exp_req_mod}` : ''}</td>
             </tr>
