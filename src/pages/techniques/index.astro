@@ -46,7 +46,7 @@ const filters = [
               data-family={d.family.join('|')}
             >
               <td class="muted">{d.txmn_id ?? ''}</td>
-              <td>{anim && <img class="px" src={anim} alt="" width="40" height="40" loading="lazy" />}</td>
+              <td class="card-corner">{anim && <img class="px" src={anim} alt="" width="40" height="40" loading="lazy" />}</td>
               <td><a href={techniqueUrl(t.id)}>{d.title}</a></td>
               <td>{d.sub_elements.join(', ')}</td>
               <td>{d.category.join(', ')}</td>

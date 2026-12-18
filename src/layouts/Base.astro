@@ -154,6 +154,11 @@ const menus = await sectionMenus();
       table.cards td.card-title::before { content:none; }
       table.cards td.card-empty { display:none; }
       table.cards td img { max-width:100%; height:auto; }
+      /* A small sprite (class "card-corner") sits in the card's top right corner. */
+      table.cards tr:has(> td.card-corner:not(.card-empty)) { position:relative; }
+      table.cards tr:has(> td.card-corner:not(.card-empty)) td.card-title { padding-right:3.5rem; }
+      table.cards td.card-corner:not(.card-empty) { display:block; position:absolute; top:.5rem; right:.75rem; padding:0; }
+      table.cards td.card-corner::before { content:none; }
     }
   </style>
 </head>
