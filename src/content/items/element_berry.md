@@ -3,7 +3,6 @@ title: Element Berry
 item_category:
 - Combat Consumable
 cost: 450
-type: (Element)
 usable_in:
 - combat
 description: It changes monster type to Cosmic/Earth/etc.

@@ -200,7 +200,6 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Faint call', faint ? { html: `<audio controls preload="none" src="${faint}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
     [{ title: 'Body Shape', href: url('/body-shapes/') }, d.body_shape.join(', ')],
-    ['Blurb', d.blurb],
     ['Height/Length (centimetres)', d.height_cm],
     ['Weight (kilograms)', d.weight_kg],
     ['Catch Rate', d.catch_rate],
@@ -230,6 +229,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     </tr>
   </table>
 
+  {d.blurb && <p class="blurb"><em>{d.blurb}</em></p>}
   <p><strong>{d.title}</strong>{d.species && <>, the {d.species} tuxemon,</>} is {elementText} monster.</p>
 
   <Fragment set:html={md(m.body)} />

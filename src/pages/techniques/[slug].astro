@@ -46,7 +46,6 @@ const placeOf = await pageIndex();
 
   <StatsBox title={`${d.title} (Tuxemon Episode 1)`} images={[{ src: animation(t), alt: `${d.title} animation` }]} rows={[
     ['ID', d.txmn_id],
-    ['Blurb', d.blurb],
     ['Is completed?', d.completed.join(', ')],
     ['Technique Category', d.category.join(', ')],
     ['Element(s)', ln(d.sub_elements, typePage)],
@@ -68,6 +67,7 @@ const placeOf = await pageIndex();
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 
+  {d.blurb && <p class="blurb"><em>{d.blurb}</em></p>}
   <Fragment set:html={md(t.body)} />
 
   {taughtBy.length > 0 && <><h2>Items that teach it</h2>

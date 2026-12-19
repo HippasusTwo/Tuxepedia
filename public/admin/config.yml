@@ -453,7 +453,7 @@ collections:
       - { name: monsters, label: Monsters, widget: relation, collection: monsters, value_field: '{{slug}}', search_fields: [title], display_fields: [title], multiple: true, required: false,
           hint: Monsters this item comes from or turns into (a fossil and its monster). Their pages link back to it. }
       - { name: cost, label: Cost, widget: number, value_type: int, required: false }
-      - { name: type, label: Type, widget: string, required: false }
+      - { name: type, label: Element, widget: string, required: false }
       - { name: requirements, label: Requirements, widget: string, required: false }
       - { name: usable_in, label: Usable in, widget: select, multiple: true, required: false, options: [world, combat] }
       - { name: description, label: Description, widget: text, required: false }

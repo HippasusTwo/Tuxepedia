@@ -7,10 +7,11 @@ import StatsBox from '../../components/StatsBox.astro';
 import FileGallery from '../../components/FileGallery.astro';
 import LangTable from '../../components/LangTable.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
-import { allItems, mainSprite, mainArt, itemAnimation, filePageFor, url, contributorUrl, slugify, filesWhere } from '../../lib/wiki';
+import { allItems, mainSprite, mainArt, itemAnimation, filePageFor, url, filesWhere, linker } from '../../lib/wiki';
 import { effectLinks } from '../../lib/effects';
 import { readEffect, readCondition, readCapture, readImmunity } from '../../lib/readable';
 import FilesFor from '../../components/FilesFor.astro';
+import Credits from '../../components/Credits.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
@@ -29,7 +30,6 @@ const spyderHref = await wikiHref('The Spyder in the Cathedral');
 const monsterTitles = new Map((await getCollection('monsters')).map((m) => [m.id, m.data.title]));
 const links = await effectLinks();
 const lines = (xs: string[]) => (xs.length ? { html: xs.join('<br />') } : undefined);
-const people = new Set((await getCollection('contributors')).map((c) => c.id));
 const yesno = (v?: boolean | null) => (v == null ? '' : v ? 'yes' : 'no');
 const anim = itemAnimation(it);
 const animPage = anim ? await filePageFor(anim) : undefined;
@@ -37,6 +37,7 @@ const edit = url(`/admin/#/collections/items/entries/${it.id}`);
 const otherArt = await filesWhere(it.id, ['Art', 'Alternative']);
 const altSprites = await filesWhere(it.id, ['Main Sprite', 'Alternative']);
 // A section's heading is shown only when the section has something in it.
+const typePage = await linker('types');
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const variants = await variantsOf(it);
 // Shops (the game's db/economy) that sell this item, or one of its variants, linked to where they are.
@@ -62,18 +63,16 @@ const soldAt = (await getCollection('shops')).filter((s) => s.data.items.some((x
       ['Target', d.target.join(', ')],
       ['Standard Retail Price', d.cost],
       ['Sold at', soldAt],
-      ['Type', d.type],
+      ['Element', d.type ? [typePage(d.type) ?? { title: d.type }] : ''],
       ['Requirements', d.requirements],
       ['Usable In', d.usable_in.join(', ')],
-      ['Description', d.description],
       ['Animation', anim ? { html: `<a href="${animPage ?? anim}"><img class="px" src="${anim}" alt="${d.title} animation" width="64" height="64" /></a>` } : ''],
       ['Consumable?', yesno(d.consumable)],
       ['Key Item?', yesno(d.key_item)],
-      ['Sources', d.sources.map((s) => ({ title: s, href: people.has(slugify(s)) ? contributorUrl(slugify(s)) : undefined }))],
-      ['Source Explanation', d.source_explanation ? { html: md.inline(d.source_explanation) } : ''],
       ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
     ]} />
 
+  {d.description && <p class="blurb"><em>{d.description}</em></p>}
   <Fragment set:html={md(it.body)} />
 
   {variants.length > 0 && <><h2>Variants ({variants.length})</h2>
@@ -86,6 +85,10 @@ const soldAt = (await getCollection('shops')).filter((s) => s.data.items.some((x
   {otherArt.length + altSprites.length > 0 && <h2>Variations</h2>}
   <FileGallery files={otherArt} intro="Other art" />
   <FileGallery files={altSprites} intro="Alternative sprites" format="list" />
+
+  {(d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Attribution</h2>}
+  {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
+  <Fragment set:html={md(d.source_explanation)} />
 
   <LangTable translations={d.translations} languages={[['es', 'Spanish']]} columns={[['name', 'Name'], ['description', 'Description']]} />
 

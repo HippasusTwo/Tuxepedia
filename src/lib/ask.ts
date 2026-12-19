@@ -6,8 +6,9 @@
 //   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
-//        effects | environments | files | source_counts | monster_maths | sexes
+//        effects | environments | files | source_counts | monster_maths | sexes | stages
 // sexes: a table of which monsters are male and female, male only, female only or neuter.
+// stages: a table of which monsters are at each evolution stage.
 // environments: the game's environments, each a row (anchor = its id) with its
 //   background and islands. Filter: unused (yes | no).
 // effects: the technique effects (effect pages with for_techniques), with each page's own
@@ -209,6 +210,9 @@ function showBodyShapes(ctx: AskContext) {
   ]));
 }
 
+// The game's combat menus other than the usual one, as the list of environments names them.
+const MENUS: Record<string, string> = { MainParkMenuState: 'Park battle menu' };
+
 // The game's environments: background, back island (Island 1) and front island (Island 2).
 // The background shown is the game's current 256px one when there is one, else the older 280px one.
 function showEnvironments(ctx: AskContext, a: Record<string, string>) {
@@ -224,7 +228,7 @@ function showEnvironments(ctx: AskContext, a: Record<string, string>) {
     const edit = url(`/admin/#/collections/environments/entries/${t.id}`);
     const fix = t.data.needs_fixing.length ? `<br /><small class="missing">${t.data.needs_fixing.map((n) => esc(n.issue)).join('<br />')}</small>` : '';
     return `<tr id="${esc(t.id)}"><td><strong>${esc(t.data.title)}</strong><br /><code>${esc(t.data.game_slug)}</code>`
-      + (t.data.menu ? `<br /><small>Menu: <code>${esc(t.data.menu)}</code></small>` : '')
+      + (t.data.menu ? `<br /><small>${esc(MENUS[t.data.menu] ?? `Battle menu: ${t.data.menu}`)}</small>` : '')
       + (t.data.description ? `<br /><small>${marked.parseInline(t.data.description)}</small>` : '')
       + `${fix}<br /><small><a href="${esc(edit)}">Edit</a></small></td>`
       + `<td>${pic(t, 'background', 'Background')}</td><td>${pic(t, 'island-1', 'Island 1')}</td><td>${pic(t, 'island-2', 'Island 2')}</td></tr>`;
@@ -290,6 +294,21 @@ function sexes(ctx: AskContext) {
   }));
 }
 
+// Which monsters are at which evolution stage: one row for each stage.
+function stages(ctx: AskContext) {
+  const order = ['Standalone', 'Basic', 'Stage1', 'Stage2', 'Stage3'];
+  const by = new Map<string, Monster[]>();
+  for (const m of [...ctx.monsters].sort(byTitle)) {
+    for (const k of m.data.stages.length ? m.data.stages : ['']) by.set(k, [...(by.get(k) ?? []), m]);
+  }
+  const keys = [...by.keys()].sort((x, y) => (order.indexOf(x) + 1 || (x ? 98 : 99)) - (order.indexOf(y) + 1 || (y ? 98 : 99)));
+  return table(['Stage', 'Number', 'Monsters'], keys.map((k) => {
+    const ms = by.get(k)!;
+    const names = ms.map((m) => link(monsterUrl(m.id), m.data.title)).join(', ');
+    return [esc(k || 'Not set'), String(ms.length), ms.length > 20 ? `<details><summary>Show all</summary>${names}</details>` : names];
+  }));
+}
+
 // How completed monsters spread across types, body shapes and stages.
 function monsterMaths(ctx: AskContext) {
   const done = ctx.monsters.filter(isComplete);
@@ -325,6 +344,7 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'source_counts': return sourceCounts(ctx, a);
     case 'monster_maths': return monsterMaths(ctx);
     case 'sexes': return sexes(ctx);
+    case 'stages': return stages(ctx);
     default: return `<p class="missing">Unknown query “${esc(a.query)}”.</p>`;
   }
 }
