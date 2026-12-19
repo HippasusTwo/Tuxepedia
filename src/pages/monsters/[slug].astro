@@ -49,9 +49,9 @@ const relatedItems = (await getCollection('items')).filter((it) => it.data.monst
   .map((it) => ({ title: it.data.title, href: url(`/items/${it.id}/`), icon: mainSprite(it) }));
 
 // Infobox values link where the wiki links them.
-// Wild encounters (the game's db/encounter) this monster is in, with a sun or moon when it's
-// only there by day or by night. Only those a map uses: the game's example files aren't played.
-const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.length).flatMap((e) => {
+// Wild encounters (the game's db/encounter) in The Spyder in the Cathedral's maps that this monster
+// is in, with a sun or moon when it's only there by day or by night.
+const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.some((x) => x.map.startsWith('spyder_'))).flatMap((e) => {
   const here = [...e.data.monsters, ...(e.data.horde?.monsters ?? [])].filter((x) => x.monster === m.id);
   const marks = here.map((x) => whenMark(x.variables).mark);
   // Found at any time when one entry has no condition, or when it's there by day and by night.
@@ -216,7 +216,6 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Items', relatedItems],
-    ['Wild encounters', encounters],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 
@@ -245,8 +244,9 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   {nonEmpty(d.design_origin) && <><h3>Design Origin</h3>
   <Fragment set:html={md(d.design_origin)} /></>}
 
-  {nonEmpty(d.spyder_campaign) && <><h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>
-  <Fragment set:html={md(d.spyder_campaign)} /></>}
+  {(nonEmpty(d.spyder_campaign) || encounters.length > 0) && <><h3>In <a href={spyderHref}>The Spyder in the Cathedral</a> Campaign</h3>
+  {nonEmpty(d.spyder_campaign) && <Fragment set:html={md(d.spyder_campaign)} />}
+  {encounters.length > 0 && <p><strong>Wild encounters:</strong> {encounters.map((x, i) => <>{i > 0 && ', '}<a href={x.href}>{x.title}</a></>)}</p>}</>}
 
   {chain.length > 1 && <><h3>Evolution</h3>
   {paths.filter((p) => p.path.length > 1).map(({ label, path }) => (<>
