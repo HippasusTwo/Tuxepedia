@@ -8,6 +8,11 @@ import { url } from './url';
 
 type Link = { title: string; href: string } | undefined;
 type StatModifiers = Record<string, { step?: number | null; value?: number | null; operation?: string | null }>;
+/** A technique's numbers that its effect lines show: power, potency, healing power. */
+export type TechNumbers = { power?: number | null; potency?: number | null; healing_power?: number | null };
+/** Effects whose line shows the technique's power or potency (so the infobox needn't). */
+export const SHOWS_POWER = new Set(['damage', 'splash', 'money', 'multiattack']);
+export const SHOWS_POTENCY = new Set(['give', 'remove', 'statchange']);
 /** On a page for several game items, what "{name}" stands for. */
 export type Named = 'technique' | 'element' | undefined;
 
@@ -54,8 +59,11 @@ export function readStats(stats: StatModifiers = {}): string[] {
 }
 
 /** An effect in words, or undefined when this file has none for it. */
-function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: Named): string | undefined {
+function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: Named, tech: TechNumbers): string | undefined {
   const p = e.parameters ?? [];
+  const num = (x: number) => String(Math.round(x * 100) / 100);
+  const power = tech.power != null ? ` (Power ${num(tech.power)})` : '';
+  const heal = tech.healing_power != null ? ` (Healing Power ${num(tech.healing_power)})` : '';
   const cond = (s: string) => a(links.condition(s), cap(s));
   const subject = (v: string, kind: 'technique' | 'element') =>
     v === '{name}' ? `the item's ${named ?? kind}` : kind === 'technique' ? a(links.technique(v), cap(v)) : cap(v);
@@ -90,7 +98,7 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
       return !s.length ? undefined : p[0] ? `${Who(p[0])}: ${s.join(', ')}` : s.join(', ');
     }
     // Techniques
-    case 'damage': return 'Deals damage';
+    case 'damage': return tech.power != null ? `Damage${power}` : 'Deals damage';
     case 'give': return `Gives ${cond(p[0])} to ${who(p[1], 'the target')}`;
     case 'remove': {
       const what = p[0] === 'all' ? 'all conditions' : p[0] === 'positive' ? 'positive conditions' : p[0] === 'negative' ? 'negative conditions' : cond(p[0]);
@@ -98,10 +106,10 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
     }
     case 'transfer': return p[1] === 'target_to_user' ? `Moves ${cond(p[0])} from the target to the user` : `Moves ${cond(p[0])} from the user to the target`;
     case 'plague': return `Infects the target with ${cond(p[0])}`;
-    case 'healing': return `Heals ${who(p[0])} by its healing power`;
+    case 'healing': return heal ? `Heals ${who(p[0])}${heal}` : `Heals ${who(p[0])} by its healing power`;
     case 'prop_damage': return `Damages ${who(p[0], 'the target')}: ${pct(p[1])} of their max HP`;
     case 'prop_healing': return `Heals ${who(p[0], 'the user')}: ${pct(p[1])} of the user's max HP`;
-    case 'photogenesis': return `Heals the user outdoors from ${hour(p[0])} to ${hour(p[2])}, most at ${hour(p[1])}`;
+    case 'photogenesis': return `Heals the user outdoors from ${hour(p[0])} to ${hour(p[2])}, most at ${hour(p[1])}${heal}`;
     case 'life_share': {
       const avg = p[1] === 'weighted' ? 'weighted average' : p[1] === 'geometric' ? 'geometric mean' : 'average';
       return p[0] === 'target_to_user' ? `Shares the target's HP with the user (${avg})` : `Shares the user's HP with the target (${avg})`;
@@ -109,9 +117,9 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
     case 'life_swap': return "Swaps the user's and the target's HP";
     case 'sacrifice': return Number(p[0]) === 1 ? 'The user faints, dealing its HP as damage'
       : `The user faints, dealing ${pct(p[0])} of its HP as damage`;
-    case 'money': return 'Earns money equal to its damage; on a miss the user takes the damage';
-    case 'multiattack': return `Can hit up to ${Number(p[0])} times in a turn`;
-    case 'splash': return `Hits several targets; damage ÷${p[0]} on a miss`;
+    case 'money': return `Earns money equal to its damage${power}; on a miss the user takes the damage`;
+    case 'multiattack': return `Can hit up to ${Number(p[0])} times in a turn${power}`;
+    case 'splash': return tech.power != null ? `Splash${power}: Power ${num(tech.power / Number(p[0]))} on a miss` : `Damage ÷${p[0]} on a miss`;
     case 'foresight': return `Used again after ${turns(p[0])}`;
     case 'disappear': return `Leaves the battle, then comes back with ${a(links.technique(p[0]), cap(p[0]))}`;
     case 'appear': return 'Comes back into battle';
@@ -154,10 +162,12 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
 }
 
 /** An effect as a line of HTML. */
-export function readEffect(e: Rule, links: EffectLinks, stats: StatModifiers = {}, named?: Named): string {
-  const words = effectWords(e, links, stats, named);
+export function readEffect(e: Rule, links: EffectLinks, stats: StatModifiers = {}, named?: Named, tech: TechNumbers = {}): string {
+  const words = effectWords(e, links, stats, named, tech);
   const page = links.effect(e.type);
-  if (words) return line(words, rawRule(e), page);
+  // A technique's give, remove and statchange effects happen only as often as its potency says.
+  const chance = SHOWS_POTENCY.has(e.type) && tech.potency != null && tech.potency < 1 ? `${pct(tech.potency)} chance: ` : '';
+  if (words) return chance + line(words, rawRule(e), page);
   // No words for it: its page's title, if it has one, or the game's form.
   return page && !(e.parameters ?? []).length ? line(esc(cap(page.title)), rawRule(e), page) : describeEffect(e, links, stats);
 }

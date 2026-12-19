@@ -4,8 +4,10 @@ import ListCategoryText from '../../components/ListCategoryText.astro';
 import Base from '../../layouts/Base.astro';
 import SectionGuide from '../../components/SectionGuide.astro';
 import { allMonsters, allTechniques, learnedBy, techniqueUrl, url, pct, animation } from '../../lib/wiki';
+import { effectLinks } from '../../lib/effects';
+import { readEffect } from '../../lib/readable';
 
-const [all, ms] = await Promise.all([allTechniques(), allMonsters()]);
+const [all, ms, links] = await Promise.all([allTechniques(), allMonsters(), effectLinks()]);
 // Internal techniques (battle menu, lost turns, plagues) are listed apart, below the table.
 const ts = all.filter((t) => !t.data.internal);
 const internal = all.filter((t) => t.data.internal).sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -33,7 +35,7 @@ const filters = [
   <div class="scroll">
     <table id="list" class="cards" data-title-col="2">
       <thead><tr><th>#</th><th>Animation</th><th>Technique</th><th>Element</th><th>Category</th><th>Tags</th>
-        <th>Acc.</th><th>Potency</th><th>Power</th><th>Recharge</th><th>Healing</th><th>Effects</th><th>Target</th><th>Monsters</th></tr></thead>
+        <th>Acc.</th><th>Power</th><th>Recharge</th><th>Effects</th><th>Monsters</th></tr></thead>
       <tbody>
         {ts.map((t) => {
           const d = t.data;
@@ -52,12 +54,9 @@ const filters = [
               <td>{d.category.join(', ')}</td>
               <td>{d.tags.join(', ')}</td>
               <td>{pct(d.accuracy)}</td>
-              <td>{pct(d.potency)}</td>
               <td>{d.power ?? ''}</td>
               <td>{d.recharge ?? ''}</td>
-              <td>{d.healing_power ?? ''}</td>
-              <td>{[...new Set(d.effects.map((e) => e.type.replace(/_/g, ' ')))].join(', ')}</td>
-              <td>{d.animation_target ?? ''}</td>
+              <td><Fragment set:html={d.effects.map((e) => readEffect(e, links, d.stat_modifiers, undefined, d)).join('<br />')} /></td>
               <td>{users(t.id).length || ''}</td>
             </tr>
           );

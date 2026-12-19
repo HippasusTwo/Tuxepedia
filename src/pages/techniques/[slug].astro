@@ -12,8 +12,8 @@ import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import { variantsTeaching } from '../../lib/variants';
-import { effectLinks, givenConditions } from '../../lib/effects';
-import { readEffect, readCondition, readTarget } from '../../lib/readable';
+import { effectLinks } from '../../lib/effects';
+import { readEffect, readCondition, readTarget, SHOWS_POWER } from '../../lib/readable';
 
 export async function getStaticPaths() {
   const [ts, ms] = await Promise.all([allTechniques(), allMonsters()]);
@@ -25,14 +25,13 @@ const { t, users } = Astro.props;
 const d = t.data;
 const md = await markdown();
 const [typePage, links] = await Promise.all([linker('types'), effectLinks()]);
-const callSrc = sprite(t, 'call-main');
+const sfxSrc = sprite(t, 'call-main');
 const edit = url(`/admin/#/collections/techniques/entries/${t.id}`);
 const ln = (vals: string[], f: (v: string) => { href: string } | undefined) => vals.map((v) => ({ title: v, href: f(v)?.href }));
-// Effects and usage conditions, one per line; the conditions it gives, by whom they go to.
+// Effects and usage conditions, one per line. Power, potency and healing power show in the effect
+// lines that use them; power gets a row of its own only when no effect line shows it.
 const lines = (xs: string[]) => (xs.length ? { html: xs.join('<br />') } : undefined);
-const given = givenConditions(d.effects);
-const gives = (to: 'user' | 'target') => given.filter((g) => g.to === to)
-  .map((g) => links.condition(g.status) ?? { title: g.status });
+const shown = (types: Set<string>) => d.effects.some((e) => types.has(e.type));
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 const taughtBy = await variantsTeaching(t.id);
@@ -49,18 +48,14 @@ const placeOf = await pageIndex();
     ['Is completed?', d.completed.join(', ')],
     ['Technique Category', d.category.join(', ')],
     ['Element(s)', ln(d.sub_elements, typePage)],
-    ['Call', callSrc ? { html: `<audio controls preload="none" src="${callSrc}"></audio>` } : ''],
+    ['Sound effect', sfxSrc ? { html: `<audio controls preload="none" src="${sfxSrc}"></audio>` } : ''],
     ['Technique Family', d.family.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Is fast?', d.speed],
     ['Accuracy', pct(d.accuracy)],
-    ['Power', d.power],
-    ['Effects', lines(d.effects.map((e) => readEffect(e, links, d.stat_modifiers)))],
-    ['Healing Power', d.healing_power],
-    ['Potency', pct(d.potency)],
+    ['Power', shown(SHOWS_POWER) ? null : d.power],
+    ['Effects', lines(d.effects.map((e) => readEffect(e, links, d.stat_modifiers, undefined, d)))],
     ['Recharge', d.recharge],
-    ['User Condition', gives('user')],
-    ['Target Condition', gives('target')],
     ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => readTarget(k)))],
     ['Usable only if', lines(d.conditions.map((c) => readCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
