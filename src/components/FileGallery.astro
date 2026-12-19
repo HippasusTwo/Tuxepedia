@@ -43,16 +43,18 @@ const isAudio = (n: string) => /\.(ogg|wav|mp3|flac)$/i.test(n);
 <style>
   .intro { margin:.5rem 0; }
   .gallery { display:flex; flex-wrap:wrap; gap:.8rem; }
-  figure { margin:0; text-align:center; max-width:10rem; }
+  /* min-content: the figure is as wide as its image, which may be wider than 10rem
+     when shown at native size (see Base.astro); the caption wraps to fit. */
+  figure { margin:0; text-align:center; width:min-content; min-width:6rem; }
   figure img { height:6rem; width:auto; max-width:10rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:6px; }
-  figcaption { font-size:.72rem; word-break:break-word; }
+  figcaption { font-size:.72rem; overflow-wrap:anywhere; }
   .tiles { display:flex; flex-wrap:wrap; gap:.6rem; }
-  .tile { flex:0 0 8rem; min-height:8rem; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; gap:.3rem;
+  .tile { flex:0 0 auto; width:min-content; min-width:8rem; min-height:8rem; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; gap:.3rem;
     padding:.5rem; background:var(--card); border:1px solid var(--line); border-radius:6px; text-decoration:none; }
   .tile img { margin:auto 0; max-width:100%; }
-  .tile.sound { flex-basis:16rem; min-height:0; }
+  .tile.sound { width:16rem; min-height:0; }
   .tile.sound audio { width:100%; }
-  .tile span { font-size:.72rem; text-align:center; word-break:break-word; }
+  .tile span { font-size:.72rem; text-align:center; overflow-wrap:anywhere; }
   .list { list-style:none; padding:0; }
   .list li { display:flex; gap:.5rem; align-items:center; margin:.2rem 0; font-size:.9rem; }
   .list img { width:32px; height:32px; object-fit:contain; }
