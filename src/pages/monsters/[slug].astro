@@ -54,8 +54,8 @@ const relatedItems = (await getCollection('items')).filter((it) => it.data.monst
 const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.length).flatMap((e) => {
   const here = [...e.data.monsters, ...(e.data.horde?.monsters ?? [])].filter((x) => x.monster === m.id);
   const marks = here.map((x) => whenMark(x.variables).mark);
-  // Found at any time when one entry has no condition.
-  const when = marks.includes('') ? [] : [...new Set(marks)];
+  // Found at any time when one entry has no condition, or when it's there by day and by night.
+  const when = marks.includes('') || (marks.includes('☀️') && marks.includes('🌙')) ? [] : [...new Set(marks)];
   return here.length ? [{ title: when.length ? `${e.data.title} ${when.join(' ')}` : e.data.title, href: encounterUrl(e.id) }] : [];
 });
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
