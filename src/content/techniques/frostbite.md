@@ -18,6 +18,7 @@ speed: Normal
 accuracy: 0.8
 power: 3
 effects:
+- type: damage
 - type: give
   parameters:
   - poison

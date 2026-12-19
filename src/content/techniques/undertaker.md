@@ -14,7 +14,6 @@ family:
 - Exotic
 speed: Extremely Slow
 accuracy: 1.0
-power: 1
 effects:
 - type: give
   parameters:

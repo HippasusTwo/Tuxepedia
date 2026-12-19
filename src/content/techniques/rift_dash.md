@@ -15,7 +15,6 @@ family:
 - Simple
 speed: Normal
 accuracy: 0.8
-power: 1
 effects:
 - type: disappear
   parameters:

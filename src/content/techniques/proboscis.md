@@ -16,6 +16,7 @@ speed: Normal
 accuracy: 1.0
 power: 1
 effects:
+- type: damage
 - type: give
   parameters:
   - lifeleech
