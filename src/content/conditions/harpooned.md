@@ -5,6 +5,7 @@ positive_or_negative: Negative
 response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME risks injury if it backs away.
+text_when_triggered: "NAME is hurt by the harpoon!"
 effects:
 - type: harpooned
   parameters:

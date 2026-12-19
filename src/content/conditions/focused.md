@@ -4,8 +4,7 @@ txmn_id: 14
 positive_or_negative: Positive
 response_to_positive_condition: Replace
 response_to_negative_condition: Remove
-text_when_gained: NAME becomes focused.
-end_of_round_text: NAME is focused.
+text_when_gained: NAME is focused.
 dodge_multiplier: 1.5
 effects:
 - type: statchange

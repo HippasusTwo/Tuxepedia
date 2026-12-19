@@ -5,6 +5,7 @@ positive_or_negative: Positive
 response_to_positive_condition: Replace
 response_to_negative_condition: Replace
 text_when_gained: NAME puts up a flame shield.
+text_when_triggered: "ATTACKER is hurt by NAME's shield!"
 effects:
 - type: elemental_shield
   parameters:

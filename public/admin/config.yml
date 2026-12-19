@@ -558,6 +558,8 @@ collections:
         required: false
       - { name: text_when_gained, label: Text when gained, widget: string, required: false }
       - { name: end_of_round_text, label: End of round text, widget: string, required: false }
+      - { name: text_when_triggered, label: Text when triggered, widget: string, required: false,
+          hint: 'Shown when the condition does something, such as hurting an attacker or a monster that swaps. NAME is the holder; ATTACKER is the monster that hit it.' }
       - { name: speed_multiplier, label: Speed multiplier, widget: number, value_type: float, required: false }
       - { name: melee_multiplier, label: Melee multiplier, widget: number, value_type: float, required: false }
       - { name: ranged_multiplier, label: Ranged multiplier, widget: number, value_type: float, required: false }
@@ -595,6 +597,7 @@ collections:
               - { name: name, label: Name, widget: string, required: false }
               - { name: text_when_gained, label: Text when gained, widget: string, required: false }
               - { name: end_of_round_text, label: End of round text, widget: string, required: false }
+              - { name: text_when_triggered, label: Text when triggered, widget: string, required: false }
       - name: needs_fixing
         label: Needs fixing
         hint: Problems found during migration. Delete an entry once it's sorted.

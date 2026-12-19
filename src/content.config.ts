@@ -247,6 +247,9 @@ const conditions = defineCollection({
     replacement_conditions: list,
     text_when_gained: z.string().nullish(),
     end_of_round_text: z.string().nullish(),
+    // Shown when the condition does something outside the end of the round,
+    // e.g. hurting an attacker or a monster that swaps (NAME is the holder).
+    text_when_triggered: z.string().nullish(),
     speed_multiplier: z.number().nullish(),
     melee_multiplier: z.number().nullish(),
     ranged_multiplier: z.number().nullish(),

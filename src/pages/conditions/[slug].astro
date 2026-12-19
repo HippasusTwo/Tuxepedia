@@ -40,6 +40,7 @@ const rows: [string, string | number | null | undefined][] = [
   ['Response to End of Round', d.response_to_end_of_round],
   ['Text When Gained', d.text_when_gained],
   ['End of Round Text', d.end_of_round_text],
+  ['Text When Triggered', d.text_when_triggered],
   ['Speed Multiplier', d.speed_multiplier],
   ['Melee Multiplier', d.melee_multiplier],
   ['Ranged Multiplier', d.ranged_multiplier],
@@ -85,7 +86,7 @@ const rows: [string, string | number | null | undefined][] = [
   )}
 
   <LangTable translations={d.translations} languages={[['es', 'Spanish']]}
-    columns={[['name', 'Name'], ['text_when_gained', 'Text When Gained'], ['end_of_round_text', 'End of Round Text']]} />
+    columns={[['name', 'Name'], ['text_when_gained', 'Text When Gained'], ['end_of_round_text', 'End of Round Text'], ['text_when_triggered', 'Text When Triggered']]} />
 
   <PageCategories body={c.body} files={c.id} />
   <footer class="page-meta muted">
