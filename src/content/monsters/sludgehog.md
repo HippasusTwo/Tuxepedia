@@ -26,6 +26,7 @@ tags:
 - Toxic
 - Ground
 - Megafauna
+- Universal
 fusion_first: Sludge
 fusion_second: hog
 sources:

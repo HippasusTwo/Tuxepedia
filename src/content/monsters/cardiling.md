@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Flame
 - Bird
+- Universal
 fusion_first: Cardi
 fusion_second: ling
 sources:

@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Megafauna
 - Plant
+- Universal
 fusion_first: Ek
 fusion_second: pine
 sources:

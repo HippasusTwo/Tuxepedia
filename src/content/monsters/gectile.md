@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Plant
 - Speed
+- Universal
 fusion_first: Gec
 fusion_second: tile
 sources:

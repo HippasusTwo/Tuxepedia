@@ -23,6 +23,7 @@ tags:
 - Food
 - Love
 - Mental
+- Universal
 fusion_first: Co
 fusion_second: chini
 sources:

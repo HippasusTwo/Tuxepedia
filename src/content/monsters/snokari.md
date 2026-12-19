@@ -23,6 +23,7 @@ tags:
 - Toxic
 - Bite
 - Mental
+- Universal
 fusion_first: Sno
 fusion_second: kari
 sources:

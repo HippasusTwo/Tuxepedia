@@ -28,6 +28,7 @@ catch_rate: 70
 tags:
 - Bird
 - Bite
+- Universal
 fusion_first: Bir
 fusion_second: dee
 sources:

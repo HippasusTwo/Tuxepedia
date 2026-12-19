@@ -30,6 +30,7 @@ tags:
 - Shapeshifter
 - Bite
 - Toxic
+- Universal
 fusion_first: Vivi
 fusion_second: pere
 sources:

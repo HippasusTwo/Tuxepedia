@@ -23,6 +23,7 @@ tags:
 - Bomber
 - Gadgets
 - Light
+- Universal
 fusion_first: Nu
 fusion_second: nut
 sources:

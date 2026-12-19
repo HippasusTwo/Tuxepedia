@@ -22,6 +22,7 @@ tags:
 - Steel
 - Ground
 - Calamity
+- Universal
 fusion_first: Spha
 fusion_second: ke
 sources:

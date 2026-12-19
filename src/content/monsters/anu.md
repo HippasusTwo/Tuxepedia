@@ -27,6 +27,7 @@ tags:
 - Summoner
 - Love
 - Tail
+- Universal
 fusion_first: An
 fusion_second: nu
 sources:

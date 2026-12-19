@@ -24,6 +24,7 @@ weight_kg: 450
 catch_rate: 70
 tags:
 - Megafauna
+- Universal
 fusion_first: Muscle
 fusion_second: taur
 sources:

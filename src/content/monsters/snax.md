@@ -18,6 +18,7 @@ weight_kg: 8
 catch_rate: 0.8
 tags:
 - Tongue
+- Universal
 fusion_first: Sn
 fusion_second: ax
 sources:

@@ -25,6 +25,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Water
+- Universal
 fusion_first: Ug
 fusion_second: lip
 sources:

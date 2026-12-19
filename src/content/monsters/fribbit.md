@@ -24,6 +24,7 @@ tags:
 - Ice
 - Ghost
 - Sound
+- Universal
 fusion_first: Frib
 fusion_second: bit
 sources:

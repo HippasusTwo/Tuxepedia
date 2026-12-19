@@ -24,6 +24,7 @@ tags:
 - Plant
 - Mental
 - Leadership
+- Universal
 fusion_first: Spyco
 fusion_second: zeus
 sources:

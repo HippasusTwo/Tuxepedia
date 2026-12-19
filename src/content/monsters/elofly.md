@@ -26,6 +26,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Bird
+- Universal
 fusion_first: Elo
 fusion_second: fly
 sources:

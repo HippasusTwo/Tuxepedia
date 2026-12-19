@@ -18,6 +18,7 @@ catch_rate: 100
 tags:
 - Food
 - Weak
+- Universal
 sources:
 - Georg Eckert
 - Sanglorian

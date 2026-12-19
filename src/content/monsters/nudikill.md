@@ -27,6 +27,7 @@ tags:
 - Toxic
 - Darkness
 - Mental
+- Universal
 fusion_first: Nudi
 fusion_second: kill
 sources:

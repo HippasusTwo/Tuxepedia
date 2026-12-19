@@ -23,6 +23,7 @@ tags:
 - Flame
 - Steel
 - Bomber
+- Universal
 sources:
 - HippasusTwo
 evolves_from: tadabomb

@@ -24,6 +24,7 @@ tags:
 - Pseudopod
 - Mental
 - Shielded
+- Universal
 fusion_first: Octa
 fusion_second: bode
 sources:

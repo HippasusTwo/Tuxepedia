@@ -24,6 +24,7 @@ weight_kg: 800
 catch_rate: 100
 tags:
 - Megafauna
+- Universal
 fusion_first: Bino
 fusion_second: raffe
 sources:

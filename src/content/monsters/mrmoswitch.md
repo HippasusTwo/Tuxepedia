@@ -32,6 +32,7 @@ catch_rate: 70
 tags:
 - Machine
 - Light
+- Universal
 fusion_first: mRmO
 fusion_second: switch
 sources:

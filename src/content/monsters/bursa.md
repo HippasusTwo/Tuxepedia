@@ -34,6 +34,7 @@ terrains:
   - Mountains
   - Woodland
 tags:
+- Universal
   - Mental
   - Flame
   - Food

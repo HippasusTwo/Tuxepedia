@@ -28,6 +28,7 @@ tags:
 - Summoner
 - Shapeshifter
 - Tail
+- Universal
 fusion_first: Graf
 fusion_second: fiki
 sources:

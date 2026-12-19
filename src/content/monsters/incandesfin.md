@@ -27,6 +27,7 @@ tags:
 - Light
 - Megafauna
 - Bite
+- Universal
 fusion_first: Incandes
 fusion_second: fin
 sources:

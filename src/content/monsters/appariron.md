@@ -25,6 +25,7 @@ tags:
 - Ghost
 - Steel
 - Darkness
+- Universal
 fusion_first: Appar
 fusion_second: iron
 sources:

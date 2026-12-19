@@ -28,6 +28,7 @@ tags:
 - Celestial
 - Light
 - Darkness
+- Universal
 fusion_first: Jel
 fusion_second: una
 sources:

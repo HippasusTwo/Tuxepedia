@@ -26,6 +26,7 @@ tags:
 - Sharp
 - Toxic
 - Staff
+- Universal
 fusion_first: Hoo
 fusion_second: doll
 sources:

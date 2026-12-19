@@ -23,6 +23,7 @@ tags:
 - Sharp
 - Rock
 - Shielded
+- Universal
 fusion_first: Dino
 fusion_second: flop
 sources:

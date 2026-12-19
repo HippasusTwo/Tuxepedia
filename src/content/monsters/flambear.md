@@ -27,6 +27,7 @@ tags:
 - Mental
 - Flame
 - Food
+- Universal
 fusion_first: Flam
 fusion_second: bear
 sources:

@@ -26,6 +26,7 @@ tags:
 - Water
 - Light
 - Bite
+- Universal
 fusion_first: Light
 fusion_second: mare
 sources:

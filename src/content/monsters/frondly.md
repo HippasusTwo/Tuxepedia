@@ -29,6 +29,7 @@ tags:
 - Love
 - Pseudopod
 - Tail
+- Universal
 fusion_first: Frond
 fusion_second: ly
 sources:

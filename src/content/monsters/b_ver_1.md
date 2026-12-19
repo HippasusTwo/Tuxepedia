@@ -26,6 +26,7 @@ catch_rate: 70
 tags:
 - Machine
 - Bite
+- Universal
 fusion_first: B-
 fusion_second: ver.1
 sources:

@@ -34,6 +34,7 @@ tags:
 - Bomber
 - Soldier
 - Gadgets
+- Universal
 fusion_first: Emba
 fusion_second: zook
 sources:

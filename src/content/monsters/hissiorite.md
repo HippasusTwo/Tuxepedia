@@ -26,6 +26,7 @@ tags:
 - Flame
 - Tail
 - Toxic
+- Universal
 fusion_first: Hissi
 fusion_second: orite
 sources:

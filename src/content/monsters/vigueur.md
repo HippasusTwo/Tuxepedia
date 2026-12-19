@@ -26,6 +26,7 @@ tags:
 - Fists
 - Rock
 - Spore
+- Universal
 fusion_first: Vi
 fusion_second: gueur
 sources:

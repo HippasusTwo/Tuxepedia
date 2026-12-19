@@ -23,6 +23,7 @@ tags:
 - Ghost
 - Shielded
 - Shapeshifter
+- Universal
 fusion_first: Pottur
 fusion_second: ney
 sources:

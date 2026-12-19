@@ -32,6 +32,7 @@ tags:
 - Love
 - Steel
 - Tail
+- Universal
 fusion_first: Erythro
 fusion_second: skyte
 sources:

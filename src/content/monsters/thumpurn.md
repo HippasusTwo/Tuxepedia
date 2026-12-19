@@ -29,6 +29,7 @@ tags:
 - Ground
 - Fists
 - Sound
+- Universal
 fusion_first: Thum
 fusion_second: purn
 sources:

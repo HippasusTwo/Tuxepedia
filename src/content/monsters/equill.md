@@ -26,6 +26,7 @@ tags:
 - Megafauna
 - Darkness
 - Toxic
+- Universal
 fusion_first: Equi
 fusion_second: ill
 sources:

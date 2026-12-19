@@ -29,6 +29,7 @@ tags:
 - Flame
 - Bite
 - Light
+- Universal
 fusion_first: Panthera
 fusion_second: fira
 sources:

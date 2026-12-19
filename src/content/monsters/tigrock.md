@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Machine
 - Gadgets
+- Universal
 fusion_first: Tig
 fusion_second: rock
 sources:

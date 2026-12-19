@@ -21,6 +21,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Food
+- Universal
 fusion_first: Zun
 fusion_second: na
 sources:

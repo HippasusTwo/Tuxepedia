@@ -27,6 +27,7 @@ tags:
 - Gemstone
 - Ice
 - Bird
+- Universal
 fusion_first: Twee
 fusion_second: sher
 sources:

@@ -28,6 +28,7 @@ catch_rate: 70
 tags:
 - Machine
 - Bird
+- Universal
 fusion_first: AV
 fusion_second: 8R
 sources:

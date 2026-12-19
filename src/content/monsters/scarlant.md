@@ -30,6 +30,7 @@ catch_rate: 100
 tags:
 - Bug
 - Bite
+- Universal
 fusion_first: Scar
 fusion_second: lant
 sources:

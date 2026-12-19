@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Fruit
 fusion_second: era
 sources:

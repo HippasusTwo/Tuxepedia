@@ -21,6 +21,7 @@ catch_rate: 100
 tags:
 - Mental
 - Megafauna
+- Universal
 fusion_first: Cair
 fusion_second: frey
 sources:

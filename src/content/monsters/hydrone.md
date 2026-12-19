@@ -26,6 +26,7 @@ tags:
 - Water
 - Gadgets
 - Electricity
+- Universal
 fusion_first: Hy
 fusion_second: drone
 sources:

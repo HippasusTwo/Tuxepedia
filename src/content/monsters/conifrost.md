@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Ice
 - Plant
+- Universal
 fusion_first: Coni
 fusion_second: frost
 sources:

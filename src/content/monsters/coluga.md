@@ -28,6 +28,7 @@ tags:
 - Steel
 - Water
 - Megafauna
+- Universal
 fusion_first: Co
 fusion_second: luga
 sources:

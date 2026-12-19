@@ -25,6 +25,7 @@ tags:
 - Bird
 - Claws
 - Bite
+- Universal
 fusion_first: Tou
 fusion_second: canary
 sources:

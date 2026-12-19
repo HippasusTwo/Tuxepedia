@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Rock
 - Bird
+- Universal
 fusion_first: Rhin
 fusion_second: cus
 sources:

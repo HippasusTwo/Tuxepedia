@@ -27,6 +27,7 @@ tags:
 - Summoner
 - Mental
 - Gaze
+- Universal
 fusion_first: Abe
 fusion_second: snaki
 sources:

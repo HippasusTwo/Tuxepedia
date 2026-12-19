@@ -22,6 +22,7 @@ tags:
 - Rock
 - Weather
 - Megafauna
+- Universal
 fusion_first: Aero
 fusion_second: deer
 sources:

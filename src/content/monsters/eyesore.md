@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Gaze
 - Mental
+- Universal
 fusion_first: Eye
 fusion_second: sore
 sources:

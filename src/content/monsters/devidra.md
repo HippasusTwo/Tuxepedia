@@ -31,6 +31,7 @@ tags:
 - Shapeshifter
 - Darkness
 - Claws
+- Universal
 fusion_first: Devi
 fusion_second: dra
 sources:

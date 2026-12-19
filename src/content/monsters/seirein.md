@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Flame
 - Light
+- Universal
 fusion_first: Sei
 fusion_second: rein
 sources:

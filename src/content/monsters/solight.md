@@ -28,6 +28,7 @@ tags:
 - Light
 - Steel
 - Calamity
+- Universal
 fusion_first: Sol
 fusion_second: light
 sources:

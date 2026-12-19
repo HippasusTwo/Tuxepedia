@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Ground
 - Sharp
+- Universal
 fusion_first: Dune
 fusion_second: Pincher
 sources:

@@ -23,6 +23,7 @@ tags:
 - Gaze
 - Darkness
 - Mental
+- Universal
 fusion_first: Un
 fusion_second: eye
 sources:

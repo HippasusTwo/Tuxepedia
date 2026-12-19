@@ -25,6 +25,7 @@ weight_kg: 9
 catch_rate: 100
 tags:
 - Plant
+- Universal
 fusion_first: Spright
 fusion_second: ly
 sources:

@@ -28,6 +28,7 @@ tags:
 - Ghost
 - Sound
 - Rock
+- Universal
 fusion_first: Miaow
 fusion_second: nolith
 sources:

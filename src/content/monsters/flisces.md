@@ -26,6 +26,7 @@ catch_rate: 100
 tags:
 - Bird
 - Water
+- Universal
 fusion_first: Fli
 fusion_second: sces
 sources:

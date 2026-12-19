@@ -21,6 +21,7 @@ catch_rate: 100
 tags:
 - Steel
 - Ground
+- Universal
 fusion_first: Spro
 fusion_second: rm
 sources:

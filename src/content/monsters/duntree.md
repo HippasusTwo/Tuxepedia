@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Megafauna
 - Plant
+- Universal
 fusion_first: Dun
 fusion_second: tree
 sources:

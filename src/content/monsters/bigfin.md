@@ -29,6 +29,7 @@ tags:
 - Plant
 - Summoner
 - Ground
+- Universal
 fusion_first: Big
 fusion_second: fin
 sources:

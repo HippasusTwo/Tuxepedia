@@ -24,6 +24,7 @@ tags:
 - Ice
 - Leadership
 - Weather
+- Universal
 fusion_first: Ways
 fusion_second: prite
 sources:

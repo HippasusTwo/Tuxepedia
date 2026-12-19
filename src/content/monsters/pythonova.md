@@ -26,6 +26,7 @@ tags:
 - Tail
 - Fury
 - Calamity
+- Universal
 fusion_first: Pytho
 fusion_second: nova
 sources:

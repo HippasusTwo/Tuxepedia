@@ -25,6 +25,7 @@ tags:
 - Bug
 - Bomber
 - Shielded
+- Universal
 fusion_first: Pup
 fusion_second: armor
 sources:

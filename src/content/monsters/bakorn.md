@@ -24,6 +24,7 @@ weight_kg: 9
 catch_rate: 70
 tags:
 - Food
+- Universal
 fusion_first: Bak
 fusion_second: Orn
 sources:

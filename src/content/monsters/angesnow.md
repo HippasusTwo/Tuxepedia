@@ -27,6 +27,7 @@ tags:
 - Weather
 - Light
 - Healing
+- Universal
 fusion_first: Ang
 fusion_second: esnow
 sources:

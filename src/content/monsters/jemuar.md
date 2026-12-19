@@ -29,6 +29,7 @@ tags:
 - Claws
 - Bite
 - Gemstone
+- Universal
 fusion_first: Jem
 fusion_second: muar
 sources:

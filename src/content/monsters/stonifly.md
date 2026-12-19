@@ -22,6 +22,7 @@ tags:
 - Rock
 - Shielded
 - Bug
+- Universal
 fusion_first: Stoni
 fusion_second: fly
 sources:

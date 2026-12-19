@@ -23,6 +23,7 @@ tags:
 - Water
 - Ghost
 - Bite
+- Universal
 fusion_first: Ell
 fusion_second: ness
 sources:

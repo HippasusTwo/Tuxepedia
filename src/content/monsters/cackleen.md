@@ -27,6 +27,7 @@ tags:
 - Darkness
 - Mental
 - Gemstone
+- Universal
 fusion_first: Cack
 fusion_second: leen
 sources:

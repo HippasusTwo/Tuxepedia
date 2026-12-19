@@ -16,6 +16,7 @@ terrains:
 tags:
 - Ice
 - Bite
+- Universal
 fusion_first: Kumi
 fusion_second: hol
 sources:

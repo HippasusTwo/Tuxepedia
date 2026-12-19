@@ -27,6 +27,7 @@ tags:
 - Water
 - Toxic
 - Gemstone
+- Universal
 fusion_first: Nebu
 fusion_second: fin
 sources:

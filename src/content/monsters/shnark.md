@@ -25,6 +25,7 @@ tags:
 - Bite
 - Water
 - Darkness
+- Universal
 fusion_first: Shn
 fusion_second: ark
 sources:

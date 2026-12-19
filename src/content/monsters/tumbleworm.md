@@ -21,6 +21,7 @@ weight_kg: 5
 catch_rate: 100
 tags:
 - Bug
+- Universal
 fusion_first: Tumble
 fusion_second: worm
 sources:

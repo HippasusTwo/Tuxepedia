@@ -30,6 +30,7 @@ tags:
 - Ice
 - Fury
 - Megafauna
+- Universal
 fusion_first: Cran
 fusion_second: kus
 sources:

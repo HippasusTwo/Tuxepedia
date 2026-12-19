@@ -25,6 +25,7 @@ tags:
 - Staff
 - Tongue
 - Tail
+- Universal
 fusion_first: Wit
 fusion_second: ty
 sources:

@@ -28,6 +28,7 @@ tags:
 - Darkness
 - Mental
 - Gemstone
+- Universal
 fusion_first: Bewh
 fusion_second: ich
 sources:

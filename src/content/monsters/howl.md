@@ -27,6 +27,7 @@ tags:
 - Sound
 - Mental
 - Celestial
+- Universal
 fusion_first: Ho
 fusion_second: owl
 sources:

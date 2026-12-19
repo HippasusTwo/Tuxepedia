@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Co
 fusion_second: ppi
 sources:

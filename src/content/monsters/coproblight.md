@@ -24,6 +24,7 @@ tags:
 - Ground
 - Rock
 - Toxic
+- Universal
 fusion_first: Copro
 fusion_second: blight
 sources:

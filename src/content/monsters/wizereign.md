@@ -26,6 +26,7 @@ tags:
 - Tongue
 - Tail
 - Staff
+- Universal
 fusion_first: Wize
 fusion_second: reign
 sources:

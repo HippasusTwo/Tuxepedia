@@ -26,6 +26,7 @@ tags:
 - Pseudopod
 - Ghost
 - Shapeshifter
+- Universal
 fusion_first: Sno
 fusion_second: nock
 sources:

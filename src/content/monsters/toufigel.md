@@ -22,6 +22,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Ice
+- Universal
 fusion_first: Tou
 fusion_second: figel
 sources:

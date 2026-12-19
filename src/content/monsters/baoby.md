@@ -23,6 +23,7 @@ tags:
 - Plant
 - Water
 - Tail
+- Universal
 fusion_first: Bao
 fusion_second: aoby
 sources:

@@ -29,6 +29,7 @@ catch_rate: 70
 tags:
 - Plant
 - Ice
+- Universal
 fusion_first: Lett
 fusion_second: ice
 sources:

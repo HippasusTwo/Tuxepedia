@@ -23,6 +23,7 @@ tags:
 - Plant
 - Darkness
 - Summoner
+- Universal
 fusion_first: Sclai
 fusion_second: rus
 sources:

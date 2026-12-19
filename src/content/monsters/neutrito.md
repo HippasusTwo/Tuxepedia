@@ -27,6 +27,7 @@ tags:
 - Mental
 - Machine
 - Gadgets
+- Universal
 fusion_first: Neu
 fusion_second: trito
 sources:

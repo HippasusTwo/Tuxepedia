@@ -25,6 +25,7 @@ tags:
 - Toxic
 - Bug
 - Sharp
+- Universal
 fusion_first: Bree
 fusion_second: eem
 sources:

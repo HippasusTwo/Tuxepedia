@@ -26,6 +26,7 @@ tags:
 - Bite
 - Rock
 - Healing
+- Universal
 fusion_first: Vivi
 fusion_second: dactil
 sources:

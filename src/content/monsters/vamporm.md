@@ -24,6 +24,7 @@ tags:
 - Bite
 - Healing
 - Bug
+- Universal
 fusion_first: Vamp
 fusion_second: porm
 sources:

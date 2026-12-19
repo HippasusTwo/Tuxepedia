@@ -31,6 +31,7 @@ tags:
 - Bite
 - Claws
 - Ground
+- Universal
 fusion_first: Agni
 fusion_second: nite
 sources:

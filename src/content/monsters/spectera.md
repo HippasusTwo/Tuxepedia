@@ -25,6 +25,7 @@ catch_rate: 35
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Spect
 fusion_second: era
 sources:

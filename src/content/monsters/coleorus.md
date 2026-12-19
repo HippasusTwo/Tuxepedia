@@ -29,6 +29,7 @@ tags:
 - Sharp
 - Rock
 - Bug
+- Universal
 fusion_first: Coleo
 fusion_second: rus
 sources:

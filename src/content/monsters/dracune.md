@@ -25,6 +25,7 @@ tags:
 - Healing
 - Bug
 - Darkness
+- Universal
 fusion_first: Dra
 fusion_second: cune
 sources:

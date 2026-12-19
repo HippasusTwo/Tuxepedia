@@ -24,6 +24,7 @@ tags:
 - Ground
 - Toxic
 - Rock
+- Universal
 fusion_first: Sel
 fusion_second: ket
 sources:

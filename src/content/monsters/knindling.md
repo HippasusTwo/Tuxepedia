@@ -23,6 +23,7 @@ tags:
 - Flame
 - Bite
 - Electricity
+- Universal
 fusion_first: Knind
 fusion_second: ling
 sources:

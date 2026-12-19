@@ -23,6 +23,7 @@ tags:
 - Ground
 - Megafauna
 - Water
+- Universal
 fusion_first: Hampo
 fusion_second: tamos
 sources:

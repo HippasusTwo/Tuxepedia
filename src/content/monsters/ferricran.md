@@ -27,6 +27,7 @@ tags:
 - Soldier
 - Sharp
 - Tail
+- Universal
 fusion_first: Ferri
 fusion_second: cran
 sources:

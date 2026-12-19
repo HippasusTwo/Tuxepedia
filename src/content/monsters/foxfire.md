@@ -23,6 +23,7 @@ tags:
 - Flame
 - Calamity
 - Claws
+- Universal
 fusion_first: Fox
 fusion_second: fire
 sources:

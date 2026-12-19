@@ -24,6 +24,7 @@ tags:
 - Flame
 - Fists
 - Calamity
+- Universal
 fusion_first: Mag
 fusion_second: mortis
 sources:

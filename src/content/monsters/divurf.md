@@ -28,6 +28,7 @@ tags:
 - Weather
 - Shielded
 - Fists
+- Universal
 fusion_first: Div
 fusion_second: urf
 sources:

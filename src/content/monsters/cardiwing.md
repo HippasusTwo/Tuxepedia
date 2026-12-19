@@ -29,6 +29,7 @@ tags:
 - Bird
 - Sound
 - Bomber
+- Universal
 fusion_first: Cardi
 fusion_second: wing
 sources:

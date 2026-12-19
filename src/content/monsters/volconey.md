@@ -29,6 +29,7 @@ tags:
 - Sound
 - Ground
 - Calamity
+- Universal
 fusion_first: Volco
 fusion_second: ney
 sources:

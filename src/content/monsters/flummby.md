@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Food
 - Soldier
+- Universal
 fusion_first: Flumm
 fusion_second: by
 sources:

@@ -30,6 +30,7 @@ tags:
 - Bite
 - Sharp
 - Plant
+- Universal
 fusion_first: Sharp
 fusion_second: fin
 sources:

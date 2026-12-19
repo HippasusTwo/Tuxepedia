@@ -27,6 +27,7 @@ tags:
 - Electricity
 - Toxic
 - Sharp
+- Universal
 fusion_first: Medu
 fusion_second: shock
 sources:

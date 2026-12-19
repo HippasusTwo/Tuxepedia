@@ -23,6 +23,7 @@ weight_kg: 47
 catch_rate: 100
 tags:
 - Flame
+- Universal
 fusion_first: Furn
 fusion_second: ursus
 sources:

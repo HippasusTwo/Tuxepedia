@@ -26,6 +26,7 @@ tags:
 - Tongue
 - Tail
 - Summoner
+- Universal
 fusion_first: Wiz
 fusion_second: ane
 sources:

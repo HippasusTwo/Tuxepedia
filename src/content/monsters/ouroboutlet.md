@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Electricity
 - Machine
+- Universal
 fusion_first: Ourobout
 fusion_second: let
 sources:

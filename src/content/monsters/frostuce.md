@@ -26,6 +26,7 @@ catch_rate: 35
 tags:
 - Plant
 - Ice
+- Universal
 fusion_first: Frost
 fusion_second: uce
 sources:

@@ -28,6 +28,7 @@ tags:
 - Fists
 - Gadgets
 - Fury
+- Universal
 fusion_first: Bugzil
 fusion_second: ladon
 sources:

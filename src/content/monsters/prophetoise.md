@@ -29,6 +29,7 @@ tags:
 - Mental
 - Celestial
 - Staff
+- Universal
 fusion_first: Prophe
 fusion_second: toise
 sources:

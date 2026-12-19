@@ -24,6 +24,7 @@ tags:
 - Ground
 - Sharp
 - Bite
+- Universal
 fusion_first: Tumble
 fusion_second: dillo
 sources:

@@ -25,6 +25,7 @@ tags:
 - Fury
 - Bite
 - Soldier
+- Universal
 fusion_first: Ur
 fusion_second: cine
 sources:

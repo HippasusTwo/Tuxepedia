@@ -27,6 +27,7 @@ tags:
 - Fists
 - Flame
 - Gemstone
+- Universal
 fusion_first: Grin
 fusion_second: flare
 sources:

@@ -27,6 +27,7 @@ tags:
 - Shielded
 - Water
 - Flame
+- Universal
 fusion_first: Brew
 fusion_second: Din
 sources:

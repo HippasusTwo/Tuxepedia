@@ -24,6 +24,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Water
+- Universal
 fusion_first: Tau
 fusion_second: pypus
 sources:

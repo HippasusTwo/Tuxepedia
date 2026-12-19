@@ -26,6 +26,7 @@ tags:
 - Plant
 - Bite
 - Sharp
+- Universal
 fusion_first: Dra
 fusion_second: garbor
 sources:

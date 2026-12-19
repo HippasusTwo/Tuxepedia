@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Bug
 - Mental
+- Universal
 fusion_first: Exa
 fusion_second: pode
 sources:

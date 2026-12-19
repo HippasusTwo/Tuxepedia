@@ -23,6 +23,7 @@ weight_kg: 190
 catch_rate: 100
 tags:
 - Water
+- Universal
 fusion_first: Doll
 fusion_second: fin
 sources:

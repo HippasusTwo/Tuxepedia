@@ -23,6 +23,7 @@ tags:
 - Bite
 - Mental
 - Darkness
+- Universal
 fusion_first: Ghos
 fusion_second: teeth
 sources:

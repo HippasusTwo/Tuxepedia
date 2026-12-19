@@ -28,6 +28,7 @@ tags:
 - Toxic
 - Mental
 - Spore
+- Universal
 fusion_first: Glom
 fusion_second: broc
 sources:

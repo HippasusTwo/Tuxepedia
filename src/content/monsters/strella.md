@@ -24,6 +24,7 @@ tags:
 - Darkness
 - Tail
 - Sound
+- Universal
 fusion_first: Strel
 fusion_second: la
 sources:

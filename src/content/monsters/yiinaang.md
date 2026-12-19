@@ -25,6 +25,7 @@ tags:
 - Healing
 - Light
 - Darkness
+- Universal
 fusion_first: Yiina
 fusion_second: ang
 sources:

@@ -25,6 +25,7 @@ tags:
 - Bite
 - Megafauna
 - Plant
+- Universal
 fusion_first: Mol
 fusion_second: loch
 sources:

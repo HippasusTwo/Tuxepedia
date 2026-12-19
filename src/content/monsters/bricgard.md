@@ -28,6 +28,7 @@ tags:
 - Rock
 - Fury
 - Shielded
+- Universal
 fusion_first: Bric
 fusion_second: gard
 sources:

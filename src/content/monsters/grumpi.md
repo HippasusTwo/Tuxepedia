@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Pseudopod
 - Bite
+- Universal
 fusion_first: Grum
 fusion_second: pi
 sources:

@@ -26,6 +26,7 @@ catch_rate: 100
 tags:
 - Plant
 - Water
+- Universal
 fusion_first: Weed
 fusion_second: sea
 sources:

@@ -27,6 +27,7 @@ tags:
 - Gadgets
 - Claws
 - Fists
+- Universal
 fusion_first: Pick
 fusion_second: koon
 sources:

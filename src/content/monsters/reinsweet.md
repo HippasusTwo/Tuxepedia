@@ -26,6 +26,7 @@ tags:
 - Megafauna
 - Food
 - Ice
+- Universal
 fusion_first: Rein
 fusion_second: sweet
 sources:

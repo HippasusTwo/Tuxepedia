@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Toxic
 - Bite
+- Universal
 fusion_first: Sna
 fusion_second: ki
 sources:

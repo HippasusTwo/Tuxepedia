@@ -23,6 +23,7 @@ tags:
 - Steel
 - Toxic
 - Bomber
+- Universal
 fusion_first: Gastro
 fusion_second: nium
 sources:

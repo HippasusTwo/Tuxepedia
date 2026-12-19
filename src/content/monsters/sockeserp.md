@@ -23,6 +23,7 @@ weight_kg: 1
 catch_rate: 70
 tags:
 - Electricity
+- Universal
 fusion_first: Socke
 fusion_second: serp
 sources:

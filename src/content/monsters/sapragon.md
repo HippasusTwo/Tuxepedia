@@ -25,6 +25,7 @@ tags:
 - Plant
 - Bite
 - Sharp
+- Universal
 fusion_first: Sapra
 fusion_second: gon
 sources:

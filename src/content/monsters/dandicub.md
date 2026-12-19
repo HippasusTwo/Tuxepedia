@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Plant
 - Bite
+- Universal
 fusion_first: Dandi
 fusion_second: cub
 sources:

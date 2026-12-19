@@ -18,6 +18,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Weak
+- Universal
 fusion_first: Puzzl
 fusion_second: emon
 sources:

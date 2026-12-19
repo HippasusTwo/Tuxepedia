@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Flame
 - Mental
+- Universal
 fusion_first: Stat
 fusion_second: ursus
 sources:

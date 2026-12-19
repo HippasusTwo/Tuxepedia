@@ -27,6 +27,7 @@ tags:
 - Love
 - Megafauna
 - Speed
+- Universal
 fusion_first: Emu
 fusion_second: lon
 sources:

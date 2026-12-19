@@ -26,6 +26,7 @@ tags:
 - Sharp
 - Toxic
 - Water
+- Universal
 fusion_first: Urch
 fusion_second: eedle
 sources:

@@ -32,6 +32,7 @@ tags:
 - Rock
 - Bite
 - Bomber
+- Universal
 fusion_first: Igni
 fusion_second: bus
 forms:

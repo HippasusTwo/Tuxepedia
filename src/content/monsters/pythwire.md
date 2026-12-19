@@ -23,6 +23,7 @@ weight_kg: 4
 catch_rate: 100
 tags:
 - Electricity
+- Universal
 fusion_first: Pyth
 fusion_second: wire
 sources:

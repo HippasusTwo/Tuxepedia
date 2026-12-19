@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Water
 - Steel
+- Universal
 fusion_first: Xylo
 fusion_second: carp
 sources:

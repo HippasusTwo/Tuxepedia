@@ -27,6 +27,7 @@ tags:
 - Shielded
 - Healing
 - Megafauna
+- Universal
 fusion_first: Stego
 fusion_second: for
 sources:

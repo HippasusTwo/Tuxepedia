@@ -27,6 +27,7 @@ tags:
 - Megafauna
 - Bite
 - Food
+- Universal
 fusion_first: Rinoce
 fusion_second: reed
 sources:

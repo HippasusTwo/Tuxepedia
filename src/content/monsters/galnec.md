@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Ground
 - Rock
+- Universal
 fusion_first: Gal
 fusion_second: nec
 sources:

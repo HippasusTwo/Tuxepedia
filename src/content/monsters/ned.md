@@ -21,6 +21,7 @@ weight_kg: 32
 catch_rate: 100
 tags:
 - Fists
+- Universal
 fusion_first: Ne
 fusion_second: ned
 sources:

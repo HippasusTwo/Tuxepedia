@@ -28,6 +28,7 @@ tags:
 - Plant
 - Ghost
 - Darkness
+- Universal
 fusion_first: Ban
 fusion_second: vengeance
 sources:

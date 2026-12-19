@@ -30,6 +30,7 @@ tags:
 - Fists
 - Bug
 - Sharp
+- Universal
 fusion_first: Bug
 fusion_second: nin
 sources:

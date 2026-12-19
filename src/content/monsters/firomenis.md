@@ -25,6 +25,7 @@ tags:
 - Flame
 - Bite
 - Bird
+- Universal
 fusion_first: Firo
 fusion_second: Menis
 sources:

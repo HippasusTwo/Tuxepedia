@@ -29,6 +29,7 @@ tags:
 - Bug
 - Summoner
 - Mental
+- Universal
 fusion_first: Coc
 fusion_second: rune
 sources:

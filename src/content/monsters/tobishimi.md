@@ -27,6 +27,7 @@ tags:
 - Food
 - Celestial
 - Shielded
+- Universal
 fusion_first: Tobi
 fusion_second: shimi
 sources:

@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Sharp
 - Bug
+- Universal
 fusion_first: Cata
 fusion_second: spike
 sources:

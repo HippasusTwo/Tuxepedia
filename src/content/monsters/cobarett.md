@@ -24,6 +24,7 @@ tags:
 - Flame
 - Tail
 - Toxic
+- Universal
 fusion_first: Cob
 fusion_second: arett
 sources:

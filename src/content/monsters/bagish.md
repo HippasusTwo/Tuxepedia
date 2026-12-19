@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Gaze
 - Water
+- Universal
 fusion_first: Bag
 fusion_second: ish
 sources:

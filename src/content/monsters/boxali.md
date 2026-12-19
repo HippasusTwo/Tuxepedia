@@ -27,6 +27,7 @@ tags:
 - Fists
 - Claws
 - Soldier
+- Universal
 fusion_first: Box
 fusion_second: ali
 sources:

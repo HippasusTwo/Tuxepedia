@@ -27,6 +27,7 @@ tags:
 - Love
 - Claws
 - Bite
+- Universal
 fusion_first: Roc
 fusion_second: kitten
 sources:

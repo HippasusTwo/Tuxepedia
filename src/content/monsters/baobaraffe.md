@@ -23,6 +23,7 @@ tags:
 - Plant
 - Water
 - Megafauna
+- Universal
 fusion_first: Baobar
 fusion_second: baraffe
 sources:

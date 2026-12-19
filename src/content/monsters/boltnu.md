@@ -26,6 +26,7 @@ tags:
 - Ground
 - Steel
 - Machine
+- Universal
 fusion_first: Bolt
 fusion_second: nu
 sources:

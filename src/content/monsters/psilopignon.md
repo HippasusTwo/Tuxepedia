@@ -30,6 +30,7 @@ tags:
 - Mental
 - Food
 - Spore
+- Universal
 fusion_first: Psilo
 fusion_second: Pignon
 sources:

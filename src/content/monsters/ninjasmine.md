@@ -28,6 +28,7 @@ tags:
 - Toxic
 - Bomber
 - Sharp
+- Universal
 fusion_first: Ninjas
 fusion_second: mine
 sources:

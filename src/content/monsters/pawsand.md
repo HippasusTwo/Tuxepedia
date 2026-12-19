@@ -25,6 +25,7 @@ tags:
 - Fists
 - Ground
 - Water
+- Universal
 fusion_first: Paw
 fusion_second: sand
 sources:

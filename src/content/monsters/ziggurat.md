@@ -25,6 +25,7 @@ tags:
 - Toxic
 - Food
 - Claws
+- Universal
 fusion_first: Ziggu
 fusion_second: rat
 sources:

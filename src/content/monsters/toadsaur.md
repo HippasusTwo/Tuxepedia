@@ -21,6 +21,7 @@ tags:
 - Plant
 - Toxic
 - Tongue
+- Universal
 sources:
 - HippasusTwo
 evolves_from: neonewt

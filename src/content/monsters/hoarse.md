@@ -22,6 +22,7 @@ weight_kg: 130
 catch_rate: 100
 tags:
 - Megafauna
+- Universal
 fusion_first: Hoa
 fusion_second: rse
 sources:

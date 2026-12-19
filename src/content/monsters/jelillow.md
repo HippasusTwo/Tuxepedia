@@ -21,6 +21,7 @@ weight_kg: 10
 catch_rate: 100
 tags:
 - Mental
+- Universal
 fusion_first: Jel
 fusion_second: illow
 sources:

@@ -28,6 +28,7 @@ catch_rate: 70
 tags:
 - Plant
 - Sharp
+- Universal
 fusion_first: Caca
 fusion_second: burr
 sources:

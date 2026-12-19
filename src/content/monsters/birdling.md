@@ -25,6 +25,7 @@ weight_kg: 8
 catch_rate: 70
 tags:
 - Bird
+- Universal
 fusion_first: Bird
 fusion_second: dling
 sources:

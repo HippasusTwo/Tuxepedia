@@ -27,6 +27,7 @@ tags:
 - Plant
 - Sharp
 - Fury
+- Universal
 fusion_first: Trap
 fusion_second: snap
 sources:

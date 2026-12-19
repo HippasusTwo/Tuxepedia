@@ -26,6 +26,7 @@ tags:
 - Claws
 - Summoner
 - Ghost
+- Universal
 fusion_first: Memnom
 fusion_second: nom
 sources:

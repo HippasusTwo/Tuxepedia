@@ -30,6 +30,7 @@ tags:
 - Summoner
 - Ghost
 - Water
+- Universal
 fusion_first: Pyra
 fusion_second: minx
 sources:

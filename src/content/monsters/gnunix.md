@@ -27,6 +27,7 @@ tags:
 - Megafauna
 - Summoner
 - Fists
+- Universal
 fusion_first: Gnu
 fusion_second: unix
 sources:

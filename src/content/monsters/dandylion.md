@@ -23,6 +23,7 @@ tags:
 - Plant
 - Bite
 - Light
+- Universal
 fusion_first: Dandy
 fusion_second: lion
 sources:

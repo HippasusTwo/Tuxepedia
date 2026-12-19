@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Toxic
 - Pseudopod
+- Universal
 fusion_first: Mano
 fusion_second: sting
 sources:

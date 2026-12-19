@@ -31,6 +31,7 @@ tags:
 - Bug
 - Bite
 - Shielded
+- Universal
 fusion_first: Shu
 fusion_second: ull
 sources:

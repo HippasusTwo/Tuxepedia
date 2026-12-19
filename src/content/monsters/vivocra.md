@@ -25,6 +25,7 @@ tags:
 - Gaze
 - Calamity
 - Toxic
+- Universal
 sources:
 - Jaskrendix
 evolves_from: vivipere

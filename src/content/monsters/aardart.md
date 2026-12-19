@@ -28,6 +28,7 @@ tags:
 - Food
 - Claws
 - Tongue
+- Universal
 fusion_first: Aar
 fusion_second: dart
 sources:

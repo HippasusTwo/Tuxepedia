@@ -29,6 +29,7 @@ tags:
 - Bite
 - Toxic
 - Fury
+- Universal
 fusion_first: Levia
 fusion_second: dile
 sources:

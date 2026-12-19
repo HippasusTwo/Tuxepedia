@@ -27,6 +27,7 @@ tags:
 - Shielded
 - Healing
 - Megafauna
+- Universal
 fusion_first: Brachi
 fusion_second: for
 sources:

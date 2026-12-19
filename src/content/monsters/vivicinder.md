@@ -27,6 +27,7 @@ tags:
 - Shapeshifter
 - Bite
 - Flame
+- Universal
 fusion_first: Vivi
 fusion_second: cinder
 sources:

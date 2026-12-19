@@ -30,6 +30,7 @@ tags:
 - Mental
 - Food
 - Spore
+- Universal
 fusion_first: Cowpi
 fusion_second: pignon
 sources:

@@ -30,6 +30,7 @@ tags:
 - Weather
 - Leadership
 - Summoner
+- Universal
 fusion_first: Me
 fusion_second: toxic
 sources:

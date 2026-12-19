@@ -30,6 +30,7 @@ tags:
 - Shapeshifter
 - Bite
 - Electricity
+- Universal
 fusion_first: Vivi
 fusion_second: tron
 sources:

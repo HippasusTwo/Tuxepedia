@@ -24,6 +24,7 @@ weight_kg: 0.5
 catch_rate: 100
 tags:
 - Water
+- Universal
 fusion_first: Squ
 fusion_second: ish
 sources:

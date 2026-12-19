@@ -27,6 +27,7 @@ tags:
 - Gadgets
 - Light
 - Electricity
+- Universal
 fusion_first: Arthro
 fusion_second: bolt
 sources:

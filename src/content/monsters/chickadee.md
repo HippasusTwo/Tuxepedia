@@ -26,6 +26,7 @@ tags:
 - Bird
 - Weak
 - Food
+- Universal
 fusion_first: Chicka
 fusion_second: dee
 sources:

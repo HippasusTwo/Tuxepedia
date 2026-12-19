@@ -26,6 +26,7 @@ tags:
 - Electricity
 - Steel
 - Sharp
+- Universal
 fusion_first: Fan
 fusion_second: cair
 sources:

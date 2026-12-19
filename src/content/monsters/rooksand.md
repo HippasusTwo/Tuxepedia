@@ -25,6 +25,7 @@ tags:
 - Fists
 - Ground
 - Water
+- Universal
 fusion_first: Rook
 fusion_second: sand
 sources:

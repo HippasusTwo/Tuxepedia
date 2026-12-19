@@ -27,6 +27,7 @@ tags:
 - Bug
 - Shapeshifter
 - Bite
+- Universal
 fusion_first: Marv
 fusion_second: illar
 sources:

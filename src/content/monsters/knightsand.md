@@ -28,6 +28,7 @@ tags:
 - Water
 - Sharp
 - Soldier
+- Universal
 fusion_first: Knight
 fusion_second: sand
 sources:

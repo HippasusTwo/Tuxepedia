@@ -27,6 +27,7 @@ catch_rate: 35
 tags:
 - Flame
 - Mental
+- Universal
 fusion_first: Coal
 fusion_second: diak
 sources:

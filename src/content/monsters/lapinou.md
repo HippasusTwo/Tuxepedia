@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Ground
 - Love
+- Universal
 fusion_first: Lapi
 fusion_second: nou
 sources:

@@ -28,6 +28,7 @@ tags:
 - Ice
 - Leadership
 - Rock
+- Universal
 fusion_first: Tu
 fusion_second: Tux
 sources:

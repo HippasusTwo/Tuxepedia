@@ -30,6 +30,7 @@ tags:
 - Claws
 - Machine
 - Shielded
+- Universal
 fusion_first: Patch
 fusion_second: geist
 sources:

@@ -31,6 +31,7 @@ tags:
 - Toxic
 - Celestial
 - Staff
+- Universal
 fusion_first: Asky
 fusion_second: lpaws
 sources:

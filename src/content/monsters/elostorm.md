@@ -27,6 +27,7 @@ catch_rate: 35
 tags:
 - Bird
 - Weather
+- Universal
 fusion_first: Elo
 fusion_second: storm
 sources:

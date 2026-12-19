@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Gadgets
 - Staff
+- Universal
 fusion_first: Fle
 fusion_second: ace
 sources:

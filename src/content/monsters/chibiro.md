@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Plant
 - Ground
+- Universal
 fusion_first: Chi
 fusion_second: biro
 sources:

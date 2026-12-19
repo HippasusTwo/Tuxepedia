@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Bird
 - Speed
+- Universal
 fusion_first: Paira
 fusion_second: grim
 sources:

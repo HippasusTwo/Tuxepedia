@@ -23,6 +23,7 @@ tags:
 - Fury
 - Tail
 - Darkness
+- Universal
 fusion_first: Lib
 fusion_second: Bds
 sources:

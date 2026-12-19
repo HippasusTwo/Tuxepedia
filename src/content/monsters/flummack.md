@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Food
 - Soldier
+- Universal
 fusion_first: Flum
 fusion_second: mack
 sources:

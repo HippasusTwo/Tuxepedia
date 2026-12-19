@@ -28,6 +28,7 @@ tags:
 - Summoner
 - Bite
 - Claws
+- Universal
 fusion_first: Pyth
 fusion_second: ock
 sources:

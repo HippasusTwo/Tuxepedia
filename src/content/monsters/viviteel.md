@@ -28,6 +28,7 @@ tags:
 - Bite
 - Shielded
 - Steel
+- Universal
 fusion_first: Vivi
 fusion_second: teel
 sources:

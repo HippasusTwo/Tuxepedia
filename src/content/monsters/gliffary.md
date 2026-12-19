@@ -23,6 +23,7 @@ tags:
 - Summoner
 - Shapeshifter
 - Bite
+- Universal
 fusion_first: Glif
 fusion_second: fary
 sources:

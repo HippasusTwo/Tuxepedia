@@ -25,6 +25,7 @@ tags:
 - Flame
 - Light
 - Ghost
+- Universal
 fusion_first: Loli
 fusion_second: ferno
 sources:

@@ -22,6 +22,7 @@ tags:
 - Mental
 - Megafauna
 - Ghost
+- Universal
 fusion_first: Possess
 fusion_second: sun
 sources:

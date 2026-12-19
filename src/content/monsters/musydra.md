@@ -16,6 +16,7 @@ weight_kg: 120
 catch_rate: 0.5
 tags:
 - Tongue
+- Universal
 fusion_first: Mus
 fusion_second: ydra
 sources:

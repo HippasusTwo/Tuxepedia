@@ -19,6 +19,7 @@ weight_kg: 25
 catch_rate: 70
 tags:
 - Rock
+- Universal
 fusion_first: Batu
 fusion_second: skin
 sources:

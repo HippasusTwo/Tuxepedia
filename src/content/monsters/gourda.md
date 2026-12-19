@@ -23,6 +23,7 @@ tags:
 - Plant
 - Food
 - Healing
+- Universal
 fusion_first: Gour
 fusion_second: da
 sources:

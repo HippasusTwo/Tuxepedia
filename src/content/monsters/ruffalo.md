@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Megafauna
 - Sharp
+- Universal
 fusion_first: Ruff
 fusion_second: alo
 sources:

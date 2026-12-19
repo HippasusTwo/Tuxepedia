@@ -21,6 +21,7 @@ weight_kg: 14
 catch_rate: 100
 tags:
 - Plant
+- Universal
 fusion_first: Ko
 fusion_second: nuit
 sources:

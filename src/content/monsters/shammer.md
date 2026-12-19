@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Rock
 - Bite
+- Universal
 fusion_first: Sham
 fusion_second: mer
 sources:

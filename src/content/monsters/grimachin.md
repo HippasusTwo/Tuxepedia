@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Machine
 - Gadgets
+- Universal
 fusion_first: Grima
 fusion_second: chin
 sources:

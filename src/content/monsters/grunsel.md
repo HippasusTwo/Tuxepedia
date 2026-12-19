@@ -26,6 +26,7 @@ tags:
 - Claws
 - Ground
 - Darkness
+- Universal
 fusion_first: Grun
 fusion_second: sel
 sources:

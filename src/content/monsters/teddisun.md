@@ -28,6 +28,7 @@ tags:
 - Flame
 - Love
 - Claws
+- Universal
 fusion_first: Teddi
 fusion_second: sun
 sources:

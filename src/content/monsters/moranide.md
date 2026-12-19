@@ -23,6 +23,7 @@ tags:
 - Water
 - Ghost
 - Bite
+- Universal
 fusion_first: Mora
 fusion_second: nide
 sources:

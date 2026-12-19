@@ -25,6 +25,7 @@ weight_kg: 1
 catch_rate: 100
 tags:
 - Bird
+- Universal
 fusion_first: Hatch
 fusion_second: ling
 sources:

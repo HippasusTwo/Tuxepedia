@@ -27,6 +27,7 @@ tags:
 - Celestial
 - Healing
 - Calamity
+- Universal
 fusion_first: Ming
 fusion_second: dyn
 sources:

@@ -29,6 +29,7 @@ tags:
 - Pseudopod
 - Flame
 - Amphibian
+- Universal
 fusion_first: Pri
 fusion_second: mordia
 sources:

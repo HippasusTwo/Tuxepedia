@@ -30,6 +30,7 @@ tags:
 - Soldier
 - Tail
 - Staff
+- Universal
 fusion_first: Bam
 fusion_second: boon
 sources:

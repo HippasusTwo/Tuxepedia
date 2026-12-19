@@ -24,6 +24,7 @@ weight_kg: 108
 catch_rate: 5
 tags:
 - Darkness
+- Universal
 fusion_first: Nox
 fusion_second: Deus
 sources:

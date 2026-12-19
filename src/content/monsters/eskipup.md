@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Ice
 - Bite
+- Universal
 fusion_first: Eski
 fusion_second: pup
 sources:

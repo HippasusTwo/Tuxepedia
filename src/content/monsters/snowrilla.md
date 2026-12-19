@@ -26,6 +26,7 @@ catch_rate: 70
 tags:
 - Ice
 - Fists
+- Universal
 fusion_first: Snow
 fusion_second: rilla
 sources:

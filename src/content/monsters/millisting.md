@@ -28,6 +28,7 @@ tags:
 - Bite
 - Claws
 - Bug
+- Universal
 fusion_first: Milli
 fusion_second: sting
 sources:

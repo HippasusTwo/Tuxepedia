@@ -27,6 +27,7 @@ tags:
 - Love
 - Darkness
 - Food
+- Universal
 fusion_first: Cheru
 fusion_second: bat
 sources:

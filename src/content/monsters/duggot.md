@@ -27,6 +27,7 @@ tags:
 - Plant
 - Toxic
 - Bug
+- Universal
 fusion_first: Dug
 fusion_second: got
 sources:

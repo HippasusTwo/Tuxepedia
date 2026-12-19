@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Plant
 - Sharp
+- Universal
 fusion_first: Burr
 fusion_second: lock
 sources:

@@ -33,6 +33,7 @@ tags:
 - Celestial
 - Calamity
 - Weather
+- Universal
 fusion_first: Qetzl
 fusion_second: rokilus
 sources:

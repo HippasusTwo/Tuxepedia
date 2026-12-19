@@ -28,6 +28,7 @@ tags:
 - Sharp
 - Leadership
 - Darkness
+- Universal
 fusion_first: Yam
 fusion_second: ada
 sources:

@@ -26,6 +26,7 @@ tags:
 - Machine
 - Mental
 - Summoner
+- Universal
 fusion_first: Ker
 fusion_second: Nel
 sources:

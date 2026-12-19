@@ -26,6 +26,7 @@ catch_rate: 100
 tags:
 - Food
 - Celestial
+- Universal
 fusion_first: Dra
 fusion_second: shimi
 sources:

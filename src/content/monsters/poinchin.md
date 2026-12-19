@@ -33,6 +33,7 @@ stages:
 terrains:
   - Coastal
 tags:
+- Universal
   - Sharp
   - Toxic
 fusion_first: Poin

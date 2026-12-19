@@ -28,6 +28,7 @@ tags:
 - Darkness
 - Flame
 - Calamity
+- Universal
 fusion_first: Luci
 fusion_second: fice
 sources:

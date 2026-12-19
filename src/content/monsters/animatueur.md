@@ -28,6 +28,7 @@ tags:
 - Claws
 - Bomber
 - Speed
+- Universal
 fusion_first: Anima
 fusion_second: tueur
 sources:

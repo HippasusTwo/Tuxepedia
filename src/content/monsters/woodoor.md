@@ -26,6 +26,7 @@ tags:
 - Plant
 - Ghost
 - Shielded
+- Universal
 fusion_first: Woo
 fusion_second: door
 sources:

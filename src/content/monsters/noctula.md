@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Darkness
 - Food
+- Universal
 fusion_first: Noct
 fusion_second: tula
 sources:

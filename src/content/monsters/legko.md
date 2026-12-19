@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Bite
 - Plant
+- Universal
 fusion_first: Leg
 fusion_second: ko
 sources:

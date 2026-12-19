@@ -25,6 +25,7 @@ tags:
 - Ghost
 - Darkness
 - Summoner
+- Universal
 fusion_first: Necro
 fusion_second: mander
 sources:

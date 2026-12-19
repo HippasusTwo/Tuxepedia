@@ -25,6 +25,7 @@ tags:
 - Soldier
 - Fists
 - Ground
+- Universal
 fusion_first: Rabbito
 fusion_second: saur
 sources:

@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Water
 - Fury
+- Universal
 fusion_first: Rhino
 fusion_second: carpe
 sources:

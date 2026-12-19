@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Fists
 - Rock
+- Universal
 fusion_first: Cap
 fusion_second: inyah
 sources:

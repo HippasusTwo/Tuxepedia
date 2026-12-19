@@ -27,6 +27,7 @@ tags:
 - Soldier
 - Sharp
 - Tail
+- Universal
 fusion_first: Alla
 fusion_second: gon
 sources:

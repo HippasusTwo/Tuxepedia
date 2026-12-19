@@ -27,6 +27,7 @@ tags:
 - Water
 - Toxic
 - Gemstone
+- Universal
 fusion_first: Gala
 fusion_second: sces
 sources:

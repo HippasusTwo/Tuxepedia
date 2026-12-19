@@ -27,6 +27,7 @@ tags:
 - Amphibian
 - Megafauna
 - Fury
+- Universal
 fusion_first: Carcha
 fusion_second: rock
 sources:

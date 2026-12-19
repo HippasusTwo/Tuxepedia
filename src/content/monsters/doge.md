@@ -26,6 +26,7 @@ tags:
 - Bite
 - Tail
 - Love
+- Universal
 fusion_first: Do
 fusion_second: Ge
 sources:

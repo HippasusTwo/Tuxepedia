@@ -32,6 +32,7 @@ tags:
 - Fists
 - Bug
 - Shielded
+- Universal
 fusion_first: Dyn
 fusion_second: astor
 sources:

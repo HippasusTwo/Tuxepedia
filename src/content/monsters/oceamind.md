@@ -26,6 +26,7 @@ tags:
 - Gaze
 - Water
 - Mental
+- Universal
 fusion_first: Ocea
 fusion_second: mind
 sources:

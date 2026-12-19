@@ -31,6 +31,7 @@ catch_rate: 100
 tags:
 - Plant
 - Ice
+- Universal
 fusion_first: Pine
 fusion_second: coney
 sources:

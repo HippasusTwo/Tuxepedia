@@ -25,6 +25,7 @@ tags:
 - Amphibian
 - Bite
 - Water
+- Universal
 fusion_first: Kro
 fusion_second: ki
 sources:

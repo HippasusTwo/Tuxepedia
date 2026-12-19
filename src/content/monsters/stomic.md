@@ -23,6 +23,7 @@ tags:
 - Steel
 - Toxic
 - Bomber
+- Universal
 fusion_first: Sto
 fusion_second: mic
 sources:

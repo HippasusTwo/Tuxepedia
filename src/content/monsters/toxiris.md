@@ -28,6 +28,7 @@ tags:
 - Plant
 - Toxic
 - Bomber
+- Universal
 fusion_first: Tox
 fusion_second: iris
 sources:

@@ -27,6 +27,7 @@ catch_rate: 70
 tags:
 - Bird
 - Leadership
+- Universal
 fusion_first: Elo
 fusion_second: wind
 sources:

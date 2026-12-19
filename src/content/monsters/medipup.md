@@ -23,6 +23,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Healing
+- Universal
 fusion_first: Medi
 fusion_second: pup
 sources:

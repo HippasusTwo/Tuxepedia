@@ -26,6 +26,7 @@ tags:
 - Steel
 - Soldier
 - Tail
+- Universal
 fusion_first: Wrou
 fusion_second: gon
 sources:

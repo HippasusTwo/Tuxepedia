@@ -25,6 +25,7 @@ weight_kg: 200
 catch_rate: 100
 tags:
 - Megafauna
+- Universal
 fusion_first: Bulk
 fusion_second: cow
 sources:

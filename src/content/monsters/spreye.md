@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Bug
 - Weak
+- Universal
 sources:
 - Georg Eckert
 - Jaskrendix

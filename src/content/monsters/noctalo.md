@@ -23,6 +23,7 @@ catch_rate: 70
 tags:
 - Darkness
 - Food
+- Universal
 fusion_first: Noct
 fusion_second: talo
 sources:

@@ -21,6 +21,7 @@ weight_kg: 23
 catch_rate: 70
 tags:
 - Bug
+- Universal
 fusion_first: Tumble
 fusion_second: bee
 sources:

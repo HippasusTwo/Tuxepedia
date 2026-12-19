@@ -26,6 +26,7 @@ tags:
 - Plant
 - Shielded
 - Healing
+- Universal
 fusion_first: For
 fusion_second: din
 sources:

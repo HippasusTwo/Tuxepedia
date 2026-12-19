@@ -25,6 +25,7 @@ tags:
 - Machine
 - Shapeshifter
 - Steel
+- Universal
 fusion_first: Troj
 fusion_second: Error
 sources:

@@ -33,6 +33,7 @@ tags:
 - Ground
 - Bird
 - Darkness
+- Universal
 fusion_first: Agni
 fusion_second: gon
 sources:

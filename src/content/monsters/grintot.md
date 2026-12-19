@@ -23,6 +23,7 @@ tags:
 - Rock
 - Ground
 - Fists
+- Universal
 fusion_first: Grinto
 fusion_second: tot
 sources:

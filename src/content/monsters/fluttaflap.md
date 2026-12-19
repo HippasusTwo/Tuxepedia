@@ -25,6 +25,7 @@ tags:
 - Healing
 - Bug
 - Darkness
+- Universal
 fusion_first: Flutta
 fusion_second: flap
 sources:

@@ -30,6 +30,7 @@ tags:
 - Bird
 - Sharp
 - Shielded
+- Universal
 fusion_first: Cor
 fusion_second: vix
 sources:

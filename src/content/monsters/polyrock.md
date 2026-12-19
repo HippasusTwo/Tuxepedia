@@ -24,6 +24,7 @@ tags:
 - Rock
 - Fists
 - Shapeshifter
+- Universal
 fusion_first: Poly
 fusion_second: rock
 sources:

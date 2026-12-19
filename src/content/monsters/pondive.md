@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Bug
 - Water
+- Universal
 fusion_first: Pon
 fusion_second: dive
 sources:

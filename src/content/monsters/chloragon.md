@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Plant
 - Bite
+- Universal
 fusion_first: Chlora
 fusion_second: gon
 sources:

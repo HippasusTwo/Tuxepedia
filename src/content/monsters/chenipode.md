@@ -21,6 +21,7 @@ weight_kg: 0.5
 catch_rate: 100
 tags:
 - Bug
+- Universal
 fusion_first: Cheni
 fusion_second: pode
 sources:

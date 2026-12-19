@@ -21,6 +21,7 @@ catch_rate: 100
 tags:
 - Spore
 - Toxic
+- Universal
 sources:
 - Isaiah658
 source_explanation: Sprites by Isaiah658.

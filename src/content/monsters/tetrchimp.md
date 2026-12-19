@@ -24,6 +24,7 @@ tags:
 - Mental
 - Gadgets
 - Tail
+- Universal
 fusion_first: Tetr
 fusion_second: chimp
 sources:

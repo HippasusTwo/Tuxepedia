@@ -27,6 +27,7 @@ tags:
 - Ground
 - Bite
 - Ice
+- Universal
 fusion_first: Been
 fusion_second: stalker
 sources:

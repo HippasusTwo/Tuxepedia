@@ -26,6 +26,7 @@ tags:
 - Leadership
 - Food
 - Tail
+- Universal
 fusion_first: Bud
 fusion_second: aye
 sources:

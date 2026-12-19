@@ -19,6 +19,7 @@ catch_rate: 70
 tags:
 - Gaze
 - Bug
+- Universal
 sources:
 - Georg Eckert
 - Jaskrendix

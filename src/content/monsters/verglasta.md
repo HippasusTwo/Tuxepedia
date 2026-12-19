@@ -28,6 +28,7 @@ tags:
 - Steel
 - Megafauna
 - Water
+- Universal
 fusion_first: Ver
 fusion_second: glasta
 sources:

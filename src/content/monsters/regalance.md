@@ -29,6 +29,7 @@ tags:
 - Gadgets
 - Leadership
 - Gemstone
+- Universal
 fusion_first: Rega
 fusion_second: lance
 sources:

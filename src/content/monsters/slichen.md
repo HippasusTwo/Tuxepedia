@@ -27,6 +27,7 @@ tags:
 - Ground
 - Toxic
 - Spore
+- Universal
 fusion_first: Sli
 fusion_second: chen
 sources:

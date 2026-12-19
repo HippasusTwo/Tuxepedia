@@ -23,6 +23,7 @@ weight_kg: 18
 catch_rate: 35
 tags:
 - Food
+- Universal
 fusion_first: Squaf
 fusion_second: Fle
 sources:

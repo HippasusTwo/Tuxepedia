@@ -31,6 +31,7 @@ tags:
 - Claws
 - Ground
 - Darkness
+- Universal
 fusion_first: Agni
 fusion_second: don
 sources:

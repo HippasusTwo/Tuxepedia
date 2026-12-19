@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Water
 - Light
+- Universal
 fusion_first: Fluores
 fusion_second: fin
 sources:

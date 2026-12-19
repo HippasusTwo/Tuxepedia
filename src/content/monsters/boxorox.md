@@ -21,6 +21,7 @@ catch_rate: 100
 tags:
 - Rock
 - Fists
+- Universal
 fusion_first: Box
 fusion_second: orox
 sources:

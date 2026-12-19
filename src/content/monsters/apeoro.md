@@ -29,6 +29,7 @@ tags:
 - Gadgets
 - Machine
 - Tail
+- Universal
 fusion_first: Apeo
 fusion_second: oro
 sources:

@@ -27,6 +27,7 @@ tags:
 - Ground
 - Food
 - Tongue
+- Universal
 fusion_first: Aar
 fusion_second: dorn
 sources:

@@ -28,6 +28,7 @@ tags:
 - Darkness
 - Mental
 - Gemstone
+- Universal
 fusion_first: Bru
 fusion_second: mi
 sources:

@@ -27,6 +27,7 @@ tags:
 - Love
 - Claws
 - Bite
+- Universal
 fusion_first: Rocka
 fusion_second: kat
 sources:

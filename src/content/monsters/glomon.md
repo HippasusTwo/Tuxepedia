@@ -29,6 +29,7 @@ tags:
 - Water
 - Rock
 - Spore
+- Universal
 fusion_first: Glo
 fusion_second: mon
 sources:

@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Mental
 - Toxic
+- Universal
 fusion_first: Nudi
 fusion_second: flot
 sources:

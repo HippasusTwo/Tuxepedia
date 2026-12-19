@@ -25,6 +25,7 @@ catch_rate: 100
 tags:
 - Mental
 - Machine
+- Universal
 fusion_first: Chrom
 fusion_second: meye
 sources:

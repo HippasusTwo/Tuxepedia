@@ -24,6 +24,7 @@ tags:
 - Sharp
 - Bug
 - Bomber
+- Universal
 fusion_first: Weavi
 fusion_second: fly
 sources:

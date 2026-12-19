@@ -23,6 +23,7 @@ catch_rate: 5
 tags:
 - Celestial
 - Healing
+- Universal
 fusion_first: Snar
 fusion_second: lon
 sources:

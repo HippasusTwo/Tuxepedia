@@ -36,6 +36,7 @@ terrains:
   - Underground
   - Mountains
 tags:
+- Universal
   - Bite
   - Claws
   - Fury

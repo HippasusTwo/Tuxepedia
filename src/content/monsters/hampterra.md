@@ -29,6 +29,7 @@ tags:
 - Rock
 - Tail
 - Celestial
+- Universal
 fusion_first: Hamp
 fusion_second: Terra
 sources:

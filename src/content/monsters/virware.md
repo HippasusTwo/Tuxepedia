@@ -25,6 +25,7 @@ tags:
 - Machine
 - Steel
 - Shapeshifter
+- Universal
 fusion_first: Vir
 fusion_second: Ware
 sources:

@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Coni
 fusion_second: leaf
 sources:

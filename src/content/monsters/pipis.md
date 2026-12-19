@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Darkness
 - Sound
+- Universal
 fusion_first: Pi
 fusion_second: pis
 sources:

@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Electricity
 - Food
+- Universal
 fusion_first: Joul
 fusion_second: raton
 sources:

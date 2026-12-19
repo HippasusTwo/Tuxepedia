@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Speed
 - Plant
+- Universal
 fusion_first: Su
 fusion_second: Se
 sources:

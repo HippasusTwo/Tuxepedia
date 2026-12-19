@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Water
 - Pseudopod
+- Universal
 fusion_first: Squ
 fusion_second: ink
 sources:

@@ -24,6 +24,7 @@ tags:
 - Toxic
 - Bite
 - Megafauna
+- Universal
 fusion_first: Saur
 fusion_second: chin
 sources:

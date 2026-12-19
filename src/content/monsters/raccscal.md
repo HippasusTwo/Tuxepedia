@@ -27,6 +27,7 @@ tags:
 - Gadgets
 - Claws
 - Darkness
+- Universal
 fusion_first: Racc
 fusion_second: scal
 sources:

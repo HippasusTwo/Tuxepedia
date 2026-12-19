@@ -28,6 +28,7 @@ tags:
 - Shielded
 - Summoner
 - Shapeshifter
+- Universal
 fusion_first: UF
 fusion_second: '0'
 sources:

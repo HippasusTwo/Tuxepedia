@@ -22,6 +22,7 @@ weight_kg: 1
 catch_rate: 100
 tags:
 - Weather
+- Universal
 fusion_first: Aero
 fusion_second: din
 sources:

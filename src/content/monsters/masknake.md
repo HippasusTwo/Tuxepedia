@@ -23,6 +23,7 @@ tags:
 - Light
 - Mental
 - Tail
+- Universal
 fusion_first: Mask
 fusion_second: nake
 sources:

@@ -32,6 +32,7 @@ tags:
 - Fury
 - Ground
 - Darkness
+- Universal
 fusion_first: Baddr
 fusion_second: scratch
 sources:

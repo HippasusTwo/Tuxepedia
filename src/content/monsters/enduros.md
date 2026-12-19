@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Shielded
 - Fists
+- Universal
 fusion_first: Endu
 fusion_second: ros
 sources:

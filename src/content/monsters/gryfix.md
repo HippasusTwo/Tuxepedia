@@ -29,6 +29,7 @@ tags:
 - Sharp
 - Shielded
 - Steel
+- Universal
 fusion_first: Gry
 fusion_second: fix
 sources:

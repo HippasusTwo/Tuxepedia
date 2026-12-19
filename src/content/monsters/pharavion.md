@@ -28,6 +28,7 @@ tags:
 - Water
 - Mental
 - Pseudopod
+- Universal
 fusion_first: Phara
 fusion_second: vion
 sources:

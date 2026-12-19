@@ -28,6 +28,7 @@ tags:
 - Celestial
 - Steel
 - Calamity
+- Universal
 fusion_first: Lun
 fusion_second: ight
 sources:

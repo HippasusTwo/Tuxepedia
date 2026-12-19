@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Bug
 - Flame
+- Universal
 fusion_first: Merl
 fusion_second: icun
 sources:

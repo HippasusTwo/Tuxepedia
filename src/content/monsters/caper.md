@@ -28,6 +28,7 @@ weight_kg: 36
 catch_rate: 100
 tags:
 - Ice
+- Universal
 fusion_first: Ca
 fusion_second: per
 sources:

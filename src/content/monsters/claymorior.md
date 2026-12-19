@@ -30,6 +30,7 @@ tags:
 - Ground
 - Rock
 - Gadgets
+- Universal
 fusion_first: Clay
 fusion_second: morior
 sources:

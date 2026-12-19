@@ -28,6 +28,7 @@ tags:
 - Mental
 - Healing
 - Summoner
+- Universal
 fusion_first: Dank
 fusion_second: kush
 sources:

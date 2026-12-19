@@ -23,6 +23,7 @@ tags:
 - Gaze
 - Darkness
 - Mental
+- Universal
 fusion_first: Len
 fusion_second: dos
 sources:

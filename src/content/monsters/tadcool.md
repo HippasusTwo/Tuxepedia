@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Ice
 - Sound
+- Universal
 fusion_first: Tad
 fusion_second: cool
 sources:

@@ -29,6 +29,7 @@ tags:
 - Bird
 - Claws
 - Bomber
+- Universal
 fusion_first: Flaming
 fusion_second: go
 sources:

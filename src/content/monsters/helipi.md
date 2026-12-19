@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Food
 - Plant
+- Universal
 fusion_first: Heli
 fusion_second: pi
 sources:

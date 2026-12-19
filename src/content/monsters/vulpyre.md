@@ -26,6 +26,7 @@ tags:
 - Flame
 - Calamity
 - Claws
+- Universal
 fusion_first: Vulpy
 fusion_second: re
 sources:

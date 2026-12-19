@@ -23,6 +23,7 @@ tags:
 - Megafauna
 - Water
 - Pseudopod
+- Universal
 fusion_first: Phar
 fusion_second: fan
 sources:

@@ -29,6 +29,7 @@ tags:
 - Rock
 - Calamity
 - Leadership
+- Universal
 fusion_first: Weed
 fusion_second: lantis
 sources:

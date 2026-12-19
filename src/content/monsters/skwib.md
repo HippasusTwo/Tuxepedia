@@ -23,6 +23,7 @@ weight_kg: 9
 catch_rate: 100
 tags:
 - Pseudopod
+- Universal
 fusion_first: Sk
 fusion_second: wib
 sources:

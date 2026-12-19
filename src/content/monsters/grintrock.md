@@ -29,6 +29,7 @@ tags:
 - Electricity
 - Gemstone
 - Weather
+- Universal
 fusion_first: Grint
 fusion_second: rock
 sources:

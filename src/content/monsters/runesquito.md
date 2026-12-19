@@ -31,6 +31,7 @@ tags:
 - Mental
 - Shapeshifter
 - Darkness
+- Universal
 fusion_first: Rune
 fusion_second: squito
 sources:

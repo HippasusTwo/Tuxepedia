@@ -23,6 +23,7 @@ tags:
 - Plant
 - Ghost
 - Shapeshifter
+- Universal
 fusion_first: Vol
 fusion_second: coli
 sources:

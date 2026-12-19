@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Bird
 - Speed
+- Universal
 fusion_first: Paira
 fusion_second: grin
 sources:

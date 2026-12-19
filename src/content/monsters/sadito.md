@@ -28,6 +28,7 @@ tags:
 - Machine
 - Leadership
 - Gadgets
+- Universal
 fusion_first: Sad
 fusion_second: dito
 sources:

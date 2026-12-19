@@ -28,6 +28,7 @@ tags:
 - Machine
 - Healing
 - Light
+- Universal
 fusion_first: Hap
 fusion_second: pito
 sources:

@@ -25,6 +25,7 @@ tags:
 - Bite
 - Light
 - Darkness
+- Universal
 fusion_first: Crinio
 fusion_second: therme
 sources:

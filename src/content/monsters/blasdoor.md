@@ -26,6 +26,7 @@ tags:
 - Ghost
 - Shielded
 - Steel
+- Universal
 fusion_first: Blas
 fusion_second: sdoor
 sources:

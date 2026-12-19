@@ -27,6 +27,7 @@ tags:
 - Bomber
 - Soldier
 - Gadgets
+- Universal
 fusion_first: Komo
 fusion_second: duel
 sources:

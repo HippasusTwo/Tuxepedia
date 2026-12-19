@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Ice
 - Bite
+- Universal
 fusion_first: Hound
 fusion_second: ice
 sources:

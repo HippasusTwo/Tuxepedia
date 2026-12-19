@@ -25,6 +25,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Plant
+- Universal
 fusion_first: Ano
 fusion_second: leaf
 sources:

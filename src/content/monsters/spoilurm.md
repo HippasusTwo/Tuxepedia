@@ -23,6 +23,7 @@ tags:
 - Bug
 - Toxic
 - Shapeshifter
+- Universal
 fusion_first: Spoi
 fusion_second: lurm
 sources:

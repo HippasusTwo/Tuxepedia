@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Bird
 - Sharp
+- Universal
 fusion_first: Fla
 fusion_second: cono
 sources:

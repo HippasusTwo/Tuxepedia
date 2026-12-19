@@ -25,6 +25,7 @@ tags:
 - Light
 - Electricity
 - Calamity
+- Universal
 fusion_first: Nimbu
 fusion_second: lex
 sources:

@@ -30,6 +30,7 @@ tags:
 - Rock
 - Flame
 - Bird
+- Universal
 fusion_first: Mete
 fusion_second: saur
 sources:

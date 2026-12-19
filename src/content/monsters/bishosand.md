@@ -27,6 +27,7 @@ tags:
 - Ground
 - Water
 - Sharp
+- Universal
 fusion_first: Bisho
 fusion_second: sand
 sources:

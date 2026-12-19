@@ -27,6 +27,7 @@ tags:
 - Staff
 - Darkness
 - Plant
+- Universal
 fusion_first: Palm
 fusion_second: ask
 sources:

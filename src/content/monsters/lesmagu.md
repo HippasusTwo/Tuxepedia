@@ -26,6 +26,7 @@ catch_rate: 100
 tags:
 - Pseudopod
 - Water
+- Universal
 fusion_first: Les
 fusion_second: magu
 sources:

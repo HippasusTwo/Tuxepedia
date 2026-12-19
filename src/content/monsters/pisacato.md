@@ -27,6 +27,7 @@ catch_rate: 70
 tags:
 - Water
 - Steel
+- Universal
 fusion_first: Pisa
 fusion_second: cato
 sources:

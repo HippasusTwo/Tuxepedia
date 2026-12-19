@@ -26,6 +26,7 @@ tags:
 - Light
 - Tongue
 - Megafauna
+- Universal
 fusion_first: Mysti
 fusion_second: kapi
 sources:

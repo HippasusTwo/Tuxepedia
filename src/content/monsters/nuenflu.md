@@ -24,6 +24,7 @@ tags:
 - Ice
 - Love
 - Toxic
+- Universal
 fusion_first: Nuen
 fusion_second: flu
 sources:

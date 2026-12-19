@@ -23,6 +23,7 @@ catch_rate: 70
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Mega
 fusion_second: fruitera
 sources:

@@ -28,6 +28,7 @@ tags:
 - Gemstone
 - Ice
 - Bird
+- Universal
 fusion_first: Heron
 fusion_second: quak
 sources:

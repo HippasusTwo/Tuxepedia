@@ -30,6 +30,7 @@ tags:
 - Water
 - Shielded
 - Sharp
+- Universal
 fusion_first: Crust
 fusion_second: agu
 sources:

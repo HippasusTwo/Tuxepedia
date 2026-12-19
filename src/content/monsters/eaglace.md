@@ -29,6 +29,7 @@ tags:
 - Ice
 - Bird
 - Weather
+- Universal
 fusion_first: Ea
 fusion_second: glace
 sources:

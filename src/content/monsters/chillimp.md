@@ -32,6 +32,7 @@ catch_rate: 100
 tags:
 - Ice
 - Fists
+- Universal
 fusion_first: Chil
 fusion_second: limp
 sources:

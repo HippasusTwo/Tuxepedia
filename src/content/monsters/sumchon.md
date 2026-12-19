@@ -28,6 +28,7 @@ catch_rate: 35
 tags:
 - Fists
 - Bug
+- Universal
 fusion_first: Sum
 fusion_second: chon
 sources:

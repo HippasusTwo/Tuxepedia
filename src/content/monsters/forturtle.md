@@ -27,6 +27,7 @@ tags:
 - Flame
 - Mental
 - Staff
+- Universal
 fusion_first: For
 fusion_second: turtle
 sources:

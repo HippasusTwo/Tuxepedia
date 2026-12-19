@@ -26,6 +26,7 @@ tags:
 - Plant
 - Toxic
 - Staff
+- Universal
 fusion_first: Wolo
 fusion_second: loll
 sources:

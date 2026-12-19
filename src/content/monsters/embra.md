@@ -21,6 +21,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Flame
+- Universal
 fusion_first: Em
 fusion_second: bra
 sources:

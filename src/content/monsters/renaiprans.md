@@ -14,6 +14,7 @@ height_cm: 150
 weight_kg: 120
 tags:
 - Megafauna
+- Universal
 fusion_first: Renai
 fusion_second: prans
 sources:

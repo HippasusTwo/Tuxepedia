@@ -22,6 +22,7 @@ catch_rate: 70
 tags:
 - Plant
 - Mental
+- Universal
 fusion_first: Narci
 fusion_second: leaf
 sources:

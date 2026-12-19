@@ -31,6 +31,7 @@ tags:
 - Ice
 - Darkness
 - Ghost
+- Universal
 fusion_first: Wen
 fusion_second: digger
 sources:

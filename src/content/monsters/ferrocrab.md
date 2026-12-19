@@ -25,6 +25,7 @@ tags:
 - Water
 - Steel
 - Claws
+- Universal
 fusion_first: Ferro
 fusion_second: crab
 sources:

@@ -22,6 +22,7 @@ tags:
 - Bite
 - Plant
 - Shapeshifter
+- Universal
 fusion_first: Pear
 fusion_second: amanca
 sources:

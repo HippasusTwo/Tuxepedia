@@ -28,6 +28,7 @@ tags:
 - Celestial
 - Darkness
 - Tail
+- Universal
 fusion_first: Al
 fusion_second: tie
 sources:

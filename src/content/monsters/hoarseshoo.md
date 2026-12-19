@@ -24,6 +24,7 @@ tags:
 - Megafauna
 - Darkness
 - Toxic
+- Universal
 fusion_first: Hoarse
 fusion_second: shoo
 sources:

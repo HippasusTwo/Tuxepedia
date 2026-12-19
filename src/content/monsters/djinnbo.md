@@ -26,6 +26,7 @@ tags:
 - Flame
 - Ghost
 - Fury
+- Universal
 fusion_first: Djinn
 fusion_second: bo
 sources:

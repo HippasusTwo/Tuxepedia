@@ -26,6 +26,7 @@ tags:
 - Food
 - Celestial
 - Shielded
+- Universal
 fusion_first: Tsu
 fusion_second: ushimi
 sources:

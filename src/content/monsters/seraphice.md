@@ -28,6 +28,7 @@ tags:
 - Light
 - Healing
 - Calamity
+- Universal
 fusion_first: Sera
 fusion_second: phice
 sources:

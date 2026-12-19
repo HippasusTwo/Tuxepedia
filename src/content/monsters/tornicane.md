@@ -31,6 +31,7 @@ tags:
 - Darkness
 - Ghost
 - Weather
+- Universal
 fusion_first: Torni
 fusion_second: cane
 sources:

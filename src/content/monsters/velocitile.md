@@ -26,6 +26,7 @@ catch_rate: 35
 tags:
 - Plant
 - Speed
+- Universal
 fusion_first: Veloci
 fusion_second: tile
 sources:

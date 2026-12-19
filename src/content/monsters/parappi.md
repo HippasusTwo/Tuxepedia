@@ -25,6 +25,7 @@ catch_rate: 35
 tags:
 - Plant
 - Food
+- Universal
 fusion_first: Par
 fusion_second: appi
 sources:

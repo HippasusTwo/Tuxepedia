@@ -22,6 +22,7 @@ weight_kg: 60
 catch_rate: 100
 tags:
 - Pseudopod
+- Universal
 fusion_first: Lego
 fusion_second: plaste
 sources:

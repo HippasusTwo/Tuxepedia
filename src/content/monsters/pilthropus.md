@@ -24,6 +24,7 @@ tags:
 - Soldier
 - Staff
 - Gadgets
+- Universal
 fusion_first: Pil
 fusion_second: thropus
 sources:

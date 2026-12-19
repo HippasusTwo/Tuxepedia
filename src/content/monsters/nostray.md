@@ -27,6 +27,7 @@ tags:
 - Bite
 - Water
 - Darkness
+- Universal
 fusion_first: Nos
 fusion_second: tray
 sources:

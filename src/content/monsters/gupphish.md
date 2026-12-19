@@ -27,6 +27,7 @@ catch_rate: 100
 tags:
 - Flame
 - Water
+- Universal
 fusion_first: Gup
 fusion_second: phish
 sources:

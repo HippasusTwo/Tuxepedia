@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Gaze
 - Darkness
+- Universal
 fusion_first: Spigh
 fusion_second: ter
 sources:

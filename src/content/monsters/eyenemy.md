@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Gaze
 - Mental
+- Universal
 fusion_first: Eye
 fusion_second: nemy
 sources:

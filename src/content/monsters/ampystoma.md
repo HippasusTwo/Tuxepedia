@@ -34,6 +34,7 @@ tags:
 - Water
 - Electricity
 - Amphibian
+- Universal
 fusion_first: Ampy
 fusion_second: stoma
 sources:

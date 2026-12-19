@@ -25,6 +25,7 @@ tags:
 - Bird
 - Bite
 - Claws
+- Universal
 fusion_first: Rap
 fusion_second: toucan
 sources:

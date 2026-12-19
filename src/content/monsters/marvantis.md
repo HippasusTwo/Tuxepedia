@@ -28,6 +28,7 @@ tags:
 - Bug
 - Shapeshifter
 - Bite
+- Universal
 fusion_first: Marva
 fusion_second: ntis
 sources:

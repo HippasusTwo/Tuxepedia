@@ -25,6 +25,7 @@ catch_rate: 70
 tags:
 - Mental
 - Megafauna
+- Universal
 fusion_first: Be
 fusion_second: doo
 sources:

@@ -23,6 +23,7 @@ weight_kg: 3
 catch_rate: 100
 tags:
 - Food
+- Universal
 fusion_first: Nut
 fusion_second: Ter
 sources:

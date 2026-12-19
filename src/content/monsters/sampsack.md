@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Fists
 - Fury
+- Universal
 fusion_first: Samp
 fusion_second: sack
 sources:

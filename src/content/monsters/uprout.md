@@ -27,6 +27,7 @@ catch_rate: 70
 tags:
 - Plant
 - Bird
+- Universal
 fusion_first: Up
 fusion_second: rout
 sources:

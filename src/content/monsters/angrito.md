@@ -27,6 +27,7 @@ tags:
 - Mental
 - Machine
 - Fury
+- Universal
 fusion_first: Ang
 fusion_second: rito
 sources:

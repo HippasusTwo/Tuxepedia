@@ -29,6 +29,7 @@ tags:
 - Shielded
 - Toxic
 - Sharp
+- Universal
 fusion_first: Shel
 fusion_second: agu
 sources:

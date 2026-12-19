@@ -28,6 +28,7 @@ tags:
 - Rock
 - Fury
 - Shielded
+- Universal
 fusion_first: Brickhe
 fusion_second: hemoth
 sources:

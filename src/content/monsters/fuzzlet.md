@@ -24,6 +24,7 @@ tags:
 - Love
 - Healing
 - Soldier
+- Universal
 fusion_first: Fuzz
 fusion_second: let
 sources:

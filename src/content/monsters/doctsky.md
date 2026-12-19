@@ -26,6 +26,7 @@ tags:
 - Bite
 - Darkness
 - Gadgets
+- Universal
 fusion_first: Doct
 fusion_second: sky
 sources:

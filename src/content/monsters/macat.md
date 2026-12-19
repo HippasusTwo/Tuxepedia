@@ -27,6 +27,7 @@ tags:
 - Tail
 - Claws
 - Staff
+- Universal
 fusion_first: Ma
 fusion_second: cat
 sources:

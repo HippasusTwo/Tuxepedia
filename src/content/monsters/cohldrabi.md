@@ -30,6 +30,7 @@ catch_rate: 100
 tags:
 - Plant
 - Ice
+- Universal
 fusion_first: Cohl
 fusion_second: drabi
 sources:

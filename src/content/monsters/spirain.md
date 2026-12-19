@@ -31,6 +31,7 @@ tags:
 - Water
 - Darkness
 - Ghost
+- Universal
 fusion_first: Spi
 fusion_second: rain
 sources:

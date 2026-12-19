@@ -27,6 +27,7 @@ tags:
 - Flame
 - Light
 - Water
+- Universal
 fusion_first: Gol
 fusion_second: nagi
 sources:

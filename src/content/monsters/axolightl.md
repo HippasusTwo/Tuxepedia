@@ -29,6 +29,7 @@ tags:
 - Light
 - Tail
 - Amphibian
+- Universal
 fusion_first: Axy
 fusion_second: lightl
 sources:

@@ -27,6 +27,7 @@ tags:
 - Weather
 - Darkness
 - Flame
+- Universal
 fusion_first: Demo
 fusion_second: snow
 sources:

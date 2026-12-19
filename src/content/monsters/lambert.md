@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Plant
 - Fists
+- Universal
 fusion_first: Lam
 fusion_second: bert
 sources:

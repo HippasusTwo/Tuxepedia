@@ -21,6 +21,7 @@ weight_kg: 16
 catch_rate: 70
 tags:
 - Flame
+- Universal
 fusion_first: Rup
 fusion_second: tion
 sources:

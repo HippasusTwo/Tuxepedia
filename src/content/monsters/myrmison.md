@@ -33,6 +33,7 @@ tags:
 - Bite
 - Shielded
 - Sharp
+- Universal
 fusion_first: Myrm
 fusion_second: ison
 sources:

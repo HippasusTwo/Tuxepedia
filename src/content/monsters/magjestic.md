@@ -21,6 +21,7 @@ weight_kg: 105
 catch_rate: 100
 tags:
 - Summoner
+- Universal
 fusion_first: Mag
 fusion_second: jestic
 sources:

@@ -24,6 +24,7 @@ tags:
 - Plant
 - Rock
 - Spore
+- Universal
 fusion_first: Tar
 fusion_second: peur
 sources:

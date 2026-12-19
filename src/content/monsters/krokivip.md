@@ -29,6 +29,7 @@ tags:
 - Toxic
 - Amphibian
 - Fury
+- Universal
 fusion_first: Kroki
 fusion_second: vip
 sources:

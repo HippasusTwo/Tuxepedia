@@ -25,6 +25,7 @@ tags:
 - Machine
 - Megafauna
 - Gadgets
+- Universal
 fusion_first: Exclaw
 fusion_second: vate
 sources:

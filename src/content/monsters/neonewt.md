@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Amphibian
 - Weak
+- Universal
 sources:
 - HippasusTwo
 name_origin: '"Neo" means new, which is only one letter away from Newt.'

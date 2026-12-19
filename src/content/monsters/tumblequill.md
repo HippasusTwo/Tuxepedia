@@ -23,6 +23,7 @@ catch_rate: 100
 tags:
 - Ground
 - Sharp
+- Universal
 fusion_first: Tumble
 fusion_second: quill
 sources:

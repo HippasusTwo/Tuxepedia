@@ -25,6 +25,7 @@ tags:
 - Water
 - Toxic
 - Gemstone
+- Universal
 fusion_first: Nova
 fusion_second: aquarius
 sources:

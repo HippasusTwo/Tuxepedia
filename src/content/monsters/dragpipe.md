@@ -15,6 +15,7 @@ weight_kg: 80
 catch_rate: 0.6
 tags:
 - Tongue
+- Universal
 fusion_first: Drag
 fusion_second: pipe
 sources:

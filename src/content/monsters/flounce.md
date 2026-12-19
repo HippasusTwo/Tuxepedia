@@ -23,6 +23,7 @@ tags:
 - Flame
 - Bite
 - Electricity
+- Universal
 fusion_first: Flo
 fusion_second: unce
 sources:

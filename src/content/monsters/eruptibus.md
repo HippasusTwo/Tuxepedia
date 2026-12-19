@@ -36,6 +36,7 @@ tags:
 - Shielded
 - Bomber
 - Calamity
+- Universal
 fusion_first: Erupti
 fusion_second: bus
 sources:

@@ -28,6 +28,7 @@ tags:
 - Flame
 - Light
 - Water
+- Universal
 fusion_first: Gup
 fusion_second: phire
 sources:

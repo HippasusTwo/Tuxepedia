@@ -29,6 +29,7 @@ tags:
 - Tail
 - Bomber
 - Flame
+- Universal
 fusion_first: Skym
 fusion_second: ander
 sources:

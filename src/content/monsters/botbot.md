@@ -22,6 +22,7 @@ weight_kg: 4
 catch_rate: 100
 tags:
 - Machine
+- Universal
 fusion_first: Bot
 fusion_second: bot
 sources:

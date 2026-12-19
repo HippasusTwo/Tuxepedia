@@ -21,6 +21,7 @@ weight_kg: 2
 catch_rate: 100
 tags:
 - Plant
+- Universal
 fusion_first: Shy
 fusion_second: bulb
 sources:

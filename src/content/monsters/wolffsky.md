@@ -27,6 +27,7 @@ tags:
 - Bite
 - Ice
 - Darkness
+- Universal
 fusion_first: Wolf
 fusion_second: fsky
 sources:

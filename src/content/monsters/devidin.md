@@ -30,6 +30,7 @@ tags:
 - Bite
 - Shapeshifter
 - Darkness
+- Universal
 fusion_first: Devi
 fusion_second: din
 sources:

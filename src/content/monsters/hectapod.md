@@ -24,6 +24,7 @@ catch_rate: 70
 tags:
 - Water
 - Weather
+- Universal
 fusion_first: Hecta
 fusion_second: pod
 sources:

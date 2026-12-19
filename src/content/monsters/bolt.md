@@ -23,6 +23,7 @@ tags:
 - Bomber
 - Gadgets
 - Light
+- Universal
 fusion_first: Bol
 fusion_second: olt
 sources:

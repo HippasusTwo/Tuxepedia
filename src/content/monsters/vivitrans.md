@@ -31,6 +31,7 @@ tags:
 - Bite
 - Mental
 - Ice
+- Universal
 fusion_first: Vivi
 fusion_second: trans
 sources:

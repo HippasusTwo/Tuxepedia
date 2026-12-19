@@ -26,6 +26,7 @@ tags:
 - Plant
 - Ground
 - Bite
+- Universal
 fusion_first: Tur
 fusion_second: nipper
 sources:

@@ -29,6 +29,7 @@ catch_rate: 70
 tags:
 - Machine
 - Water
+- Universal
 fusion_first: Pi
 fusion_second: icc
 sources:

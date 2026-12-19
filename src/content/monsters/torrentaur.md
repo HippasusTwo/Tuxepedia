@@ -23,6 +23,7 @@ tags:
 - Sharp
 - Steel
 - Calamity
+- Universal
 fusion_first: Torrent
 fusion_second: Taur
 sources:

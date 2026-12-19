@@ -27,6 +27,7 @@ tags:
 - Tail
 - Steel
 - Water
+- Universal
 fusion_first: Be
 fusion_second: luby
 sources:

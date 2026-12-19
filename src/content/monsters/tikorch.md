@@ -26,6 +26,7 @@ tags:
 - Flame
 - Sound
 - Summoner
+- Universal
 fusion_first: Ti
 fusion_second: korch
 sources:

@@ -24,6 +24,7 @@ tags:
 - Ground
 - Toxic
 - Mental
+- Universal
 fusion_first: Conglo
 fusion_second: lem
 sources:

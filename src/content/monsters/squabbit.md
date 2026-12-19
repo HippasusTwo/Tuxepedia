@@ -25,6 +25,7 @@ tags:
 - Soldier
 - Fists
 - Ground
+- Universal
 fusion_first: Squab
 fusion_second: bit
 sources:

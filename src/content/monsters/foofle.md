@@ -22,6 +22,7 @@ catch_rate: 100
 tags:
 - Love
 - Sound
+- Universal
 fusion_first: Foo
 fusion_second: fle
 sources:

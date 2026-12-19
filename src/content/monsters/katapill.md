@@ -26,6 +26,7 @@ catch_rate: 100
 tags:
 - Fists
 - Bug
+- Universal
 fusion_first: Kata
 fusion_second: pill
 sources:

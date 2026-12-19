@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Gaze
 - Claws
+- Universal
 fusion_first: Cat
 fusion_second: eye
 sources:

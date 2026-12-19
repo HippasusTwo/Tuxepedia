@@ -24,6 +24,7 @@ catch_rate: 100
 tags:
 - Mental
 - Shapeshifter
+- Universal
 fusion_first: Samp
 fusion_second: sage
 sources:

@@ -24,6 +24,7 @@ catch_rate: 35
 tags:
 - Megafauna
 - Plant
+- Universal
 fusion_first: Edin
 fusion_second: olog
 sources:

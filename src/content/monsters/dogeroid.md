@@ -27,6 +27,7 @@ tags:
 - Tail
 - Fury
 - Fists
+- Universal
 fusion_first: Doge
 fusion_second: Roid
 sources:

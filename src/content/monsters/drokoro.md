@@ -23,6 +23,7 @@ tags:
 - Flame
 - Bite
 - Fury
+- Universal
 fusion_first: Dro
 fusion_second: koro
 sources:

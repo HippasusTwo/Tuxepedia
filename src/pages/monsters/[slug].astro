@@ -16,7 +16,7 @@ import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { encounterUrl } from '../../lib/gameTables';
-import { readLevels, readWhen } from '../../lib/readable';
+import { whenMark } from '../../lib/readable';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { formsOf, evolvedForm, evolutionAppliesTo, type NamedForm } from '../../lib/forms';
 
@@ -49,12 +49,14 @@ const relatedItems = (await getCollection('items')).filter((it) => it.data.monst
   .map((it) => ({ title: it.data.title, href: url(`/items/${it.id}/`), icon: mainSprite(it) }));
 
 // Infobox values link where the wiki links them.
-// Wild encounters (the game's db/encounter) this monster is in, with its levels there.
-// Only those a map uses: the game's example files aren't played.
+// Wild encounters (the game's db/encounter) this monster is in, with a sun or moon when it's
+// only there by day or by night. Only those a map uses: the game's example files aren't played.
 const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.length).flatMap((e) => {
   const here = [...e.data.monsters, ...(e.data.horde?.monsters ?? [])].filter((x) => x.monster === m.id);
-  const levels = [...new Set(here.map((x) => `level ${readLevels(x.level_range)}${readWhen(x.variables) ? ` ${readWhen(x.variables).toLowerCase()}` : ''}`))];
-  return here.length ? [{ title: `${e.data.title} (${levels.join(', ')})`, href: encounterUrl(e.id) }] : [];
+  const marks = here.map((x) => whenMark(x.variables).mark);
+  // Found at any time when one entry has no condition.
+  const when = marks.includes('') ? [] : [...new Set(marks)];
+  return here.length ? [{ title: when.length ? `${e.data.title} ${when.join(' ')}` : e.data.title, href: encounterUrl(e.id) }] : [];
 });
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
 // Types and elements show their icon, as in the game.
@@ -187,6 +189,12 @@ const formRows = forms.length ? [
 ] : [];
 // The Element(s) column only when some form's elements differ from the page's.
 const elementsVary = new Set(formRows.map((r) => r.elements.join(','))).size > 1;
+// Techniques it can learn from a Technical Manual or Move Module: those sharing one of its tags.
+const ownTags = new Set(d.tags.map((t) => t.toLowerCase()));
+const tagTechniques = [...techById.values()]
+  .map((t) => ({ t, shared: t.data.tags.filter((x) => ownTags.has(x.toLowerCase())) }))
+  .filter((x) => x.shared.length)
+  .sort((a, b) => a.t.data.title.localeCompare(b.t.data.title));
 const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixing('monsters', { id: f.anchor, data: {} }))];
 
 ---
@@ -206,7 +214,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     [{ title: 'Terrain(s)', href: url('/terrains/') }, d.terrains.join(', ')],
     [{ title: 'Sex(es)', href: url('/pages/sex/') }, d.sexes.join(', ')],
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
-    [{ title: 'Tags', href: url('/pages/tags/') }, [...new Set([...d.tags, 'Universal'])].join(', ')],
+    [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Items', relatedItems],
     ['Wild encounters', encounters],
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
@@ -349,6 +357,27 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
               </tr>
             );
           })}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  {tagTechniques.length > 0 && (
+    <section class="extra">
+      <h2>Techniques by <a href={url('/pages/tags/')}>Tag</a></h2>
+      <table class="cards">
+        <thead><tr><th>Technique</th><th>Tag(s)</th><th>Element</th><th>Category</th><th>Power</th><th>Accuracy</th></tr></thead>
+        <tbody>
+          {tagTechniques.map(({ t, shared }) => (
+            <tr>
+              <td><a href={techniqueUrl(t.id)}>{t.data.title}</a></td>
+              <td>{shared.join(', ')}</td>
+              <td>{t.data.sub_elements.join(', ')}</td>
+              <td>{t.data.category.join(', ')}</td>
+              <td>{t.data.power ?? ''}</td>
+              <td>{pct(t.data.accuracy)}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </section>

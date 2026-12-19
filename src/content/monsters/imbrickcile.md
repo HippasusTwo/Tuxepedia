@@ -28,6 +28,7 @@ tags:
 - Rock
 - Fury
 - Shielded
+- Universal
 fusion_first: Imbrick
 fusion_second: cile
 sources:

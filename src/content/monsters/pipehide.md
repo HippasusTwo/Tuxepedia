@@ -20,6 +20,7 @@ weight_kg: 20
 catch_rate: 100
 tags:
 - Rock
+- Universal
 fusion_first: Pipe
 fusion_second: hide
 sources:

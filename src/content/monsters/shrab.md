@@ -27,6 +27,7 @@ tags:
 - Mental
 - Bite
 - Shielded
+- Universal
 fusion_first: Shr
 fusion_second: rab
 sources:

@@ -27,6 +27,7 @@ tags:
 - Ghost
 - Darkness
 - Staff
+- Universal
 fusion_first: Mau
 fusion_second: ai
 sources:

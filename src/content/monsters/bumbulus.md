@@ -23,6 +23,7 @@ tags:
 - Weather
 - Shapeshifter
 - Light
+- Universal
 fusion_first: Bum
 fusion_second: bulus
 sources:
