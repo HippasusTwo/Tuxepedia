@@ -1,0 +1,18 @@
+file: /files/Tuxeball nocturnal.png
+illustrates:
+  items:
+  - nocturnal_tuxeball
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Jaskrendix
+- Tamashihoshi
+license: CC-BY-SA-4.0
+description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/items/tuxeball_nocturnal.png`): ["Tuxeball Nocturnal"] adapted by JaskRendix from a sprite by tamashihoshi, licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 5764
+width: 24
+height: 24
