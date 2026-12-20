@@ -1,0 +1,48 @@
+---
+// A sprite sheet with an animation grid, played: one row (default the first, facing the viewer),
+// its frames in the file's sequence, linking to the file page. Any other image: a plain FileImg.
+import { getCollection } from 'astro:content';
+import { filePageFor } from '../lib/wiki';
+import FileImg from './FileImg.astro';
+interface Props { src?: string; alt?: string; row?: number; loading?: 'lazy' | 'eager' }
+const { src, alt = '', row = 0, loading } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const path = src && base && src.startsWith(base + '/') ? src.slice(base.length) : src;
+const f = path ? (await getCollection('files')).find((x) => x.data.file === path) : undefined;
+const a = f?.data.animation;
+const sheet = a?.columns && f?.data.width && f?.data.height ? (() => {
+  const cols = a.columns!, rows = a.rows ?? 1;
+  const seq = a.sequence?.filter((n) => n >= 0 && n < cols);
+  return { w: Math.floor(f.data.width! / cols), h: Math.floor(f.data.height! / rows), row: Math.min(row, rows - 1),
+    seq: seq?.length ? seq : [...Array(cols).keys()], fps: a.fps ?? 6 };
+})() : undefined;
+const page = sheet ? await filePageFor(src) : undefined;
+---
+{sheet
+  ? <a href={page} class="file-link sheet"><canvas class="px" role="img" aria-label={alt} width={sheet.w} height={sheet.h}
+      data-src={src} data-w={sheet.w} data-h={sheet.h} data-row={sheet.row} data-seq={sheet.seq.join(',')} data-fps={sheet.fps}></canvas></a>
+  : <FileImg src={src} alt={alt} loading={loading} />}
+<style>
+  canvas { image-rendering:pixelated; vertical-align:middle; }
+</style>
+<script>
+  // Plays each sheet: the frames named in data-seq of row data-row, data-fps a second.
+  for (const c of document.querySelectorAll<HTMLCanvasElement>('a.sheet canvas')) {
+    const { src, w, h, row, seq, fps } = c.dataset;
+    const fw = Number(w), fh = Number(h), order = seq!.split(',').map(Number);
+    const img = new Image();
+    img.onload = () => {
+      const g = c.getContext('2d')!;
+      let i = 0;
+      const draw = () => {
+        g.imageSmoothingEnabled = false;
+        g.clearRect(0, 0, fw, fh);
+        g.drawImage(img, order[i] * fw, Number(row) * fh, fw, fh, 0, 0, fw, fh);
+        i = (i + 1) % order.length;
+      };
+      draw();
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(draw, 1000 / Number(fps));
+    };
+    img.src = src!;
+  }
+</script>

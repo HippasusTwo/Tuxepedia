@@ -7,18 +7,27 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
 - CharlesGabriel
 - Redshrike
 - Sanglorian
 - Mandi Paugh
 - William.Thompsonj
+- Jaskrendix
 license: CC-BY-3.0
 description: 'From the game: `mods/tuxemon/sprites/heroine_red.png`.
 
 
-  Credit and licence as for [Sara.gif](/files/Sara.gif).'
+  Recolored by Jaskrendix. Credit and licence as for [Sara.gif](/files/Sara.gif).'
 mime: image/png
-bytes: 505
-width: 16
-height: 32
+bytes: 2014
+width: 48
+height: 128

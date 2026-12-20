@@ -7,14 +7,24 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
-- Leo
-license: CC-BY-SA-4.0
+- Sanglorian
+- Superpowers Asset Packs
+- Jaskrendix
+license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites/knight_yellow.png`.
 
 
-  Credit and licence as for [Knight overland.png](/files/Knight%20overland.png).'
+  Recolored by Jaskrendix. Credit and licence as for [Knight.gif](/files/Knight.gif).'
 mime: image/png
-bytes: 384
-width: 16
-height: 32
+bytes: 1649
+width: 48
+height: 128

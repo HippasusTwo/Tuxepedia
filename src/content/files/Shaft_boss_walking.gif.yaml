@@ -1,7 +1,7 @@
 file: /files/Shaft boss walking.gif
 illustrates:
   trainers:
-  - mine_overseer
+  - overseer
 kinds:
 - Overland Sprite
 sizes:

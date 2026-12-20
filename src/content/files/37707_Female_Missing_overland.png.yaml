@@ -7,15 +7,24 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
 - Mircea Kitsune
 - Sanglorian
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites/37707_female_missing.png`.
 
 
-  Credit and licence as for [37707 female front.png](/files/37707%20female%20front.png).'
+  Recolored by Jaskrendix. Credit and licence as for [37707 female front.png](/files/37707%20female%20front.png).'
 mime: image/png
-bytes: 483
-width: 16
-height: 32
+bytes: 2105
+width: 48
+height: 128

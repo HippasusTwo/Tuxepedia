@@ -1,7 +1,7 @@
 file: /files/Shaft boss.png
 illustrates:
   trainers:
-  - mine_overseer
+  - overseer
 kinds:
 - Front Sprite
 sizes:

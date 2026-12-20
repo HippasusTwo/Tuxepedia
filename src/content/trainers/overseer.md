@@ -1,5 +1,7 @@
 ---
-title: Mine Overseer
+title: Overseer
+alternative_names:
+- Mine Overseer
 genre:
 - Modern
 combat_type:

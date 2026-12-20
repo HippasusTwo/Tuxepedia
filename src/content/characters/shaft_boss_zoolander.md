@@ -1,7 +1,7 @@
 ---
 title: Shaft Boss Zoolander
 trainer_class:
-- Mine Overseer
+- Overseer
 sources:
 - Tamashihoshi
 contributors:

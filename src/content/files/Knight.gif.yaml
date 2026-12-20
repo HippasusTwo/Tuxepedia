@@ -4,6 +4,7 @@ illustrates:
   - enforcer_agent
   - enforcer_boss
   - enforcer_rookie
+  - knight
 kinds:
 - Overland Sprite
 - Other Sprite

@@ -1,7 +1,7 @@
-file: /files/Mine Overseer Alt 1 front.png
+file: /files/Overseer Alt 1 front.png
 illustrates:
   trainer_variants:
-  - mine_overseer_alt_1
+  - overseer_alt_1
 kinds:
 - Front Sprite
 sizes:
@@ -9,11 +9,12 @@ sizes:
 status: main
 credits:
 - Tamashihoshi
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/gfx/sprites/player/overseer_alt1.png`.
 
 
-  Credit and licence as for [Shaft boss.png](/files/Shaft%20boss.png).'
+  Recolored by Jaskrendix. Credit and licence as for [Shaft boss.png](/files/Shaft%20boss.png).'
 mime: image/png
 bytes: 2366
 width: 64

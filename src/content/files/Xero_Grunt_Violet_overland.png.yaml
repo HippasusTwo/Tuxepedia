@@ -7,14 +7,23 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
 - Qiangong2
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites/xerogrunt_violet.png`.
 
 
-  Credit and licence as for [Teamxerogrunt.gif](/files/Teamxerogrunt.gif).'
+  Recolored by Jaskrendix. Credit and licence as for [Teamxerogrunt.gif](/files/Teamxerogrunt.gif).'
 mime: image/png
-bytes: 408
-width: 16
-height: 32
+bytes: 1918
+width: 48
+height: 128

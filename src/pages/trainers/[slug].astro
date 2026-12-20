@@ -8,6 +8,7 @@ import FileGallery from '../../components/FileGallery.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
+import SheetImg from '../../components/SheetImg.astro';
 import { sorted, sprite, pick, url, slugify, characterUrl, filesWhere } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
@@ -70,8 +71,8 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   <table class="wikitable sprites">
     {rows.map(([label, a, b]) => (
       <tr><th>{label}</th>
-        <td>{a ? <FileImg src={a} /> : ''}</td>
-        <td>{b ? <FileImg src={b} /> : ''}</td></tr>
+        <td>{a ? <SheetImg src={a} /> : ''}</td>
+        <td>{b ? <SheetImg src={b} /> : ''}</td></tr>
     ))}
   </table>
 
@@ -85,7 +86,7 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
         <th>{r.name}{r.isDefault && <span class="muted"> (this page)</span>}{r.planned && <><br /><span class="muted small">not yet in the game</span></>}</th>
         <td>{r.front ? <FileImg src={r.front} alt={`${r.label} front`} loading="lazy" /> : <span class="muted">—</span>}</td>
         {hasBack && <td>{r.back ? <FileImg src={r.back} alt={`${r.label} back`} loading="lazy" /> : <span class="muted">—</span>}</td>}
-        <td>{r.overland ? <FileImg src={r.overland} alt={`${r.label} overland`} loading="lazy" /> : <span class="muted">—</span>}</td>
+        <td>{r.overland ? <SheetImg src={r.overland} alt={`${r.label} overland`} loading="lazy" /> : <span class="muted">—</span>}</td>
         {hasDesc && <td class="desc">{r.description ? <Fragment set:html={md.inline(r.description)} /> : ''}</td>}
       </tr>
     ))}

@@ -14,27 +14,36 @@ Safe to run again whenever the game changes. What it does:
 - Battle sprites (the front sprite is the top right 64x64 of the sheet) become
   "<Trainer> <Variant> front.png", kind Front Sprite, 64px. A 128x128 sheet (a trainer the
   player can be) also has a 64x128 back sprite on the left: "... back.png", Back Sprite, 128px.
-  Overland sprites (48x128, a grid of 16x32 frames) become "<Trainer> <Variant> overland.png",
-  the front-facing standing frame, kind Overland Sprite, 16px. Each illustrates the variant
+  Overland sprites (48x128 sheets) become "<Trainer> <Variant> overland.png", the whole sheet,
+  kind Overland Sprite, 16px, with its animation: a grid of 3 x 4 frames of 16x32 (rows facing
+  front, left, right and back; columns step, stand, step), played 0, 1, 2, 1. Each illustrates the variant
   (trainer_variants: adventurer_blue) with status main. Credit and licence are those of the
-  trainer's own sprite of that kind on the wiki, or for an overland sprite, the trainer's
-  entry under Character Sprites in the game's ATTRIBUTIONS.md ("Knight Sprite").
+  trainer's own sprite of that kind on the wiki; for an overland sprite, else a wiki overland
+  sprite with the same pixels as a frame of the game's sheet, else the trainer's entry under
+  Character Sprites in the game's ATTRIBUTIONS.md.
 - The trainer's own sprites: a back sprite from a 128x128 sheet, and an overland sprite when
-  the wiki has none for the trainer, are added the same way (illustrating the trainer).
+  the wiki has none for the trainer, are added the same way (illustrating the trainer). A wiki
+  overland sprite with the same pixels, made for another trainer, is used instead (Knight.gif).
 - A wiki file that already shows the variant is used instead of a new one: a battle sprite with
   the same pixels, or an overland sprite of the trainer whose name has the variant's colour
   (Adventurer beige.gif). It is moved from the trainer to the variant and made main.
+
+A variant sprite first added to the game by a recolourist (RECOLOURISTS; the game's git history,
+so the checkout needs its full history) also credits them: "Recolored by Jaskrendix."
 
 A file the wiki already has under the same name is left alone unless this tool made it.
 """
 import argparse
 import io
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import quote
 
-from PIL import Image
+from PIL import Image, ImageFile, ImageSequence
+
+ImageFile.LOAD_TRUNCATED_IMAGES = True   # some of the wiki's GIFs end early
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from import_environments import (LICENCES, ROOT, CONTENT, FILES, MARK, _contributors, art, dump,  # noqa: E402
@@ -47,7 +56,13 @@ OVERLAND = "sprites"
 # Game sprite names that don't follow <trainer>_<variant>.
 EXCEPTIONS = {"adventurerblack": ("adventurer", "black"), "heroineblack": ("heroine", "black")}
 # The game's name for a trainer -> the wiki page, where they differ.
-ALIASES = {"overseer": "mine_overseer"}
+ALIASES: dict[str, str] = {}
+# Who made the game's colour variants of trainer sprites: credited alongside the art they recolour
+# when the game's history shows them first adding the sprite (checked 2026-12: all but
+# heroineblack and goth_rose). The key is the commit author's name, lowercased.
+RECOLOURISTS = {"jaskrendix": "Jaskrendix"}
+# The grid of the game's overland sheets, as a file's animation.
+OVERLAND_ANIMATION = {"animation": {"columns": 3, "rows": 4, "sequence": [0, 1, 2, 1]}}
 
 
 def character_sprites(game: Path) -> dict[str, dict]:
@@ -87,6 +102,10 @@ class Importer:
         self.compact = {k.replace("_", ""): k for k in self.pages}
         self.compact.update({k: v for k, v in ALIASES.items() if v in self.pages})
         self.attributions = character_sprites(game)
+        self.history = subprocess.run(["git", "-C", str(game), "rev-parse", "--is-shallow-repository"],
+                                      capture_output=True, text=True).stdout.strip() == "false"
+        if not self.history:
+            self.report.append("note: the game checkout has no full git history, so recolourists aren't credited")
         self.titles = {k: str(read_page(p)[0].get("title") or k) for k, p in self.pages.items()}
         # Pixels -> wiki files, for 64px battle sprites already on the wiki.
         self.by_art: dict = {}
@@ -131,9 +150,44 @@ class Importer:
         cands.sort(key=lambda x: (size not in (x[1].get("sizes") or []), d_status(x[1]) != "main", x[0]))
         return cands[0] if cands else None
 
-    def credit_for(self, trainer: str, kind: str, size: str, game_name: str):
-        """(how to say where the credit is from, {credits, license}), or None."""
+    def overland_index(self) -> list:
+        """(frame, file name) for each frame of the wiki's 16x32 overland files (GIF frames, or
+        the cells of a sheet with an animation grid)."""
+        if hasattr(self, "_overland"):
+            return self._overland
+        self._overland: list = []
+        for n, d in self.files.items():
+            if "Overland Sprite" not in (d.get("kinds") or []) or not (FILES / n).is_file():
+                continue
+            try:
+                im = Image.open(FILES / n)
+                frames = [f.convert("RGBA") for f in ImageSequence.Iterator(im)]
+            except Exception:
+                continue
+            grid = d.get("animation") or {}
+            if grid.get("columns") and len(frames) == 1:
+                cols, rows = grid["columns"], grid.get("rows") or 1
+                w, h = frames[0].width // cols, frames[0].height // rows
+                frames = [frames[0].crop((c * w, r * h, c * w + w, r * h + h)) for r in range(rows) for c in range(cols)]
+            self._overland += [(f, n) for f in frames if f.size == (16, 32)]
+        return self._overland
+
+    def same_overland(self, path: Path) -> list[str]:
+        """Wiki overland files with a frame the same as one of this game sheet's."""
+        im = Image.open(path).convert("RGBA")
+        if im.size != (48, 128):
+            return []
+        cells = [im.crop((c * 16, r * 32, c * 16 + 16, r * 32 + 32)) for r in range(4) for c in range(3)]
+        return sorted({n for f, n in self.overland_index() if any(close(f, c) for c in cells)})
+
+    def credit_for(self, trainer: str, kind: str, size: str, game_name: str, sheet: Path | None = None):
+        """(how to say where the credit is from, {credits, license}), or None. For an overland
+        sprite: the trainer's own on the wiki, else a wiki overland sprite with the same pixels as
+        the game's sheet `sheet`, else the game's ATTRIBUTIONS.md."""
         own = self.own_file(trainer, kind, size)
+        if not own and sheet is not None:
+            same = [n for n in self.same_overland(sheet) if self.files[n].get("license")]
+            own = (same[0], self.files[same[0]]) if same else None
         if own:
             n, d = own
             return f"Credit and licence as for [{n}](/files/{quote(n)}).", d
@@ -184,8 +238,17 @@ class Importer:
         self.write(meta_path(name), dump(d))
         return True
 
+    def recolourist(self, src: str) -> str | None:
+        """The recolourist who first added this game file, if any (src: below mods/tuxemon)."""
+        if not self.history:
+            return None
+        out = subprocess.run(["git", "-C", str(self.game), "log", "--follow", "-M", "--format=%an", "--",
+                              f"mods/tuxemon/{src}"], capture_output=True, text=True).stdout.split("\n")
+        first = [x for x in out if x.strip()][-1:] or [""]
+        return RECOLOURISTS.get(first[0].strip().lower())
+
     def new_file(self, im: Image.Image, name: str, anchor: str, kind: str, size: str, credit, src: str,
-                 key: str = "trainer_variants"):
+                 key: str = "trainer_variants", extra: dict | None = None):
         meta = meta_path(name)
         old = load(meta) if meta.exists() else None
         if old is not None and MARK not in str(old.get("description", "")):
@@ -201,8 +264,14 @@ class Importer:
             how, cd = credit
             d.update({"kinds": [kind], "sizes": [size], "status": "main", "credits": cd.get("credits") or [],
                       "license": cd["license"], "description": f"{MARK}`mods/tuxemon/{src}`.\n\n{how}"})
+        d.update(extra or {})
+        who = self.recolourist(src) if key == "trainer_variants" else None
+        if who and who not in (d.get("credits") or []):
+            d["credits"] = list(d.get("credits") or []) + [who]
+            desc = str(d.get("description") or "")
+            d["description"] = desc.replace("\n\n", f"\n\nRecolored by {who}. ", 1) if "\n\n" in desc else f"{desc}\n\nRecolored by {who}."
         d.update({"mime": "image/png", "bytes": len(data), "width": im.width, "height": im.height})
-        order = ["file", "illustrates", "kinds", "sizes", "status", "credits", "license", "description"]
+        order = ["file", "illustrates", "kinds", "sizes", "status", "animation", "credits", "license", "description"]
         d = {**{k: d[k] for k in order if k in d}, **{k: v for k, v in d.items() if k not in order}}
         dst = FILES / name
         if not dst.exists() or dst.read_bytes() != data:
@@ -226,8 +295,9 @@ class Importer:
             parts.append(("Back Sprite", "back", (0, 0, 64, 128), "128px"))
         for kind, word, box, size in parts:
             half = im.crop(box)
-            same = [n for n in self.by_art.get(art(half), []) if trainer in ills(self.files[n], "trainers")
-                    or (anchor and anchor in ills(self.files[n], "trainer_variants"))]
+            # (Not files this tool made: those are refreshed below.)
+            same = [n for n in self.by_art.get(art(half), []) if MARK not in str(self.files[n].get("description", ""))
+                    and (trainer in ills(self.files[n], "trainers") or (anchor and anchor in ills(self.files[n], "trainer_variants")))]
             if anchor and any(self.retag(n, trainer, anchor, "same pixels") for n in same[:1]):
                 continue
             if not anchor and any(self.promote(n, trainer, size, "same pixels") for n in same[:1]):
@@ -251,12 +321,12 @@ class Importer:
                        and re.sub(r"[_-]", " ", Path(n).stem.lower()).endswith(" " + words))
         if any(self.retag(n, trainer, anchor, "name") for n in named[:1]):
             return
-        credit = self.credit_for(trainer, "Overland Sprite", "16px", trainer)
+        credit = self.credit_for(trainer, "Overland Sprite", "16px", trainer, path)
         if not credit:
             self.report.append(f"skipped {path.name} (overland): no credit for {trainer}'s overland sprite on the wiki or in ATTRIBUTIONS.md")
             return
-        frame = im.crop((16, 0, 32, 32))   # facing the viewer, standing
-        self.new_file(frame, f"{label} overland.png", anchor, "Overland Sprite", "16px", credit, f"{OVERLAND}/{path.name}")
+        self.new_file(im, f"{label} overland.png", anchor, "Overland Sprite", "16px", credit, f"{OVERLAND}/{path.name}",
+                      extra=OVERLAND_ANIMATION)
 
     def own(self, trainer: str, path: Path, key: str):
         """The trainer's own sprites from its own game sheet: a back sprite, and an overland
@@ -267,13 +337,23 @@ class Importer:
             return
         if any("Overland Sprite" in (d.get("kinds") or []) for d in self.files.values() if trainer in ills(d, "trainers")):
             return
+        # The same art may be on the wiki already, for other trainers (Knight.gif, for the Enforcers).
+        for n in self.same_overland(path)[:1]:
+            d = dict(self.files[n])
+            il = dict(d.get("illustrates") or {})
+            il["trainers"] = sorted(set(ills(d, "trainers")) | {trainer})
+            d["illustrates"] = il
+            self.files[n] = d
+            self.report.append(f"tagged {n} as {trainer}'s overland sprite (same art as {path.name})")
+            self.write(meta_path(n), dump(d))
+            return
         im = Image.open(path).convert("RGBA")
         credit = self.credit_for(trainer, "Overland Sprite", "16px", path.stem)
         if im.size != (48, 128) or not credit:
             self.report.append(f"skipped {path.name} (overland): no credit in ATTRIBUTIONS.md or on the wiki")
             return
-        self.new_file(im.crop((16, 0, 32, 32)), f"{label} overland.png", trainer, "Overland Sprite", "16px",
-                      credit, f"{OVERLAND}/{path.name}", "trainers")
+        self.new_file(im, f"{label} overland.png", trainer, "Overland Sprite", "16px",
+                      credit, f"{OVERLAND}/{path.name}", "trainers", extra=OVERLAND_ANIMATION)
 
     def run(self):
         found: dict[str, dict[str, dict]] = {}   # trainer -> suffix -> {battle, overland}
@@ -305,6 +385,22 @@ class Importer:
                     self.overland(trainer, anchor, label, suffix, paths["overland"])
             self.write(self.pages[trainer], page_text(put(fm, "variants", listed), body))
         print("\n".join(self.report) or "Nothing to change.")
+
+
+def close(a: Image.Image, b: Image.Image) -> bool:
+    """The same 16x32 frame, allowing for a GIF's rounded colours ((2, 2, 2) saved as black)."""
+    if a.getchannel("A").getbbox() != b.getchannel("A").getbbox():
+        return False
+    pa, pb = a.tobytes(), b.tobytes()
+    off = 0
+    for i in range(0, len(pa), 4):
+        if (pa[i + 3] > 0) != (pb[i + 3] > 0):
+            off += 1
+        elif pa[i + 3] and max(abs(pa[i + k] - pb[i + k]) for k in range(3)) > 16:
+            off += 1
+        if off > 2:
+            return False
+    return True
 
 
 def d_status(d: dict):

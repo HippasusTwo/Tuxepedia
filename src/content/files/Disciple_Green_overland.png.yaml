@@ -7,14 +7,23 @@ kinds:
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
 - Tamashihoshi
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites/disciple_green.png`.
 
 
-  Credit and licence as for [Disciple overland.gif](/files/Disciple%20overland.gif).'
+  Recolored by Jaskrendix. Credit and licence as for [Disciple overland.gif](/files/Disciple%20overland.gif).'
 mime: image/png
-bytes: 694
-width: 16
-height: 32
+bytes: 3700
+width: 48
+height: 128

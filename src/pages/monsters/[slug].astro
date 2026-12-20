@@ -9,6 +9,7 @@ import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
+import SheetImg from '../../components/SheetImg.astro';
 import {
   allMonsters, allTechniques, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
   call, faintCall, linker, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
@@ -291,7 +292,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
           <tr>
             <th>{r.label}</th>
             {r.cells.map((c) => (
-              <td>{c.src ? <FileImg src={c.src} alt={`${d.title} ${c.role}`} loading="lazy" />
+              <td>{c.src ? <SheetImg src={c.src} alt={`${d.title} ${c.role}`} loading="lazy" />
                 : c.core ? <a class="missing" href={edit}>Missing</a> : <span class="muted">—</span>}</td>
             ))}
           </tr>
