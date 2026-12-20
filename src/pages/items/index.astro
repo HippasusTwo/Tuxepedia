@@ -33,7 +33,7 @@ const groups = [
               <tr>
                 <td><a href={itemUrl(i.id)}>{i.data.title}</a></td>
                 {g.cat === 'Held Item' && <td>{a && <img src={a} alt="" width="48" height="48" loading="lazy" class="art" />}</td>}
-                <td>{s ? <img class="px" src={s} alt="" width="32" height="32" loading="lazy" /> : <span class="miss">Missing</span>}</td>
+                <td>{s ? <img class="px" src={s} alt="" loading="lazy" /> : <span class="miss">Missing</span>}</td>
                 {!NO_COST.has(g.cat) && <td>{i.data.cost ?? ''}</td>}
                 <td class="desc">{i.data.description}</td>
               </tr>
