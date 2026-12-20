@@ -1,4 +1,4 @@
-file: /files/Knight.gif
+file: /files/Knight.png
 illustrates:
   trainers:
   - enforcer_agent
@@ -7,18 +7,26 @@ illustrates:
   - knight
 kinds:
 - Overland Sprite
-- Other Sprite
 sizes:
 - 16px
 status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
 credits:
 - Sanglorian
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0
 description: Adapted by Sanglorian from the Superpowers Asset Packs.
-mime: image/gif
-bytes: 2695
-width: 16
-height: 32
 uploader: Jaskrendix
 uploaded: '2023-04-18T17:20:14Z'
+wiki_name: Knight.gif
+mime: image/png
+bytes: 1660
+width: 48
+height: 128

@@ -248,7 +248,8 @@ const menus = await sectionMenus();
         }
       };
       const watch = (img) => (img.complete ? check(img) : img.addEventListener('load', () => check(img), { once: true }));
-      document.querySelectorAll('main img').forEach(watch);
+      // (Not a sheet's single frame, which is cropped to its own size: see lib/sheets.ts.)
+      document.querySelectorAll('main img:not([data-frame])').forEach(watch);
       // Browser zoom or moving the window to another monitor changes devicePixelRatio.
       const track = () => {
         matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`).addEventListener('change', () => {

@@ -23,6 +23,7 @@
 // format: gallery (default) | list | table | count. columns (tables): see COLUMNS.
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
+import { frameImg } from './sheets';
 import {
   allMonsters, allTechniques, allItems, sorted, allFiles, thumb, call, isComplete, isThreat, setOf,
   monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, effectUrl, slugify, sprite, pick,
@@ -53,7 +54,7 @@ const byTitle = <T extends { data: { title: string } }>(a: T, b: T) => a.data.ti
 // img: one picture, or several shown side by side (a trainer's battle and overland sprites).
 function card(href: string, title: string, img?: string | (string | undefined)[], sub?: string) {
   const imgs = (Array.isArray(img) ? img : [img]).filter((x): x is string => !!x);
-  const pics = imgs.map((i) => `<img class="px" src="${esc(i)}" alt="" loading="lazy" />`).join('');
+  const pics = imgs.map((i) => frameImg(i)).join('');
   return `<a class="ask-card" href="${esc(href)}">${imgs.length > 1 ? `<span class="ask-imgs">${pics}</span>` : pics || '<span class="ask-noimg"></span>'}`
     + `<span>${esc(title)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
 }

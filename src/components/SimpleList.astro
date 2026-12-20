@@ -2,6 +2,7 @@
 // Shared list page for the smaller types: a table with chosen columns and,
 // optionally, a text filter and dropdown filters.
 import Base from '../layouts/Base.astro';
+import { sheetOf, frameImg } from '../lib/sheets';
 export type Cell = { text?: string; href?: string; img?: string; small?: boolean };
 interface Props {
   title: string;
@@ -35,7 +36,7 @@ const { title, intro, columns, rows, filters = [] } = Astro.props;
           <tr id={r.id} data-q={r.q.toLowerCase()} {...Object.fromEntries(Object.entries(r.facets ?? {}).map(([k, v]) => [`data-${k}`, v.join('|')]))}>
             {r.cells.map((c) => (
               <td class:list={{ small: c.small }}>
-                {c.img && <img src={c.img} alt="" loading="lazy" />}
+                {c.img && (sheetOf(c.img) ? <Fragment set:html={frameImg(c.img, '', '')} /> : <img src={c.img} alt="" loading="lazy" />)}
                 {c.href ? <a href={c.href}>{c.text}</a> : c.text}
               </td>
             ))}
