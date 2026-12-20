@@ -1,0 +1,24 @@
+file: /files/Witch overland.png
+illustrates:
+  trainers:
+  - witch
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+credits: []
+license: Unknown
+description: 'From the game: `mods/tuxemon/sprites/witch.png`.'
+mime: image/png
+bytes: 1658
+width: 48
+height: 128

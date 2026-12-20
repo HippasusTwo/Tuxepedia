@@ -10,4 +10,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 wiki_title: Witch
+needs_fixing:
+- issue: 'Overland sprite: no credit or licence found'
+  file: /files/Witch overland.png
 ---
