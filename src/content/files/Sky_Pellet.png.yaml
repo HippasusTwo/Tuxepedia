@@ -1,7 +1,7 @@
-file: /files/Element pellets.png
+file: /files/Sky Pellet.png
 illustrates:
-  items:
-  - element_pellet
+  item_variants:
+  - sky_pellet
 kinds:
 - Main Sprite
 sizes:
@@ -17,8 +17,6 @@ description: '## Summary
 other_categories:
 - Ocean
 mime: image/png
-bytes: 2662
-width: 120
-height: 72
-uploader: Sanglorian
-uploaded: '2025-09-17T10:28:20Z'
+bytes: 450
+width: 24
+height: 24

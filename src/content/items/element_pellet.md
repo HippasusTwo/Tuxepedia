@@ -31,5 +31,3 @@ wiki_title: Element Pellet
 ---
 
 There is one pellet for each element. When the holder uses a damaging technique of that element, the power is increased by 20%.
-
-Sprite sheet is in alphabetical order: Cosmic, Earth, Fire, Frost, Heroic, Lightning, Metal, Normal, Shadow, Sky, Venom, Water, Wood.

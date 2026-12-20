@@ -1,0 +1,24 @@
+file: /files/Fire Pellet.png
+illustrates:
+  items:
+  - element_pellet
+  item_variants:
+  - fire_pellet
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  Adapted by Sanglorian from [CC BY](https://opengameart.org/content/oceans-icons)'
+other_categories:
+- Ocean
+mime: image/png
+bytes: 427
+width: 24
+height: 24
