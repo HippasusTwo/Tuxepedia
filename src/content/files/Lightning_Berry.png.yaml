@@ -1,0 +1,21 @@
+file: /files/Lightning Berry.png
+illustrates:
+  item_variants:
+  - lightning_berry
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Josepharaoh99
+- Sanglorian
+license: CC-BY-SA-4.0
+description: '## Summary
+
+
+  [Berry items](https://forum.tuxemon.org/thread.php?pid=882#p882) licensed under CC-BY-SA 4.0. By josepharaoh99, colors tweaked by Sanglorian.'
+mime: image/png
+bytes: 245
+width: 24
+height: 24

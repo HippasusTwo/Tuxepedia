@@ -1,7 +1,15 @@
-file: /files/Tms.png
+file: /files/Book - teal.png
 illustrates:
   items:
   - technical_manual
+  item_variants:
+  - tm_acid
+  - tm_all_in
+  - tm_blade
+  - tm_panjandrum
+  - tm_scope
+  - tm_shadow_boxing
+  - tm_ubuntu
 kinds:
 - Main Sprite
 sizes:
@@ -16,8 +24,6 @@ description: '## Summary
 
   Sprite by tamashihoshi, colors tweaked by Sanglorian, possibly others too?'
 mime: image/png
-bytes: 1933
-width: 144
+bytes: 482
+width: 24
 height: 24
-uploader: Sanglorian
-uploaded: '2025-10-24T22:00:32Z'

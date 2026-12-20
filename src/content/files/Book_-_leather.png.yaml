@@ -1,12 +1,13 @@
 file: /files/Book - leather.png
 illustrates:
-  items:
-  - technical_manual
+  item_variants:
+  - tm_altitude
+  - tm_avalanche
 kinds:
 - Main Sprite
 sizes:
 - 24px
-status: alternative
+status: main
 credits:
 - Sanglorian
 - Tamashihoshi

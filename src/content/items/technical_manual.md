@@ -190,5 +190,3 @@ wiki_title: Technical Manual
 ---
 
 A **Technical Manual** is an item from which you can learn a technique. It is consumed on use. See also <a href="Move_Module" class="wikilink" title="Move Module">Move Modules</a>, which teach a random technique.
-
-Sprite sheet is in order: Generic, Earth, Fire, Metal, Water, Wood.

@@ -1,0 +1,24 @@
+file: /files/Earth Mantle.png
+illustrates:
+  item_variants:
+  - earth_mantle
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+- Archeia
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  [CC BY](https://opengameart.org/content/arabian-icons)
+
+
+  Recolored by Sanglorian from sprites by Archeia.'
+mime: image/png
+bytes: 695
+width: 24
+height: 24

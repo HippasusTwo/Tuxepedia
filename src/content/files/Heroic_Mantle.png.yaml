@@ -1,7 +1,7 @@
-file: /files/Element-mantles.png
+file: /files/Heroic Mantle.png
 illustrates:
-  items:
-  - element_mantle
+  item_variants:
+  - heroic_mantle
 kinds:
 - Main Sprite
 sizes:
@@ -19,8 +19,6 @@ description: '## Summary
 
   Recolored by Sanglorian from sprites by Archeia.'
 mime: image/png
-bytes: 7147
-width: 120
-height: 72
-uploader: Sanglorian
-uploaded: '2025-09-17T12:24:09Z'
+bytes: 743
+width: 24
+height: 24

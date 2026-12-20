@@ -1,12 +1,12 @@
 file: /files/Book - yellow.png
 illustrates:
-  items:
-  - technical_manual
+  item_variants:
+  - tm_vorpal
 kinds:
 - Main Sprite
 sizes:
 - 24px
-status: alternative
+status: main
 credits:
 - Sanglorian
 - Tamashihoshi

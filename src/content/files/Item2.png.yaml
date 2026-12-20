@@ -1,12 +1,14 @@
 file: /files/Item2.png
 illustrates:
-  items:
-  - technical_manual
+  item_variants:
+  - tm_frostbite
+  - tm_ice_shield
+  - tm_surf
 kinds:
 - Main Sprite
 sizes:
 - 24px
-status: alternative
+status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0

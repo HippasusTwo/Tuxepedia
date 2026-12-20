@@ -1,12 +1,12 @@
 file: /files/Item1.png
 illustrates:
-  items:
-  - technical_manual
+  item_variants:
+  - tm_supernova
 kinds:
 - Main Sprite
 sizes:
 - 24px
-status: alternative
+status: main
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0

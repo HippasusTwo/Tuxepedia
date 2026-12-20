@@ -1,12 +1,14 @@
 file: /files/Book - green.png
 illustrates:
-  items:
-  - technical_manual
+  item_variants:
+  - tm_blossom
+  - tm_leaf_barrage
+  - tm_solar_synthesis
 kinds:
 - Main Sprite
 sizes:
 - 24px
-status: alternative
+status: main
 credits:
 - Sanglorian
 - Tamashihoshi

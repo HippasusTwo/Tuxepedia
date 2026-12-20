@@ -1,0 +1,26 @@
+file: /files/Fire Mantle.png
+illustrates:
+  items:
+  - element_mantle
+  item_variants:
+  - fire_mantle
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+credits:
+- Sanglorian
+- Archeia
+license: CC-BY-SA-3.0
+description: '## Summary
+
+
+  [CC BY](https://opengameart.org/content/arabian-icons)
+
+
+  Recolored by Sanglorian from sprites by Archeia.'
+mime: image/png
+bytes: 719
+width: 24
+height: 24

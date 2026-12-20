@@ -42,4 +42,4 @@ contributors:
 wiki_title: Element Berry
 ---
 
-There is one berry for each element. Sprite sheet is in alphabetical order: Cosmic, Earth, Fire, Frost, Heroic, Lightning, Metal, Normal, Shadow, Sky, Venom, Water, Wood.
+There is one berry for each element.
