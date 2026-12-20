@@ -1,12 +1,12 @@
 file: /files/Monk black.gif
 illustrates:
-  trainers:
-  - monk
+  trainer_variants:
+  - monk_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

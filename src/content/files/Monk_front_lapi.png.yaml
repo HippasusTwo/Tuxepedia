@@ -1,12 +1,12 @@
 file: /files/Monk front lapi.png
 illustrates:
-  trainers:
-  - monk
+  trainer_variants:
+  - monk_lapi
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

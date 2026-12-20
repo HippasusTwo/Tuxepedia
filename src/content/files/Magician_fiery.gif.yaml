@@ -1,12 +1,12 @@
 file: /files/Magician fiery.gif
 illustrates:
-  trainers:
-  - magician
+  trainer_variants:
+  - magician_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

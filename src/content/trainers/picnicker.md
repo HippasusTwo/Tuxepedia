@@ -4,6 +4,14 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Alt 1 Blonde
+- name: Alt 1 Fiery
+- name: Alt 1 Green
+- name: Blonde
+- name: Fiery
+- name: Green
 sources:
 - Catch Challenger
 - Sanglorian

@@ -1,12 +1,12 @@
 file: /files/Swimmer alt1 blue.png
 illustrates:
-  trainers:
-  - swimmer
+  trainer_variants:
+  - swimmer_alt_1_blue
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

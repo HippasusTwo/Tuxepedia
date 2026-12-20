@@ -1,12 +1,12 @@
 file: /files/Catgirl violet.gif
 illustrates:
-  trainers:
-  - cat_girl
+  trainer_variants:
+  - cat_girl_violet
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Pboop

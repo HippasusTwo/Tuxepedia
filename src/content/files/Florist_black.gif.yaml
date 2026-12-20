@@ -1,12 +1,12 @@
 file: /files/Florist black.gif
 illustrates:
-  trainers:
-  - florist
+  trainer_variants:
+  - florist_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

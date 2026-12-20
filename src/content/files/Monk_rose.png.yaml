@@ -1,12 +1,12 @@
 file: /files/Monk rose.png
 illustrates:
-  trainers:
-  - monk
+  trainer_variants:
+  - monk_rose
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

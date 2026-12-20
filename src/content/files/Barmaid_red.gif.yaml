@@ -1,12 +1,12 @@
 file: /files/Barmaid red.gif
 illustrates:
-  trainers:
-  - barmaid
+  trainer_variants:
+  - barmaid_red
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

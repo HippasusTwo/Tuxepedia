@@ -1,12 +1,12 @@
 file: /files/Disciple green.png
 illustrates:
-  trainers:
-  - disciple
+  trainer_variants:
+  - disciple_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Balmer
 - Jaskrendix

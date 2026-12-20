@@ -1,0 +1,21 @@
+file: /files/Miner Alt 1 front.png
+illustrates:
+  trainer_variants:
+  - miner_alt_1
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/miner_alt1.png`.
+
+
+  Credit and licence as for [Miner Front (64x64).png](/files/Miner%20Front%20%2864x64%29.png).'
+mime: image/png
+bytes: 2295
+width: 64
+height: 64

@@ -1,12 +1,12 @@
 file: /files/Dragonride front violet.png
 illustrates:
-  trainers:
-  - dragonrider
+  trainer_variants:
+  - dragonrider_violet
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

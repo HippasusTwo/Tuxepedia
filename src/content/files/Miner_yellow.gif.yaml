@@ -1,12 +1,12 @@
 file: /files/Miner yellow.gif
 illustrates:
-  trainers:
-  - miner
+  trainer_variants:
+  - miner_yellow
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -4,6 +4,20 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Alt 1 Black
+- name: Alt 1 Blonde
+- name: Alt 1 Fiery
+- name: Alt 1 Green
+- name: Alt 1 Lapi
+- name: Alt 1 Rose
+- name: Black
+- name: Blonde
+- name: Fiery
+- name: Green
+- name: Lapi
+- name: Rose
 sources:
 - Sanglorian
 - Pboop

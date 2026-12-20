@@ -1,12 +1,12 @@
 file: /files/Beachgoer green.png
 illustrates:
-  trainers:
-  - beachgoer
+  trainer_variants:
+  - beachgoer_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Tamashihoshi

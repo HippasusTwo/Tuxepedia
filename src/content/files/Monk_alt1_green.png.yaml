@@ -1,12 +1,12 @@
 file: /files/Monk alt1 green.png
 illustrates:
-  trainers:
-  - monk
+  trainer_variants:
+  - monk_alt_1_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

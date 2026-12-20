@@ -1,12 +1,12 @@
 file: /files/Creepydoll rose.png
 illustrates:
-  trainers:
-  - creepy_doll
+  trainer_variants:
+  - creepy_doll_rose
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Diamonddmgirl
 - Jaskrendix

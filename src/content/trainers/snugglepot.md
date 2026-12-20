@@ -7,6 +7,8 @@ genre:
 - Gijinka
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
 sources:
 - Sanglorian
 - Pboop

@@ -1,0 +1,21 @@
+file: /files/Faun Rose front.png
+illustrates:
+  trainer_variants:
+  - faun_rose
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Diamonddmgirl
+- Sanglorian
+license: CC-BY-4.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/faun_rose.png`.
+
+
+  Credit and licence as for [Faun 64px.png](/files/Faun%2064px.png).'
+mime: image/png
+bytes: 1574
+width: 64
+height: 64

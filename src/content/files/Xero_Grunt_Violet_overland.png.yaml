@@ -1,0 +1,20 @@
+file: /files/Xero Grunt Violet overland.png
+illustrates:
+  trainer_variants:
+  - xero_grunt_violet
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Qiangong2
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/xerogrunt_violet.png`.
+
+
+  Credit and licence as for [Teamxerogrunt.gif](/files/Teamxerogrunt.gif).'
+mime: image/png
+bytes: 408
+width: 16
+height: 32

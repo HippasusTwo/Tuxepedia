@@ -4,6 +4,15 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Alt 2
+- name: Blonde
+- name: Blue
+- name: Fiery
+- name: Green
+- name: Lapi
+- name: Violet
 sources:
 - Sanglorian
 - Tamashihoshi

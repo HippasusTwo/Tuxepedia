@@ -4,6 +4,10 @@ genre:
 - Modern
 combat_type:
 - 2 vs 2
+variants:
+- name: Alt 1
+- name: Alt 2
+- name: Alt 3
 contributors:
 - Jaskrendix
 wiki_title: Business Pair

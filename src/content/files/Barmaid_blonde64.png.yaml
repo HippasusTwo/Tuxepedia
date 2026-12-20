@@ -1,12 +1,12 @@
 file: /files/Barmaid blonde64.png
 illustrates:
-  trainers:
-  - barmaid
+  trainer_variants:
+  - barmaid_blonde
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Superpowers Asset Packs

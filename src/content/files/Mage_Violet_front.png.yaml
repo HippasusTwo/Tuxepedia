@@ -1,0 +1,21 @@
+file: /files/Mage Violet front.png
+illustrates:
+  trainer_variants:
+  - mage_violet
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+- Svetlana Kushnariova
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/mage_violet.png`.
+
+
+  Credit and licence as for [Angela 64px.png](/files/Angela%2064px.png).'
+mime: image/png
+bytes: 1605
+width: 64
+height: 64

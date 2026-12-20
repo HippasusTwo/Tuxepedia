@@ -1,12 +1,12 @@
 file: /files/Granny green.gif
 illustrates:
-  trainers:
-  - granny
+  trainer_variants:
+  - granny_green
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Pixel Scuba

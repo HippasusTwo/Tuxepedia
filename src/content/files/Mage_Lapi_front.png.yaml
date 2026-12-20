@@ -1,0 +1,21 @@
+file: /files/Mage Lapi front.png
+illustrates:
+  trainer_variants:
+  - mage_lapi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+- Svetlana Kushnariova
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/mage_lapi.png`.
+
+
+  Credit and licence as for [Angela 64px.png](/files/Angela%2064px.png).'
+mime: image/png
+bytes: 1614
+width: 64
+height: 64

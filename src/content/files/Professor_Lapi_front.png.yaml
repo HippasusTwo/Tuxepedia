@@ -1,0 +1,20 @@
+file: /files/Professor Lapi front.png
+illustrates:
+  trainer_variants:
+  - professor_lapi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/professor_lapi.png`.
+
+
+  Credit and licence as for [Professor-front.png](/files/Professor-front.png).'
+mime: image/png
+bytes: 1402
+width: 64
+height: 64

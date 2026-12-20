@@ -1,0 +1,20 @@
+file: /files/Spyder Boss Green front.png
+illustrates:
+  trainer_variants:
+  - spyder_boss_green
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/spyder_boss_green.png`.
+
+
+  Credit and licence as for [SPYDER BOSS.gif](/files/SPYDER%20BOSS.gif).'
+mime: image/png
+bytes: 1468
+width: 64
+height: 64

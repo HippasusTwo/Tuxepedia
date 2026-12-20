@@ -1,0 +1,20 @@
+file: /files/Ninja Green front.png
+illustrates:
+  trainer_variants:
+  - ninja_green
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Antifarea
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/ninja_green.png`.
+
+
+  Credit and licence as for [Ninja1.png](/files/Ninja1.png).'
+mime: image/png
+bytes: 1652
+width: 64
+height: 64

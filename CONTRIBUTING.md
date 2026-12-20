@@ -50,6 +50,9 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   A form can have its own body shape, height, weight, catch rate and techniques (extra ones, and ones
   it doesn't learn). It evolves into the next stage's form of the same name (Eastern Delichick into
   Eastern Herotint) unless **Evolves into form** says otherwise.
+- A trainer's colourings and alternative outfits go under **Variants** on its page. A variant's sprites
+  illustrate the variant (`adventurer_blue`) and fill its own slots. To bring in the game's, run
+  `npm run import:trainer-variants -- path/to/tuxemon` (add `--dry-run` first).
 - Use the game's names. Environments mirror the game's `mods/tuxemon/db/environment` files: one YAML file
   each in `src/content/environments/`, named after the game's slug (`arid.yaml`), or `<slug>_environment.yaml`
   when another page has that name (`desert_environment.yaml`). Their pictures illustrate the environment, as kind

@@ -1,12 +1,12 @@
 file: /files/Maniac green.gif
 illustrates:
-  trainers:
-  - maniac
+  trainer_variants:
+  - maniac_green
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -1,12 +1,12 @@
 file: /files/Disciple red.png
 illustrates:
-  trainers:
-  - disciple
+  trainer_variants:
+  - disciple_red
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Balmer
 - Jaskrendix

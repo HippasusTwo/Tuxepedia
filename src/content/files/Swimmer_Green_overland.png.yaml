@@ -1,0 +1,20 @@
+file: /files/Swimmer Green overland.png
+illustrates:
+  trainer_variants:
+  - swimmer_green
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/swimmer_green.png`.
+
+
+  Credit and licence as for [Swimmer.gif](/files/Swimmer.gif).'
+mime: image/png
+bytes: 292
+width: 16
+height: 32

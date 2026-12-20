@@ -1,12 +1,12 @@
 file: /files/Fisher fiery.gif
 illustrates:
-  trainers:
-  - fisher
+  trainer_variants:
+  - fisher_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

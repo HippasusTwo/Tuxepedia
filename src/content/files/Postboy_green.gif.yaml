@@ -1,12 +1,12 @@
 file: /files/Postboy green.gif
 illustrates:
-  trainers:
-  - postboy
+  trainer_variants:
+  - postboy_green
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -1,12 +1,12 @@
 file: /files/Rogue copper.gif
 illustrates:
-  trainers:
-  - rogue
+  trainer_variants:
+  - rogue_copper
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

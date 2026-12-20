@@ -1,12 +1,12 @@
 file: /files/Homemaker black.gif
 illustrates:
-  trainers:
-  - homemaker
+  trainer_variants:
+  - homemaker_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

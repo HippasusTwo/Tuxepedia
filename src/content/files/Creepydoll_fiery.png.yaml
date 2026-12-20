@@ -1,12 +1,12 @@
 file: /files/Creepydoll fiery.png
 illustrates:
-  trainers:
-  - creepy_doll
+  trainer_variants:
+  - creepy_doll_fiery
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Diamonddmgirl
 - Jaskrendix

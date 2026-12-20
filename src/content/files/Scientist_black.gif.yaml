@@ -1,12 +1,12 @@
 file: /files/Scientist black.gif
 illustrates:
-  trainers:
-  - scientist
+  trainer_variants:
+  - scientist_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

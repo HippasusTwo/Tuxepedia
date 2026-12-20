@@ -1,0 +1,19 @@
+file: /files/Heroine Alt 1 Lapi front.png
+illustrates:
+  trainer_variants:
+  - heroine_alt_1_lapi
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits: []
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/heroine_alt1_lapi.png`.
+
+
+  Credit and licence as for [Female-trainer-front-New.png](/files/Female-trainer-front-New.png).'
+mime: image/png
+bytes: 1431
+width: 64
+height: 64

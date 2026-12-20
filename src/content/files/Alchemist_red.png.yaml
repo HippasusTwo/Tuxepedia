@@ -1,12 +1,12 @@
 file: /files/Alchemist red.png
 illustrates:
-  trainers:
-  - alchemist
+  trainer_variants:
+  - alchemist_red
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

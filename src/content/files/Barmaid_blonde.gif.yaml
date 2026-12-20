@@ -1,12 +1,12 @@
 file: /files/Barmaid blonde.gif
 illustrates:
-  trainers:
-  - barmaid
+  trainer_variants:
+  - barmaid_blonde
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

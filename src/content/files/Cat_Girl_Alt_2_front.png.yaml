@@ -1,0 +1,20 @@
+file: /files/Cat Girl Alt 2 front.png
+illustrates:
+  trainer_variants:
+  - cat_girl_alt_2
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/catgirl_alt2.png`.
+
+
+  Credit and licence as for [Cat-girl-front.png](/files/Cat-girl-front.png).'
+mime: image/png
+bytes: 947
+width: 64
+height: 64

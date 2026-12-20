@@ -1,0 +1,20 @@
+file: /files/Professor Blue overland.png
+illustrates:
+  trainer_variants:
+  - professor_blue
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/professor_blue.png`.
+
+
+  Credit and licence as for [Professor.gif](/files/Professor.gif).'
+mime: image/png
+bytes: 557
+width: 16
+height: 32

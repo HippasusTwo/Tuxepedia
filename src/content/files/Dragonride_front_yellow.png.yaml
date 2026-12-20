@@ -1,12 +1,12 @@
 file: /files/Dragonride front yellow.png
 illustrates:
-  trainers:
-  - dragonrider
+  trainer_variants:
+  - dragonrider_yellow
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

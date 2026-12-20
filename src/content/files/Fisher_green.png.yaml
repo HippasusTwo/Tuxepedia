@@ -1,12 +1,12 @@
 file: /files/Fisher green.png
 illustrates:
-  trainers:
-  - fisher
+  trainer_variants:
+  - fisher_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

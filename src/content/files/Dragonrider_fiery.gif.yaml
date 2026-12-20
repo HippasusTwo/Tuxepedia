@@ -1,12 +1,12 @@
 file: /files/Dragonrider fiery.gif
 illustrates:
-  trainers:
-  - dragonrider
+  trainer_variants:
+  - dragonrider_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

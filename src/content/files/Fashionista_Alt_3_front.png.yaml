@@ -1,0 +1,20 @@
+file: /files/Fashionista Alt 3 front.png
+illustrates:
+  trainer_variants:
+  - fashionista_alt_3
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/fashionista_alt3.png`.
+
+
+  Credit and licence as for [FT Front (64x64).png](/files/FT%20Front%20%2864x64%29.png).'
+mime: image/png
+bytes: 1523
+width: 64
+height: 64

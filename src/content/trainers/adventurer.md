@@ -4,6 +4,16 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Beige
+- name: Black
+- name: Blue
+- name: Green
+- name: Lapi
+- name: Red
+- name: Violet
+- name: Yellow
 sources:
 - tamashihoshi
 - leo

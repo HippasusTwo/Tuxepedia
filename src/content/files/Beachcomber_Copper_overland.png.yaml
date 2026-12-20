@@ -1,0 +1,20 @@
+file: /files/Beachcomber Copper overland.png
+illustrates:
+  trainer_variants:
+  - beachcomber_copper
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/beachcomber_copper.png`.
+
+
+  Credit and licence as for [Beachcomber.gif](/files/Beachcomber.gif).'
+mime: image/png
+bytes: 454
+width: 16
+height: 32

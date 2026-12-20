@@ -1,0 +1,20 @@
+file: /files/Florist Alt 1 front.png
+illustrates:
+  trainer_variants:
+  - florist_alt_1
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/florist_alt1.png`.
+
+
+  Credit and licence as for [Florist.png](/files/Florist.png).'
+mime: image/png
+bytes: 1441
+width: 64
+height: 64

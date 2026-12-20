@@ -1,12 +1,12 @@
 file: /files/Dragonride front blue.png
 illustrates:
-  trainers:
-  - dragonrider
+  trainer_variants:
+  - dragonrider_blue
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

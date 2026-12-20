@@ -372,7 +372,17 @@ const page = (folder: string, fields: Record<string, z.ZodTypeAny>) => defineCol
   schema: z.object({ ...common, ...fields }),
 });
 
-const trainers = page('trainers', { alternative_names: list, genre: list, combat_type: list, ...credits });
+// Variants: the game's colourings and alternative outfits of a trainer (adventurer_blue). Their sprites
+// illustrate the variant (trainer_variants: adventurer_blue); see tools/import_trainer_variants.py.
+const trainers = page('trainers', {
+  alternative_names: list, genre: list, combat_type: list,
+  variants: z.array(z.object({
+    name: z.string(),                   // "Blue", "Alt 2 Green"
+    description: z.string().nullish(),
+    in_game: z.boolean().nullish(),     // false: an idea, not in the game yet
+  })).default([]),
+  ...credits,
+});
 const characters = page('characters', { trainer_class: list, first_url: z.string().nullish(), ...credits });
 // Types: five-type cycle (generative / overcoming) and the thirteen-element table.
 const types = page('types', {

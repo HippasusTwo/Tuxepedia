@@ -4,6 +4,15 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Alt 1 Blue
+- name: Alt 1 Green
+- name: Alt 1 Red
+- name: Blue
+- name: Green
+- name: Red
+- name: Yellow
 sources:
 - Catch Challenger
 - Sanglorian

@@ -1,12 +1,12 @@
 file: /files/Fisher lapi.png
 illustrates:
-  trainers:
-  - fisher
+  trainer_variants:
+  - fisher_lapi
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

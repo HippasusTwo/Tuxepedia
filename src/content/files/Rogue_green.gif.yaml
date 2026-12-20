@@ -1,12 +1,12 @@
 file: /files/Rogue green.gif
 illustrates:
-  trainers:
-  - rogue
+  trainer_variants:
+  - rogue_green
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

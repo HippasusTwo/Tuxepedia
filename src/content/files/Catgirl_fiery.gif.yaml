@@ -1,12 +1,12 @@
 file: /files/Catgirl fiery.gif
 illustrates:
-  trainers:
-  - cat_girl
+  trainer_variants:
+  - cat_girl_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Pboop

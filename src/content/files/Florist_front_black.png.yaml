@@ -1,12 +1,12 @@
 file: /files/Florist front black.png
 illustrates:
-  trainers:
-  - florist
+  trainer_variants:
+  - florist_black
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

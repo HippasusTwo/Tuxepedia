@@ -1,0 +1,20 @@
+file: /files/Nurse Green overland.png
+illustrates:
+  trainer_variants:
+  - nurse_green
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/nurse_green.png`.
+
+
+  Credit and licence as for [Nurse overland.gif](/files/Nurse%20overland.gif).'
+mime: image/png
+bytes: 673
+width: 16
+height: 32

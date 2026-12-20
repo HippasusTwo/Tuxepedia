@@ -1,0 +1,20 @@
+file: /files/Adventurer Blue front.png
+illustrates:
+  trainer_variants:
+  - adventurer_blue
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/adventurer_blue.png`.
+
+
+  Credit and licence as for [Male-trainer-front.png](/files/Male-trainer-front.png).'
+mime: image/png
+bytes: 1363
+width: 64
+height: 64

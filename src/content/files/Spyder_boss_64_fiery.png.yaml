@@ -1,12 +1,12 @@
 file: /files/Spyder boss 64 fiery.png
 illustrates:
-  trainers:
-  - spyder_boss
+  trainer_variants:
+  - spyder_boss_fiery
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

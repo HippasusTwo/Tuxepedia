@@ -1,12 +1,12 @@
 file: /files/Homemaker brown.gif
 illustrates:
-  trainers:
-  - homemaker
+  trainer_variants:
+  - homemaker_brown
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

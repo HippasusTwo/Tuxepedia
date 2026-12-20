@@ -1,12 +1,12 @@
 file: /files/Alchemist green.png
 illustrates:
-  trainers:
-  - alchemist
+  trainer_variants:
+  - alchemist_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

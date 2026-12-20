@@ -1,12 +1,12 @@
 file: /files/Cooldude blonde.gif
 illustrates:
-  trainers:
-  - cool_dude
+  trainer_variants:
+  - cool_dude_blonde
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

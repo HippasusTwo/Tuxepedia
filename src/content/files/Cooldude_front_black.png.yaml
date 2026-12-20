@@ -1,12 +1,12 @@
 file: /files/Cooldude front black.png
 illustrates:
-  trainers:
-  - cool_dude
+  trainer_variants:
+  - cool_dude_black
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

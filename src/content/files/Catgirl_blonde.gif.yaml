@@ -1,12 +1,12 @@
 file: /files/Catgirl blonde.gif
 illustrates:
-  trainers:
-  - cat_girl
+  trainer_variants:
+  - cat_girl_blonde
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Pboop

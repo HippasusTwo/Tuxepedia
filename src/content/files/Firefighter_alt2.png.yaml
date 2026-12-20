@@ -1,12 +1,12 @@
 file: /files/Firefighter alt2.png
 illustrates:
-  trainers:
-  - firefighter
+  trainer_variants:
+  - firefighter_alt_2
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Chickenshowman
 - Jaskrendix

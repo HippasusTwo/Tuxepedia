@@ -1,12 +1,12 @@
 file: /files/Spyder boss 64 blonde.png
 illustrates:
-  trainers:
-  - spyder_boss
+  trainer_variants:
+  - spyder_boss_blonde
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

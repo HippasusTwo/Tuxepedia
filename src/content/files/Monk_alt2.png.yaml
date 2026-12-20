@@ -1,12 +1,12 @@
 file: /files/Monk alt2.png
 illustrates:
-  trainers:
-  - monk
+  trainer_variants:
+  - monk_alt_2
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

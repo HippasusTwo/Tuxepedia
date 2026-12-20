@@ -4,6 +4,12 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Black
+- name: Blue
+- name: Copper
+- name: Fiery
+- name: Gray
 sources:
 - Catch Challenger
 source_explanation: Overland sprites from Catch Challenger.

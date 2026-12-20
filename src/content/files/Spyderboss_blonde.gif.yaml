@@ -1,12 +1,12 @@
 file: /files/Spyderboss blonde.gif
 illustrates:
-  trainers:
-  - spyder_boss
+  trainer_variants:
+  - spyder_boss_blonde
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

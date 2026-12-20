@@ -4,6 +4,10 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Green
+- name: Olive
+- name: Red
 sources:
 - Catch Challenger
 - Sanglorian

@@ -1,0 +1,20 @@
+file: /files/Goth Rose overland.png
+illustrates:
+  trainer_variants:
+  - goth_rose
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/goth_rose.png`.
+
+
+  Credit and licence as for [Emo trainer.gif](/files/Emo%20trainer.gif).'
+mime: image/png
+bytes: 566
+width: 16
+height: 32

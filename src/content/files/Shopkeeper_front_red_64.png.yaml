@@ -1,12 +1,12 @@
 file: /files/Shopkeeper front red 64.png
 illustrates:
-  trainers:
-  - shop_assistant
+  trainer_variants:
+  - shop_assistant_rose
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -1,0 +1,20 @@
+file: /files/Cat Girl Violet front.png
+illustrates:
+  trainer_variants:
+  - cat_girl_violet
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/catgirl_violet.png`.
+
+
+  Credit and licence as for [Cat-girl-front.png](/files/Cat-girl-front.png).'
+mime: image/png
+bytes: 1001
+width: 64
+height: 64

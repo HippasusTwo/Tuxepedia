@@ -1,12 +1,12 @@
 file: /files/Creepydoll lapi.png
 illustrates:
-  trainers:
-  - creepy_doll
+  trainer_variants:
+  - creepy_doll_lapi
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Diamonddmgirl
 - Jaskrendix

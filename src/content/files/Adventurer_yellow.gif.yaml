@@ -1,12 +1,12 @@
 file: /files/Adventurer yellow.gif
 illustrates:
-  trainers:
-  - adventurer
+  trainer_variants:
+  - adventurer_yellow
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

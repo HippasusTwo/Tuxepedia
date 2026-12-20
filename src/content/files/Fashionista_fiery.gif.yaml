@@ -1,12 +1,12 @@
 file: /files/Fashionista fiery.gif
 illustrates:
-  trainers:
-  - fashionista
+  trainer_variants:
+  - fashionista_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

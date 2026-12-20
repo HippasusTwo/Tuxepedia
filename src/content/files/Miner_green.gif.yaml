@@ -1,12 +1,12 @@
 file: /files/Miner green.gif
 illustrates:
-  trainers:
-  - miner
+  trainer_variants:
+  - miner_green
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -13,6 +13,7 @@ import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
+import { trainerVariantsOf } from '../../lib/trainer-variants';
 
 export async function getStaticPaths() {
   const [ts, cs] = await Promise.all([sorted('trainers'), getCollection('characters')]);
@@ -36,6 +37,20 @@ const rows: [string, string | undefined, string | undefined][] = [
 ];
 const otherArt = await filesWhere(t.id, ['Art']);
 const otherSprites = await filesWhere(t.id, ['Alternative'], ['Menu Sprite', 'Back Sprite', 'Front Sprite', 'Other Sprite', 'Overland Sprite']);
+// Variants: the page is the default; each variant shows its own sprites where it has them.
+const anySize = (s: Record<string, string>, prefix: string) => Object.entries(s).find(([k]) => k.startsWith(prefix))?.[1];
+const variants = trainerVariantsOf(t).map((v) => ({ ...v,
+  front: v.sprites['front-sprite-64px'] ?? anySize(v.sprites, 'front-sprite-') ?? v.sprites['art-main'],
+  back: v.sprites['back-sprite-64px'] ?? anySize(v.sprites, 'back-sprite-'),
+  overland: v.sprites['overland-sprite-16px'] ?? anySize(v.sprites, 'overland-sprite-') }));
+const variantRows = variants.length ? [
+  { anchor: undefined, name: d.title, label: d.title, isDefault: true, planned: false, description: undefined,
+    front: sprite(t, 'front-sprite-64px'), back: sprite(t, 'back-sprite-64px'), overland: sprite(t, 'overland-sprite-16px') },
+  ...variants.map((v) => ({ anchor: v.anchor, name: v.name, label: v.label, isDefault: false, planned: v.in_game === false,
+    description: v.description, front: v.front, back: v.back, overland: v.overland })),
+] : [];
+const hasBack = variants.some((v) => v.back);
+const hasDesc = variants.some((v) => v.description);
 // A section's heading is shown only when the section has something in it.
 const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
 
@@ -60,6 +75,20 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   </table>
 
   <Fragment set:html={md(t.body)} />
+
+  {variantRows.length > 0 && <><h2>Variants</h2>
+  <table class="wikitable variants">
+    <tr><th>Variant</th><th>Front</th>{hasBack && <th>Back</th>}<th>Overland</th>{hasDesc && <th>How it differs</th>}</tr>
+    {variantRows.map((r) => (
+      <tr id={r.anchor}>
+        <th>{r.name}{r.isDefault && <span class="muted"> (this page)</span>}{r.planned && <><br /><span class="muted small">not yet in the game</span></>}</th>
+        <td>{r.front ? <FileImg src={r.front} alt={`${r.label} front`} loading="lazy" /> : <span class="muted">—</span>}</td>
+        {hasBack && <td>{r.back ? <FileImg src={r.back} alt={`${r.label} back`} loading="lazy" /> : <span class="muted">—</span>}</td>}
+        <td>{r.overland ? <FileImg src={r.overland} alt={`${r.label} overland`} loading="lazy" /> : <span class="muted">—</span>}</td>
+        {hasDesc && <td class="desc">{r.description ? <Fragment set:html={md.inline(r.description)} /> : ''}</td>}
+      </tr>
+    ))}
+  </table></>}
 
   {(d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
@@ -87,6 +116,9 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
   .wikitable td { min-width:5rem; text-align:center; }
   .sprites img { max-width:96px; max-height:96px; }
+  .variants img { max-width:96px; max-height:96px; }
+  .variants td.desc { text-align:left; max-width:28rem; }
+  .variants tr:target th, .variants tr:target td { outline:2px solid var(--accent); }
   .missing { color:var(--red); }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
 </style>

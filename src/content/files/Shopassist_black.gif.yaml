@@ -1,12 +1,12 @@
 file: /files/Shopassist black.gif
 illustrates:
-  trainers:
-  - shop_assistant
+  trainer_variants:
+  - shop_assistant_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

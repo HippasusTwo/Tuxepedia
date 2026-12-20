@@ -1,12 +1,12 @@
 file: /files/Postboy olive.gif
 illustrates:
-  trainers:
-  - postboy
+  trainer_variants:
+  - postboy_olive
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

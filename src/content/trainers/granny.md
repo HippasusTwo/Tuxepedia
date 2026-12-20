@@ -4,6 +4,11 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Blue
+- name: Green
+- name: Lapi
+- name: Yellow
 sources:
 - Pixel Scuba
 - Superpowers Asset Packs

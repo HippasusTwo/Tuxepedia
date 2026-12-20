@@ -4,6 +4,11 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Blue
+- name: Copper
+- name: Green
+- name: Red
 sources:
 - Tamashihoshi
 - Sanglorian

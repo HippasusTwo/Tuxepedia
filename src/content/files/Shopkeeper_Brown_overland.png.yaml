@@ -1,0 +1,21 @@
+file: /files/Shopkeeper Brown overland.png
+illustrates:
+  trainer_variants:
+  - shopkeeper_brown
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/shopkeeper_brown.png`.
+
+
+  Credit and licence as for [Waiter.gif](/files/Waiter.gif).'
+mime: image/png
+bytes: 553
+width: 16
+height: 32

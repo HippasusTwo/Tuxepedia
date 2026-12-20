@@ -1,12 +1,12 @@
 file: /files/Cooldude red.gif
 illustrates:
-  trainers:
-  - cool_dude
+  trainer_variants:
+  - cool_dude_red
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -8,6 +8,7 @@ import LastEdited from '../../components/LastEdited.astro';
 import { spritesOf, galleryOf, slotConflicts } from '../../lib/slots';
 
 import { allForms } from '../../lib/forms';
+import { allTrainerVariants } from '../../lib/trainer-variants';
 export async function getStaticPaths() {
   const files = await getCollection('files');
   // Where each file appears: a slot, Variations, or a slot conflict, on which page.
@@ -23,6 +24,7 @@ export async function getStaticPaths() {
     }
   }
   for (const fm of await allForms()) for (const [role, file] of Object.entries(fm.sprites)) add(file, fm.anchor, `fills the ${role} slot`);
+  for (const v of await allTrainerVariants()) for (const [role, file] of Object.entries(v.sprites)) add(file, v.anchor, `fills the ${role} slot`);
   const byPath = new Map(files.map((f) => [f.data.file, f.id]));
   return files.map((f) => ({ params: { id: f.id }, props: { f, uses: uses.get(f.data.file) ?? [], byPath } }));
 }

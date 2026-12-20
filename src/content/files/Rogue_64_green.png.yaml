@@ -1,12 +1,12 @@
 file: /files/Rogue 64 green.png
 illustrates:
-  trainers:
-  - rogue
+  trainer_variants:
+  - rogue_green
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Tamashihoshi

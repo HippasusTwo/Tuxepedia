@@ -4,6 +4,11 @@ genre:
 - Fantasy Historical
 combat_type:
 - 1 vs 1
+variants:
+- name: Fiery
+- name: Green
+- name: Lapi
+- name: Rose
 sources:
 - Diamonddmgirl
 - Sanglorian

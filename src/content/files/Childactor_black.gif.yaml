@@ -1,12 +1,12 @@
 file: /files/Childactor black.gif
 illustrates:
-  trainers:
-  - child_actor
+  trainer_variants:
+  - child_actor_black
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Pboop

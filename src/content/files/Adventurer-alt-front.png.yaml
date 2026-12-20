@@ -1,12 +1,12 @@
 file: /files/Adventurer-alt-front.png
 illustrates:
-  trainers:
-  - adventurer
+  trainer_variants:
+  - adventurer_black
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Leo

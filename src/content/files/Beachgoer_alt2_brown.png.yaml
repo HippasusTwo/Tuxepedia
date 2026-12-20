@@ -1,12 +1,12 @@
 file: /files/Beachgoer alt2 brown.png
 illustrates:
-  trainers:
-  - beachgoer
+  trainer_variants:
+  - beachgoer_alt_2_brown
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Tamashihoshi

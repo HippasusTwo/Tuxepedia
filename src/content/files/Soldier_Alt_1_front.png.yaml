@@ -1,0 +1,20 @@
+file: /files/Soldier Alt 1 front.png
+illustrates:
+  trainer_variants:
+  - soldier_alt_1
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/soldier_alt1.png`.
+
+
+  Credit and licence as for [Soldier.gif](/files/Soldier.gif).'
+mime: image/png
+bytes: 1376
+width: 64
+height: 64

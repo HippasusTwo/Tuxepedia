@@ -1,12 +1,12 @@
 file: /files/Xerogrunt red.gif
 illustrates:
-  trainers:
-  - xero_grunt
+  trainer_variants:
+  - xero_grunt_red
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Qiangong2

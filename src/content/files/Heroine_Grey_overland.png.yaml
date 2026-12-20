@@ -1,0 +1,24 @@
+file: /files/Heroine Grey overland.png
+illustrates:
+  trainer_variants:
+  - heroine_grey
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- CharlesGabriel
+- Redshrike
+- Sanglorian
+- Mandi Paugh
+- William.Thompsonj
+license: CC-BY-3.0
+description: 'From the game: `mods/tuxemon/sprites/heroine_grey.png`.
+
+
+  Credit and licence as for [Sara.gif](/files/Sara.gif).'
+mime: image/png
+bytes: 505
+width: 16
+height: 32

@@ -1,12 +1,12 @@
 file: /files/Swimmer violet.png
 illustrates:
-  trainers:
-  - swimmer
+  trainer_variants:
+  - swimmer_violet
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

@@ -1,12 +1,12 @@
 file: /files/Magician alt1.png
 illustrates:
-  trainers:
-  - magician
+  trainer_variants:
+  - magician_alt_1
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

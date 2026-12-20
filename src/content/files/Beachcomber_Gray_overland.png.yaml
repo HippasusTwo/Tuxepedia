@@ -1,0 +1,20 @@
+file: /files/Beachcomber Gray overland.png
+illustrates:
+  trainer_variants:
+  - beachcomber_gray
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/beachcomber_gray.png`.
+
+
+  Credit and licence as for [Beachcomber.gif](/files/Beachcomber.gif).'
+mime: image/png
+bytes: 448
+width: 16
+height: 32

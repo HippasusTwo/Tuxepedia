@@ -1,0 +1,21 @@
+file: /files/37707 Female Missing overland.png
+illustrates:
+  trainer_variants:
+  - 37707_female_missing
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Mircea Kitsune
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/37707_female_missing.png`.
+
+
+  Credit and licence as for [37707 female front.png](/files/37707%20female%20front.png).'
+mime: image/png
+bytes: 483
+width: 16
+height: 32

@@ -1,0 +1,20 @@
+file: /files/Tennis Player Alt 1 Black front.png
+illustrates:
+  trainer_variants:
+  - tennis_player_alt_1_black
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/tennisplayer_alt1_black.png`.
+
+
+  Credit and licence as for [Tennis-player-front.png](/files/Tennis-player-front.png).'
+mime: image/png
+bytes: 1537
+width: 64
+height: 64

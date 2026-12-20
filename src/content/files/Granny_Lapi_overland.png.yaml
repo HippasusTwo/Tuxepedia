@@ -1,0 +1,20 @@
+file: /files/Granny Lapi overland.png
+illustrates:
+  trainer_variants:
+  - granny_lapi
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Pixel Scuba
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/sprites/granny_lapi.png`.
+
+
+  Credit and licence as for [Nora01.gif](/files/Nora01.gif).'
+mime: image/png
+bytes: 656
+width: 16
+height: 32

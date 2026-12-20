@@ -648,6 +648,17 @@ collections:
       options:
       - 1v1
       - 2v2
+    - name: variants
+      label: Variants
+      label_singular: Variant
+      hint: The game's colourings and alternative outfits of this trainer. A variant's sprites illustrate it under Illustrates → Trainer variants, e.g. adventurer_blue.
+      widget: list
+      required: false
+      summary: '{{fields.name}}'
+      fields:
+      - { name: name, label: Name, widget: string, hint: 'e.g. Blue, Alt 2 Green' }
+      - { name: description, label: How it differs, widget: text, required: false }
+      - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
     - &id001
       name: sources
       label: Sources
@@ -1653,6 +1664,11 @@ collections:
         display_fields:
         - title
         multiple: true
+        required: false
+      - name: trainer_variants
+        label: Trainer variants
+        hint: 'A sprite of one trainer variant (see a trainer page''s Variants table): the variant''s address, e.g. adventurer_blue. Its kind, size and status fill that variant''s slots.'
+        widget: list
         required: false
       - name: monster_forms
         label: Monster forms

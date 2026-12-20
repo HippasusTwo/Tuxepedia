@@ -198,6 +198,8 @@ export async function pageIndex() {
   for (const v of await allVariants()) if (!idx.has(v.anchor)) idx.set(v.anchor, { title: v.label, href: v.href });
   const { allForms } = await import('./forms');
   for (const f of await allForms()) if (!idx.has(f.anchor)) idx.set(f.anchor, { title: f.label, href: f.href });
+  const { allTrainerVariants } = await import('./trainer-variants');
+  for (const v of await allTrainerVariants()) if (!idx.has(v.anchor)) idx.set(v.anchor, { title: v.label, href: v.href });
   return idx;
 }
 

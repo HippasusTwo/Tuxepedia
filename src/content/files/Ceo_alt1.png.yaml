@@ -1,12 +1,12 @@
 file: /files/Ceo alt1.png
 illustrates:
-  trainers:
-  - ceo
+  trainer_variants:
+  - ceo_alt_1
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

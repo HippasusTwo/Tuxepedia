@@ -1,0 +1,20 @@
+file: /files/Business Pair Alt 3 front.png
+illustrates:
+  trainer_variants:
+  - business_pair_alt_3
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/business_pair_alt3.png`.
+
+
+  Credit and licence as for [Business pair.gif](/files/Business%20pair.gif).'
+mime: image/png
+bytes: 1916
+width: 64
+height: 64

@@ -4,6 +4,15 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Alt 2
+- name: Alt 3
+- name: Blonde
+- name: Blue
+- name: Brown
+- name: Fiery
+- name: Red
 sources:
 - Superpowers Asset Packs
 - Tamashihoshi

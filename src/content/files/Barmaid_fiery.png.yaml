@@ -1,12 +1,12 @@
 file: /files/Barmaid fiery.png
 illustrates:
-  trainers:
-  - barmaid
+  trainer_variants:
+  - barmaid_fiery
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Superpowers Asset Packs

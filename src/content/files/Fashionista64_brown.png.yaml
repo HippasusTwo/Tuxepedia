@@ -1,12 +1,12 @@
 file: /files/Fashionista64 brown.png
 illustrates:
-  trainers:
-  - fashionista
+  trainer_variants:
+  - fashionista_brown
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

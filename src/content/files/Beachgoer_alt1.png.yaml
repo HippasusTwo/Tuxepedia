@@ -1,12 +1,12 @@
 file: /files/Beachgoer alt1.png
 illustrates:
-  trainers:
-  - beachgoer
+  trainer_variants:
+  - beachgoer_alt_1
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Tamashihoshi

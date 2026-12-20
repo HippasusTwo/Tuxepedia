@@ -1,12 +1,12 @@
 file: /files/Fashionista brown.gif
 illustrates:
-  trainers:
-  - fashionista
+  trainer_variants:
+  - fashionista_brown
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

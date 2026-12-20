@@ -4,6 +4,8 @@ genre:
 - Modern
 combat_type:
 - 1 vs 1
+variants:
+- name: Missing
 sources:
 - Mircea Kitsune
 contributors:

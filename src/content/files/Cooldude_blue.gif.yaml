@@ -1,12 +1,12 @@
 file: /files/Cooldude blue.gif
 illustrates:
-  trainers:
-  - cool_dude
+  trainer_variants:
+  - cool_dude_blue
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

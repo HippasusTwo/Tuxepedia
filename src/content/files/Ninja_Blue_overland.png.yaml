@@ -1,0 +1,21 @@
+file: /files/Ninja Blue overland.png
+illustrates:
+  trainer_variants:
+  - ninja_blue
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/ninja_blue.png`.
+
+
+  Credit and licence as for [Ninja overland.gif](/files/Ninja%20overland.gif).'
+mime: image/png
+bytes: 321
+width: 16
+height: 32

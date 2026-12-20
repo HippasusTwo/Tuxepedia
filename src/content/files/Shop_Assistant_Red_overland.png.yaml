@@ -1,0 +1,20 @@
+file: /files/Shop Assistant Red overland.png
+illustrates:
+  trainer_variants:
+  - shop_assistant_red
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/shopassistant_red.png`.
+
+
+  Credit and licence as for [Shopkeeper trainer.gif](/files/Shopkeeper%20trainer.gif).'
+mime: image/png
+bytes: 557
+width: 16
+height: 32

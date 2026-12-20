@@ -1,0 +1,21 @@
+file: /files/Dancer Alt 1 front.png
+illustrates:
+  trainer_variants:
+  - dancer_alt_1
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+credits:
+- Sanglorian
+- Ansimuz
+license: CC0-1.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/dancer_alt1.png`.
+
+
+  Credit and licence as for [Dancer - from ansimuz.png](/files/Dancer%20-%20from%20ansimuz.png).'
+mime: image/png
+bytes: 1539
+width: 64
+height: 64

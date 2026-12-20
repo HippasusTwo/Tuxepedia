@@ -1,12 +1,12 @@
 file: /files/Spyderboss fiery.gif
 illustrates:
-  trainers:
-  - spyder_boss
+  trainer_variants:
+  - spyder_boss_fiery
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

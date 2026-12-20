@@ -1,12 +1,12 @@
 file: /files/Magician grey.gif
 illustrates:
-  trainers:
-  - magician
+  trainer_variants:
+  - magician_grey
 kinds:
 - Overland Sprite
 sizes:
 - 16px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

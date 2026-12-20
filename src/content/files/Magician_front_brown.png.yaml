@@ -1,12 +1,12 @@
 file: /files/Magician front brown.png
 illustrates:
-  trainers:
-  - magician
+  trainer_variants:
+  - magician_brown
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Catch Challenger
 - Jaskrendix

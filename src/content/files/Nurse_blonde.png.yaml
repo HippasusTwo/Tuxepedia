@@ -1,12 +1,12 @@
 file: /files/Nurse blonde.png
 illustrates:
-  trainers:
-  - nurse
+  trainer_variants:
+  - nurse_blonde
 kinds:
 - Front Sprite
 sizes:
 - 64px
-status: alternative
+status: main
 credits:
 - Jaskrendix
 - Sanglorian

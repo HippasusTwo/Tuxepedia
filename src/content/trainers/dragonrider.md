@@ -4,6 +4,13 @@ genre:
 - Fantasy Historical
 combat_type:
 - 1 vs 1
+variants:
+- name: Black
+- name: Blue
+- name: Fiery
+- name: Green
+- name: Violet
+- name: Yellow
 sources:
 - Catch Challenger
 - Sanglorian

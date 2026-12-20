@@ -4,6 +4,11 @@ genre:
 - Fantasy Historical
 combat_type:
 - 1 vs 1
+variants:
+- name: Alt 1
+- name: Green
+- name: Red
+- name: Yellow
 sources:
 - Svetlana Kushnariova
 - Sanglorian
