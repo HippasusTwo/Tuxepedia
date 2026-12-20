@@ -12,11 +12,15 @@ Safe to run again whenever the game changes. What it does:
   variants already listed keep what people wrote about them. Sprites matching no trainer page
   are reported.
 - Battle sprites (the front sprite is the top right 64x64 of the sheet) become
-  "<Trainer> <Variant> front.png", kind Front Sprite, 64px.
+  "<Trainer> <Variant> front.png", kind Front Sprite, 64px. A 128x128 sheet (a trainer the
+  player can be) also has a 64x128 back sprite on the left: "... back.png", Back Sprite, 128px.
   Overland sprites (48x128, a grid of 16x32 frames) become "<Trainer> <Variant> overland.png",
   the front-facing standing frame, kind Overland Sprite, 16px. Each illustrates the variant
   (trainer_variants: adventurer_blue) with status main. Credit and licence are those of the
-  trainer's own sprite of that kind on the wiki.
+  trainer's own sprite of that kind on the wiki, or for an overland sprite, the trainer's
+  entry under Character Sprites in the game's ATTRIBUTIONS.md ("Knight Sprite").
+- The trainer's own sprites: a back sprite from a 128x128 sheet, and an overland sprite when
+  the wiki has none for the trainer, are added the same way (illustrating the trainer).
 - A wiki file that already shows the variant is used instead of a new one: a battle sprite with
   the same pixels, or an overland sprite of the trainer whose name has the variant's colour
   (Adventurer beige.gif). It is moved from the trainer to the variant and made main.
@@ -33,8 +37,8 @@ from urllib.parse import quote
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from import_environments import (ROOT, CONTENT, FILES, MARK, art, dump, ills, load, meta_path,  # noqa: E402
-                                 slugify, wiki_files)
+from import_environments import (LICENCES, ROOT, CONTENT, FILES, MARK, _contributors, art, dump,  # noqa: E402
+                                 ills, load, meta_path, slugify, wiki_files)
 from import_effects import page_text, put, read_page  # noqa: E402
 
 TRAINERS = CONTENT / "trainers"
@@ -42,6 +46,26 @@ BATTLE = "gfx/sprites/player"
 OVERLAND = "sprites"
 # Game sprite names that don't follow <trainer>_<variant>.
 EXCEPTIONS = {"adventurerblack": ("adventurer", "black"), "heroineblack": ("heroine", "black")}
+# The game's name for a trainer -> the wiki page, where they differ.
+ALIASES = {"overseer": "mine_overseer"}
+
+
+def character_sprites(game: Path) -> dict[str, dict]:
+    """ATTRIBUTIONS.md's Character Sprites (overland): slug of the name without "Sprite" ->
+    {credits, license, text}."""
+    text = (game / "ATTRIBUTIONS.md").read_text(encoding="utf-8")
+    m = re.search(r"^### Character Sprites\n(.*?)(?=^##)", text, re.M | re.S)
+    people = _contributors()
+    out = {}
+    for entry in re.split(r"\n(?=\* \[)", m.group(1).strip()) if m else []:
+        flat = " ".join(entry.split())
+        name = re.match(r'\* \["([^"]+)"\]\([^)]*\) by \[([^\]]+)\]', flat)
+        lic = [LICENCES[t] for t in re.findall(r"\[([^\]]+)\]\(https://creativecommons", flat) if t in LICENCES]
+        if name and lic:
+            who = name.group(2).strip()
+            out[slugify(re.sub(r"\s+sprite$", "", name.group(1), flags=re.I))] = {
+                "credits": [people.get(slugify(who), who)], "license": lic[-1], "text": re.sub(r"^\* ", "", flat)}
+    return out
 
 
 def variant_name(suffix: str) -> str:
@@ -61,6 +85,8 @@ class Importer:
         self.report: list[str] = []
         self.pages = {p.stem: p for p in TRAINERS.glob("*.md")}
         self.compact = {k.replace("_", ""): k for k in self.pages}
+        self.compact.update({k: v for k, v in ALIASES.items() if v in self.pages})
+        self.attributions = character_sprites(game)
         self.titles = {k: str(read_page(p)[0].get("title") or k) for k, p in self.pages.items()}
         # Pixels -> wiki files, for 64px battle sprites already on the wiki.
         self.by_art: dict = {}
@@ -99,11 +125,41 @@ class Importer:
         return stem in self.pages or stem.replace("_", "") in self.compact
 
     def own_file(self, trainer: str, kind: str, size: str):
-        """The trainer's own main sprite of this kind, for its credit."""
+        """The trainer's own sprite of this kind, for its credit: of the same size if it has one, main first."""
         cands = [(n, d) for n, d in self.files.items() if trainer in ills(d, "trainers")
                  and kind in (d.get("kinds") or []) and d.get("license")]
-        cands.sort(key=lambda x: (d_status(x[1]) != "main", size not in (x[1].get("sizes") or []), x[0]))
+        cands.sort(key=lambda x: (size not in (x[1].get("sizes") or []), d_status(x[1]) != "main", x[0]))
         return cands[0] if cands else None
+
+    def credit_for(self, trainer: str, kind: str, size: str, game_name: str):
+        """(how to say where the credit is from, {credits, license}), or None."""
+        own = self.own_file(trainer, kind, size)
+        if own:
+            n, d = own
+            return f"Credit and licence as for [{n}](/files/{quote(n)}).", d
+        a = self.attributions.get(slugify(game_name)) if kind == "Overland Sprite" else None
+        if a:
+            return f"The game's ATTRIBUTIONS.md: {a['text']}", a
+        return None
+
+    def promote(self, name: str, trainer: str, size: str, why: str) -> bool:
+        """Make an existing wiki file of the trainer its main sprite of this size."""
+        d = dict(self.files[name])
+        if trainer not in ills(d, "trainers"):
+            return False
+        sizes = list(d.get("sizes") or [])
+        if d_status(d) == "main" and size in sizes:
+            return True
+        il = d.get("illustrates") or {}
+        if len([x for v in il.values() for x in (v or [])]) > 1:
+            self.report.append(f"check {name}: looks like {trainer}'s own sprite, but it also shows other pages; left alone")
+            return False
+        d["sizes"] = sorted(set(sizes) | {size})
+        d["status"] = "main"
+        self.files[name] = d
+        self.report.append(f"made main: {name} for {trainer} ({why})")
+        self.write(meta_path(name), dump(d))
+        return True
 
     def retag(self, name: str, trainer: str, anchor: str, why: str) -> bool:
         """Move an existing wiki file from the trainer to its variant, as the variant's main sprite.
@@ -128,7 +184,8 @@ class Importer:
         self.write(meta_path(name), dump(d))
         return True
 
-    def new_file(self, im: Image.Image, name: str, anchor: str, kind: str, size: str, credit, src: str):
+    def new_file(self, im: Image.Image, name: str, anchor: str, kind: str, size: str, credit, src: str,
+                 key: str = "trainer_variants"):
         meta = meta_path(name)
         old = load(meta) if meta.exists() else None
         if old is not None and MARK not in str(old.get("description", "")):
@@ -139,13 +196,11 @@ class Importer:
         data = buf.getvalue()
         d = dict(old or {})
         d["file"] = f"/files/{name}"
-        d["illustrates"] = {"trainer_variants": sorted(set(ills(d, "trainer_variants")) | {anchor})}
+        d["illustrates"] = {key: sorted(set(ills(d, key)) | {anchor})}
         if old is None:
-            cn, cd = credit
+            how, cd = credit
             d.update({"kinds": [kind], "sizes": [size], "status": "main", "credits": cd.get("credits") or [],
-                      "license": cd["license"],
-                      "description": f"{MARK}`mods/tuxemon/{src}`.\n\nCredit and licence as for "
-                                     f"[{cn}](/files/{quote(cn)})."})
+                      "license": cd["license"], "description": f"{MARK}`mods/tuxemon/{src}`.\n\n{how}"})
         d.update({"mime": "image/png", "bytes": len(data), "width": im.width, "height": im.height})
         order = ["file", "illustrates", "kinds", "sizes", "status", "credits", "license", "description"]
         d = {**{k: d[k] for k in order if k in d}, **{k: v for k, v in d.items() if k not in order}}
@@ -158,24 +213,31 @@ class Importer:
         self.files[name] = d
 
     # ----------------------------------------------------------------- sprites
-    def battle(self, trainer: str, anchor: str, label: str, path: Path):
+    def battle(self, trainer: str, anchor: str | None, label: str, path: Path):
+        """A variant's battle sprites, or with no anchor, the trainer's own back sprite."""
         im = Image.open(path).convert("RGBA")
         if im.size not in ((128, 64), (128, 128)):
             self.report.append(f"skipped {path.name}: {im.width}x{im.height}, not a battle sprite sheet")
             return
-        # The front sprite is the top right 64x64. (A 128x128 sheet, for a trainer the player
-        # can be, also has a large back sprite on the left, which isn't brought in.)
-        for kind, word, box in [("Front Sprite", "front", (64, 0, 128, 64))]:
+        # The front sprite is the top right 64x64; a 128x128 sheet (a trainer the player can be)
+        # also has a 64x128 back sprite on the left.
+        parts = [("Front Sprite", "front", (64, 0, 128, 64), "64px")] if anchor else []
+        if im.height == 128:
+            parts.append(("Back Sprite", "back", (0, 0, 64, 128), "128px"))
+        for kind, word, box, size in parts:
             half = im.crop(box)
             same = [n for n in self.by_art.get(art(half), []) if trainer in ills(self.files[n], "trainers")
-                    or anchor in ills(self.files[n], "trainer_variants")]
-            if any(self.retag(n, trainer, anchor, "same pixels") for n in same[:1]):
+                    or (anchor and anchor in ills(self.files[n], "trainer_variants"))]
+            if anchor and any(self.retag(n, trainer, anchor, "same pixels") for n in same[:1]):
                 continue
-            credit = self.own_file(trainer, kind, "64px")
+            if not anchor and any(self.promote(n, trainer, size, "same pixels") for n in same[:1]):
+                continue
+            credit = self.credit_for(trainer, kind, size, path.stem)
             if not credit:
                 self.report.append(f"skipped {path.name} ({word}): {trainer} has no {kind} on the wiki to take a credit from")
                 continue
-            self.new_file(half, f"{label} {word}.png", anchor, kind, "64px", credit, f"{BATTLE}/{path.name}")
+            self.new_file(half, f"{label} {word}.png", anchor or trainer, kind, size, credit, f"{BATTLE}/{path.name}",
+                          "trainer_variants" if anchor else "trainers")
 
     def overland(self, trainer: str, anchor: str, label: str, suffix: str, path: Path):
         im = Image.open(path).convert("RGBA")
@@ -189,18 +251,37 @@ class Importer:
                        and re.sub(r"[_-]", " ", Path(n).stem.lower()).endswith(" " + words))
         if any(self.retag(n, trainer, anchor, "name") for n in named[:1]):
             return
-        credit = self.own_file(trainer, "Overland Sprite", "16px")
+        credit = self.credit_for(trainer, "Overland Sprite", "16px", trainer)
         if not credit:
-            self.report.append(f"skipped {path.name} (overland): {trainer} has no Overland Sprite on the wiki to take a credit from")
+            self.report.append(f"skipped {path.name} (overland): no credit for {trainer}'s overland sprite on the wiki or in ATTRIBUTIONS.md")
             return
         frame = im.crop((16, 0, 32, 32))   # facing the viewer, standing
         self.new_file(frame, f"{label} overland.png", anchor, "Overland Sprite", "16px", credit, f"{OVERLAND}/{path.name}")
+
+    def own(self, trainer: str, path: Path, key: str):
+        """The trainer's own sprites from its own game sheet: a back sprite, and an overland
+        sprite if the wiki has none for it."""
+        label = self.titles[trainer]
+        if key == "battle":
+            self.battle(trainer, None, label, path)
+            return
+        if any("Overland Sprite" in (d.get("kinds") or []) for d in self.files.values() if trainer in ills(d, "trainers")):
+            return
+        im = Image.open(path).convert("RGBA")
+        credit = self.credit_for(trainer, "Overland Sprite", "16px", path.stem)
+        if im.size != (48, 128) or not credit:
+            self.report.append(f"skipped {path.name} (overland): no credit in ATTRIBUTIONS.md or on the wiki")
+            return
+        self.new_file(im.crop((16, 0, 32, 32)), f"{label} overland.png", trainer, "Overland Sprite", "16px",
+                      credit, f"{OVERLAND}/{path.name}", "trainers")
 
     def run(self):
         found: dict[str, dict[str, dict]] = {}   # trainer -> suffix -> {battle, overland}
         for folder, key in ((BATTLE, "battle"), (OVERLAND, "overland")):
             for p in sorted((self.db / folder).glob("*.png")):
                 if self.is_page(p.stem):
+                    page = p.stem if p.stem in self.pages else self.compact[p.stem.replace("_", "")]
+                    self.own(page, p, key)
                     continue
                 s = self.split(p.stem)
                 if not s:

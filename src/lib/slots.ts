@@ -39,7 +39,7 @@ const SLOT_QUERIES: Record<string, string[][]> = {
   techniques: [['Technique Animation', 'Main'], ['Call', 'Main']],
   items: [['Main Sprite', 'Main'], ['Art', 'Main']],
   conditions: [['16px', 'Main'], ['9px', 'Main']],
-  trainers: [['Art', 'Main'], ...sized(['Front Sprite', 'Back Sprite'], ['48px', '56px', '64px', '80px']),
+  trainers: [['Art', 'Main'], ...sized(['Front Sprite', 'Back Sprite'], ['48px', '56px', '64px', '80px', '128px']),
     ['Overland Sprite', '16px', 'Main'], ['Face Sprite', 'Main']],
   types: sized(['Main Sprite'], ['12px', '24px', '32px', '64px']),
   body_shapes: [['Overland Sprite', '16px']],

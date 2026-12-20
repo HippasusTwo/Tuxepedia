@@ -1,0 +1,20 @@
+file: /files/Knight Green overland.png
+illustrates:
+  trainer_variants:
+  - knight_green
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-4.0
+description: 'From the game: `mods/tuxemon/sprites/knight_green.png`.
+
+
+  Credit and licence as for [Knight overland.png](/files/Knight%20overland.png).'
+mime: image/png
+bytes: 404
+width: 16
+height: 32

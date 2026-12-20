@@ -33,6 +33,7 @@ const rows: [string, string | undefined, string | undefined][] = [
   ['64px', sprite(t, 'front-sprite-64px'), sprite(t, 'back-sprite-64px')],
   ['Overland', sprite(t, 'overland-sprite-16px'), undefined],
   ['80px', sprite(t, 'front-sprite-80px'), sprite(t, 'back-sprite-80px')],
+  ['128px', sprite(t, 'front-sprite-128px'), sprite(t, 'back-sprite-128px')],
   ['Face Sprite', pick(t, 'face-sprite-main', 'face-sprite'), undefined],
 ];
 const otherArt = await filesWhere(t.id, ['Art']);
@@ -45,7 +46,7 @@ const variants = trainerVariantsOf(t).map((v) => ({ ...v,
   overland: v.sprites['overland-sprite-16px'] ?? anySize(v.sprites, 'overland-sprite-') }));
 const variantRows = variants.length ? [
   { anchor: undefined, name: d.title, label: d.title, isDefault: true, planned: false, description: undefined,
-    front: sprite(t, 'front-sprite-64px'), back: sprite(t, 'back-sprite-64px'), overland: sprite(t, 'overland-sprite-16px') },
+    front: sprite(t, 'front-sprite-64px'), back: sprite(t, 'back-sprite-64px') ?? sprite(t, 'back-sprite-128px'), overland: sprite(t, 'overland-sprite-16px') },
   ...variants.map((v) => ({ anchor: v.anchor, name: v.name, label: v.label, isDefault: false, planned: v.in_game === false,
     description: v.description, front: v.front, back: v.back, overland: v.overland })),
 ] : [];
@@ -115,8 +116,8 @@ const nonEmpty = (s?: string | null) => !!s && s.trim() !== '';
   .wikitable { width:auto; border:1px solid var(--line); }
   .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
   .wikitable td { min-width:5rem; text-align:center; }
-  .sprites img { max-width:96px; max-height:96px; }
-  .variants img { max-width:96px; max-height:96px; }
+  .sprites img { max-width:96px; max-height:128px; }
+  .variants img { max-width:96px; max-height:128px; }
   .variants td.desc { text-align:left; max-width:28rem; }
   .variants tr:target th, .variants tr:target td { outline:2px solid var(--accent); }
   .missing { color:var(--red); }

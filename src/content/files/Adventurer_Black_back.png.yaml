@@ -1,12 +1,12 @@
-file: /files/Adventureralt-back.png
+file: /files/Adventurer Black back.png
 illustrates:
-  trainers:
-  - adventurer
+  trainer_variants:
+  - adventurer_black
 kinds:
 - Back Sprite
 sizes:
 - 128px
-status: alternative
+status: main
 credits:
 - Leo
 license: CC-BY-SA-3.0
@@ -20,3 +20,4 @@ width: 64
 height: 128
 uploader: Sanglorian
 uploaded: '2026-06-13T05:43:17Z'
+wiki_name: Adventureralt-back.png

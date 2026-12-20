@@ -1,0 +1,20 @@
+file: /files/Heroine Black back.png
+illustrates:
+  trainer_variants:
+  - heroine_black
+kinds:
+- Back Sprite
+sizes:
+- 128px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/heroineblack.png`.
+
+
+  Credit and licence as for [Female-trainer-back-alternative.png](/files/Female-trainer-back-alternative.png).'
+mime: image/png
+bytes: 2598
+width: 64
+height: 128

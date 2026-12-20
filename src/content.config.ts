@@ -497,7 +497,7 @@ const files = defineCollection({
     height: z.number().nullish(),
     uploader: z.string().nullish(),
     uploaded: z.coerce.string().nullish(),
-    wiki_name: z.string().nullish(),   // the wiki's name, when saved under another (capitals clash)
+    wiki_name: z.string().nullish(),   // the wiki's name, when saved under another (capitals clash, or renamed to the game's name)
     categories: list,                  // only in details exported before structured fields
   }),
 });

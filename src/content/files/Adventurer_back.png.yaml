@@ -1,0 +1,20 @@
+file: /files/Adventurer back.png
+illustrates:
+  trainers:
+  - adventurer
+kinds:
+- Back Sprite
+sizes:
+- 128px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/adventurer.png`.
+
+
+  Credit and licence as for [Adventureralt-back.png](/files/Adventureralt-back.png).'
+mime: image/png
+bytes: 3614
+width: 64
+height: 128

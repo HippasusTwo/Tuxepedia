@@ -1,0 +1,20 @@
+file: /files/Knight overland.png
+illustrates:
+  trainers:
+  - knight
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: main
+credits:
+- Leo
+license: CC-BY-SA-4.0
+description: 'From the game: `mods/tuxemon/sprites/knight.png`.
+
+
+  The game''s ATTRIBUTIONS.md: ["Knight Sprite"](https://forum.tuxemon.org/thread.php?pid=620#p620) by [Leo](https://wiki.tuxemon.org/index.php?title=Leo) is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 402
+width: 16
+height: 32
