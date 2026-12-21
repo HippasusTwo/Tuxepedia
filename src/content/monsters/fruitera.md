@@ -19,9 +19,6 @@ blurb: FRUITERA is greedy for fruit, and carries as much as it can. When startle
 height_cm: 30
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Food

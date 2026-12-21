@@ -19,9 +19,6 @@ blurb: It looks like a baby, but some specimens have been found that are hundred
 height_cm: 100
 weight_kg: 20
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Fists
 - Rock

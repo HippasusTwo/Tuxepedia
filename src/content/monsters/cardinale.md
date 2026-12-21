@@ -24,9 +24,6 @@ blurb: It hates all predators with a passion, and makes war with them and their 
 height_cm: 60
 weight_kg: 8
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Flame
 - Bird

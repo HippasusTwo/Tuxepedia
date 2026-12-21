@@ -21,9 +21,6 @@ blurb: They say it blinks once a year, in honor of summer's end.
 height_cm: 45
 weight_kg: 19
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Gaze
 - Claws

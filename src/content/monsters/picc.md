@@ -26,9 +26,6 @@ blurb: It accompanies divers, providing much needed oxygen.
 height_cm: 55
 weight_kg: 4
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Water

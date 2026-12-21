@@ -19,9 +19,6 @@ blurb: ENDUROS is an aggressive brawler that does not pull its blows. Out of the
 height_cm: 170
 weight_kg: 65
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Shielded
 - Fists

@@ -20,9 +20,6 @@ blurb: It is said that it was once a boy who licked a freezing lamp post.
 height_cm: 50
 weight_kg: 20
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ice
 - Ghost

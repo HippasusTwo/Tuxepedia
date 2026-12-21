@@ -23,9 +23,6 @@ blurb: It stays in a meditative pose for its chrysalis, moving only to jab enemi
 height_cm: 58
 weight_kg: 12
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Fists
 - Bug

@@ -26,9 +26,6 @@ blurb: It hatches in great numbers in the summer, but the rest of its lifespan i
 height_cm: 85
 weight_kg: 8
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Shapeshifter
 - Bite

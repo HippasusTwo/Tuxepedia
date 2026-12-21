@@ -21,9 +21,6 @@ blurb: GRAFFIKI are as at home in cities as they are in the jungle, tagging thei
 height_cm: 65
 weight_kg: 13
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Soldier
 - Bomber

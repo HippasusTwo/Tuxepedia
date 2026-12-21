@@ -23,9 +23,6 @@ blurb: Most comfortable in arctic climes, TUX hunt weaker prey by leaping upon i
 height_cm: 115
 weight_kg: 55
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Water
 - Ice

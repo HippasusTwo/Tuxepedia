@@ -24,9 +24,6 @@ blurb: When it takes flight, clouds form. When it claps its wings, hail falls.
 height_cm: 150
 weight_kg: 36
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Gemstone
 - Ice

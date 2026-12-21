@@ -21,9 +21,6 @@ blurb: It hatches when an ancient egg is planted in fertile soil. When the eggs 
 height_cm: 102
 weight_kg: 85
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Bite

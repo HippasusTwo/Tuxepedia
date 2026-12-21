@@ -19,9 +19,6 @@ blurb: FOXFIRE cubs are found in fires that burned out overnight. No one knows w
 height_cm: 41
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Flame
 - Calamity

@@ -20,9 +20,6 @@ blurb: Using its shadow puppets, it can use them to fight its opponent with grea
 height_cm: 154
 weight_kg: 32
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Darkness
 - Pseudopod

@@ -23,9 +23,6 @@ blurb: It can outrun a bullet, but only when it has warmed up.
 height_cm: 150
 weight_kg: 75
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Plant
 - Speed

@@ -21,9 +21,6 @@ blurb: It eats and stores the poison of the sea creatures that it feeds upon.
 height_cm: 29
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Mental
 - Toxic

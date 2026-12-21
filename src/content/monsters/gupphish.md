@@ -24,9 +24,6 @@ blurb: GUPPHISH loves to swim in schools, making it a popular choice for trainer
 height_cm: 40
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Water

@@ -22,9 +22,6 @@ blurb: The base of its neck emits super-heated gas that envelopes its body and c
 height_cm: 100
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Flame
 - Tail

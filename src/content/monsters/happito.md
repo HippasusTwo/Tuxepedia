@@ -23,9 +23,6 @@ blurb: Why can't people always be happy? HAPPITO will give them exactly what the
 height_cm: 90
 weight_kg: 55
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Mental
 - Machine

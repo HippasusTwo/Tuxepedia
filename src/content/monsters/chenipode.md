@@ -19,9 +19,6 @@ blurb: It bites onto shoelaces and trouser legs when it wants to travel.
 height_cm: 15
 weight_kg: 0.5
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Bug
 - Universal

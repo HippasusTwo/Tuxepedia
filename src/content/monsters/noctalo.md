@@ -20,9 +20,6 @@ blurb: It inhabits only places abandoned by humans - castles, graveyards and sew
 height_cm: 100
 weight_kg: 12
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Darkness
 - Food

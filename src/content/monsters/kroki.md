@@ -21,9 +21,6 @@ blurb: KROKI spends most of its time in shallow waters, using its powerful jaws 
 height_cm: 30
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Amphibian
 - Bite

@@ -21,9 +21,6 @@ blurb: VIRWARE is usually dormant until the victim activates it, either through 
 height_cm: 30
 weight_kg: 0
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Steel

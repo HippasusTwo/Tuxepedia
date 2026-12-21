@@ -27,9 +27,6 @@ blurb: SHULL doesn't need to eat or move, but it still enjoys treats and supplem
 height_cm: 40
 weight_kg: 55
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bug
 - Bite

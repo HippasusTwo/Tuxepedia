@@ -21,9 +21,6 @@ blurb: It sometimes sticks a pin in itself to curse its foes, but no one can tel
 height_cm: 80
 weight_kg: 6
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Sharp

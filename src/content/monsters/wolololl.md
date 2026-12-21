@@ -21,9 +21,6 @@ blurb: WOLOLOLL's sharp spines are tipped with a deadly venom.
 height_cm: 130
 weight_kg: 40
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Sharp
 - Plant

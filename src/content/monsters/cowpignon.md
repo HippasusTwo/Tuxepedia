@@ -24,9 +24,6 @@ blurb: Some people dry it out and eat it as a medicinal enhancement.
 height_cm: 30.48
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Love

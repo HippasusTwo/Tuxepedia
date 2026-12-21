@@ -23,9 +23,6 @@ blurb: It considers the plants growing near it to be its brothers and sisters.
 height_cm: 33
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Universal

@@ -24,9 +24,6 @@ blurb: When VOLCONEY thump the earth with their gigantic feet, they call more an
 height_cm: 85
 weight_kg: 32
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Flame
 - Sound

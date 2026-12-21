@@ -24,9 +24,6 @@ blurb: Kings and queens, the ELOSTORM rule their people and have great ambition.
 height_cm: 144
 weight_kg: 25
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Bird
 - Weather

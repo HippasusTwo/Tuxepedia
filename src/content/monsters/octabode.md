@@ -20,9 +20,6 @@ blurb: OCTABODE make ancient vessels and artifacts their homes, dreaming of the 
 height_cm: 44
 weight_kg: 19
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Pseudopod
 - Mental

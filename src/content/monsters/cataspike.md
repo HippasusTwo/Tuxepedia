@@ -20,9 +20,6 @@ blurb: It learns to fight from observation. Left to its own devices, it uses its
 height_cm: 12
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Sharp
 - Bug

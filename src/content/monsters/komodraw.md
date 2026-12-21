@@ -23,9 +23,6 @@ blurb: It uses its claws to carve its firearm out of wood, and uses it for power
 height_cm: 155
 weight_kg: 55
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bomber
 - Soldier

@@ -29,9 +29,6 @@ blurb: It is rumored to live atop snowy mountains, but no clear photo of it has 
 height_cm: 115
 weight_kg: 54
 catch_rate: 100
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Ice
 - Fists

@@ -20,9 +20,6 @@ blurb: Kept by the ancient kings of the deserts, SELMATEK served as watchdogs, h
 height_cm: 155
 weight_kg: 80
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ground
 - Toxic

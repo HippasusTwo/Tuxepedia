@@ -18,9 +18,6 @@ blurb: In the great ships that cross the oceans, thousands of NUT and BOLT provi
 height_cm: 45
 weight_kg: 4
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Machine
 - Bomber

@@ -25,9 +25,6 @@ blurb: It uses its weight to trip much larger enemies. It is as dense as a star.
 height_cm: 150
 weight_kg: 125
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Fists
 - Bug

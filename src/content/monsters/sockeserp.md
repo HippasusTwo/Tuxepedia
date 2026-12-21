@@ -21,9 +21,6 @@ blurb: An otherwise formidable enemy, SOCKESERP is easily dispatched if it gets 
 height_cm: 100
 weight_kg: 1
 catch_rate: 70
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Electricity
 - Universal

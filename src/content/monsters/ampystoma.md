@@ -28,9 +28,6 @@ blurb: You would think AMPYSTOMA's warning coloration would make ambush impossib
 height_cm: 180
 weight_kg: 80
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Light
 - Weather

@@ -23,9 +23,6 @@ blurb: BISHOSAND is fascinated by religious or spiritual symbols it sees and lik
 height_cm: 180
 weight_kg: 100
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ground
 - Water

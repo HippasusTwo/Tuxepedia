@@ -19,9 +19,6 @@ blurb: Uneye lurks in the shadows, and on the edge of vision.
 height_cm: 45
 weight_kg: 3.5
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Gaze
 - Darkness

@@ -22,9 +22,6 @@ blurb: It uses its tiny rock ears for snuggling.
 height_cm: 55
 weight_kg: 9
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Rock
 - Love

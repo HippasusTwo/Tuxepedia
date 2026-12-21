@@ -19,9 +19,6 @@ blurb: It stores mass amounts of water in its huge body so that it can travel lo
 height_cm: 320
 weight_kg: 302
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Water

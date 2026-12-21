@@ -19,9 +19,6 @@ blurb: It waves its legs to attract attention, but mostly people just run away.
 height_cm: 44
 weight_kg: 5
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bug
 - Mental

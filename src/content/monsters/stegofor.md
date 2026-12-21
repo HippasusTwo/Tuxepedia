@@ -22,9 +22,6 @@ blurb: When it comes time to morph, STEGOFOR migrates in great herds along ancie
 height_cm: 650
 weight_kg: 2800
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Shielded

@@ -20,9 +20,6 @@ blurb: It appears to be a fluffy insect, but it is actually a reptile coated in 
 height_cm: 40
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Ice
 - Universal

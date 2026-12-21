@@ -19,9 +19,6 @@ blurb: When a crop is left unharvested - be it from laziness or disaster - its s
 height_cm: 85
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Darkness

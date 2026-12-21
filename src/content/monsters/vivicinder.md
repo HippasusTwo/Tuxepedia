@@ -23,9 +23,6 @@ blurb: It makes its nest in long-burning fires, either of its own creation or in
 height_cm: 95
 weight_kg: 6
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Shapeshifter
 - Bite

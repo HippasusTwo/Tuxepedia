@@ -21,9 +21,6 @@ blurb: GALNEC buries itself deep in the hot sands of the desert, only its stony 
 height_cm: 40
 weight_kg: 6
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ground
 - Rock

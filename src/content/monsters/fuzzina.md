@@ -19,9 +19,6 @@ blurb: When the child that abandoned a FUZZLET needs it again, it becomes a FUZZ
 height_cm: 50
 weight_kg: 1
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ghost
 - Love

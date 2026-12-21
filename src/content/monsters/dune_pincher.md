@@ -19,9 +19,6 @@ blurb: These hermits will wrap themselves in whatever is closest. In the desert,
 height_cm: 37
 weight_kg: 7
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ground
 - Sharp

@@ -24,9 +24,6 @@ blurb: It is the king of snakes - or at least believes itself to be such.
 height_cm: 87
 weight_kg: 9
 catch_rate: 70
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Shapeshifter
 - Bite

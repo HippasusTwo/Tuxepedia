@@ -23,9 +23,6 @@ blurb: These inquisitive bats are drawn by the heady emotions of people in love,
 height_cm: 30
 weight_kg: 0.5
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Love
 - Darkness

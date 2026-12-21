@@ -16,9 +16,6 @@ blurb: A killer robot fused with a dragon. Don't ask us how.
 height_cm: 150
 weight_kg: 100
 catch_rate: 0
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 fusion_first: Mk01
 fusion_second: gamma
 sources:

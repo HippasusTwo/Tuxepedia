@@ -22,9 +22,6 @@ blurb: When threatened, it curls into a ball and bounces away.
 height_cm: 56
 weight_kg: 19
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Shielded

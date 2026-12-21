@@ -22,9 +22,6 @@ blurb: While sometimes referred to as its armor, the fleshy plates on TSUSHIMI a
 height_cm: 136
 weight_kg: 85
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Food
 - Celestial

@@ -20,9 +20,6 @@ blurb: Its cocoon is so hard, people are knocked out if a PUPARMOR is dropped on
 height_cm: 35
 weight_kg: 8.5
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Sharp
 - Bug

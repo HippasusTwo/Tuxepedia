@@ -25,9 +25,6 @@ blurb: It is invisible in the water, being visible only when it leaps out of the
 height_cm: 300
 weight_kg: 200
 catch_rate: 70
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Water
 - Bite

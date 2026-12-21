@@ -23,9 +23,6 @@ blurb: It delights in playing tag with skiers on desolate slopes.
 height_cm: 192
 weight_kg: 112
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ice
 - Fists

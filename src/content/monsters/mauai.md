@@ -20,9 +20,6 @@ blurb: MAUAI gives itself over to the spirits of lost warriors trapped inside it
 height_cm: 203
 weight_kg: 139
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ground
 - Claws

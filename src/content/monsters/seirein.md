@@ -22,9 +22,6 @@ blurb: It grows lonely in the swamps, so it burns brightly to draw travelers nea
 height_cm: 30
 weight_kg: 0
 catch_rate: 100
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Flame
 - Light

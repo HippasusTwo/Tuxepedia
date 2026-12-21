@@ -26,9 +26,6 @@ blurb: From one mountaintop to another, CRANKUS can be heard bleating to one ano
 height_cm: 180
 weight_kg: 102
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ice
 - Fury

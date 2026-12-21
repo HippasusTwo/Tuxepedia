@@ -23,9 +23,6 @@ blurb: The colder the weather, the harder its beak. At below 0 degrees, it is ha
 height_cm: 45
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Gemstone
 - Ice

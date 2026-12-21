@@ -22,9 +22,6 @@ blurb: Its entire body has massively grown in size. However, its light is still 
 height_cm: 250
 weight_kg: 150
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Water
 - Light

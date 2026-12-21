@@ -22,9 +22,6 @@ blurb: When a field is abandoned to the crows, locusts and mice, a TURNIPPER wil
 height_cm: 65
 weight_kg: 25
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Ground

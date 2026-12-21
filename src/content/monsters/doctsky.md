@@ -21,9 +21,6 @@ blurb: The little hyena just wants to take care of others, but has a bad reputat
 height_cm: 94
 weight_kg: 30
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Healing
 - Bite

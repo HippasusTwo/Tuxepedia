@@ -20,9 +20,6 @@ blurb: If it sneezes, an avalanche occurs. It has a permanent sniffle.
 height_cm: 250
 weight_kg: 371
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ice
 - Plant

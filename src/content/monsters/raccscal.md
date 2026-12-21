@@ -22,9 +22,6 @@ blurb: It has a baglike tail on its back that it can open and close, and even de
 height_cm: 80
 weight_kg: 20
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bomber
 - Gadgets

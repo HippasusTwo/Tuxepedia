@@ -18,9 +18,6 @@ blurb: SPRORM is fed on by CARDINALE, which can melt it down.
 height_cm: 30
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Steel
 - Ground

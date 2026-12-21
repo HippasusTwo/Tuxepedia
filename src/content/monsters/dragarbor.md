@@ -22,9 +22,6 @@ blurb: When it feels it is coming to the end of its life, it travels to a gravey
 height_cm: 397
 weight_kg: 336
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Plant
 - Bite

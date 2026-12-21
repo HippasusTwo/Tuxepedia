@@ -21,9 +21,6 @@ blurb: TOUCANARY only has bright feathers because it grew up surrounded by flowe
 height_cm: 12
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bird
 - Claws

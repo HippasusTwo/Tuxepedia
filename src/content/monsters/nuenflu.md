@@ -20,9 +20,6 @@ blurb: It snuggles in homes in the winter months, spreading diseases.
 height_cm: 75
 weight_kg: 21
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ice
 - Love

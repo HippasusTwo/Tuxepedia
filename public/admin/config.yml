@@ -107,14 +107,6 @@ collections:
       - { name: height_cm, label: Height (cm), widget: number, value_type: float, required: false }
       - { name: weight_kg, label: Weight (kg), widget: number, value_type: float, required: false }
       - { name: catch_rate, label: Catch rate (0 = can't be caught), widget: number, value_type: float, required: false }
-      - name: catch_resistance
-        label: Catch resistance
-        hint: Each throw multiplies the capture roll by a number between these. Above 1 is easier to catch, below 1 harder.
-        widget: object
-        required: false
-        fields:
-          - { name: lower, label: Lower, widget: number, value_type: float }
-          - { name: upper, label: Upper, widget: number, value_type: float }
       - { name: sexes, label: Sexes, widget: select, multiple: true, required: false,
           options: [Male, Female, Neuter] }
       - { name: stages, label: Stages, widget: select, multiple: true, required: false,

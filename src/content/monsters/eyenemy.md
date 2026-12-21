@@ -19,9 +19,6 @@ blurb: It feeds on beautiful views and other spectacular sights.
 height_cm: 104
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Gaze
 - Mental

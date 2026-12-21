@@ -21,9 +21,6 @@ blurb: SHNARK wears its last meal's flesh as a disguise so it can get close to i
 height_cm: 205
 weight_kg: 120
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bite
 - Water

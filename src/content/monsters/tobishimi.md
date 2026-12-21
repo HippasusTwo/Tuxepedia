@@ -23,9 +23,6 @@ blurb: TOBISHIMI spawn eggs in vast numbers, and carry them about under their ch
 height_cm: 180
 weight_kg: 169
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Food
 - Celestial

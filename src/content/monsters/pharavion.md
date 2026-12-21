@@ -22,9 +22,6 @@ blurb: After great effort, a trainer may evolve a clumsy PHARFAN calf into its a
 height_cm: 300
 weight_kg: 2000
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Megafauna
 - Leadership

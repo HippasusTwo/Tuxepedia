@@ -22,9 +22,6 @@ blurb: While ghosts are known for being tricksters, YAMADA tend to take the law 
 height_cm: 150
 weight_kg: 0
 catch_rate: 50
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ghost
 - Soldier

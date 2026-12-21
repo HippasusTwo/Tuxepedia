@@ -20,9 +20,6 @@ blurb: They absorb any information they come across. Their constant chatter comm
 height_cm: 45
 weight_kg: 4
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Mental
 - Gadgets

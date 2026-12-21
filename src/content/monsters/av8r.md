@@ -25,9 +25,6 @@ blurb: If the sun is out, it can fly as far or as high as it likes.
 height_cm: 45
 weight_kg: 6
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Bird

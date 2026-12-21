@@ -21,9 +21,6 @@ blurb: It is a gel that sparked to life and begins making a body for itself of s
 height_cm: 37
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Rock

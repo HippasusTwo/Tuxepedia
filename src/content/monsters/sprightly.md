@@ -23,9 +23,6 @@ blurb: A timid plant, it pops its head aboveground to drink water and sunshine.
 height_cm: 30
 weight_kg: 9
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Universal

@@ -21,9 +21,6 @@ blurb: The SKWIB contentedly floats through the ocean, examining potential shell
 height_cm: 30
 weight_kg: 9
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Pseudopod
 - Universal

@@ -26,9 +26,6 @@ blurb: When threatened it retreats into its shell and cools down dramatically by
 height_cm: 68
 weight_kg: 27
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Flame
 - Shielded

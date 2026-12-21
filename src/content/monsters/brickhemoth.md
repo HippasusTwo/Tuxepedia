@@ -23,9 +23,6 @@ blurb: Be wary when kicking a BRICGARD's nest, because percussive force is the t
 height_cm: 180
 weight_kg: 120
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Fists
 - Rock

@@ -19,9 +19,6 @@ blurb: It is placed in its nut by its parent, who then sends it into the world.
 height_cm: 69
 weight_kg: 37
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Fists

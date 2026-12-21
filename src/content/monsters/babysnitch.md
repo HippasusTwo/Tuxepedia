@@ -26,9 +26,6 @@ blurb: 'The fuming BABYSNITCH will throw itself into the attack, usually with li
 height_cm: 35
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 sexes:
   - Male
   - Female

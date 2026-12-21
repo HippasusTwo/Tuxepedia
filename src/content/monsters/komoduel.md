@@ -23,9 +23,6 @@ blurb: Many a wrongdoer has fled town after seeing just the silhouette of an app
 height_cm: 165
 weight_kg: 75
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bomber
 - Soldier

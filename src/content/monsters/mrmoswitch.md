@@ -29,9 +29,6 @@ blurb: These cheeky robots are used for their fine motor skills, but they love p
 height_cm: 56
 weight_kg: 4
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Machine
 - Light

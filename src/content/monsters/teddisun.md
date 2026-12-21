@@ -23,9 +23,6 @@ blurb: TEDDISUN worships the sun - they're always seen carrying their sun toy.
 height_cm: 110
 weight_kg: 60
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Light
 - Flame

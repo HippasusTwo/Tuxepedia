@@ -22,9 +22,6 @@ blurb: A DANKUSH can stop itself from burning by holding its breath, causing plu
 height_cm: 40
 weight_kg: 0.5
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Flame

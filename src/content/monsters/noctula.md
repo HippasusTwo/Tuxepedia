@@ -20,9 +20,6 @@ blurb: It eats fruit and PIPIS eat bugs, so despite living in close proximity th
 height_cm: 50
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Darkness
 - Food

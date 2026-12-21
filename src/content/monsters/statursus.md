@@ -22,9 +22,6 @@ blurb: STATURSUS has learned to channel its emotions into a single pure flame. T
 height_cm: 190
 weight_kg: 160
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Mental

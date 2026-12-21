@@ -19,9 +19,6 @@ blurb: It is as intelligent and aware as a three-year old child. It tastes delic
 height_cm: 80
 weight_kg: 15
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Food
 - Love

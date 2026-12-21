@@ -24,9 +24,6 @@ blurb: GUPPHIRE's scales sparkle, making it a stunning sight to behold. Fishers 
 height_cm: 80
 weight_kg: 7
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Light

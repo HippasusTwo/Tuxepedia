@@ -20,9 +20,6 @@ blurb: When a FURNURSUS is born without the fire inside, it is abandoned in the 
 height_cm: 115
 weight_kg: 45
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Fists
 - Fury

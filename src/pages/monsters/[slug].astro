@@ -212,7 +212,6 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Height/Length (centimetres)', d.height_cm],
     ['Weight (kilograms)', d.weight_kg],
     ['Catch Rate', d.catch_rate],
-    ['Catch Resistance', d.catch_resistance ? `${d.catch_resistance.lower}–${d.catch_resistance.upper}` : ''],
     [{ title: 'Terrain(s)', href: url('/terrains/') }, d.terrains.join(', ')],
     [{ title: 'Sex(es)', href: url('/pages/sex/') }, d.sexes.join(', ')],
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],

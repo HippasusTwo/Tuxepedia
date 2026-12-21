@@ -24,9 +24,6 @@ blurb: It is said that only one in a thousand can rule over the CLAYMORIOR as a 
 height_cm: 150
 weight_kg: 112
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Soldier
 - Sharp

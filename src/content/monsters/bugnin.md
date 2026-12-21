@@ -26,9 +26,6 @@ blurb: Its sword is actually an antenna grown and snapped off for that purpose.
 height_cm: 150
 weight_kg: 52
 catch_rate: 35
-catch_resistance:
-  lower: 0.8
-  upper: 1.05
 tags:
 - Fists
 - Bug

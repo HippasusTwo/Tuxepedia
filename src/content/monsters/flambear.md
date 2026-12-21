@@ -23,9 +23,6 @@ blurb: It can be tracked from the trail of boiled berry bushes and roasted trout
 height_cm: 250
 weight_kg: 500
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Mental
 - Flame

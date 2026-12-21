@@ -20,9 +20,6 @@ blurb: These tuxemon are large and tough from the many years spent as a MERLICUN
 height_cm: 183
 weight_kg: 30
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bug
 - Flame

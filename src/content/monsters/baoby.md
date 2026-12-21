@@ -19,9 +19,6 @@ blurb: They travel from river to river in search of water to drink and store. Th
 height_cm: 54
 weight_kg: 23
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Water

@@ -21,9 +21,6 @@ blurb: When MEDIPUP sniff out sickness, they bounce over and nuzzle the affected
 height_cm: 30
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Healing
 - Universal

@@ -23,9 +23,6 @@ blurb: GOLNAGI's scales glow, making it almost invisible in the water during daw
 height_cm: 130
 weight_kg: 16
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Light

@@ -22,9 +22,6 @@ blurb: GALASCES can distort its shape to engulf prey its own size.
 height_cm: 60
 weight_kg: 30
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Celestial
 - Water

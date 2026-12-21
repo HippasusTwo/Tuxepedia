@@ -21,9 +21,6 @@ blurb: Some say CACKLEEN is a possessed child, others that is the lost spirit of
 height_cm: 91
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ghost
 - Shapeshifter

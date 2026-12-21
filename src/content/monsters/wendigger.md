@@ -24,9 +24,6 @@ blurb: It is said corpses given an improper burial can grow into WENDIGGER.
 height_cm: 210
 weight_kg: 75
 catch_rate: 35
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Ground

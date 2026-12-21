@@ -20,9 +20,6 @@ blurb: It does not fly, but its feet never touch the ground. The king of paradox
 height_cm: 160
 weight_kg: 130
 catch_rate: 5
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Celestial
 - Healing

@@ -23,9 +23,6 @@ blurb: It is designed for all those times you need something to be bitten by a r
 height_cm: 100
 weight_kg: 50
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Bite

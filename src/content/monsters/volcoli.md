@@ -19,9 +19,6 @@ blurb: It is the spirit of a forest. Its hair changes with the seasons.
 height_cm: 53
 weight_kg: 18
 catch_rate: 5
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Ghost

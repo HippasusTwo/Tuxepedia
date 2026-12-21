@@ -23,9 +23,6 @@ blurb: With its long blue cape, BOXALI can glide above the ground - allowing it 
 height_cm: 180
 weight_kg: 90
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Fists
 - Claws

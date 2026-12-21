@@ -24,9 +24,6 @@ blurb: BANVENGEANCE seeks to make its own night by growing new trees from runnin
 height_cm: 800
 weight_kg: 354
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Ghost

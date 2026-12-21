@@ -25,9 +25,6 @@ blurb: It lights the deep waters with its tail, marking a safe shelter for fish.
 height_cm: 80
 weight_kg: 15
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Light
 - Tail

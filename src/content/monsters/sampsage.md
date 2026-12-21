@@ -21,9 +21,6 @@ blurb: A scientist took a drug that made him clever by day and violent by night.
 height_cm: 180
 weight_kg: 122
 catch_rate: 100
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Mental
 - Shapeshifter

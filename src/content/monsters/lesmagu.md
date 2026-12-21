@@ -23,9 +23,6 @@ blurb: It oozes along the sea floor, looking for hard nooks and crannies to hide
 height_cm: 42
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Pseudopod
 - Water

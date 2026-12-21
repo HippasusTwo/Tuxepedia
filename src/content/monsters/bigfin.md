@@ -23,9 +23,6 @@ blurb: A whole ecosystem exists on its back, so it tries not to go underwater.
 height_cm: 1200
 weight_kg: 50000
 catch_rate: 70
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Water
 - Megafauna

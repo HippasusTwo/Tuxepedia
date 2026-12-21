@@ -19,9 +19,6 @@ blurb: It is a GRINTROCK or GRINFLARE that has experienced erosion.
 height_cm: 70
 weight_kg: 375
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Rock
 - Ground

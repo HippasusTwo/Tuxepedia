@@ -23,9 +23,6 @@ blurb: It skims the surface of the water, evading detection until a powerful lea
 height_cm: 28
 weight_kg: 1.5
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bird
 - Water

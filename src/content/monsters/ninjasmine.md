@@ -22,9 +22,6 @@ blurb: NINJASMINE poisons his opponents quickly using his two poison swords.
 height_cm: 160
 weight_kg: 60
 catch_rate: 35
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Love
 - Plant

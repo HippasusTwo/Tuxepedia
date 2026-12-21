@@ -22,9 +22,6 @@ blurb: It is said that it enters others' dreams to search for its lost love.
 height_cm: 100
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Mental
 - Summoner

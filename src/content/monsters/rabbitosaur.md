@@ -21,9 +21,6 @@ blurb: Its tunnels are extensive and wide, the site of tremendous wars between b
 height_cm: 120
 weight_kg: 80
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Soldier
 - Fists

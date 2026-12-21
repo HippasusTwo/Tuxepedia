@@ -18,9 +18,6 @@ blurb: It is a ghost that inhabits a dead CAIRFREY.
 height_cm: 69
 weight_kg: 0
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Mental
 - Megafauna

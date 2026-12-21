@@ -23,9 +23,6 @@ blurb: It takes the armor of a fallen warrior and repurposes it for a shell.
 height_cm: 102
 weight_kg: 18
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Shapeshifter
 - Bite

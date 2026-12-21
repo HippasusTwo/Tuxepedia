@@ -20,9 +20,6 @@ blurb: It has some properties of a reptile and some of a bird.
 height_cm: 92
 weight_kg: 17
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Rock
 - Bird

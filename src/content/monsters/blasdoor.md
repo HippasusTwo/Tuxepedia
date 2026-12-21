@@ -21,9 +21,6 @@ blurb: BLASDOOR shield those they care about behind their impenetrable bulk, but
 height_cm: 204
 weight_kg: 204
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bite
 - Ghost

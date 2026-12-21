@@ -23,9 +23,6 @@ blurb: LUNIGHT is the guardian of the night, and can control the moon and its ph
 height_cm: 55
 weight_kg: 17
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Darkness
 - Celestial

@@ -24,9 +24,6 @@ blurb: It flies farther with one wing by rotating than with two, but sacrifices 
 height_cm: 30
 weight_kg: 4
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Food
 - Plant

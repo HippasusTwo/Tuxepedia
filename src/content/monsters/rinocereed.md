@@ -22,9 +22,6 @@ blurb: It is voraciously hungry because it grows so quickly - and it does not li
 height_cm: 92
 weight_kg: 402
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Megafauna

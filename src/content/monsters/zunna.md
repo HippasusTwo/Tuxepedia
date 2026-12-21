@@ -19,9 +19,6 @@ blurb: Cheerful ZUNNA sucks up all the food it can find into its stomach.
 height_cm: 90
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Food
 - Universal

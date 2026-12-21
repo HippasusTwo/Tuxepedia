@@ -20,9 +20,6 @@ blurb: It is short tempered and when enraged, the flames on its back burn hotter
 height_cm: 600
 weight_kg: 120
 catch_rate: 35
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Flame
 - Toxic

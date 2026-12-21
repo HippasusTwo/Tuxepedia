@@ -28,9 +28,6 @@ blurb: MYRMISON queens will emerge on humid days to try to establish new colonie
 height_cm: 120
 weight_kg: 50
 catch_rate: 35
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bug
 - Bite

@@ -20,9 +20,6 @@ blurb: VIGUEUR compete to see who can lift the heaviest rocks. When they lift on
 height_cm: 38
 weight_kg: 4
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bite
 - Plant

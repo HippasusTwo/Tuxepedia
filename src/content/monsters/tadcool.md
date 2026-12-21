@@ -20,9 +20,6 @@ blurb: It croaks to warn people when they are walking near thin ice.
 height_cm: 25
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ice
 - Sound

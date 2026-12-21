@@ -22,9 +22,6 @@ blurb: With its immense size and powerful venomous jaws, LEVIADILE is a dominant
 height_cm: 680
 weight_kg: 2500
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ice
 - Water

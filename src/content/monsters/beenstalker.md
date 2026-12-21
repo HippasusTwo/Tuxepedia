@@ -22,9 +22,6 @@ blurb: What BEENSTALKER lacks in sense and grace, it makes up for in sheer enthu
 height_cm: 98
 weight_kg: 41
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Ground

@@ -22,9 +22,6 @@ blurb: Upon their birth, a TAUPYPUS' eyes are burst by its mother. That way, the
 height_cm: 60
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Water
 - Universal

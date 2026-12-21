@@ -21,9 +21,6 @@ blurb: TROJERROR is a tuxemon that disguises itself as legitimate code or softwa
 height_cm: 30
 weight_kg: 0
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Shapeshifter

@@ -19,9 +19,6 @@ blurb: It remembers everything it has ever seen, but not the order that it has s
 height_cm: 135
 weight_kg: 4
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Gaze
 - Mental

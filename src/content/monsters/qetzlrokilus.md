@@ -26,9 +26,6 @@ blurb: This Tuxemon would dive into groups of other dinosaur Tuxemon and burn th
 height_cm: 183
 weight_kg: 41
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Rock
 - Flame

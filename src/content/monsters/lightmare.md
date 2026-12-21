@@ -22,9 +22,6 @@ blurb: It lurks in the depths of the ocean, luring any unsuspecting prey using i
 height_cm: 300
 weight_kg: 200
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Water
 - Light

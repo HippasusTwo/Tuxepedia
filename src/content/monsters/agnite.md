@@ -26,9 +26,6 @@ blurb: It is playful, but must be taught early on to keep its fire in check.
 height_cm: 80
 weight_kg: 24
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Flame
 - Bite

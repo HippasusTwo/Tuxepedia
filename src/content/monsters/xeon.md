@@ -17,9 +17,6 @@ blurb: A hostile robot.
 height_cm: 170
 weight_kg: 100
 catch_rate: 0
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 fusion_first: Xe
 fusion_second: 'on'
 sources:

@@ -22,9 +22,6 @@ blurb: It swallows its victims whole, forcing them into a deep sleep for a few h
 height_cm: 200
 weight_kg: 15
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Mental
 - Megafauna

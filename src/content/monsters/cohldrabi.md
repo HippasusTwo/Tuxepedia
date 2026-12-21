@@ -27,9 +27,6 @@ blurb: It is born underground in cold, snowy areas, and learns how to fly within
 height_cm: 30
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Ice

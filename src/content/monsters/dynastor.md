@@ -28,9 +28,6 @@ blurb: DYNASTOR is a massive insectoid tuxemon with a deep, armored exoskeleton 
 height_cm: 178
 weight_kg: 78
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Fists
 - Bug

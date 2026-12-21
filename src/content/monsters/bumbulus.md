@@ -18,9 +18,6 @@ blurb: BUMBULUS is a flying being that produces a cloud of smoke to disguise its
 height_cm: 78
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Water
 - Weather

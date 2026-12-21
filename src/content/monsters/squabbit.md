@@ -21,9 +21,6 @@ blurb: To prove themselves, they will fight tooth and nail over even the smalles
 height_cm: 60
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Soldier
 - Fists

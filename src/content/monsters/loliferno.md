@@ -21,9 +21,6 @@ blurb: It is said that the LOLIFERNO's fire could not be extinguished. Yet, desp
 height_cm: 60
 weight_kg: 0
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Light

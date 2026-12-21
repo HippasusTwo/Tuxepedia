@@ -21,9 +21,6 @@ blurb: It can speak the human tongue, but only to say cryptic riddles.
 height_cm: 210
 weight_kg: 255
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Ground
 - Claws

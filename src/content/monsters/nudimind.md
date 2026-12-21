@@ -23,9 +23,6 @@ blurb: It dreams of oceans under other skies.
 height_cm: 98
 weight_kg: 34
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Mental
 - Toxic

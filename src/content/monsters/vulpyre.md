@@ -22,9 +22,6 @@ blurb: How it evolves and lives is very mysterious, but it is sometimes spotted 
 height_cm: 100
 weight_kg: 50
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Flame
 - Calamity

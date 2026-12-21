@@ -25,9 +25,6 @@ blurb: It rejects fire as 'basic', and produces only the fire of the mind.
 height_cm: 180
 weight_kg: 110
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 sexes:
   - Male
   - Female

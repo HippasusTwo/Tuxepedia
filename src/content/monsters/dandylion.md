@@ -19,9 +19,6 @@ blurb: It gives birth to one litter in its life. Then it wanders the world tryin
 height_cm: 138
 weight_kg: 45
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Bite

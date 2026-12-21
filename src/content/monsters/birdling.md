@@ -23,9 +23,6 @@ blurb: The ignorant believe that it carries its own egg upon its back. It is the
 height_cm: 40
 weight_kg: 8
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bird
 - Universal

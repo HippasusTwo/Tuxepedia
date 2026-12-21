@@ -23,9 +23,6 @@ blurb: The gems on its back are the type found when it was born. There are exten
 height_cm: 160
 weight_kg: 150
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Rock
 - Love

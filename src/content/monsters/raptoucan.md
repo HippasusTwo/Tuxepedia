@@ -21,9 +21,6 @@ blurb: It is formidable and aggressive, but only eats fruit.
 height_cm: 160
 weight_kg: 18
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bird
 - Bite

@@ -19,9 +19,6 @@ blurb: The two heads of SNOKARI each hold great wisdom, but they never agree.
 height_cm: 145
 weight_kg: 45
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Toxic
 - Bite

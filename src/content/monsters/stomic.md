@@ -19,9 +19,6 @@ blurb: STOMIC is radioactive, but radiation resistant bacteria like GLOMON still
 height_cm: 30
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Steel
 - Toxic

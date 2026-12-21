@@ -24,9 +24,6 @@ blurb: The crystal on its chest is mistaken for a diamond by poachers. It melts 
 height_cm: 150
 weight_kg: 12
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Gemstone
 - Ice

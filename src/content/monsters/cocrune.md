@@ -23,9 +23,6 @@ blurb: Whichever way it turns, the blood-red eye faces you.
 height_cm: 33
 weight_kg: 20
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Rock
 - Shielded

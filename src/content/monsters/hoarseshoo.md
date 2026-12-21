@@ -20,9 +20,6 @@ blurb: It is what is left when an EQUILL's shadow eats its body.
 height_cm: 300
 weight_kg: 1300
 catch_rate: 35
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Megafauna
 - Darkness

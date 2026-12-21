@@ -20,9 +20,6 @@ blurb: It punctures fruit to place new DUGGOT in them by night. By day it preten
 height_cm: 100
 weight_kg: 25
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Plant
 - Toxic

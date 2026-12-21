@@ -24,9 +24,6 @@ blurb: An ELOFLY on its own is patient and wise, but when it flocks in great num
 height_cm: 75
 weight_kg: 3
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Bird
 - Universal

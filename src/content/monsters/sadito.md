@@ -23,9 +23,6 @@ blurb: When a person is feeling too sad, SADITO will carry that burden for them.
 height_cm: 90
 weight_kg: 55
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Mental
 - Machine

@@ -21,9 +21,6 @@ blurb: FURNURSUS are friendly, and often forget that their bodies are too hot fo
 height_cm: 110
 weight_kg: 47
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Universal

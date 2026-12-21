@@ -25,9 +25,6 @@ blurb: It prefers four legs, but can stand on two to open doors, push over trees
 height_cm: 320
 weight_kg: 230
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Flame
 - Bite

@@ -26,9 +26,6 @@ blurb: It is called a 'false dragon', because it appears to be a dragon, but act
 height_cm: 600
 weight_kg: 2000
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Flame
 - Bite

@@ -22,9 +22,6 @@ blurb: CARCHAROCK's ancient instincts are at odds with the modern world, where t
 height_cm: 120
 weight_kg: 45
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Bite
 - Amphibian

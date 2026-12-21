@@ -19,9 +19,6 @@ blurb: When one is in danger, all FOOFLE hear its cries, wherever they are.
 height_cm: 53
 weight_kg: 8
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Love
 - Sound

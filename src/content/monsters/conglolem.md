@@ -18,9 +18,6 @@ blurb: The gel has long ago dried out, but CONGLOLEM continues.
 height_cm: 245
 weight_kg: 197
 catch_rate: 35
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Plant
 - Rock

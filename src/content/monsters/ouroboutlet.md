@@ -22,9 +22,6 @@ blurb: The circuit focuses energy, creating a new type of electricity called gri
 height_cm: 62
 weight_kg: 4
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Electricity
 - Machine

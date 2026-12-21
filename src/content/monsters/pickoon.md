@@ -27,9 +27,6 @@ blurb: It enjoys picking things up and stuffing them discreetly into its scarf.
 height_cm: 40
 weight_kg: 8
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 sexes:
   - Male
   - Female

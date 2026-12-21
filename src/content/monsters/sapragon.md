@@ -21,9 +21,6 @@ blurb: In olden times, each element had a mighty dragon - but those creatures ha
 height_cm: 122
 weight_kg: 115
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Bite

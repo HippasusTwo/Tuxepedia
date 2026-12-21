@@ -19,9 +19,6 @@ blurb: It nibbles on RINOCEREED, clearing away dead skin, moss and weeds.
 height_cm: 150
 weight_kg: 180
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Ground
 - Megafauna

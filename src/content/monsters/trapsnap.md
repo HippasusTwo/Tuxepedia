@@ -23,9 +23,6 @@ blurb: Its head is the only part of its body that doesn't grow as it ages.
 height_cm: 120
 weight_kg: 60
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Plant
 - Sharp

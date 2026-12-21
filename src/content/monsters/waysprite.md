@@ -20,9 +20,6 @@ blurb: WAYSPRITE are said to form when a person faces a difficult decision.
 height_cm: 15
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Ice
 - Leadership

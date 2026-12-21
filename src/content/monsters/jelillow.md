@@ -19,9 +19,6 @@ blurb: When a person rests their head on JELILLOW, its jelly-like skin causes th
 height_cm: 66
 weight_kg: 10
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Mental
 - Universal

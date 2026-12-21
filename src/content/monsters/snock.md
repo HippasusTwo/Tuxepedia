@@ -21,9 +21,6 @@ blurb: The snake-like creature hides under the safety of its sock cover. If star
 height_cm: 30
 weight_kg: 1
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Darkness
 - Pseudopod

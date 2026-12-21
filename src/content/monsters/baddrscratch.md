@@ -26,9 +26,6 @@ blurb: The furious BADDRSCRATCH is a fearsome hunter, and it will not stop in it
 height_cm: 140
 weight_kg: 65
 catch_rate: 70
-catch_resistance:
-  lower: 0.95
-  upper: 1.05
 tags:
 - Bite
 - Claws

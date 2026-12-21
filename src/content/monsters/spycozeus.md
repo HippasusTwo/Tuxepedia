@@ -20,9 +20,6 @@ blurb: The whispered communications of the forest are given physical form in SPY
 height_cm: 60
 weight_kg: 18
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Mental

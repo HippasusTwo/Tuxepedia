@@ -20,9 +20,6 @@ blurb: It stores its memories in its rocky shell. If some fall off, it is forget
 height_cm: 87
 weight_kg: 35
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Rock

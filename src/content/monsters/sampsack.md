@@ -21,9 +21,6 @@ blurb: A scientist wanted to separate his personalities, but he split his body.
 height_cm: 225
 weight_kg: 235
 catch_rate: 100
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Fists
 - Fury

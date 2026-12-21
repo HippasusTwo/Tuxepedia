@@ -22,9 +22,6 @@ blurb: When threatened, it huddles together with other FLUORESFIN to create a la
 height_cm: 80
 weight_kg: 11
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Water
 - Light

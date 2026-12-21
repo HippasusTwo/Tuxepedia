@@ -19,9 +19,6 @@ blurb: It is said that it had to invent itself because an evolution was not desi
 height_cm: 200
 weight_kg: 220
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Machine
 - Gadgets

@@ -26,9 +26,6 @@ blurb: Early philosophers used VIVITRON as evidence that natural forces can be t
 height_cm: 92
 weight_kg: 12
 catch_rate: 70
-catch_resistance:
-  lower: 0.85
-  upper: 1.1
 tags:
 - Shapeshifter
 - Bite

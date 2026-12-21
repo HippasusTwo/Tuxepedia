@@ -23,9 +23,6 @@ blurb: IMBRICKCILE shelter inside a single brick, emerging only to lift it to bu
 height_cm: 35
 weight_kg: 2
 catch_rate: 100
-catch_resistance:
-  lower: 0.95
-  upper: 1.25
 tags:
 - Fists
 - Rock

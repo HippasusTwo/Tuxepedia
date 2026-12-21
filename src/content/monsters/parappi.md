@@ -22,9 +22,6 @@ blurb: When cut PARAPPI oozes syrup that seals and hardens over its enemies, tur
 height_cm: 120
 weight_kg: 20
 catch_rate: 35
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Plant
 - Food

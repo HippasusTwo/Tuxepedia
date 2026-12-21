@@ -23,9 +23,6 @@ blurb: It keeps count of every ant it has eaten, and celebrates significant numb
 height_cm: 185
 weight_kg: 45
 catch_rate: 70
-catch_resistance:
-  lower: 0.9
-  upper: 1.15
 tags:
 - Ground
 - Food
