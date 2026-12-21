@@ -25,6 +25,9 @@ blurb: Is it a new species, or just the pet of an inventor?
 height_cm: 55
 weight_kg: 6
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bird
 - Machine

@@ -23,6 +23,9 @@ blurb: It is said an ancient civilization once used WEEDLANTIS as advisors, but 
 height_cm: 185
 weight_kg: 120
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Water

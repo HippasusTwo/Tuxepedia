@@ -19,6 +19,9 @@ blurb: Competitions to grow the largest GOURDA have resulted in some reaching on
 height_cm: 40
 weight_kg: 28
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Food

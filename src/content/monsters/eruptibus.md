@@ -29,6 +29,9 @@ blurb: Smiths work with it, heating up metals in its caldera.
 height_cm: 600
 weight_kg: 12000
 catch_rate: 70
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Flame
 - Bite

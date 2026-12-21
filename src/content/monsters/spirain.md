@@ -27,6 +27,9 @@ blurb: If a SEIREIN's inner fire dims, its water spirit nature turns it into SPI
 height_cm: 100
 weight_kg: 0
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Water
 - Darkness

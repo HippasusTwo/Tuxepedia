@@ -23,6 +23,9 @@ blurb: Tend to stay away from shore and known to be aggressive to people. Stinge
 height_cm: 133
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Electricity
 - Toxic

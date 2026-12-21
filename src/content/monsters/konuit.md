@@ -19,6 +19,9 @@ blurb: In some places KONUIT is called 'drop bear' and believed to fall on unsus
 height_cm: 65
 weight_kg: 14
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Universal

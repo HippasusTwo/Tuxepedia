@@ -22,6 +22,9 @@ blurb: HOUNDICE loves sledding, but it can also sniff out lost hikers under snow
 height_cm: 63
 weight_kg: 16
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ice
 - Bite

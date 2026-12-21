@@ -21,6 +21,9 @@ blurb: It is the intermediary between forest and volcano, between sun and earth.
 height_cm: 136
 weight_kg: 44
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Flame

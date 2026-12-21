@@ -23,6 +23,9 @@ blurb: When born it is placed in an anthill and left to eat its way out.
 height_cm: 40
 weight_kg: 18
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Ground
 - Food

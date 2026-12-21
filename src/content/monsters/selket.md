@@ -20,6 +20,9 @@ blurb: Lying in wait beneath the sand, they can feel their prey through the vibr
 height_cm: 17
 weight_kg: 10
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Toxic

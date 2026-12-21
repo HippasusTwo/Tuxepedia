@@ -20,6 +20,9 @@ blurb: It was born the first time a star fell into a black hole.
 height_cm: 200
 weight_kg: 0
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Celestial
 - Healing

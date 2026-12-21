@@ -20,6 +20,9 @@ blurb: No labyrinth can contain ZIGGURAT. It decorates its nests with carvings o
 height_cm: 30
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Toxic

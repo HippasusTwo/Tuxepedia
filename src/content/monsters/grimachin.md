@@ -19,6 +19,9 @@ blurb: It was made by a toy company to be a pet, but was too dangerous.
 height_cm: 45
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Machine
 - Gadgets

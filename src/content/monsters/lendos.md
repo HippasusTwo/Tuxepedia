@@ -19,6 +19,9 @@ blurb: When two UNEYE become tangled, they form a single unified LENDOS.
 height_cm: 97
 weight_kg: 7
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Gaze
 - Darkness

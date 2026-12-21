@@ -22,6 +22,9 @@ blurb: The egg in its pouch does not hatch. Instead, it secretes a delicious dri
 height_cm: 98
 weight_kg: 38
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Food
 - Healing

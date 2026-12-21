@@ -26,6 +26,9 @@ blurb: TORNICANE harnesses the power of both tornado and hurricane. It is a livi
 height_cm: 300
 weight_kg: 0
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Water
 - Darkness

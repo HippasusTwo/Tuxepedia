@@ -21,6 +21,9 @@ blurb: Long thought to be legless, its leaves are actually vestigial limbs.
 height_cm: 123
 weight_kg: 52
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bite
 - Plant

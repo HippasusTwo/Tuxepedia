@@ -19,6 +19,9 @@ blurb: By the time a POTTURMEIST has reached its maturity, its protective urn ha
 height_cm: 45
 weight_kg: 6
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Shielded

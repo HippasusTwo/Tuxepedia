@@ -26,6 +26,9 @@ blurb: This Tuxemon would enjoy diving into the ground and leaving marks. Someti
 height_cm: 95
 weight_kg: 10
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Rock
 - Flame

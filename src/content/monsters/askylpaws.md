@@ -23,6 +23,9 @@ blurb: It is an omen of disaster, often appearing in times of great trouble. Thi
 height_cm: 200
 weight_kg: 80
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Healing
 - Bite

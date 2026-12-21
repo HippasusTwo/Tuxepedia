@@ -26,6 +26,9 @@ blurb: Cold weather concentrates the power and vitality of LETTICE.
 height_cm: 60
 weight_kg: 8
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Ice

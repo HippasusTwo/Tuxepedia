@@ -24,6 +24,9 @@ blurb: Bone armor protects GRYFIX from all but the most powerful of attacks.
 height_cm: 180
 weight_kg: 31
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Sharp

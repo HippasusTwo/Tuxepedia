@@ -23,6 +23,9 @@ blurb: One rarely expects to see green waltzing around in a snowstorm.
 height_cm: 100
 weight_kg: 18
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Ice

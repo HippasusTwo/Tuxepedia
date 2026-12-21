@@ -25,6 +25,9 @@ blurb: METOXIC sometimes acts as a flag for PAWSAND castles, spewing poisonous f
 height_cm: 100
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Toxic
 - Weather

@@ -23,6 +23,9 @@ blurb: When an egg does not want to hatch and begin its next life stage, it beco
 height_cm: 20
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Bird
 - Universal

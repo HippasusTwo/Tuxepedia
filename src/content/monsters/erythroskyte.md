@@ -25,6 +25,9 @@ blurb: It has a friendly demeanor, but its giant syringe tail nonetheless scares
 height_cm: 200
 weight_kg: 70
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Healing
 - Gadgets

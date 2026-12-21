@@ -23,6 +23,9 @@ blurb: Its feathery antennas snap off if it is attacked, confusing the predator.
 height_cm: 36
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Toxic
 - Universal

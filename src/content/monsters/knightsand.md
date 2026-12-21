@@ -23,6 +23,9 @@ blurb: KNIGHTSAND patrols around sand castles inhabits by PAWSAND, but is terrib
 height_cm: 180
 weight_kg: 140
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Water

@@ -24,6 +24,9 @@ blurb: ROSARIN's love is incredible, he's only asking some affection.
 height_cm: 48
 weight_kg: 14
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 sexes:
   - Male
   - Female

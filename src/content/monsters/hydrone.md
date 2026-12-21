@@ -21,6 +21,9 @@ blurb: It utilizes an experimental technology that creates power from water.
 height_cm: 155
 weight_kg: 200
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Machine
 - Water

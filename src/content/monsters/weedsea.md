@@ -23,6 +23,9 @@ blurb: Once a year, it is pollinated beneath the waves by aquatic tuxemon like S
 height_cm: 100
 weight_kg: 10
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Water

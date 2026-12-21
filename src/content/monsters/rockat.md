@@ -22,6 +22,9 @@ blurb: Despite its considerable weight, its footfalls are silent.
 height_cm: 120
 weight_kg: 60
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Rock
 - Love

@@ -21,6 +21,9 @@ blurb: The MYSTIKAPI's saliva augments psychic powers. It licks its eyes and ear
 height_cm: 160
 weight_kg: 250
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Mental
 - Light

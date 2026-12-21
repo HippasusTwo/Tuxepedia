@@ -24,6 +24,9 @@ blurb: Its song is remarkable, but few dare keep an explosive songbird.
 height_cm: 45
 weight_kg: 5
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Bird

@@ -19,6 +19,9 @@ blurb: Any spark from a stone KNINDLING happily tenders into a fire.
 height_cm: 50
 weight_kg: 22
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Flame
 - Bite

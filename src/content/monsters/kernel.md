@@ -21,6 +21,9 @@ blurb: KERNEL is a core component of the monster system (kennel) and item system
 height_cm: 30
 weight_kg: 0
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Gadgets
 - Machine

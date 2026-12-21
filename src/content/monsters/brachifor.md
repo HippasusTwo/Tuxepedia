@@ -22,6 +22,9 @@ blurb: BRACHIFOR can go without eating if it stays perfectly still.
 height_cm: 2000
 weight_kg: 40000
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Shielded

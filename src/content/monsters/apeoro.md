@@ -24,6 +24,9 @@ blurb: The kings of old used psychic powers to transfer their souls into these g
 height_cm: 197
 weight_kg: 145
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Mental
 - Gadgets

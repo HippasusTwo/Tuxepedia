@@ -21,6 +21,9 @@ blurb: The young form of Pairagrim, it is a generally happy creature. It struggl
 height_cm: 70
 weight_kg: 4
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bird
 - Speed

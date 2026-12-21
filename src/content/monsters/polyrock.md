@@ -20,6 +20,9 @@ blurb: It disguises itself as a human child to sneak into dojos and learn from m
 height_cm: 133
 weight_kg: 66
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Rock
 - Fists

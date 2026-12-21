@@ -20,6 +20,9 @@ blurb: It appears to be a farm animal, but it was mistreated by its owner.
 height_cm: 130
 weight_kg: 130
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Megafauna
 - Universal

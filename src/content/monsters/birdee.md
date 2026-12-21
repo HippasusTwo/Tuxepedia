@@ -25,6 +25,9 @@ blurb: It is omnivorous, but whether it prefers meat or seed depends on its expe
 height_cm: 26
 weight_kg: 2
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Bite

@@ -18,6 +18,9 @@ blurb: The presence of a BOLT makes a NUT clamp down harder and spark more energ
 height_cm: 90
 weight_kg: 15.6
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Machine
 - Bomber

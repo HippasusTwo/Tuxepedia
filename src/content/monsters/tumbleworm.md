@@ -19,6 +19,9 @@ blurb: When they have outgrown their honeycomb eggs, they drop to the ground fac
 height_cm: 21
 weight_kg: 5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Bug
 - Universal

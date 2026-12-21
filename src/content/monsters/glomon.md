@@ -23,6 +23,9 @@ blurb: A colony of bacteria that became new life in a discarded medical glove. I
 height_cm: 150
 weight_kg: 20
 catch_rate: 50
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Fists
 - Gaze

@@ -23,6 +23,9 @@ blurb: A villainous team is plotting to use SOLIGHT to create a miniature sun in
 height_cm: 55
 weight_kg: 17
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Celestial
 - Light

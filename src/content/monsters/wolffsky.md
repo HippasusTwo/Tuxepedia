@@ -23,6 +23,9 @@ blurb: This tuxemon is very friendly. It is common to go hunting with the help o
 height_cm: 130
 weight_kg: 50
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bite
 - Ice

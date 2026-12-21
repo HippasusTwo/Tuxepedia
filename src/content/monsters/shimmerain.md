@@ -23,6 +23,9 @@ blurb: They say that when a rainbow appears over water, the SHIMMERAIN are spawn
 height_cm: 80
 weight_kg: 20
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Weather
 - Water

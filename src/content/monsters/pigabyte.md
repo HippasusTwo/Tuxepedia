@@ -19,6 +19,9 @@ blurb: Scientists found that the best computers have organic implants.
 height_cm: 155
 weight_kg: 180
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Megafauna
 - Machine

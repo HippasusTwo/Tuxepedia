@@ -20,6 +20,9 @@ blurb: It feeds on impurities, so it returns purified blood to those it sucks on
 height_cm: 47
 weight_kg: 7
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bite
 - Healing

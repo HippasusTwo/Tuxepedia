@@ -26,6 +26,9 @@ blurb: CAPER play and frolic with each other among the foam of mountain rivers, 
 height_cm: 65
 weight_kg: 36
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ice
 - Universal

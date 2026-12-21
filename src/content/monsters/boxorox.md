@@ -18,6 +18,9 @@ blurb: The dumber it gets, the harder its rocky body becomes.
 height_cm: 187
 weight_kg: 154
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Rock
 - Fists

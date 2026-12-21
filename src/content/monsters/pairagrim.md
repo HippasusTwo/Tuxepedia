@@ -19,6 +19,9 @@ blurb: One of PAIRAGRIM's heads is always searching for prey, while the other fo
 height_cm: 110
 weight_kg: 10
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bird
 - Speed

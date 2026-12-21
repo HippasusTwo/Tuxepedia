@@ -27,6 +27,9 @@ blurb: It is trained for use in war and it knows no other life.
 height_cm: 137
 weight_kg: 502
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Rock

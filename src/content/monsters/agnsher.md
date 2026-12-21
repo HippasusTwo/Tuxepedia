@@ -17,6 +17,9 @@ blurb: A fusion of two tuxemon.
 height_cm: 60
 weight_kg: 5
 catch_rate: 0
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 fusion_first: Agn
 fusion_second: sher
 sources:

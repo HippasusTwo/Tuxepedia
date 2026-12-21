@@ -19,6 +19,9 @@ blurb: GASTRONIUM can eat almost anything but prefers heavy, radioactive materia
 height_cm: 100
 weight_kg: 40
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Steel
 - Toxic

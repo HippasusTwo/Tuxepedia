@@ -21,6 +21,9 @@ blurb: It can summon a halberd whenever it needs.
 height_cm: 182
 weight_kg: 137
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Soldier
 - Sharp

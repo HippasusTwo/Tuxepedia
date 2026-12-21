@@ -19,6 +19,9 @@ blurb: When SQUABBITS were taken as fashionable pets, they adapted to domestic l
 height_cm: 60
 weight_kg: 8
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ground
 - Love

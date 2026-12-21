@@ -19,6 +19,9 @@ blurb: When a SHYBULB has restored a garden to glory, it morphs and proudly take
 height_cm: 42
 weight_kg: 4
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Mental

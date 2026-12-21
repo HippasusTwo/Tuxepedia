@@ -20,6 +20,9 @@ blurb: Tumblequill rolls along the highways, gathering up useful items for its n
 height_cm: 27
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Sharp

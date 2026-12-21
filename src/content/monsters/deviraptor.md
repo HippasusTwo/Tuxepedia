@@ -25,6 +25,9 @@ blurb: The single pair of feathers on its head are fakes, hinting at its devilis
 height_cm: 183
 weight_kg: 295
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Rock

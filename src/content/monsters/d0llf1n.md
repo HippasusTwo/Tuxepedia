@@ -14,6 +14,9 @@ stages:
 height_cm: 250
 weight_kg: 25
 catch_rate: 0
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 sources:
 - Mircea Kitsune
 source_explanation: Based on Dollfin. Adapted by Mircea Kitsune.

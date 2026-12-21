@@ -23,6 +23,9 @@ blurb: When the winter comes, IMBRICKCILE builds a defensive cocoon of bricks to
 height_cm: 50
 weight_kg: 35
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Fists
 - Rock

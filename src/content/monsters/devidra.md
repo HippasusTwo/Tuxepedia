@@ -24,6 +24,9 @@ blurb: Look closely, for ultra fine fur gives away it is devilishly pretending t
 height_cm: 152
 weight_kg: 113
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Rock

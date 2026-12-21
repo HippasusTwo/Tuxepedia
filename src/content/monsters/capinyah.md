@@ -19,6 +19,9 @@ blurb: Only after intense training in the jungles, lifting logs and river boulde
 height_cm: 160
 weight_kg: 55
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Fists
 - Rock

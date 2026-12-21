@@ -19,6 +19,9 @@ blurb: By night, SAURCHIN emerge from the coral reefs to hunt bigger prey on lan
 height_cm: 800
 weight_kg: 3000
 catch_rate: 70.0
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Sharp
 - Toxic

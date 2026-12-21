@@ -24,6 +24,9 @@ blurb: They thump their enemies with their fists, and thump the ground to give w
 height_cm: 65
 weight_kg: 23
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Flame
 - Ground

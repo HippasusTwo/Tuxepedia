@@ -22,6 +22,9 @@ blurb: Neglected brooms may be stolen by BRUMI.
 height_cm: 123
 weight_kg: 40
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Shapeshifter

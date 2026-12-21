@@ -21,6 +21,9 @@ blurb: PAWSAND inhabits sand castles and sand temples made by BISHOSAND and ROOK
 height_cm: 90
 weight_kg: 20
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Fists
 - Ground

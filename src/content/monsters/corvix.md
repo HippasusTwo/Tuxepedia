@@ -26,6 +26,9 @@ blurb: It arms its wings with bone shards from its victims.
 height_cm: 55
 weight_kg: 4
 catch_rate: 70
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Bird
 - Sharp

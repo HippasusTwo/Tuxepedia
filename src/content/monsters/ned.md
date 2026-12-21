@@ -19,6 +19,9 @@ blurb: NED has a rivalry with KONUIT, but KONUIT sleeps through most of their ar
 height_cm: 87
 weight_kg: 32
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Fists
 - Universal

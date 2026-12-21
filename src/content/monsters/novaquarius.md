@@ -20,6 +20,9 @@ blurb: A NOVAQUARIUS sting sends the unwary to the hospital, but BUBBITOISE have
 height_cm: 100
 weight_kg: 100
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Celestial
 - Water

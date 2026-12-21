@@ -21,6 +21,9 @@ blurb: Each one follows a ship from place to place, exploring the world.
 height_cm: 250
 weight_kg: 190
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Water
 - Universal

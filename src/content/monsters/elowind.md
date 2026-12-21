@@ -24,6 +24,9 @@ blurb: The lieutenants of the ELOFLY family, ELOWIND shepherd the flock and keep
 height_cm: 115
 weight_kg: 15
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Leadership

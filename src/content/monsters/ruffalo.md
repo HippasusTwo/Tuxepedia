@@ -22,6 +22,9 @@ blurb: RUFFALO possess incredible strength and can charge at high speeds, capabl
 height_cm: 180
 weight_kg: 350
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Megafauna
 - Sharp

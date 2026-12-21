@@ -22,6 +22,9 @@ blurb: ALLAGON are drawn to relics made from the metals left behind by their anc
 height_cm: 162
 weight_kg: 145
 catch_rate: 70
+catch_resistance:
+  lower: 0.8
+  upper: 1.05
 tags:
 - Steel
 - Soldier

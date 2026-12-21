@@ -20,6 +20,9 @@ blurb: It has slightly better self control than its younger form, enlarging its 
 height_cm: 60
 weight_kg: 5
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Plant
 - Food

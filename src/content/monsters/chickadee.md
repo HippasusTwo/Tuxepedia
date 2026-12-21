@@ -22,6 +22,9 @@ blurb: CHICKADEE gives longer repeated cries of 'dees' if the danger it senses s
 height_cm: 12
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Weak

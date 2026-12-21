@@ -25,6 +25,9 @@ blurb: Pedants who say all spiders have eight legs are strangely quiet on the ca
 height_cm: 68
 weight_kg: 7
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Toxic
 - Bug

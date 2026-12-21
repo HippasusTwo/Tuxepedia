@@ -22,6 +22,9 @@ blurb: It spends most of its time digging burrows into the ground, it remains di
 height_cm: 47
 weight_kg: 8
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Steel

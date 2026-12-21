@@ -22,6 +22,9 @@ blurb: As twilight hits, the spirits inside BANSAKEN come to life. They like to 
 height_cm: 430
 weight_kg: 267
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Ghost

@@ -19,6 +19,9 @@ blurb: In ancient times it hunted RHINCUS beneath ashen skies.
 height_cm: 80
 weight_kg: 40
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Rock
 - Bite

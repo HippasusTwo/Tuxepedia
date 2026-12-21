@@ -24,6 +24,9 @@ blurb: Its heavenly fire is something foes rarely see coming.
 height_cm: 108
 weight_kg: 88
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Mental

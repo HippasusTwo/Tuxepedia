@@ -17,6 +17,9 @@ blurb: A fusion of two tuxemon.
 height_cm: 71
 weight_kg: 10
 catch_rate: 0
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 fusion_first: Fox
 fusion_second: ko
 techniques:

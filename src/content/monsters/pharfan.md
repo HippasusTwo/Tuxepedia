@@ -19,6 +19,9 @@ blurb: At the watering hole it keeps its friends RINOCEREED and HAMPOTAMOS well 
 height_cm: 200
 weight_kg: 500
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Megafauna
 - Water

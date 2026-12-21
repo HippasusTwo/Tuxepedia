@@ -24,6 +24,9 @@ blurb: One wouldn't expect it to breathe fire, until it does.
 height_cm: 30
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Flame
 - Bird

@@ -24,6 +24,9 @@ blurb: This bear can set fire to anywhere and draw blood from anything.
 height_cm: 260
 weight_kg: 300
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Mental

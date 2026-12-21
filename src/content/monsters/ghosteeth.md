@@ -18,6 +18,9 @@ blurb: It smiles because it knows how everyone it meets is going to die.
 height_cm: 70
 weight_kg: 0
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Bite

@@ -20,6 +20,9 @@ blurb: It can stiffen or soften its skin to respond to friends and foes.
 height_cm: 216
 weight_kg: 90
 catch_rate: 35
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Claws
 - Bite

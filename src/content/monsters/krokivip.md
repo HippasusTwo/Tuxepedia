@@ -23,6 +23,9 @@ blurb: This venomous crocodilian enjoys ambushing from the water. As it grows cl
 height_cm: 120
 weight_kg: 45
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bite
 - Water

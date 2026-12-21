@@ -22,6 +22,9 @@ blurb: HOWL's foolish exterior hides deep wisdom - if only it could communicate 
 height_cm: 63
 weight_kg: 2.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Sound

@@ -21,6 +21,9 @@ blurb: When a haunted house burns to the ground, sometimes all that is left is t
 height_cm: 204
 weight_kg: 46
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bite
 - Plant

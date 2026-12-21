@@ -18,6 +18,9 @@ blurb: A mischievous fey creature that is rarely seen, it gathers by mushroom ri
 height_cm: 50
 weight_kg: 1.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Mental
 - Summoner

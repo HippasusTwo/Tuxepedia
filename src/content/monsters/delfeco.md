@@ -25,6 +25,9 @@ blurb: DELFECO's streamlined body allows for swift navigation through water, and
 height_cm: 200
 weight_kg: 150
 catch_rate: 70
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Water
 - Plant

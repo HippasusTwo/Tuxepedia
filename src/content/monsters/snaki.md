@@ -19,6 +19,9 @@ blurb: SNAKI is a snake that has learned to grow legs by examining the motion of
 height_cm: 70
 weight_kg: 15
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Toxic
 - Bite

@@ -24,11 +24,12 @@ const ms = (await allMonsters()).filter(isComplete).sort((a, b) => a.data.title.
 
   <h2>Other stats</h2>
   <div class="scroll"><table class="cards">
-    <thead><tr><th></th><th>ID</th><th>Species</th><th>Body Shape</th><th>Terrain</th><th>Blurb</th><th>Height</th><th>Weight</th><th>Catch Rate</th></tr></thead>
+    <thead><tr><th></th><th>ID</th><th>Species</th><th>Body Shape</th><th>Terrain</th><th>Blurb</th><th>Height</th><th>Weight</th><th>Catch Rate</th><th>Catch Resistance</th></tr></thead>
     <tbody>{ms.map((m) => (
       <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td><td>{m.data.txmn_id}</td><td>{m.data.species}</td>
         <td>{m.data.body_shape.join(', ')}</td><td class="small">{m.data.terrains.join(', ')}</td><td class="small">{m.data.blurb}</td>
-        <td>{m.data.height_cm}</td><td>{m.data.weight_kg}</td><td>{m.data.catch_rate}</td></tr>))}</tbody>
+        <td>{m.data.height_cm}</td><td>{m.data.weight_kg}</td><td>{m.data.catch_rate}</td>
+        <td>{m.data.catch_resistance && `${m.data.catch_resistance.lower}–${m.data.catch_resistance.upper}`}</td></tr>))}</tbody>
   </table></div>
 </Base>
 <style>

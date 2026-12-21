@@ -21,6 +21,9 @@ blurb: Those who survive getting lost in hostile, icy conditions often mention a
 height_cm: 120
 weight_kg: 30
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ice
 - Leadership

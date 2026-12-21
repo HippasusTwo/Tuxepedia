@@ -19,6 +19,9 @@ blurb: It builds hives that are perfect spheres, with the TUMBLEBEE inside just 
 height_cm: 66
 weight_kg: 23
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bug
 - Universal
