@@ -23,6 +23,9 @@ blurb: They are called Dark Bishops because their heads are reminiscent of a bis
 height_cm: 122
 weight_kg: 35
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Toxic
 - Darkness

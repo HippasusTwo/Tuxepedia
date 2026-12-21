@@ -23,6 +23,9 @@ blurb: The spring it chooses for its home always has a peculiar oniony taste.
 height_cm: 107
 weight_kg: 9
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Shapeshifter
 - Bite

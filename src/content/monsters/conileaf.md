@@ -19,6 +19,9 @@ blurb: Foods placed in its pitcher are blended and pickled. They are used to sto
 height_cm: 45
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Food

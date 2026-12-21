@@ -22,6 +22,9 @@ blurb: Its bitterness causes it to transform. It hides its ugliness in the dark.
 height_cm: 160
 weight_kg: 500
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Megafauna
 - Darkness

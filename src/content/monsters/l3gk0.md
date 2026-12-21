@@ -14,6 +14,9 @@ stages:
 height_cm: 123
 weight_kg: 25
 catch_rate: 0
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 sources:
 - Mircea Kitsune
 source_explanation: Based on Legko. Adapted by Mircea Kitsune.

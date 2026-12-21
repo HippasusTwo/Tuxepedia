@@ -21,6 +21,9 @@ blurb: FLUMMACK no longer desires to be eaten, but to eat - even other FLUMMBY a
 height_cm: 160
 weight_kg: 40
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Food
 - Soldier

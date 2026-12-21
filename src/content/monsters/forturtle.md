@@ -23,6 +23,9 @@ blurb: It heats its shell to read the future from the cracks that emerge.
 height_cm: 85
 weight_kg: 55
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Flame
 - Mental

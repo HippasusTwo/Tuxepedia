@@ -20,6 +20,9 @@ blurb: Its mane shines during the day, grows big and red at sunset, and blows aw
 height_cm: 210
 weight_kg: 170
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Bite

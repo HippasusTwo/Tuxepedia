@@ -20,6 +20,9 @@ blurb: Merlicun is a hardy insect that has evolved to be efficient at both attac
 height_cm: 28
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bug
 - Flame

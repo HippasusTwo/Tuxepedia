@@ -24,6 +24,9 @@ blurb: It has a tomb hidden somewhere in the land. If it finds it, it can sleep.
 height_cm: 210
 weight_kg: 190
 catch_rate: 70
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Ground
 - Claws

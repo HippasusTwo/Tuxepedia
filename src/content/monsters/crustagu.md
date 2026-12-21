@@ -23,6 +23,9 @@ blurb: It fires piercing, poisonous spines from its claws to frighten away those
 height_cm: 90
 weight_kg: 45
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Pseudopod
 - Claws

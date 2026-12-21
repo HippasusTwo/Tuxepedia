@@ -19,6 +19,9 @@ blurb: POTTURMEIST are spirits of the dead that take refuge in empty vessels. In
 height_cm: 48
 weight_kg: 2.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Shielded

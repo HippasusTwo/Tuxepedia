@@ -22,6 +22,9 @@ blurb: It is mistakenly believed that it is a human who died in a fire. Actually
 height_cm: 160
 weight_kg: 0
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Ghost

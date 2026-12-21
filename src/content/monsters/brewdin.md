@@ -22,6 +22,9 @@ blurb: Born in neglected, once prized, pottery and similar treasures. Rumored to
 height_cm: 22
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ghost
 - Shielded

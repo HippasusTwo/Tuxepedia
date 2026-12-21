@@ -22,6 +22,9 @@ blurb: Each WROUGON is born with a patch of rust larger than the patch of its pa
 height_cm: 120
 weight_kg: 96
 catch_rate: 100
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Steel
 - Soldier

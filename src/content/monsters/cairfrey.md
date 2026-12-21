@@ -18,6 +18,9 @@ blurb: A jolly piece of furniture who awoke one morning and decided to explore.
 height_cm: 54
 weight_kg: 10
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Mental
 - Megafauna

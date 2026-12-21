@@ -22,6 +22,9 @@ blurb: It can do anything with its prehensile tail, even shake hands and pick fr
 height_cm: 160
 weight_kg: 60
 catch_rate: 35
+catch_resistance:
+  lower: 0.8
+  upper: 1.05
 tags:
 - Plant
 - Leadership

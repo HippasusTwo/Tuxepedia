@@ -20,6 +20,9 @@ blurb: It is a universal robot that can be adapted for any purpose.
 height_cm: 40
 weight_kg: 4
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Machine
 - Universal

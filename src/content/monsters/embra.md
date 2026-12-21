@@ -19,6 +19,9 @@ blurb: It eats everything it can to grow big enough to become a RUPTION.
 height_cm: 48
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Flame
 - Universal

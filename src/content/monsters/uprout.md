@@ -24,6 +24,9 @@ blurb: When it has grown, its ears peel away to show wings that it uses to fly i
 height_cm: 100
 weight_kg: 10
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Bird

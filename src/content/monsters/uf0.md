@@ -21,6 +21,9 @@ blurb: This strange creature seems to be drawn by sounds that are too high for h
 height_cm: 80
 weight_kg: 7
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Steel
 - Gadgets

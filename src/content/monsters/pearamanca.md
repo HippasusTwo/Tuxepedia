@@ -18,6 +18,9 @@ blurb: PEARAMANCA sells insurance to innocent people just trying to buy fruit, w
 height_cm: 90
 weight_kg: 50
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bite
 - Plant

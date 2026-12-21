@@ -20,6 +20,9 @@ blurb: Its cries are considered a bad omen, but it is a gentle creature.
 height_cm: 40
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Darkness
 - Sound

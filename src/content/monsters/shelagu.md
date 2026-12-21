@@ -23,6 +23,9 @@ blurb: It wards off attackers by poisoning its spiky shell with goo spat from it
 height_cm: 60
 weight_kg: 4
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Pseudopod
 - Water

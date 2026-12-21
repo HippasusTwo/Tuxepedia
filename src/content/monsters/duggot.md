@@ -23,6 +23,9 @@ blurb: When TUMBLEBEE tries to drink fruit juice, a DUGGOT may latch on and take
 height_cm: 12
 weight_kg: 0.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Toxic

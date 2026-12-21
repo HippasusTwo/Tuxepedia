@@ -25,6 +25,9 @@ blurb: POINCHIN make nests in the coral and can be tempted out by bread and milk
 height_cm: 30
 weight_kg: 6
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 sexes:
   - Male
   - Female

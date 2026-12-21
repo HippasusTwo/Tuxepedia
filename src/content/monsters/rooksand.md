@@ -21,6 +21,9 @@ blurb: ROOKSAND sometimes allows those it deems worthy to live inside its sandca
 height_cm: 300
 weight_kg: 1000
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Fists
 - Ground

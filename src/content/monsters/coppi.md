@@ -22,6 +22,9 @@ blurb: COPPI's flowers are surprisingly bitter and smelly, but they are useful i
 height_cm: 50
 weight_kg: 12
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Food

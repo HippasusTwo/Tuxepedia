@@ -22,6 +22,9 @@ blurb: NEBUFIN's angelic appearance is deceptive, as the monster is predatory.
 height_cm: 20
 weight_kg: 0.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Celestial
 - Water

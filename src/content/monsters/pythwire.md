@@ -21,6 +21,9 @@ blurb: Observations of wild PYTHWIRE inspired the inventor of the first electric
 height_cm: 200
 weight_kg: 4
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Electricity
 - Universal

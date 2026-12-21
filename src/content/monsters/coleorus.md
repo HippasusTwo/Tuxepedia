@@ -25,6 +25,9 @@ blurb: It has existed, unchanged, for millions of years.
 height_cm: 39
 weight_kg: 6
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Sharp
 - Rock

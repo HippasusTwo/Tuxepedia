@@ -21,6 +21,9 @@ blurb: It is said that each is the walking heart of a volcano.
 height_cm: 160
 weight_kg: 3000
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Rock
 - Ground

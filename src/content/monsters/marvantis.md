@@ -24,6 +24,9 @@ blurb: When it evolves, the only trace of its original mimicry is its red orname
 height_cm: 214
 weight_kg: 270
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bug
 - Shapeshifter

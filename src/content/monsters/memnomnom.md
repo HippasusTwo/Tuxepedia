@@ -21,6 +21,9 @@ blurb: It is said that each one's mask is the face of a different dead king.
 height_cm: 70
 weight_kg: 7
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Ground
 - Claws

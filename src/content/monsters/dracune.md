@@ -20,6 +20,9 @@ blurb: It is immobile during the day, but can wriggle and bite at night.
 height_cm: 35
 weight_kg: 3.5
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Bite
 - Healing

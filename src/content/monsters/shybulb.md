@@ -19,6 +19,9 @@ blurb: When a garden is neglected, a SHYBULB moves in and quietly tends the droo
 height_cm: 29
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Plant
 - Universal

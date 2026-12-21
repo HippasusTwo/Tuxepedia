@@ -19,6 +19,9 @@ blurb: Found alongside Tuxemon such as Rhincus, Pilthropus is the oldest humanoi
 height_cm: 154
 weight_kg: 82
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Soldier

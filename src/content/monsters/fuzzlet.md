@@ -19,6 +19,9 @@ blurb: When a child is no longer around to play with their toys, they sometimes 
 height_cm: 33
 weight_kg: 0.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ghost
 - Love

@@ -19,6 +19,9 @@ blurb: Once it had a family, but it ate its parents, and it ate its children, an
 height_cm: 1200
 weight_kg: 10000
 catch_rate: 5
+catch_resistance:
+  lower: 0.8
+  upper: 1.05
 tags:
 - Flame
 - Bite

@@ -21,6 +21,9 @@ blurb: SERAPHICE can freeze in ice moments of great courage and joy, stored away
 height_cm: 180
 weight_kg: 85
 catch_rate: 35
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Ice
 - Leadership

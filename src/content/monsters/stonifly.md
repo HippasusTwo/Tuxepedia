@@ -18,6 +18,9 @@ blurb: STONIFLY's sturdy, rock-hard exoskeleton is a natural armor, while its tr
 height_cm: 30
 weight_kg: 16
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Rock
 - Shielded

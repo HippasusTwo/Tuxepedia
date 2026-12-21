@@ -19,6 +19,9 @@ blurb: Often seen on construction sites, they can use their huge hands and tail 
 height_cm: 213
 weight_kg: 1000
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Steel

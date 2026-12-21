@@ -19,6 +19,9 @@ blurb: They rest and grow. They also grow and rest. Rarely, they rest without gr
 height_cm: 19
 weight_kg: 1
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bite
 - Plant

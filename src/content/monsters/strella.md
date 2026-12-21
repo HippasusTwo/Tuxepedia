@@ -20,6 +20,9 @@ blurb: Its tails are lures to convince bugs to bite them and be trapped.
 height_cm: 80
 weight_kg: 8
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Darkness
 - Tail

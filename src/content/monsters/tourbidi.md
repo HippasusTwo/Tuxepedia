@@ -19,6 +19,9 @@ blurb: If you find a circle of mushrooms or clover, it is a place where TOURBIDI
 height_cm: 42
 weight_kg: 14
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Light
 - Plant

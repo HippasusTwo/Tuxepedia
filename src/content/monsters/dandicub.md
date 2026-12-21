@@ -19,6 +19,9 @@ blurb: After a litter is born, they float all over the world and never see their
 height_cm: 46
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Plant
 - Bite

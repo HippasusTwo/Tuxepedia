@@ -22,6 +22,9 @@ blurb: CHROMEYE was created to observe and learn how humans think and feel.
 height_cm: 38
 weight_kg: 3.5
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Mental
 - Machine

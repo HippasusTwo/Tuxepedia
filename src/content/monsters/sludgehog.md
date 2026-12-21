@@ -20,6 +20,9 @@ blurb: It lives in rubbish, and eats it too. Its spikes seem sharp, but it can s
 height_cm: 125
 weight_kg: 95
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Sharp
 - Food

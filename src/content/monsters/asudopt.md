@@ -22,6 +22,9 @@ blurb: According to legend, ASUDOPT created the world and one day will destroy t
 height_cm: 150
 weight_kg: 30
 catch_rate: 5
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Amphibian
 - Bird

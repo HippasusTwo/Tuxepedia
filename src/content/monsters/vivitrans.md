@@ -26,6 +26,9 @@ blurb: The cold focuses VIVITRANS' mind to a keen edge.
 height_cm: 98
 weight_kg: 11
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Shapeshifter
 - Bite

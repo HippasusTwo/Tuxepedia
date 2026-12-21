@@ -23,6 +23,9 @@ blurb: It can smell anything in the ocean, no matter how far away.
 height_cm: 120
 weight_kg: 30
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bite
 - Water

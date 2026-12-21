@@ -24,6 +24,9 @@ blurb: A dicynodont that came back to life and decided to become the dinosaur ev
 height_cm: 73
 weight_kg: 36
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ghost
 - Rock

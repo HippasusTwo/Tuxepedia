@@ -20,6 +20,9 @@ blurb: It's not fair that something so good at sneaking up on people, can't be s
 height_cm: 30
 weight_kg: 2
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Gaze
 - Darkness

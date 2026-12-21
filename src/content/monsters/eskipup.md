@@ -21,6 +21,9 @@ blurb: Even as a puppy, it can pull 1 ton loads.
 height_cm: 56
 weight_kg: 24
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Ice
 - Bite

@@ -23,6 +23,9 @@ blurb: The blood-red marking is RUNESQUITO. The rest is just a rocky shell it ri
 height_cm: 66
 weight_kg: 6
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Rock
 - Shielded

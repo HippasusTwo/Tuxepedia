@@ -20,6 +20,9 @@ blurb: It is found in forests and fields, where it is often mistaken for a turni
 height_cm: 36
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Ground

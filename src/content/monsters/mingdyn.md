@@ -22,6 +22,9 @@ blurb: Every 12 years, a single MINGDYN egg is laid. Its discovery marks a time 
 height_cm: 274
 weight_kg: 124
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Celestial

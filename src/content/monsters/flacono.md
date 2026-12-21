@@ -24,6 +24,9 @@ blurb: It is totally unafraid of adversaries, and will attack an enemy of any si
 height_cm: 70
 weight_kg: 6
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Bird
 - Sharp

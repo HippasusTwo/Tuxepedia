@@ -19,6 +19,9 @@ blurb: Once EMBRA's flame becomes hot enough, it engulfs its entire body, essent
 height_cm: 169
 weight_kg: 16
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Universal

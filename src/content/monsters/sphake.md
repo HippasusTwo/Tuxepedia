@@ -18,6 +18,9 @@ blurb: SPHAKE is sometimes responsible for small earthquakes that inconveniently
 height_cm: 600
 weight_kg: 2000
 catch_rate: 70
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Steel
 - Ground

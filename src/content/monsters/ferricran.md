@@ -22,6 +22,9 @@ blurb: Once, the FERRICRAN were covered all over with adamantine scales, and had
 height_cm: 230
 weight_kg: 214
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Steel
 - Soldier

@@ -21,6 +21,9 @@ blurb: In ancient times, the Year of the VIVIDACTIL marked a time of renewal and
 height_cm: 97
 weight_kg: 10
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Shapeshifter
 - Bite

@@ -24,6 +24,9 @@ blurb: It is rumored to be the ancestor of all Tuxemon.
 height_cm: 1
 weight_kg: 0.1
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Water
 - Pseudopod

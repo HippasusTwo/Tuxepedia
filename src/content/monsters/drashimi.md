@@ -23,6 +23,9 @@ blurb: It lies on the ground, smelling delicious and tempting monsters to take a
 height_cm: 38
 weight_kg: 12
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Food
 - Celestial

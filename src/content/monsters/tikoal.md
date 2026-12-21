@@ -21,6 +21,9 @@ blurb: The guardian of a forest-dwelling people, it keeps guard and resolves dis
 height_cm: 68
 weight_kg: 11
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Plant
 - Flame

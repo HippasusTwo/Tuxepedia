@@ -20,6 +20,9 @@ blurb: When it is heavy with egg, it becomes unable to fly.
 height_cm: 52
 weight_kg: 17
 catch_rate: 35
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Sharp
 - Bug

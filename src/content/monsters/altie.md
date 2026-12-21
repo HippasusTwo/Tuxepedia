@@ -21,6 +21,9 @@ blurb: ALTIE floated down to earth in a bubble. Now its bubble has popped, it ca
 height_cm: 130
 weight_kg: 30
 catch_rate: 5
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Summoner
 - Mental

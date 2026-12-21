@@ -19,6 +19,9 @@ blurb: When frightened or aggressive, it flashes a beautiful pattern with its ta
 height_cm: 112
 weight_kg: 8
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Light
 - Mental

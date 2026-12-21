@@ -23,6 +23,9 @@ blurb: It is born fighting. It has to punch out of its eggshell or be trapped.
 height_cm: 32
 weight_kg: 3
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Fists
 - Bug

@@ -20,6 +20,9 @@ blurb: If someone leaves their fan running when they do not need it, it comes al
 height_cm: 45
 weight_kg: 18
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Machine
 - Weather

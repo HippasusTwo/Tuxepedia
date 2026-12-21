@@ -19,6 +19,9 @@ blurb: NIMBULEX dresses itself in sparks and storm clouds to protect its delicat
 height_cm: 141
 weight_kg: 1
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Water
 - Weather

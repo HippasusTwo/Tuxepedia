@@ -23,6 +23,9 @@ blurb: SHEYE are weighed down by heavy thoughts. Edgy trainers like them for the
 height_cm: 40
 weight_kg: 19
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Mental
 - Bite

@@ -35,6 +35,9 @@ export const SECTIONS: Section[] = [
         { title: 'Body shapes', href: '/body-shapes/' },
         { title: 'Tastes', href: '/tastes/' },
         { title: 'Flairs', href: '/flairs/' },
+        { title: 'Capturing', href: '/pages/capturing/' },
+        { title: 'Catch rate', href: '/pages/catch_rate/', depth: 1 },
+        { title: 'Catch resistance', href: '/pages/catch_resistance/', depth: 1 },
         { title: 'Monster Maths', href: '/pages/monster_maths/', menu: false },
       ] },
       { key: 'groups', title: 'Groups', links: [

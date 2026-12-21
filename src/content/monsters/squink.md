@@ -19,6 +19,9 @@ blurb: It is named for the noise it makes when it is all out of ink.
 height_cm: 70
 weight_kg: 24
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Water
 - Pseudopod

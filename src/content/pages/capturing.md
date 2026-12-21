@@ -58,29 +58,17 @@ shake_check:
 
 Aardorn’s Catch Resistance is chosen randomly each capture attempt from between 0.95 and 1.25, so the final shake_check threshold is between 54 101 (46% chance of capture) and 71 185 (100% chance of capture).
 
-## Catch Rate and Resistance
+## Catch Rate
 
-Depending on what sort of monster it is, the calculation changes in two ways.
+Every monster has a [Catch Rate](../catch_rate/) (`catch_rate` in the formula above) from 0 to 100. This affects the overall chance of succeeding on the check. A monster with a Catch Rate of 0 can't be caught.
 
-Every monster has a Catch Rate (catch_rate in the formula above) of between 5% and 100%. This affects the overall chance of succeeding on the check.
+<x-ask query="catch_rates"></x-ask>
 
-| Catch rate | \# of species | Example species |
-|----|----|----|
-| 5% | 5 species | <a href="Altie" class="wikilink" title="Altie">Altie</a> |
-| 35% | 47 species | <a href="Agnigon" class="wikilink" title="Agnigon">Agnigon</a> |
-| 50% | 2 species | <a href="Glomon" class="wikilink" title="Glomon">Glomon</a> |
-| 70% | 142 species | <a href="Aardart" class="wikilink" title="Aardart">Aardart</a> |
-| 100% | 215 species | <a href="Aardorn" class="wikilink" title="Aardorn">Aardorn</a> |
+## Catch Resistance
 
-In addition, every monster has a Catch Resistance range. The odds of a shake_check are multiplied by a random number chosen from within the monster's Catch Resistance range. The number is the same for each shake_check.
+Every monster also has a [Catch Resistance](../catch_resistance/) range. The shake_check is multiplied by a random number chosen from within the monster's Catch Resistance range. The number is the same for each shake_check.
 
-| Lower–Upper range | \# of species | Example species |
-|----|----|----|
-| 0.95–1.05 | 165 | <a href="Chromeye" class="wikilink" title="Chromeye">Chromeye</a> |
-| 0.95–1.25 | 49 | <a href="Forturtle" class="wikilink" title="Forturtle">Forturtle</a> |
-| 0.90–1.15 | 165 | <a href="Snaki" class="wikilink" title="Snaki">Snaki</a> |
-| 0.85–1.10 | 28 | <a href="Dynastor" class="wikilink" title="Dynastor">Dynastor</a> |
-| 0.80–1.05 | 4 | <a href="Drokoro" class="wikilink" title="Drokoro">Drokoro</a> |
+<x-ask query="catch_resistances"></x-ask>
 
 ## Dialogue
 
@@ -93,6 +81,8 @@ On second check: "The capture failed."
 On third check: "Not this time! The capture failed."
 
 On fourth check: "So close! But the capture failed."
+
+If the monster can't be caught (Catch Rate 0): "Species not recognised: Not possible to catch."
 
 On success: "Gotcha! {name} has been put in the kennel!" or "Gotcha! {name} has joined the team!"
 

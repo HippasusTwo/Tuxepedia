@@ -25,6 +25,9 @@ blurb: Each member of the pride lights their mane from a shared bonfire. As long
 height_cm: 90
 weight_kg: 25
 catch_rate: 100
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Flame
 - Bite

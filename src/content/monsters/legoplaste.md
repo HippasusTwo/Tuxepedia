@@ -20,6 +20,9 @@ blurb: It has a very fluid shape and may hunt by sending out random tendrils to 
 height_cm: 100
 weight_kg: 60
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Pseudopod
 - Universal

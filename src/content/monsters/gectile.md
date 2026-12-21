@@ -22,6 +22,9 @@ blurb: It is so quick and light that it can walk on leaves.
 height_cm: 54
 weight_kg: 7
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Speed

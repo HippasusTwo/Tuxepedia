@@ -24,6 +24,9 @@ blurb: RHINOCARPE are territorial, charging headfirst at any who swim too near t
 height_cm: 225
 weight_kg: 95
 catch_rate: 100
+catch_resistance:
+  lower: 0.95
+  upper: 1.05
 tags:
 - Water
 - Fury

@@ -20,6 +20,9 @@ blurb: Its terrific anger is off putting, but it passes quickly.
 height_cm: 210
 weight_kg: 125
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Plant
 - Sharp

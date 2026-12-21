@@ -6,9 +6,12 @@
 //   There are <x-ask query="monsters" status="complete" format="count"></x-ask> completed tuxemon.
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
-//        effects | environments | files | source_counts | monster_maths | sexes | stages
+//        effects | environments | files | source_counts | monster_maths | sexes | stages |
+//        catch_rates | catch_resistances
 // sexes: a table of which monsters are male and female, male only, female only or neuter.
 // stages: a table of which monsters are at each evolution stage.
+// catch_rates / catch_resistances: a table of which monsters have each catch rate / catch
+//   resistance range, easiest to catch first.
 // environments: the game's environments, each a row (anchor = its id) with its
 //   background and islands. Filter: unused (yes | no).
 // effects: the technique effects (effect pages with for_techniques), with each page's own
@@ -295,6 +298,41 @@ function sexes(ctx: AskContext) {
   }));
 }
 
+// Monsters grouped by a value, one row per value: the rows in the order given by `rank`
+// (higher first), monsters with no value last as "Not set".
+function groupedTable(ctx: AskContext, head: string, key: (m: Monster) => string | undefined,
+  label: (k: string) => string, rank: (k: string) => number) {
+  const by = new Map<string, Monster[]>();
+  for (const m of [...ctx.monsters].sort(byTitle)) {
+    const k = key(m) ?? '';
+    by.set(k, [...(by.get(k) ?? []), m]);
+  }
+  const keys = [...by.keys()].sort((x, y) => (x === '' ? 1 : 0) - (y === '' ? 1 : 0) || rank(y) - rank(x));
+  return table([head, 'Number', 'Monsters'], keys.map((k) => {
+    const ms = by.get(k)!;
+    const names = ms.map((m) => link(monsterUrl(m.id), m.data.title)).join(', ');
+    return [esc(k === '' ? 'Not set' : label(k)), String(ms.length), ms.length > 20 ? `<details><summary>Show all</summary>${names}</details>` : names];
+  }));
+}
+
+// Which monsters have which catch rate: one row for each rate.
+function catchRates(ctx: AskContext) {
+  return groupedTable(ctx, 'Catch rate',
+    (m) => m.data.catch_rate == null ? undefined : String(m.data.catch_rate),
+    (k) => Number(k) === 0 ? "0 (can't be caught)" : k,
+    Number);
+}
+
+// Which monsters have which catch resistance range: one row for each range, by its
+// middle (the average multiplier), then its top.
+function catchResistances(ctx: AskContext) {
+  const two = (n: number) => n.toFixed(2);
+  return groupedTable(ctx, 'Catch resistance',
+    (m) => { const r = m.data.catch_resistance; return r ? `${two(r.lower)}–${two(r.upper)}` : undefined; },
+    (k) => k,
+    (k) => { const [lo, up] = k.split('–').map(Number); return (lo + up) / 2 + up / 1000; });
+}
+
 // Which monsters are at which evolution stage: one row for each stage.
 function stages(ctx: AskContext) {
   const order = ['Standalone', 'Basic', 'Stage1', 'Stage2', 'Stage3'];
@@ -346,6 +384,8 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'monster_maths': return monsterMaths(ctx);
     case 'sexes': return sexes(ctx);
     case 'stages': return stages(ctx);
+    case 'catch_rates': return catchRates(ctx);
+    case 'catch_resistances': return catchResistances(ctx);
     default: return `<p class="missing">Unknown query “${esc(a.query)}”.</p>`;
   }
 }

@@ -42,6 +42,9 @@ const monsters = defineCollection({
     height_cm: z.number().nullish(),
     weight_kg: z.number().nullish(),
     catch_rate: z.number().nullish(),   // 0 = can't be caught (the wiki's "TXMN Catch Resistance")
+    // The game's lower_catch_resistance and upper_catch_resistance. Each throw picks a number
+    // between them and multiplies the capture roll by it: above 1 is easier to catch, below 1 harder.
+    catch_resistance: z.object({ lower: z.number(), upper: z.number() }).nullish(),
     tags: list,
     fusion_first: z.string().nullish(),
     fusion_second: z.string().nullish(),

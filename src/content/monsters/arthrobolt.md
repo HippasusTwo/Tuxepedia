@@ -21,6 +21,9 @@ blurb: It feels uncomfortable commanding its fellow NUT and BOLT, and usually ru
 height_cm: 110
 weight_kg: 125
 catch_rate: 35
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Machine
 - Bomber

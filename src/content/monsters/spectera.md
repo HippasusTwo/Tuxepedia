@@ -22,6 +22,9 @@ blurb: This leaf-winged bat is omnivorous, but prefers fruit. Both the male and 
 height_cm: 140
 weight_kg: 20
 catch_rate: 35
+catch_resistance:
+  lower: 0.95
+  upper: 1.25
 tags:
 - Plant
 - Food

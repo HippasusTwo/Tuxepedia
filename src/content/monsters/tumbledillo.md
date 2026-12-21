@@ -20,6 +20,9 @@ blurb: Tumbledillo have a mystical connection to a particular road, and they gua
 height_cm: 64
 weight_kg: 14
 catch_rate: 70
+catch_resistance:
+  lower: 0.9
+  upper: 1.15
 tags:
 - Ground
 - Sharp

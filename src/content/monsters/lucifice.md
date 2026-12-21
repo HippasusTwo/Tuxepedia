@@ -21,6 +21,9 @@ blurb: Is it the wind howling through the trees, or LUCIFICE calling the dark sp
 height_cm: 180
 weight_kg: 90
 catch_rate: 35
+catch_resistance:
+  lower: 0.85
+  upper: 1.1
 tags:
 - Ice
 - Leadership
