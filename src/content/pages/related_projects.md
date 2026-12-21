@@ -9,6 +9,8 @@ wiki_title: Related Projects
 
 *See also <a href="Similar_Games" class="wikilink" title="Similar Games">Similar Games</a> for completed, proprietary monster catching games.*
 
+*See also <a href="Spin_Off_Projects" class="wikilink" title="Spin Off Projects">Spin Off Projects</a>.*
+
 ## RavaR
 
 GPL 3.0 licence
