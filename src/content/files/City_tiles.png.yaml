@@ -4,11 +4,13 @@ kinds:
 game_files:
 - gfx/tilesets/city tiles.png
 - sprites_obj/sign.png
+based_on:
+- /files/RoguelikeCity magenta.png
 credits:
-- Mike Bramson
-license: CC-BY-SA-4.0
+- Kenney
+license: CC0-1.0
 license_stated: true
-description: By Mike Bramson.
+description: 'Recoloured from [Roguelike City](/files/RoguelikeCity%20magenta.png) by Kenney (CC0).'
 mime: image/png
 bytes: 1316
 width: 64

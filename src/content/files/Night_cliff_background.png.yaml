@@ -8,12 +8,13 @@ kinds:
 sizes:
 - 280px
 status: main
+based_on:
+- /files/Cliff background.png
 credits:
 - Jaskrendix
 - Superpowers Asset Packs
-license: CC0-1.0
-license_stated: true
-description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/night_cliff_background.png`): ["night_cliff_background.png"] Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+license: CC-BY-SA-3.0
+description: 'Recoloured by Jaskrendix from [Cliff background.png](/files/Cliff%20background.png), from the [Superpowers Asset Packs](https://github.com/sparklinlabs/superpowers-asset-packs) (CC0).'
 mime: image/png
 bytes: 12546
 width: 280

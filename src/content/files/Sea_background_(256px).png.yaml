@@ -10,14 +10,13 @@ status: main
 game_files:
 - gfx/ui/combat/sea_background.png
 credits:
-- Sanglorian
 - Superpowers Asset Packs
 license: CC0-1.0
 license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/sea_background.png`.
 
 
-  The game''s ATTRIBUTIONS.md: ["sea_background.png"](https://wiki.tuxemon.org/File:Sea_battle,_compiled_by_Bill.png) Adapted by Sanglorian from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+  From the [Superpowers Asset Packs](https://github.com/sparklinlabs/superpowers-asset-packs) (CC0). Cropped by Sanglorian.'
 mime: image/png
 bytes: 6850
 width: 256

@@ -9,12 +9,11 @@ sizes:
 - 280px
 status: main
 credits:
-- Sanglorian
 - Superpowers Asset Packs
 - Jaskrendix
 license: CC0-1.0
 license_stated: true
-description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/ui/combat/cliff_background.png`): ["cliff_background.png"](https://wiki.tuxemon.org/File:Cliff_battle,_compiled.png) Adapted by Sanglorian from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs), which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)'
+description: 'From the [Superpowers Asset Packs](https://github.com/sparklinlabs/superpowers-asset-packs) (CC0). Cropped by Sanglorian.'
 mime: image/png
 bytes: 11941
 width: 280
