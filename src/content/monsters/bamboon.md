@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Bam
 fusion_second: boon
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Mike Bramson
 - Sanglorian

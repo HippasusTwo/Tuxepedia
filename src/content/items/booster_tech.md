@@ -15,6 +15,9 @@ conditions:
   parameters:
   - booster_tech
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
 sources:
 - Catch Challenger
 source_explanation: A sprite from Catch Challenger (CC BY), art director Jordan Brule. Project developer Herman Brule.

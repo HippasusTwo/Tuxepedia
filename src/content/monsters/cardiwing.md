@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Cardi
 fusion_second: wing
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

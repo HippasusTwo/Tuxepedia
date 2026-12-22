@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Sk
 fusion_second: wib
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - fauxlens

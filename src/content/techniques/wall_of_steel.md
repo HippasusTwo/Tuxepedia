@@ -35,6 +35,7 @@ tags:
 - Summoner
 - Shielded
 - Steel
+sort: damage
 sources:
 - Sanglorian
 - Catch Challenger

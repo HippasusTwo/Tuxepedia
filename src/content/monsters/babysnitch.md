@@ -2,6 +2,9 @@
 title: Babysnitch
 alternative_names: []
 first_url: https://darkmilkyway1701.deviantart.com/art/Fakemons-for-sale-Theme-Alice-in-pokeland-431621860 DarkMilkyWay1701
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
   - DarkMilkyWay1701
   - HippasusTwo

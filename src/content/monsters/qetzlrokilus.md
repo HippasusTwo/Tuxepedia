@@ -39,6 +39,9 @@ tags:
 - Universal
 fusion_first: Qetzl
 fusion_second: rokilus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Involuntary Twitch
 - TheBritanniaRegion

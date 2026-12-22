@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Nudi
 fusion_second: mind
+gender_weights:
+  female: 1.0
 sources:
 - DevilDman
 - Levaine

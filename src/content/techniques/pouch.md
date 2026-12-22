@@ -33,6 +33,7 @@ potency: 1.0
 recharge: 2
 tags:
 - Food
+sort: damage
 sources:
 - Jaskrendix
 contributors:

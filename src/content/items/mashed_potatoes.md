@@ -12,6 +12,10 @@ effects:
   parameters:
   - salty
   - mild
+sort: utility
+behaviors:
+  consumable: true
+  resellable: true
 sources:
 - Jaskrendix
 contributors:

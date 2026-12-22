@@ -9,6 +9,10 @@ usable_in:
 description: Tickle your assailant and force them to relinquish their grip!
 immunity_to_status:
 - grabbed
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Sanglorian
 - Superpowers Asset Packs

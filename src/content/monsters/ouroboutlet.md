@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Ourobout
 fusion_second: let
+gender_weights:
+  neuter: 1.0
 sources:
 - Serpexnessie
 source_explanation: Original design and sprites by Serpexnessie.

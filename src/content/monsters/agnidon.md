@@ -37,6 +37,9 @@ tags:
 - Universal
 fusion_first: Agni
 fusion_second: don
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chairry-Art
 - Leo

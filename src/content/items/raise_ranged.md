@@ -20,6 +20,9 @@ conditions:
   parameters:
   - ranged
   operator: is
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - MELLE
 - Clint Bellanger

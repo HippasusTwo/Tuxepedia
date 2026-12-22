@@ -18,6 +18,9 @@ conditions:
   - species
   - '!threat'
   operator: is
+sort: utility
+behaviors:
+  throwable: true
 sources:
 - Tamashihoshi
 source_explanation: Sprite by tamashihoshi.

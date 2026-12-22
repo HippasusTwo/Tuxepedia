@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Ferri
 fusion_second: cran
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Spalding004
 source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Front sprite by Spalding004. Back and face sprites by Sanglorian.

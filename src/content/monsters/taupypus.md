@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Tau
 fusion_second: pypus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - OPMon
 - Sanglorian

@@ -10,6 +10,10 @@ usable_in:
 description: Substitute this toy bear for yourself when your life energy is being sapped!
 immunity_to_status:
 - lifeleech
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Catch Challenger
 - StormtrooperJon

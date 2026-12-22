@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Rock
 - Flame
+sort: damage
 sources:
 - Jaskrendix
 contributors:

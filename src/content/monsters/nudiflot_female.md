@@ -30,6 +30,8 @@ tags:
 - Universal
 fusion_first: Nudi
 fusion_second: flot
+gender_weights:
+  female: 1.0
 sources:
 - Josepharaoh99
 - Leo

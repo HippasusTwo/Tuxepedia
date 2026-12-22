@@ -33,6 +33,7 @@ animation_target: Target
 tags:
 - Rock
 - Summoner
+sort: damage
 sources:
 - Jaskrendix
 contributors:

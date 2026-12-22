@@ -33,6 +33,7 @@ recharge: 4
 animation_target: User
 tags:
 - Shapeshifter
+sort: damage
 sources:
 - Sanglorian
 contributors:

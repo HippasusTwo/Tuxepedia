@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Kata
 fusion_second: coon
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Adam Fegarido
 - Leo

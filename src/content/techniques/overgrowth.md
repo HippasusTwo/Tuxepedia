@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Plant
 - Summoner
+sort: damage
 sources:
 - Sanglorian
 contributors:

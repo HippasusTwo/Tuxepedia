@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Electrified syrup drawn from zingfruit trees. Sharp, citrus-like and wonderfully alive on the tongue—used to wake up sleepy flavors.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

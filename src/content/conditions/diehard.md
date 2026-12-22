@@ -12,6 +12,7 @@ effects:
 - type: diehard
   parameters:
   - '1'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Diehard

@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Hampo
 fusion_second: tamos
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

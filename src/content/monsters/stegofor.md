@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Stego
 fusion_second: for
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Georg Eckert
 - HippasusTwo

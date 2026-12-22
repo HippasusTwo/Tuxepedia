@@ -31,6 +31,7 @@ recharge: 2
 tags:
 - Ghost
 - Mental
+sort: damage
 sources:
 - Sanglorian
 contributors:

@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Plucked from the molting of breezebirds after migration. Delicate, light, and a crisp favorite for peppy platings.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

@@ -46,6 +46,9 @@ forms:
   - Water
   description: A sea-dwelling sub-species, with different techniques.
   in_game: false
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 - HippasusTwo

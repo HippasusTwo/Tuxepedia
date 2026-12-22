@@ -7,6 +7,7 @@ response_to_negative_condition: Replace
 text_when_gained: NAME will retaliate on its next attack.
 effects:
 - type: retaliate
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

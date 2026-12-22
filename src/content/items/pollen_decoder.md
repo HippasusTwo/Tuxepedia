@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Reads biological residue and pollen from nature-bound tuxemon.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

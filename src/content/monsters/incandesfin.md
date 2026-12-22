@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Incandes
 fusion_second: fin
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Serpexnessie
 source_explanation: Original design and sprites by Serpexnessie.

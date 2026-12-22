@@ -12,6 +12,7 @@ stat_modifiers:
   dodge:
     value: 1.5
     operation: '*'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Focused

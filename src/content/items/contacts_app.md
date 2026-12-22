@@ -6,6 +6,15 @@ usable_in:
 - world
 description: Call your friends and battle the people of your choice.
 key_item: true
+sort: utility
+behaviors:
+  consumable: false
+  visible: false
+dynamic_menu:
+  position: 1
+  label_key: app_contacts
+  menu_type: phone
+  state: NuPhoneContacts
 sources:
 - Catch Challenger
 source_explanation: A sprite from Catch Challenger (CC BY), art director Jordan Brule. Project developer Herman Brule.

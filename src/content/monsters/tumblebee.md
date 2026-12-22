@@ -27,6 +27,9 @@ tags:
 - Universal
 fusion_first: Tumble
 fusion_second: bee
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 - Sanglorian

@@ -35,6 +35,7 @@ tags:
 - Rock
 - Shielded
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

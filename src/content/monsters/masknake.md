@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Mask
 fusion_second: nake
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - tamashihoshi
 source_explanation: Original design and sprites by tamashihoshi.

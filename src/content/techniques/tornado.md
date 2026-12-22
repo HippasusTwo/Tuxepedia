@@ -36,6 +36,7 @@ animation_target: Middle of the screen
 tags:
 - Weather
 - Calamity
+sort: damage
 sources:
 - HippasusTwo
 contributors:

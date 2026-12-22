@@ -36,6 +36,8 @@ tags:
 - Universal
 fusion_first: Clay
 fusion_second: morior
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

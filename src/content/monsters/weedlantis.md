@@ -35,6 +35,8 @@ tags:
 - Universal
 fusion_first: Weed
 fusion_second: lantis
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

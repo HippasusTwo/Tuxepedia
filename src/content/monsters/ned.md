@@ -27,6 +27,9 @@ tags:
 - Universal
 fusion_first: Ne
 fusion_second: ned
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Néd Julien Édoire

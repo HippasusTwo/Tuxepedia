@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Interfaces with digital and ancient data carriers.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

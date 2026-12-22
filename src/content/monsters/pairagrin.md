@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Paira
 fusion_second: grin
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Adam Chevalier
 - Tamashihoshi

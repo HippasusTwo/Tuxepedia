@@ -32,6 +32,7 @@ animation_target: Both
 tags:
 - Mental
 - Bird
+sort: damage
 sources:
 - Sanglorian
 contributors:

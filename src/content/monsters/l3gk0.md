@@ -17,6 +17,8 @@ catch_rate: 0
 catch_resistance:
   lower: 0.95
   upper: 1.05
+gender_weights:
+  neuter: 1.0
 sources:
 - Mircea Kitsune
 source_explanation: Based on Legko. Adapted by Mircea Kitsune.

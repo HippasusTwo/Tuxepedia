@@ -19,6 +19,9 @@ conditions:
   parameters:
   - petrified_dung
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
 sources:
 - Tricoelacanth
 source_explanation: Sprite by Tricoelacanth.

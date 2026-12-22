@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Fox
 fusion_second: fire
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Leo
 - Sanglorian

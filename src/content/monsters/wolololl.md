@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Wolo
 fusion_second: loll
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

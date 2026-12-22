@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Ice
 - Claws
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

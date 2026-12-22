@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Gemstone
 - Sharp
+sort: damage
 sources:
 - Jaskrendix
 contributors:

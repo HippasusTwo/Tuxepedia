@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Ghost
 - Leadership
+sort: damage
 sources:
 - Jaskrendix
 contributors:

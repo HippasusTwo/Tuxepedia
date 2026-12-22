@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Soldier
 - Steel
+sort: damage
 sources:
 - Sanglorian
 - Clint Bellanger

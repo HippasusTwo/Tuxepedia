@@ -30,6 +30,8 @@ tags:
 - Universal
 fusion_first: Flum
 fusion_second: mack
+gender_weights:
+  neuter: 1.0
 sources:
 - Georg Eckert
 - Jaskrendix

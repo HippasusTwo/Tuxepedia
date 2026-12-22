@@ -32,6 +32,7 @@ animation_target: User
 tags:
 - Mental
 - Fury
+sort: damage
 sources:
 - Jaskrendix
 contributors:

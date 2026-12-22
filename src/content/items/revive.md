@@ -28,6 +28,9 @@ conditions:
   parameters:
   - faint
   operator: is
+sort: potion
+behaviors:
+  resellable: true
 sources:
 - ryanhanli
 source_explanation: Sprite by ryanhanli.

@@ -10,6 +10,7 @@ effects:
   parameters:
   - '8'
   - ranged:reach
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

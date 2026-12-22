@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Shapeshifter
 - Fury
+sort: damage
 sources:
 - Jaskrendix
 contributors:

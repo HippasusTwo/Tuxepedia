@@ -1,6 +1,7 @@
 ---
 // Condition page (Template:Condition).
 import { markdown } from '../../lib/render';
+import { gameRows } from '../../lib/gameFields';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import FileGallery from '../../components/FileGallery.astro';
@@ -63,6 +64,7 @@ const rows: [string, string | number | null | undefined][] = [
         : v}</td></tr>
     ))}
     {effects && <tr><th>Effects</th><td set:html={effects} /></tr>}
+    {gameRows(d).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
     {Object.entries(d.other_fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
     <tr><th>Details</th><td><Fragment set:html={md(c.body)} /></td></tr>
   </table>

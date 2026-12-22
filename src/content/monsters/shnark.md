@@ -31,6 +31,9 @@ tags:
 - Universal
 fusion_first: Shn
 fusion_second: ark
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Impossible Realms
 - Sanglorian

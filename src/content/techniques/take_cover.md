@@ -33,6 +33,7 @@ tags:
 - Leadership
 - Shielded
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

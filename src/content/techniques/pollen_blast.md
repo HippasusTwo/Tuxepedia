@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Plant
 - Spore
+sort: damage
 sources:
 - HippasusTwo
 - Jaskrendix

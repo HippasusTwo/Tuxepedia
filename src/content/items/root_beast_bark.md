@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Strips of hardened plant flesh shaped like ribs. Smoky and fibrous with a primal umami—seasoned like a carnivore's dream, but plant-based.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Samp
 fusion_second: sage
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

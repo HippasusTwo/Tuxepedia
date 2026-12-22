@@ -30,6 +30,7 @@ tags:
 - Gadgets
 - Light
 - Leadership
+sort: damage
 sources:
 - Jaskrendix
 contributors:

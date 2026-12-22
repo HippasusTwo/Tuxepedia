@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Gaze
 - Darkness
+sort: damage
 sources:
 - Sanglorian
 contributors:

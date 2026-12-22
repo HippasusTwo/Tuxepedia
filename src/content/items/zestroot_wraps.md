@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Flexible shoots used as edible wrappers. Springy and infused with latent spice—favored in soft, foldable dishes.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

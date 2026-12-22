@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: A chunky scanner that beeps joyfully when decoding artifacts.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

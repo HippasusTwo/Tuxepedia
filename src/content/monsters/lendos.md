@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Len
 fusion_second: dos
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

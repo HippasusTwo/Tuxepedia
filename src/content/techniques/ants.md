@@ -33,6 +33,7 @@ tags:
 - Shapeshifter
 - Summoner
 - Bug
+sort: damage
 sources:
 - Jaskrendix
 contributors:

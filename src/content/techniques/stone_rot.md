@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Toxic
 - Spore
+sort: damage
 sources:
 - Sanglorian
 contributors:

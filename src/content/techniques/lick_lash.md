@@ -33,6 +33,7 @@ recharge: 3
 animation_target: Target
 tags:
 - Tongue
+sort: damage
 sources:
 - Jaskrendix
 - HippasusTwo

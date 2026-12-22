@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Vivi
 fusion_second: source
+gender_weights:
+  male: 1.0
 sources:
 - Catch Challenger
 - Sanglorian

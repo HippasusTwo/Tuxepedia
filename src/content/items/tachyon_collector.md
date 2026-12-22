@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Captures and measures the presence of tachyons emitted by time manipulation.
 key_item: true
+sort: utility
 sources:
 - Adam Chevalier
 contributors:

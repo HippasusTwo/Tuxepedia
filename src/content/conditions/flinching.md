@@ -9,6 +9,7 @@ effects:
 - type: flinching
   parameters:
   - '0.5'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

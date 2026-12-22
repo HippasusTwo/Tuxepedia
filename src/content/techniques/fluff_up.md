@@ -31,6 +31,7 @@ recharge: 3
 animation_target: User
 tags:
 - Shielded
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

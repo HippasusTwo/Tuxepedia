@@ -40,6 +40,7 @@ animation_target: Middle of the screen
 tags:
 - Sharp
 - Speed
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

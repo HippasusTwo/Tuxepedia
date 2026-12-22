@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Djinn
 fusion_second: bo
+gender_weights:
+  neuter: 1.0
 sources:
 - Cavalcadeur
 - Sanglorian

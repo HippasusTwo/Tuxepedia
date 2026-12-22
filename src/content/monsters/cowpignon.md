@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Cowpi
 fusion_second: pignon
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

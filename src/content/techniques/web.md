@@ -33,6 +33,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

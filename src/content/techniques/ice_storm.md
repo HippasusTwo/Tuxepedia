@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Weather
 - Ice
+sort: damage
 sources:
 - Jaskrendix
 contributors:

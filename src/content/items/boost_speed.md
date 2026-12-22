@@ -14,6 +14,9 @@ effects:
 stat_modifiers:
   speed:
     step: 2
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Sanglorian
 - Catch Challenger

@@ -11,6 +11,9 @@ effects:
   parameters:
   - '-50'
   - fixed
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

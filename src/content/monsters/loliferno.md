@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Loli
 fusion_second: ferno
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Lejun

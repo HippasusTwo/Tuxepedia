@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Brickhe
 fusion_second: hemoth
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Serpexnessie

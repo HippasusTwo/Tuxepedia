@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Apeo
 fusion_second: oro
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - CrisFarias
 - Involuntary Twitch

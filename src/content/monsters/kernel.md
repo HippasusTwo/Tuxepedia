@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Ker
 fusion_second: Nel
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 source_explanation: Design and sprites by Jaskrendix.

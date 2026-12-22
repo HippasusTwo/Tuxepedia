@@ -16,6 +16,11 @@ effects:
 conditions:
 - type: has_evolution
   operator: is
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
+  block_evolution: true
 sources:
 - Sanglorian
 contributors:

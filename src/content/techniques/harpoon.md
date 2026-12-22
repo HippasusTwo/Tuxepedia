@@ -35,6 +35,7 @@ tags:
 - Ice
 - Water
 - Gadgets
+sort: damage
 sources:
 - HippasusTwo
 contributors:

@@ -31,6 +31,9 @@ tags:
 - Universal
 fusion_first: Be
 fusion_second: doo
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/art/Jelillow-and-Bedoo-704805093

@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Cob
 fusion_second: arett
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Princess-phoenix
 source_explanation: Art and sprites by princess-phoenix.

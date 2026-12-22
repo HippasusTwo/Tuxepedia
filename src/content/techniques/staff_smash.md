@@ -31,6 +31,7 @@ recharge: 3
 animation_target: User
 tags:
 - Staff
+sort: damage
 sources:
 - Jaskrendix
 contributors:

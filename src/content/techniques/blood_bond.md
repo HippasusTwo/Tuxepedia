@@ -33,6 +33,7 @@ recharge: 2
 animation_target: Both
 tags:
 - Love
+sort: damage
 sources:
 - Sanglorian
 - Clint Bellanger

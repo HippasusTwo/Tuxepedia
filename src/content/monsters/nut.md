@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Nu
 fusion_second: nut
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - TacoBot

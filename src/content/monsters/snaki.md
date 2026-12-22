@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Sna
 fusion_second: ki
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

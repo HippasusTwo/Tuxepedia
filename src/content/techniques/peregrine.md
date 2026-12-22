@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Bird
 - Speed
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

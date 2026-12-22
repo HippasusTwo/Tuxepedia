@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: A fine blend of skyfield grains crushed under moonlight. Flexible, lightweight, and essential to anything baked, folded, or fried.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

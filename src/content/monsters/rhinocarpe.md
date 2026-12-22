@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Rhino
 fusion_second: carpe
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Jaskrendix

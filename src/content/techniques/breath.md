@@ -31,6 +31,7 @@ recharge: 3
 animation_target: Target
 tags:
 - Mental
+sort: damage
 sources:
 - Jaskrendix
 contributors:

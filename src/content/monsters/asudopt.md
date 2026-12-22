@@ -75,6 +75,8 @@ tags:
 - Weather
 fusion_first: Asu
 fusion_second: dopt
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - tamashihoshi

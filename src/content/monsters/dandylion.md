@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Dandy
 fusion_second: lion
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Josepharaoh99
 - Leo

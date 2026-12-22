@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Troj
 fusion_second: Error
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

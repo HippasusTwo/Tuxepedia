@@ -36,6 +36,7 @@ animation_target: Target
 tags:
 - Bomber
 - Calamity
+sort: damage
 sources:
 - Jaskrendix
 contributors:

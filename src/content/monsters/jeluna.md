@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Jel
 fusion_second: una
+gender_weights:
+  neuter: 1.0
 sources:
 - FrozenFeather
 - Jaskrendix

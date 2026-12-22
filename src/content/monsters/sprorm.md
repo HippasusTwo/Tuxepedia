@@ -27,6 +27,8 @@ tags:
 - Universal
 fusion_first: Spro
 fusion_second: rm
+gender_weights:
+  neuter: 1.0
 sources:
 - Georg Eckert
 - Jaskrendix

@@ -28,6 +28,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Bite
+sort: damage
 sources:
 - Jaskrendix
 - HippasusTwo

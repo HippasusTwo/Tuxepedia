@@ -10,6 +10,7 @@ effects:
 - type: recover
   parameters:
   - '16'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Recovering

@@ -33,6 +33,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Reserved
+sort: damage
 sources:
 - Sanglorian
 - Josepharaoh99

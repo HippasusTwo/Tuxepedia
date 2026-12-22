@@ -12,6 +12,7 @@ conditions:
   parameters:
   - scoop_badge
   operator: is
+sort: utility
 sources:
 - Icycatelf
 - Sanglorian

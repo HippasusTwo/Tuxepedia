@@ -32,6 +32,7 @@ animation_target: User
 tags:
 - Gaze
 - Summoner
+sort: damage
 sources:
 - Jaskrendix
 contributors:

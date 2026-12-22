@@ -21,6 +21,8 @@ catch_resistance:
   upper: 1.05
 fusion_first: Mk01
 fusion_second: proto
+gender_weights:
+  neuter: 1.0
 sources:
 - Serpexnessie
 first_url: https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259

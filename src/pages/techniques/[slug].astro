@@ -4,6 +4,7 @@ import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import StatsBox from '../../components/StatsBox.astro';
+import { gameRows } from '../../lib/gameFields';
 import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
@@ -59,6 +60,7 @@ const placeOf = await pageIndex();
     ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => readTarget(k)))],
     ['Usable only if', lines(d.conditions.map((c) => readCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
+    ...gameRows(d),
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

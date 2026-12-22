@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Medu
 fusion_second: shock
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Kyu
 - Lejun

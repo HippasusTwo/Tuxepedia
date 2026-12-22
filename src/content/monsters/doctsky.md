@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Doct
 fusion_second: sky
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Serpexnessie

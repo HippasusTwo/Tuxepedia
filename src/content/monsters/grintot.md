@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Grinto
 fusion_second: tot
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

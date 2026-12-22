@@ -41,6 +41,7 @@ animation_target: User
 tags:
 - Flame
 - Food
+sort: damage
 sources:
 - HippasusTwo
 contributors:

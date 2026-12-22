@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Un
 fusion_second: eye
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Ground
 - Darkness
+sort: damage
 sources:
 - HippasusTwo
 contributors:

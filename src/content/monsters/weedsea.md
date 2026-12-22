@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Weed
 fusion_second: sea
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

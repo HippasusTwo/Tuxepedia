@@ -30,6 +30,7 @@ animation_target: User
 tags:
 - Flame
 - Mental
+sort: damage
 sources:
 - Jaskrendix
 contributors:

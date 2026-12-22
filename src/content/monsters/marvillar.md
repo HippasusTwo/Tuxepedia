@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Marv
 fusion_second: illar
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Georg Eckert
 - HippasusTwo

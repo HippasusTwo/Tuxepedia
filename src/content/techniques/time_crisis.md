@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Summoner
 - Mental
+sort: damage
 sources:
 - Jaskrendix
 contributors:

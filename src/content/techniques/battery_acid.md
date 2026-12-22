@@ -35,6 +35,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Machine
+sort: damage
 sources:
 - Sanglorian
 - Superjoe

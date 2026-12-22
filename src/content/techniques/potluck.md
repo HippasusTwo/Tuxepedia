@@ -42,6 +42,7 @@ recharge: 1
 animation_target: User
 tags:
 - Food
+sort: damage
 sources:
 - HippasusTwo
 contributors:

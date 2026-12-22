@@ -33,6 +33,7 @@ tags:
 - Healing
 - Mental
 - Toxic
+sort: damage
 sources:
 - Jaskrendix
 contributors:

@@ -31,6 +31,7 @@ recharge: 2
 animation_target: User
 tags:
 - Universal
+sort: damage
 sources:
 - HippasusTwo
 contributors:

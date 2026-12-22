@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Detects energy signatures in rare, mysterious artifacts.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Bug
 - Love
+sort: damage
 sources:
 - Jaskrendix
 contributors:

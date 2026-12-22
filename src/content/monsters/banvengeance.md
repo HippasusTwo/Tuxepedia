@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Ban
 fusion_second: vengeance
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

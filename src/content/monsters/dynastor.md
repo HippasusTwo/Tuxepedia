@@ -38,6 +38,9 @@ tags:
 - Universal
 fusion_first: Dyn
 fusion_second: astor
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Jaskrendix

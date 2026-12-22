@@ -9,6 +9,10 @@ description: Rest as if you were at a proper healing center. Consumed on use.
 consumable: true
 effects:
 - type: bivouac
+sort: utility
+behaviors:
+  resellable: true
+  requires_monster_menu: false
 sources:
 - OceansDream
 source_explanation: Sprite by OceansDream.

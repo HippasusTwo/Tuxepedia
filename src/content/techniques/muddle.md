@@ -36,6 +36,7 @@ animation_target: Middle of the screen
 tags:
 - Ghost
 - Mental
+sort: damage
 sources:
 - Sanglorian
 - Clint Bellanger

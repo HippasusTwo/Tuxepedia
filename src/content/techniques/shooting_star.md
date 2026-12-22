@@ -36,6 +36,7 @@ tags:
 - Celestial
 - Light
 - Darkness
+sort: damage
 source_explanation: Stars falling animation by HippasusTwo
 contributors:
 - HippasusTwo

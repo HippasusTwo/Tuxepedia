@@ -27,6 +27,7 @@ target:
 recharge: 1
 tags:
 - Sharp
+sort: damage
 sources:
 - HippasusTwo
 contributors:

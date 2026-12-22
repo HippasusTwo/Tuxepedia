@@ -32,6 +32,7 @@ recharge: 2
 animation_target: Both
 tags:
 - Fists
+sort: damage
 sources:
 - Sanglorian
 - Catch Challenger

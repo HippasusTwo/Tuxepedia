@@ -30,6 +30,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Weather
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

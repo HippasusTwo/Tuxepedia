@@ -36,6 +36,7 @@ animation_target: Both
 tags:
 - Summoner
 - Mental
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

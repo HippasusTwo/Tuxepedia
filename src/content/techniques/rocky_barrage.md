@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Ground
 - Rock
+sort: damage
 sources:
 - HippasusTwo
 contributors:

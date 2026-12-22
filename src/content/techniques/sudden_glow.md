@@ -42,6 +42,7 @@ animation_target: Middle of the screen
 tags:
 - Light
 - Healing
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

@@ -16,6 +16,10 @@ conditions:
   parameters:
   - tectonic_drill
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
+  resellable: true
 sources:
 - Thekingphoenix
 source_explanation: Sprite by thekingphoenix.

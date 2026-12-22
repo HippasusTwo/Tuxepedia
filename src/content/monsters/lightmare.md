@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Light
 fusion_second: mare
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Serpexnessie

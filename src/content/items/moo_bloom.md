@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Milky nectar tapped from docile meadow beasts. Smooth and comforting with notes of honeygrass and sugarstem.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

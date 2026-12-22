@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Volco
 fusion_second: ney
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Spalding004

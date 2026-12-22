@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: A digital book of fragmented text and audio logs.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

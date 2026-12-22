@@ -11,6 +11,7 @@ effects:
   parameters:
   - '8'
   - touch:melee
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

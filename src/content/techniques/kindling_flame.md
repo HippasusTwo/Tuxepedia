@@ -34,6 +34,7 @@ animation_target: Both
 tags:
 - Flame
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Josepharaoh99

@@ -31,6 +31,7 @@ animation_target: User
 tags:
 - Healing
 - Summoner
+sort: damage
 contributors:
 - HippasusTwo
 - Sanglorian

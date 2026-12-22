@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: For
 fusion_second: din
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Georg Eckert
 - Sanglorian

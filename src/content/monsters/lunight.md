@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Lun
 fusion_second: ight
+gender_weights:
+  neuter: 1.0
 sources:
 - FrozenFeather
 - Jaskrendix

@@ -37,6 +37,9 @@ tags:
 - Universal
 fusion_first: Asky
 fusion_second: lpaws
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 evolves_from: doctsky

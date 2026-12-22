@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Yiina
 fusion_second: ang
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Spalding004

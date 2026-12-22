@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Al
 fusion_second: tie
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Sanglorian

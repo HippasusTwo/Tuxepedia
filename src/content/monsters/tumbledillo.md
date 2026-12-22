@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Tumble
 fusion_second: dillo
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Andre Doruk
 - Serpexnessie

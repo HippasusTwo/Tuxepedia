@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Blas
 fusion_second: sdoor
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

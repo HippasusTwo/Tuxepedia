@@ -36,6 +36,7 @@ tags:
 - Plant
 - Spore
 - Shapeshifter
+sort: damage
 sources:
 - HippasusTwo
 contributors:

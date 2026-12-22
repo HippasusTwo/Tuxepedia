@@ -27,4 +27,5 @@ recharge: 1
 animation_target: Target
 tags:
 - Universal
+sort: damage
 ---

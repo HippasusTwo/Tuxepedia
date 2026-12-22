@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Sclai
 fusion_second: rus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

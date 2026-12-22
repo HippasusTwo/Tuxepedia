@@ -32,6 +32,7 @@ tags:
 - Food
 - Bird
 - Amphibian
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

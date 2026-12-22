@@ -32,6 +32,9 @@ translations:
   es:
     name: Poción Imperial
     description: Cura a un monstruo 350 HP.
+sort: potion
+behaviors:
+  resellable: true
 contributors:
 - Jaskrendix
 - Sanglorian

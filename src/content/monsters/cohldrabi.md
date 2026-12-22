@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Cohl
 fusion_second: drabi
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Sanglorian

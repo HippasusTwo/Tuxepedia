@@ -11,6 +11,10 @@ effects:
 - type: gain_xp
   parameters:
   - '4500'
+sort: potion
+behaviors:
+  resellable: true
+  show_dialog_on_success: false
 sources:
 - Fleurman
 source_explanation: Sprite by Fleurman.

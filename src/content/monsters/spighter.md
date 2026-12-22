@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Spigh
 fusion_second: ter
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Lanea Zimmerman
 - Spalding004

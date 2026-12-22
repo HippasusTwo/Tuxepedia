@@ -37,6 +37,7 @@ animation_target: User
 tags:
 - Shapeshifter
 - Pseudopod
+sort: damage
 sources:
 - HippasusTwo
 contributors:

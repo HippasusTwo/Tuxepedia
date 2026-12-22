@@ -12,6 +12,10 @@ effects:
   parameters:
   - refined
   - soft
+sort: utility
+behaviors:
+  consumable: true
+  resellable: true
 sources:
 - Jaskrendix
 contributors:

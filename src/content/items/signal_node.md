@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Mini transmitter relaying fractured messages from unknown sources.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

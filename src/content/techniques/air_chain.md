@@ -33,6 +33,7 @@ animation_target: Target
 tags:
 - Bird
 - Speed
+sort: damage
 sources:
 - Jaskrendix
 contributors:

@@ -35,6 +35,7 @@ tags:
 - Speed
 - Shielded
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Henrique Lazarini

@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Hoo
 fusion_second: doll
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

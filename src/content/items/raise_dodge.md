@@ -19,6 +19,9 @@ conditions:
   parameters:
   - dodge
   operator: is
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - MELLE
 - Clint Bellanger

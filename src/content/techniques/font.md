@@ -34,6 +34,7 @@ animation_target: User
 tags:
 - Water
 - Healing
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

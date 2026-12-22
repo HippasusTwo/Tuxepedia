@@ -31,6 +31,7 @@ recharge: 1
 animation_target: User
 tags:
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Henrique Lazarini

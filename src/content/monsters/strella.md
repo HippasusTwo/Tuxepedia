@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Strel
 fusion_second: la
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Lanea Zimmerman
 - Spalding004

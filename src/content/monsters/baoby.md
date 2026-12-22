@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Bao
 fusion_second: aoby
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Princess-phoenix
 source_explanation: Name, art, sprites and blurb by princess-phoenix.

@@ -38,6 +38,9 @@ tags:
 - Universal
 fusion_first: Erythro
 fusion_second: skyte
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 first_url: Github

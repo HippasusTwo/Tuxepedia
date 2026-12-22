@@ -15,6 +15,9 @@ conditions:
   parameters:
   - wood_booster
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
 sources:
 - Thekingphoenix
 source_explanation: Sprite by thekingphoenix.

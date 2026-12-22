@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Plant
 - Bomber
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

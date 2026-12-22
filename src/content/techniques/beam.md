@@ -34,6 +34,7 @@ animation_target: Both
 tags:
 - Light
 - Gaze
+sort: damage
 sources:
 - Superpowers Asset Packs
 source_explanation: Animation by Superpowers Asset Packs.

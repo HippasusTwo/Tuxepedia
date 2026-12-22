@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Megafauna
 - Fury
+sort: damage
 sources:
 - HippasusTwo
 - Jaskrendix

@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Ho
 fusion_second: owl
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Isaiah658
 - Jaskrendix

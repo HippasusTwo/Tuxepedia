@@ -40,6 +40,9 @@ tags:
 - Universal
 fusion_first: Emba
 fusion_second: zook
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Josepharaoh99
 - Leo

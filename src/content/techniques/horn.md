@@ -28,6 +28,7 @@ recharge: 1
 animation_target: Both
 tags:
 - Megafauna
+sort: damage
 sources:
 - HippasusTwo
 contributors:

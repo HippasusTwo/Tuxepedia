@@ -35,6 +35,8 @@ tags:
 - Universal
 fusion_first: Glo
 fusion_second: mon
+gender_weights:
+  neuter: 1.0
 sources:
 - Georg Eckert
 - HippasusTwo

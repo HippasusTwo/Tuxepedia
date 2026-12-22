@@ -33,6 +33,7 @@ recharge: 5
 animation_target: Target
 tags:
 - Food
+sort: damage
 sources:
 - Jaskrendix
 contributors:

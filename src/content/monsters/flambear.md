@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Flam
 fusion_second: bear
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Spalding004
 - Tamashihoshi

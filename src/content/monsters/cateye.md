@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Cat
 fusion_second: eye
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 source_explanation: Original design and sprites by Cavalcadeur.

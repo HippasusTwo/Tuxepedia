@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Veloci
 fusion_second: tile
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Spalding004
 source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian.

@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Grint
 fusion_second: rock
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Royaba
 - Sanglorian

@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Ground
 - Summoner
+sort: damage
 sources:
 - Jaskrendix
 contributors:

@@ -22,6 +22,10 @@ conditions:
   - species
   - '!threat'
   operator: is
+sort: utility
+behaviors:
+  throwable: true
+  resellable: true
 contributors:
 - Jaskrendix
 - Sanglorian

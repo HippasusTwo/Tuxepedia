@@ -30,6 +30,8 @@ tags:
 - Universal
 fusion_first: Ways
 fusion_second: prite
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

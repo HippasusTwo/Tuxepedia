@@ -42,6 +42,7 @@ tags:
 - Machine
 - Electricity
 - Speed
+sort: damage
 sources:
 - Jaskrendix
 contributors:

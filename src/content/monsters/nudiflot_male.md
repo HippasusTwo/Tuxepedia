@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Nudi
 fusion_second: flot
+gender_weights:
+  male: 1.0
 sources:
 - DevilDman
 - Levaine

@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Pottur
 fusion_second: ney
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Kohari nk

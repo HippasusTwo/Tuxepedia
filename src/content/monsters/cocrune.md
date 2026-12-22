@@ -35,6 +35,8 @@ tags:
 - Universal
 fusion_first: Coc
 fusion_second: rune
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Serpexnessie

@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Caca
 fusion_second: burr
+gender_weights:
+  neuter: 1.0
 sources:
 - Isaiah658
 - Jaskrendix

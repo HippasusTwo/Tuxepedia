@@ -56,6 +56,10 @@ Other tools:
 - `tools/import_environments.py`, `tools/import_effects.py`, `tools/import_game_tables.py`: bring in the
   game's environments, its effects, and its tastes, terrains, weather, flairs, wild encounters and shops
   (`npm run import:environments` / `import:effects` / `import:game-tables -- path/to/tuxemon`).
+- `tools/import_game_fields.py`: copy the game's gameplay fields that the old wiki had no place for
+  (catch resistance, sex ratio, a condition's duration, an item's element resistances...) onto the monster,
+  technique, item and condition pages, and report any field the game has that the wiki doesn't know yet
+  (`npm run import:game-fields -- path/to/tuxemon`). Run it whenever the game changes.
 
 ## Old addresses
 

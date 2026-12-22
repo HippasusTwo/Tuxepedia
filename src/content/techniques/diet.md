@@ -33,6 +33,7 @@ animation_target: User
 tags:
 - Food
 - Soldier
+sort: damage
 sources:
 - HippasusTwo
 contributors:

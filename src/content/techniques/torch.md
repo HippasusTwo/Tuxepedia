@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Gadgets
 - Flame
+sort: damage
 sources:
 - Jaskrendix
 contributors:

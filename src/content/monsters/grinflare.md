@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Grin
 fusion_second: flare
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Royaba
 - Sanglorian

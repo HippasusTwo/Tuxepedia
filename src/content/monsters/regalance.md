@@ -35,6 +35,8 @@ tags:
 - Universal
 fusion_first: Rega
 fusion_second: lance
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - JustinNuggets

@@ -7,6 +7,15 @@ usable_in:
 description: Keep track of information about Tuxemon here, and share it with the world.
 key_item: true
 spyder_campaign: Given by the Hacker NPC on first entering the Cotton café; adds the monster journal to the phone menu
+sort: utility
+behaviors:
+  consumable: false
+  visible: false
+dynamic_menu:
+  position: 0
+  label_key: menu_tuxepedia
+  menu_type: world
+  state: JournalChoice
 sources:
 - Owlblocks
 - Sanglorian

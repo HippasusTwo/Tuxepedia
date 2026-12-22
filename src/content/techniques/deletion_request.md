@@ -31,6 +31,7 @@ recharge: 2
 animation_target: Both
 tags:
 - Machine
+sort: damage
 contributors:
 - HippasusTwo
 wiki_title: Deletion Request

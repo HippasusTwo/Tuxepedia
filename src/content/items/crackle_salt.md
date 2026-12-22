@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Sparkling minerals mined in echoing caves. Adds bite and shimmer to savory recipes, and sometimes pops mid-bite!
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

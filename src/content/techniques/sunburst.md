@@ -37,6 +37,7 @@ tags:
 - Celestial
 - Light
 - Flame
+sort: damage
 sources:
 - Jaskrendix
 contributors:

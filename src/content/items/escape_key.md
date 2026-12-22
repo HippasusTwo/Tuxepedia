@@ -13,6 +13,12 @@ effects:
 - type: teleport_item
   parameters:
   - center
+sort: utility
+behaviors:
+  consumable: true
+  resellable: true
+  requires_monster_menu: false
+  show_dialog_on_success: false
 sources:
 - Tamashihoshi
 source_explanation: Sprite by tamashihoshi.

@@ -29,6 +29,7 @@ animation_target: Both
 tags:
 - Bite
 - Steel
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

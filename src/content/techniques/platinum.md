@@ -42,6 +42,7 @@ tags:
 - Machine
 - Shielded
 - Steel
+sort: damage
 sources:
 - Jaskrendix
 contributors:

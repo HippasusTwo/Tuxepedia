@@ -33,6 +33,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Ground
+sort: damage
 sources:
 - Sanglorian
 - J-Robot

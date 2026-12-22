@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Bol
 fusion_second: olt
+gender_weights:
+  neuter: 1.0
 sources:
 - TacoBot
 source_explanation: Original design by TacoBot. Sprites by TacoBot. Face sprites by Sanglorian and TacoBot.

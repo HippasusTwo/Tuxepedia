@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Gastro
 fusion_second: nium
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - WDFA-Final

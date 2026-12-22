@@ -35,6 +35,7 @@ animation_target: User
 tags:
 - Plant
 - Light
+sort: damage
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -28,4 +28,5 @@ target:
   own_trainer: false
 potency: 0.0
 animation_target: User
+sort: meta
 ---

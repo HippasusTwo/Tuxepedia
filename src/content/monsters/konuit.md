@@ -27,6 +27,9 @@ tags:
 - Universal
 fusion_first: Ko
 fusion_second: nuit
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Jaskrendix

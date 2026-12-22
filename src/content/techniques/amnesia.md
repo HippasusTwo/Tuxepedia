@@ -35,6 +35,7 @@ recharge: 2
 animation_target: Middle of the screen
 tags:
 - Mental
+sort: damage
 sources:
 - Sanglorian
 - Clint Bellanger

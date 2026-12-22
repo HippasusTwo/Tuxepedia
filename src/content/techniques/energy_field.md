@@ -36,6 +36,7 @@ animation_target: Middle of the screen
 tags:
 - Machine
 - Electricity
+sort: damage
 sources:
 - Sanglorian
 - Catch Challenger

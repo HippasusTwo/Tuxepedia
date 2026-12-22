@@ -33,6 +33,7 @@ animation_target: Middle of the screen
 tags:
 - Electricity
 - Weather
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

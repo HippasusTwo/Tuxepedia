@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Nudi
 fusion_second: kill
+gender_weights:
+  male: 1.0
 sources:
 - DevilDman
 - Levaine

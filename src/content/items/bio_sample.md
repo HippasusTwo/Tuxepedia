@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Organic particles from tuxemon habitats; reactive and unstable.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Merl
 fusion_second: icun
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - princess-phoenix
 source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.

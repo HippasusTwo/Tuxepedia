@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Luci
 fusion_second: fice
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

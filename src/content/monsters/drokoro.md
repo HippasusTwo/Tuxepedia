@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Dro
 fusion_second: koro
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - CharlesGabriel
 - Sanglorian

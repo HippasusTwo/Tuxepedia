@@ -35,6 +35,7 @@ recharge: 2
 animation_target: Middle of the screen
 tags:
 - Electricity
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

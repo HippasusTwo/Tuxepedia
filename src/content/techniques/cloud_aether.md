@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Weather
 - Shapeshifter
+sort: damage
 sources:
 - Jaskrendix
 contributors:

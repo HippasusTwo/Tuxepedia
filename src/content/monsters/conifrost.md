@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Coni
 fusion_second: frost
+gender_weights:
+  neuter: 1.0
 sources:
 - Spalding004
 - treetrnk

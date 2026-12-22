@@ -27,6 +27,8 @@ tags:
 - Universal
 fusion_first: Box
 fusion_second: orox
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

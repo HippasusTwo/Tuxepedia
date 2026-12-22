@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Cor
 fusion_second: vix
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

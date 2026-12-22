@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Glowing tubers harvested from whispering forest hollows. Sweet and mellow with a hint of citrus zing—ideal for desserts or tangy toppings.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

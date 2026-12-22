@@ -14,6 +14,10 @@ conditions:
   parameters:
   - boulder
   operator: is
+sort: utility
+behaviors:
+  consumable: false
+  requires_monster_menu: false
 sources:
 - BizmasterStudios
 - Sanglorian

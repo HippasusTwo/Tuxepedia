@@ -39,6 +39,7 @@ tags:
 - Darkness
 - Celestial
 - Weather
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

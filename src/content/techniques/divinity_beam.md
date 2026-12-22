@@ -38,6 +38,7 @@ tags:
 - Calamity
 - Gaze
 - Light
+sort: damage
 sources:
 - HippasusTwo
 contributors:

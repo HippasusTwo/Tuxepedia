@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Water
 - Summoner
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

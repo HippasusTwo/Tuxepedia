@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Bric
 fusion_second: gard
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Serpexnessie

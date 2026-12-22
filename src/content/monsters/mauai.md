@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Mau
 fusion_second: ai
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chairry-Art
 - Jaskrendix

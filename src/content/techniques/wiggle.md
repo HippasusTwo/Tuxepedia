@@ -27,6 +27,7 @@ recharge: 1
 animation_target: User
 tags:
 - Weak
+sort: damage
 sources:
 - Jaskrendix
 contributors:

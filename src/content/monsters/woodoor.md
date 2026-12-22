@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Woo
 fusion_second: door
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

@@ -7,6 +7,15 @@ usable_in:
 description: You can do a lot with this, e.g. phone home.
 key_item: true
 spyder_campaign: Given by Mom in Cotton Town as a story event; opens the phone menu and gives access to phone apps
+sort: utility
+behaviors:
+  consumable: false
+  visible: false
+dynamic_menu:
+  position: 3
+  label_key: nu_phone
+  menu_type: world
+  state: NuPhone
 contributors:
 - Jaskrendix
 - Sanglorian

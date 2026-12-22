@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Bug
 - Spore
+sort: damage
 sources:
 - Sanglorian
 - J-Robot

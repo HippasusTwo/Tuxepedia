@@ -10,6 +10,7 @@ effects:
   parameters:
   - '2'
   - melee:touch
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Stuck

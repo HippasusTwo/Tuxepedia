@@ -35,6 +35,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Tail
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

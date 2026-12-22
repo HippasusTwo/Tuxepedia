@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Dank
 fusion_second: kush
+gender_weights:
+  neuter: 1.0
+randomly: false
 sources:
 - Jaskrendix
 - Serpexnessie

@@ -2,6 +2,9 @@
 title: Pickoon
 alternative_names: []
 first_url: https://serpexnessie.deviantart.com/art/68-69-Pickoon-Raccscal-669261777
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
   - Jaskrendix
   - Serpexnessie

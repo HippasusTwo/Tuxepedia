@@ -16,6 +16,10 @@ conditions:
   parameters:
   - lima_pie
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
+  resellable: true
 sources:
 - Catch Challenger
 source_explanation: Sprite from Catch Challenger.

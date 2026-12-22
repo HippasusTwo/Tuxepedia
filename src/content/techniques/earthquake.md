@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Calamity
 - Ground
+sort: damage
 sources:
 - Jaskrendix
 contributors:

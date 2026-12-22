@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Spha
 fusion_second: ke
+gender_weights:
+  neuter: 1.0
 sources:
 - Georg Eckert
 - Jaskrendix

@@ -32,6 +32,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Ice
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

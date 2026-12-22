@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Amphibian
 - Water
+sort: damage
 sources:
 - HippasusTwo
 contributors:

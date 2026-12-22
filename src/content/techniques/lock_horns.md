@@ -33,6 +33,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Megafauna
+sort: damage
 contributors:
 - HippasusTwo
 - Sanglorian

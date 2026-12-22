@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Brew
 fusion_second: Din
+gender_weights:
+  neuter: 1.0
 sources:
 - Kyu
 - Lejun

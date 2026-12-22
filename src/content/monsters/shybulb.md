@@ -27,6 +27,9 @@ tags:
 - Universal
 fusion_first: Shy
 fusion_second: bulb
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

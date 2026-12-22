@@ -10,6 +10,7 @@ effects:
 - type: harpooned
   parameters:
   - '8'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

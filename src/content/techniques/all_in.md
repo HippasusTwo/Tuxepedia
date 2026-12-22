@@ -36,6 +36,7 @@ animation_target: User
 tags:
 - Leadership
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Clint Bellanger

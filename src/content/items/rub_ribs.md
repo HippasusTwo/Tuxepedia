@@ -12,6 +12,10 @@ effects:
   parameters:
   - hearty
   - dry
+sort: utility
+behaviors:
+  consumable: true
+  resellable: true
 sources:
 - Jaskrendix
 contributors:

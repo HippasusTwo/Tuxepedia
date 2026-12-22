@@ -10,6 +10,8 @@ effects:
 - type: lifegift
   parameters:
   - '16'
+sort: meta
+bond: true
 contributors:
 - Jaskrendix
 - Sanglorian

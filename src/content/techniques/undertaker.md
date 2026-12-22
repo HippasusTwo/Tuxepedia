@@ -35,6 +35,7 @@ animation_target: Target
 tags:
 - Ghost
 - Ground
+sort: damage
 sources:
 - Jaskrendix
 contributors:

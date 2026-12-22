@@ -27,6 +27,9 @@ tags:
 - Universal
 fusion_first: Jel
 fusion_second: illow
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Lejun
 - TheBritanniaRegion

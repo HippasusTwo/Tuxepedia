@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Detects insect-like tuxemon vibrations and hive signals.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Doll
 fusion_second: fin
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 - Chairry-Art

@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Socke
 fusion_second: serp
+gender_weights:
+  neuter: 1.0
 sources:
 - Serpexnessie
 source_explanation: Original design and sprites by Serpexnessie.

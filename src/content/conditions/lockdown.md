@@ -8,6 +8,7 @@ response_to_item_use: Items cannot be used on NAME while it is locked down.
 text_when_gained: Items will not affect NAME.
 effects:
 - type: lockdown
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

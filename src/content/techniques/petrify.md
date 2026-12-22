@@ -31,6 +31,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Rock
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

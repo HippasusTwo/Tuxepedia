@@ -7,6 +7,7 @@ response_to_negative_condition: Replace
 text_when_gained: When attacked, NAME will take revenge.
 effects:
 - type: revenge
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: Ban
 fusion_second: saken
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - WDFA-Final

@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Hoarse
 fusion_second: shoo
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Rsg167

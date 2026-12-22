@@ -17,6 +17,10 @@ conditions:
   parameters:
   - peace_lily
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
+  resellable: true
 contributors:
 - Jaskrendix
 - Sanglorian

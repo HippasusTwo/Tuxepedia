@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Bum
 fusion_second: bulus
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Spalding004

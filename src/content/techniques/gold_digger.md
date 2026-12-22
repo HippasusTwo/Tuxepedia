@@ -29,6 +29,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Gemstone
+sort: damage
 sources:
 - Jaskrendix
 contributors:

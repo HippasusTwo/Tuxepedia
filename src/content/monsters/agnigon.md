@@ -39,6 +39,9 @@ tags:
 - Universal
 fusion_first: Agni
 fusion_second: gon
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chairry-Art
 - Extyrannomon

@@ -34,6 +34,7 @@ recharge: 1
 animation_target: Middle of the screen
 tags:
 - Bomber
+sort: damage
 contributors:
 - HippasusTwo
 wiki_title: Bomb

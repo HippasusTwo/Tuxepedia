@@ -18,4 +18,5 @@ target:
   own_monster: true
   own_team: false
   own_trainer: false
+sort: meta
 ---

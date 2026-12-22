@@ -42,6 +42,7 @@ tags:
 - Fists
 - Leadership
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

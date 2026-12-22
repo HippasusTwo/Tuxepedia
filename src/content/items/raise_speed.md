@@ -19,6 +19,9 @@ conditions:
   parameters:
   - speed
   operator: is
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Clint Bellanger
 source_explanation: Sprite by Clint Bellanger.

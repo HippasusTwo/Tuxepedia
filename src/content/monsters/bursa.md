@@ -2,6 +2,9 @@
 title: Bursa
 alternative_names: []
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
   - Josepharaoh99
   - Spalding004

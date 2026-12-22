@@ -35,6 +35,7 @@ recharge: 3
 animation_target: Middle of the screen
 tags:
 - Shielded
+sort: damage
 sources:
 - Sanglorian
 - Superjoe

@@ -10,6 +10,8 @@ effects:
 - type: noddingoff
   parameters:
   - '0.5'
+sort: meta
+duration: 5
 contributors:
 - Jaskrendix
 - Sanglorian

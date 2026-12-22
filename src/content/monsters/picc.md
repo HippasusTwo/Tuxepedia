@@ -35,6 +35,8 @@ tags:
 - Universal
 fusion_first: Pi
 fusion_second: icc
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Leo

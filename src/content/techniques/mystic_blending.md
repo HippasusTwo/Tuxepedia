@@ -40,6 +40,7 @@ animation_target: Target
 tags:
 - Healing
 - Mental
+sort: damage
 sources:
 - Jaskrendix
 contributors:

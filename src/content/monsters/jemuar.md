@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Jem
 fusion_second: muar
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Extyrannomon
 - Leo

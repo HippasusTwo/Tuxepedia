@@ -37,6 +37,7 @@ tags:
 - Bite
 - Bug
 - Fury
+sort: damage
 sources:
 - Sanglorian
 - Josepharaoh99

@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Bug
 fusion_second: nin
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Adam Fegarido
 - Cavalcadeur

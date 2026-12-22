@@ -19,6 +19,9 @@ conditions:
   parameters:
   - hp
   operator: is
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Sanglorian
 - Henrique Lazarini

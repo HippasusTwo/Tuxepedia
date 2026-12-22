@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Memnom
 fusion_second: nom
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Bonny John
 - Chairry-Art

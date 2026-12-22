@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Aar
 fusion_second: dart
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Josepharaoh99
 - Sanglorian

@@ -12,6 +12,10 @@ effects:
   parameters:
   - zesty
   - flakey
+sort: utility
+behaviors:
+  consumable: true
+  resellable: true
 sources:
 - Jaskrendix
 contributors:

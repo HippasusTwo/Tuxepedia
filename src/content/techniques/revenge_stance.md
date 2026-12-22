@@ -30,6 +30,7 @@ tags:
 - Soldier
 - Shielded
 - Fury
+sort: damage
 sources:
 - Sanglorian
 contributors:

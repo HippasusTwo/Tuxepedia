@@ -28,6 +28,7 @@ tags:
 - Speed
 - Sharp
 - Shielded
+sort: damage
 sources:
 - Sanglorian
 contributors:

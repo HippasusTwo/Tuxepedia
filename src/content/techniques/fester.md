@@ -35,6 +35,7 @@ recharge: 2
 animation_target: Both
 tags:
 - Toxic
+sort: damage
 sources:
 - Sanglorian
 contributors:

@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Hoa
 fusion_second: rse
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Rsg167

@@ -35,6 +35,7 @@ tags:
 - Plant
 - Healing
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Catch Challenger

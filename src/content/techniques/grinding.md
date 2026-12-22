@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Rock
 - Steel
+sort: damage
 sources:
 - Jaskrendix
 contributors:

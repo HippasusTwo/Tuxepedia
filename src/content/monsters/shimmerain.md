@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Shimme
 fusion_second: rain
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Jaskrendix

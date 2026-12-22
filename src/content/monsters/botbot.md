@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Bot
 fusion_second: bot
+gender_weights:
+  neuter: 1.0
 sources:
 - Leo
 - Sanglorian

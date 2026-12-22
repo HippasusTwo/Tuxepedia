@@ -28,6 +28,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Sharp
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

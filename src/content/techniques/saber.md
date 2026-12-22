@@ -30,6 +30,7 @@ tags:
 - Sharp
 - Steel
 - Soldier
+sort: damage
 sources:
 - Jaskrendix
 contributors:

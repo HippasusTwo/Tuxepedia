@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Rocka
 fusion_second: kat
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Leo
 source_explanation: Original design and sprites by Leo.

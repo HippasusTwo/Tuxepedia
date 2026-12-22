@@ -27,6 +27,8 @@ tags:
 - Universal
 fusion_first: Cair
 fusion_second: frey
+gender_weights:
+  neuter: 1.0
 sources:
 - Lanea Zimmerman
 - Sanglorian

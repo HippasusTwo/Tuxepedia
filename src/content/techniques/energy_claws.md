@@ -34,6 +34,7 @@ animation_target: Middle of the screen
 tags:
 - Claws
 - Electricity
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

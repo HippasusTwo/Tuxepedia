@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Light
 - Leadership
+sort: damage
 sources:
 - Jaskrendix
 contributors:

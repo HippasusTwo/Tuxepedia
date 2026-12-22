@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Glif
 fusion_second: fary
+gender_weights:
+  neuter: 1.0
 sources:
 - FrozenFeather
 - Jaskrendix

@@ -16,6 +16,7 @@ stat_modifiers:
   dodge:
     value: 0.5
     operation: '*'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Blinded

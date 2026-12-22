@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Bru
 fusion_second: mi
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

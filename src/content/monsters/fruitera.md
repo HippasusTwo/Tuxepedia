@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Fruit
 fusion_second: era
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Rawng
 - Sanglorian

@@ -19,6 +19,10 @@ conditions:
   parameters:
   - ox_stick
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
+  resellable: true
 sources:
 - Chairry-Art
 - Sanglorian

@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Chicka
 fusion_second: dee
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Isaiah658
 - Jaskrendix

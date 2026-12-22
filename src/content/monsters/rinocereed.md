@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Rinoce
 fusion_second: reed
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Spalding004

@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Soldier
 - Water
+sort: damage
 sources:
 - HippasusTwo
 source_explanation: Technique and animation by Hippasustwo, mirrors the Bullet technique by Sanglorian in power.

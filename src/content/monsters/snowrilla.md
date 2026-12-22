@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Snow
 fusion_second: rilla
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chickenshowman
 - Sanglorian

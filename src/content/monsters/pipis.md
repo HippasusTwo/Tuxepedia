@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Pi
 fusion_second: pis
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Lanea Zimmerman
 - Sanglorian

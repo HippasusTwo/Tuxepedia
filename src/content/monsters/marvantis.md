@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Marva
 fusion_second: ntis
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Georg Eckert
 - HippasusTwo

@@ -35,6 +35,7 @@ recharge: 3
 animation_target: User
 tags:
 - Megafauna
+sort: damage
 sources:
 - Sanglorian
 contributors:

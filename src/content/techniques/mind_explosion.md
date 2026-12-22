@@ -41,6 +41,7 @@ animation_target: Target
 tags:
 - Mental
 - Spore
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

@@ -56,6 +56,8 @@ connections:
   connection: Fusion of
   reverse_connection: Fusions
   inherit_tags: true
+gender_weights:
+  neuter: 1.0
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -33,6 +33,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Propeller
 fusion_second: cat
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Tamashihoshi
 - TheSplashDragon

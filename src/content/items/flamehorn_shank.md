@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Thick slices harvested from flamehorn flora—giant, non-sentient fireplants cultivated for seared cuts. Bold, charred, and packed with bite.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

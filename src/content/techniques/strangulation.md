@@ -28,6 +28,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Fury
+sort: damage
 sources:
 - Jaskrendix
 contributors:

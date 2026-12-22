@@ -28,6 +28,7 @@ potency: 0.8
 recharge: 3
 tags:
 - Bird
+sort: damage
 sources:
 - Sanglorian
 contributors:

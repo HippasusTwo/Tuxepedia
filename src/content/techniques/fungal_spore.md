@@ -33,6 +33,7 @@ recharge: 1
 animation_target: User
 tags:
 - Spore
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

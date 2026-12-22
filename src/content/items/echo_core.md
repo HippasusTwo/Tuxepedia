@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Contains faint sound loops and vibrations from lost memories.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

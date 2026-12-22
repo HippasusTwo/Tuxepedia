@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Captures celestial patterns linked to cosmic tuxemon.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

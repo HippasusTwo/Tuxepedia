@@ -32,6 +32,7 @@ animation_target: Target
 tags:
 - Plant
 - Shapeshifter
+sort: damage
 sources:
 - Jaskrendix
 contributors:

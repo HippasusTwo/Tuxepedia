@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Heron
 fusion_second: quak
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - DevilDman
 - Leo

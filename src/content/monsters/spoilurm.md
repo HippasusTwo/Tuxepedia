@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Spoi
 fusion_second: lurm
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - OPMon
 - Sanglorian

@@ -37,6 +37,7 @@ tags:
 - Electricity
 - Sound
 - Bug
+sort: damage
 sources:
 - Sanglorian
 contributors:

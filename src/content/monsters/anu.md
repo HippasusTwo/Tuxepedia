@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: An
 fusion_second: nu
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - princess-phoenix

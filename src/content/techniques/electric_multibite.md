@@ -38,6 +38,7 @@ animation_target: Target
 tags:
 - Bite
 - Electricity
+sort: damage
 sources:
 - Jaskrendix
 - HippasusTwo

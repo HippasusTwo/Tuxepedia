@@ -29,6 +29,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Fists
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

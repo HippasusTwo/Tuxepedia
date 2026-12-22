@@ -13,6 +13,10 @@ conditions:
   parameters:
   - log
   operator: is
+sort: utility
+behaviors:
+  consumable: false
+  requires_monster_menu: false
 sources:
 - thekingphoenix
 source_explanation: Sprite by thekingphoenix.

@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Bug
 - Tongue
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

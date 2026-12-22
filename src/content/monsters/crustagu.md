@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Crust
 fusion_second: agu
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - BrasioPkmn
 - HippasusTwo

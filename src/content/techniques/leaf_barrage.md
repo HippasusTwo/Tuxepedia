@@ -30,6 +30,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Plant
+sort: damage
 sources:
 - HippasusTwo
 contributors:

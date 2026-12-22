@@ -11,6 +11,10 @@ description: Take a juicy bite and feel the fatigue melt away. Exhaustion doesn'
 spyder_campaign: Given randomly by Eliane in Candy Town
 immunity_to_status:
 - exhausted
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Sanglorian
 - Henrique Lazarini

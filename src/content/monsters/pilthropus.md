@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Pil
 fusion_second: thropus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Tricoelacanth
 first_url: Discord

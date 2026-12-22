@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Vivi
 fusion_second: teel
+gender_weights:
+  female: 1.0
 sources:
 - Catch Challenger
 - Sanglorian

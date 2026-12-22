@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Grum
 fusion_second: pi
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 - Sanglorian

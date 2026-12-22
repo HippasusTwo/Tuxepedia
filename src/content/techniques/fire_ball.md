@@ -30,6 +30,7 @@ animation_target: Target
 tags:
 - Bomber
 - Flame
+sort: damage
 sources:
 - Sanglorian
 source_explanation: Technique by Sanglorian. "Fire big dark" animation by Superpowers Asset Packs.

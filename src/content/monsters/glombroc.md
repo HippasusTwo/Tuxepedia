@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Glom
 fusion_second: broc
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

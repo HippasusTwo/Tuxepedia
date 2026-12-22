@@ -38,6 +38,8 @@ tags:
 - Universal
 fusion_first: mRmO
 fusion_second: switch
+gender_weights:
+  neuter: 1.0
 sources:
 - Cavalcadeur
 - Leo

@@ -32,6 +32,7 @@ tags:
 - Gadgets
 - Calamity
 - Bomber
+sort: damage
 sources:
 - Sanglorian
 contributors:

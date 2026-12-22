@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Rhin
 fusion_second: cus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Josepharaoh99
 - Redshrike

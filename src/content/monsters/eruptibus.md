@@ -42,6 +42,9 @@ tags:
 - Universal
 fusion_first: Erupti
 fusion_second: bus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Leo
 - josepharaoh99

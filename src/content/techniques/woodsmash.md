@@ -28,6 +28,7 @@ target:
 recharge: 3
 tags:
 - Plant
+sort: damage
 sources:
 - HippasusTwo
 contributors:

@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Abe
 fusion_second: snaki
+gender_weights:
+  neuter: 1.0
 sources:
 - Tamashihoshi
 - mysterynoodler

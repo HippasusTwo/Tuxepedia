@@ -4,6 +4,7 @@ import { markdown, wikiHref } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import StatsBox from '../../components/StatsBox.astro';
+import { gameRows } from '../../lib/gameFields';
 import FileGallery from '../../components/FileGallery.astro';
 import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
@@ -225,6 +226,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Items', relatedItems],
+    ...gameRows(d),
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

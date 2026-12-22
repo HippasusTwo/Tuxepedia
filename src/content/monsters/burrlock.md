@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Burr
 fusion_second: lock
+gender_weights:
+  neuter: 1.0
 sources:
 - Isaiah658
 - Jaskrendix

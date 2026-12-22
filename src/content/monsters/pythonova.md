@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Pytho
 fusion_second: nova
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Princess-phoenix
 source_explanation: Art and sprites by princess-phoenix.

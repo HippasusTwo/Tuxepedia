@@ -10,6 +10,8 @@ effects:
   parameters:
   - '2'
   - ranged:reach
+sort: meta
+bond: true
 contributors:
 - Sanglorian
 wiki_title: Grabbed

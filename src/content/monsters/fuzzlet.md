@@ -30,6 +30,8 @@ tags:
 - Universal
 fusion_first: Fuzz
 fusion_second: let
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

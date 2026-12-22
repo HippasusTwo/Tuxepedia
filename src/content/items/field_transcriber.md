@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Records wild discoveries and turns them into lore entries.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

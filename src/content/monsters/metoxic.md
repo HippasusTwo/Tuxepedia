@@ -36,6 +36,8 @@ tags:
 - Universal
 fusion_first: Me
 fusion_second: toxic
+gender_weights:
+  neuter: 1.0
 sources:
 - Catch Challenger
 - HippasusTwo

@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Wolf
 fusion_second: fsky
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - moritz_gunz

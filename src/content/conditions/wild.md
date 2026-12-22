@@ -11,6 +11,7 @@ effects:
   parameters:
   - '0.25'
   - '8'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

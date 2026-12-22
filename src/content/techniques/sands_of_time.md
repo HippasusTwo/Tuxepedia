@@ -36,6 +36,7 @@ tags:
 - Mental
 - Celestial
 - Ground
+sort: damage
 sources:
 - HippasusTwo
 contributors:

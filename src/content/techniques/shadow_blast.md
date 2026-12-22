@@ -35,6 +35,7 @@ animation_target: Target
 tags:
 - Ghost
 - Darkness
+sort: damage
 sources:
 - HippasusTwo
 contributors:

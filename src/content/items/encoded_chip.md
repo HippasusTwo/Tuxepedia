@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: A worn data chip etched with arcane symbols and non-standard code.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

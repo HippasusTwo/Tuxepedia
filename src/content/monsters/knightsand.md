@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Knight
 fusion_second: sand
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

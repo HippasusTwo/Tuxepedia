@@ -12,6 +12,10 @@ effects:
 - type: die
   parameters:
   - sniping:enraged
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Sanglorian
 - Superpowers Asset Packs

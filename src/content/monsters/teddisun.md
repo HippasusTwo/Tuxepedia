@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Teddi
 fusion_second: sun
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Leo
 source_explanation: Leokids made this with help from Ultidonki.

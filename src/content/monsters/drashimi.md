@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Dra
 fusion_second: shimi
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Princess-phoenix
 - Sanglorian

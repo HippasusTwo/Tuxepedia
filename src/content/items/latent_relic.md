@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Seems inert until exposed to lore analyzers.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

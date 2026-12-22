@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Chrom
 fusion_second: meye
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Serpexnessie

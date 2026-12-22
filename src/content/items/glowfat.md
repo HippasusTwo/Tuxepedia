@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Rendered oil from luminous vines or docile beastbloom. Silky texture with a buttery aroma—used for cooking or glazing.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

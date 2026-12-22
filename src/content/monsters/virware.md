@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Vir
 fusion_second: Ware
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

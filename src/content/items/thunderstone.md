@@ -16,6 +16,10 @@ conditions:
   parameters:
   - thunderstone
   operator: is
+sort: utility
+behaviors:
+  show_dialog_on_success: false
+  resellable: true
 sources:
 - Catch Challenger
 source_explanation: A sprite from Catch Challenger (CC BY), art director Jordan Brule. Project developer Herman Brule.

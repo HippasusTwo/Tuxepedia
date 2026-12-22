@@ -31,6 +31,9 @@ tags:
 - Universal
 fusion_first: Gec
 fusion_second: tile
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

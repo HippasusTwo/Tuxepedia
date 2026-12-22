@@ -13,6 +13,9 @@ effects:
 conditions:
 - type: wild_monster
   operator: is
+sort: utility
+behaviors:
+  throwable: true
 sources:
 - Tamashihoshi
 - Jaskrendix

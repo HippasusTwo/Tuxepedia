@@ -37,6 +37,8 @@ tags:
 - Universal
 fusion_first: Rune
 fusion_second: squito
+gender_weights:
+  neuter: 1.0
 sources:
 - Serpexnessie
 first_url: https://serpexnessie.deviantart.com/art/58-60-Stonifly-Cocrune-Runesquito-666806337

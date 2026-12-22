@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Sol
 fusion_second: light
+gender_weights:
+  neuter: 1.0
 sources:
 - FrozenFeather
 - Lejun

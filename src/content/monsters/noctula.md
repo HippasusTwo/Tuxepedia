@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Noct
 fusion_second: tula
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

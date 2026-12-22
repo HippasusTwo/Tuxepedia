@@ -5,6 +5,9 @@ item_category:
 description: The Achievement Maniac's list of achievements for you to attempt.
 key_item: true
 spyder_campaign: Given by the Achievement Maniac in City Park
+sort: utility
+behaviors:
+  consumable: false
 sources:
 - Sanglorian
 - Henrique Lazarini

@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Gry
 fusion_second: fix
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Lejun

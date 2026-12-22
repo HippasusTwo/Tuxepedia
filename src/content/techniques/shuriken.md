@@ -34,6 +34,7 @@ animation_target: Middle of the screen
 tags:
 - Soldier
 - Steel
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

@@ -34,6 +34,7 @@ tags:
 - Shielded
 - Electricity
 - Steel
+sort: damage
 sources:
 - Jaskrendix
 contributors:

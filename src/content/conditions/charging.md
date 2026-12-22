@@ -9,6 +9,7 @@ response_to_item_use: Charged Up
 text_when_gained: NAME is charging power.
 effects:
 - type: charging
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Charging

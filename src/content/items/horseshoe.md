@@ -10,6 +10,10 @@ usable_in:
 description: On the wrong foot? Put a horseshoe on it!
 immunity_to_status:
 - all
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Sanglorian
 - Superpowers Asset Packs

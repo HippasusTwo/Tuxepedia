@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Ghos
 fusion_second: teeth
+gender_weights:
+  neuter: 1.0
 sources:
 - tamashihoshi
 source_explanation: Original design and sprites by tamashihoshi.

@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Piga
 fusion_second: byte
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - josepharaoh99

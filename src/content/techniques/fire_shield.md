@@ -36,6 +36,7 @@ animation_target: Target
 tags:
 - Soldier
 - Shielded
+sort: damage
 sources:
 - Jaskrendix
 contributors:

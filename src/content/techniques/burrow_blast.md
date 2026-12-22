@@ -39,6 +39,7 @@ recharge: 4
 animation_target: User
 tags:
 - Ground
+sort: damage
 sources:
 - Jaskrendix
 contributors:

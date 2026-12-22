@@ -33,6 +33,7 @@ tags:
 - Mental
 - Sound
 - Weak
+sort: damage
 sources:
 - Sanglorian
 contributors:

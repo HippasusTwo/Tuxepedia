@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Copro
 fusion_second: blight
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Tricoelacanth
 name_origin: '*coprolite* + *blight*'

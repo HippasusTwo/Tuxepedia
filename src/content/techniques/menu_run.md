@@ -27,4 +27,5 @@ target:
   own_team: false
   own_trainer: false
 potency: 0.0
+sort: meta
 ---

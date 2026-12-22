@@ -29,6 +29,9 @@ tags:
 - Universal
 fusion_first: Mega
 fusion_second: fruitera
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Leo

@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Paw
 fusion_second: sand
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - mjco

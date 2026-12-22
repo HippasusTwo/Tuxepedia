@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Weather
 - Ice
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

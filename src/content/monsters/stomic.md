@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Sto
 fusion_second: mic
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

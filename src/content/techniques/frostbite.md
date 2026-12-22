@@ -36,6 +36,7 @@ animation_target: Target
 tags:
 - Bite
 - Ice
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

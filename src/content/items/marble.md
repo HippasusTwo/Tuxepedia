@@ -11,6 +11,10 @@ description: Never lose your marbles again!
 consumable: true
 immunity_to_status:
 - stuck
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - OceansDream
 source_explanation: Sprite by OceansDream.

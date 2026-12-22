@@ -37,6 +37,8 @@ tags:
 - Universal
 fusion_first: Torni
 fusion_second: cane
+gender_weights:
+  neuter: 1.0
 sources:
 - Rubberduck
 first_url: https://forum.tuxemon.org/thread.php?pid=2342#p2342

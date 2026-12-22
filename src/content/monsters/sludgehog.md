@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Sludge
 fusion_second: hog
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - josepharaoh99
 source_explanation: Original design and sprites by josepharaoh99.

@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Speed
 - Fury
+sort: damage
 sources:
 - Jaskrendix
 contributors:

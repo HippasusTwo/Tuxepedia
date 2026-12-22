@@ -249,6 +249,10 @@ collections:
       - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
       - { name: anonymous_edits, label: Anonymous wiki edits (pre-migration), widget: number, required: false, readonly: true }
       - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+      - { name: gender_weights, label: gender_weights (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: randomly, label: randomly (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: max_moves, label: max_moves (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: flairs, label: flairs (from the game; tools/import_game_fields.py), widget: hidden, required: false }
 
   - name: techniques
     label: Techniques
@@ -389,6 +393,13 @@ collections:
           - { name: conflicts_with, label: File in the slot, widget: string, required: false }
       - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
       - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+      - { name: sort, label: sort (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: modifiers, label: modifiers (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: behaviors, label: behaviors (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: min_recharge, label: min_recharge (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: initial_delay, label: initial_delay (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: starting_charge, label: starting_charge (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: cooldown_multiplier, label: cooldown_multiplier (from the game; tools/import_game_fields.py), widget: hidden, required: false }
 
   - name: items
     label: Items
@@ -509,6 +520,19 @@ collections:
           - { name: obtain, label: How to obtain, widget: string, required: false }
           - { name: cost, label: Price, widget: number, value_type: int, required: false }
           - { name: in_game, label: In the game, widget: boolean, default: true, required: false }
+          - { name: sort, label: sort (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: rarity, label: rarity (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: modifiers, label: modifiers (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: behaviors, label: behaviors (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: element_resistances, label: element_resistances (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: granted_techniques, label: granted_techniques (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: granted_statuses, label: granted_statuses (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: max_wear, label: max_wear (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: break_chance, label: break_chance (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: break_into_item, label: break_into_item (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: reward_method, label: reward_method (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: money_multiplier, label: money_multiplier (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+          - { name: dynamic_menu, label: dynamic_menu (from the game; tools/import_game_fields.py), widget: hidden, required: false }
           - name: conditions
             label: Also usable only if
             label_singular: Condition
@@ -555,6 +579,19 @@ collections:
           - { name: conflicts_with, label: File in the slot, widget: string, required: false }
       - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
       - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+      - { name: sort, label: sort (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: rarity, label: rarity (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: modifiers, label: modifiers (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: behaviors, label: behaviors (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: element_resistances, label: element_resistances (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: granted_techniques, label: granted_techniques (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: granted_statuses, label: granted_statuses (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: max_wear, label: max_wear (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: break_chance, label: break_chance (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: break_into_item, label: break_into_item (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: reward_method, label: reward_method (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: money_multiplier, label: money_multiplier (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: dynamic_menu, label: dynamic_menu (from the game; tools/import_game_fields.py), widget: hidden, required: false }
 
   - name: conditions
     label: Conditions
@@ -640,6 +677,15 @@ collections:
           - { name: conflicts_with, label: File in the slot, widget: string, required: false }
       - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
       - { name: wiki_title, label: Original wiki title, widget: hidden, required: false }
+      - { name: sort, label: sort (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: duration, label: duration (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: max_stacks, label: max_stacks (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: step_interval, label: step_interval (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: step_effect_type, label: step_effect_type (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: step_effect_value, label: step_effect_value (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: modifiers, label: modifiers (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: behaviors, label: behaviors (from the game; tools/import_game_fields.py), widget: hidden, required: false }
+      - { name: bond, label: bond (from the game; tools/import_game_fields.py), widget: hidden, required: false }
 
   - name: trainers
     label: Trainers

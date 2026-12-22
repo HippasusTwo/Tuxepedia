@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Toxic
 - Bug
+sort: damage
 sources:
 - Sanglorian
 - Jaskrendix

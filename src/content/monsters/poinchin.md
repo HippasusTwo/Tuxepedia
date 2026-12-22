@@ -2,6 +2,9 @@
 title: Poinchin
 alternative_names: []
 first_url: https://serpexnessie.deviantart.com/art/50-51-Poinchin-Saurchin-666805809
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
   - PandiRocks-17
   - Sanglorian

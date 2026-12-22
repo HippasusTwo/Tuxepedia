@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Ninjas
 fusion_second: mine
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - OPMon

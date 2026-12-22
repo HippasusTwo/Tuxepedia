@@ -41,6 +41,7 @@ recharge: 4
 animation_target: User
 tags:
 - Bird
+sort: damage
 sources:
 - Jaskrendix
 - Sanglorian

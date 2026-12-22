@@ -14,6 +14,11 @@ conditions:
   parameters:
   - surfable
   operator: is
+sort: utility
+behaviors:
+  consumable: false
+  requires_monster_menu: false
+  show_dialog_on_success: false
 sources:
 - Catch Challenger
 source_explanation: Main sprite from Catch Challenger, art director Jordan Brule. Project developer Herman Brule.

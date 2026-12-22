@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Axy
 fusion_second: lightl
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 - DevilDman

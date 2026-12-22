@@ -10,6 +10,7 @@ effects:
 - type: spiky
   parameters:
   - '8'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

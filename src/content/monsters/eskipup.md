@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Eski
 fusion_second: pup
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Jaskrendix

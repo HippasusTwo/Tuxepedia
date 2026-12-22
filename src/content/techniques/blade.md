@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Sharp
 - Steel
+sort: damage
 sources:
 - Sanglorian
 contributors:

@@ -29,6 +29,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Leadership
+sort: damage
 sources:
 - Jaskrendix
 contributors:

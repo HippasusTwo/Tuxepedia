@@ -31,6 +31,9 @@ tags:
 - Universal
 fusion_first: Bird
 fusion_second: dling
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chickenshowman
 - Sanglorian

@@ -36,6 +36,7 @@ recharge: 1
 animation_target: Both
 tags:
 - Water
+sort: damage
 sources:
 - HippasusTwo
 contributors:

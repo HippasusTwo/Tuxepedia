@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Nimbu
 fusion_second: lex
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

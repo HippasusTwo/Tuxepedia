@@ -14,6 +14,9 @@ effects:
 stat_modifiers:
   armour:
     step: 2
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Sanglorian
 - Catch Challenger

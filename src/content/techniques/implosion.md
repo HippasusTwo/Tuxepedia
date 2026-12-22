@@ -30,6 +30,7 @@ animation_target: Middle of the screen
 tags:
 - Gadgets
 - Bomber
+sort: damage
 sources:
 - HippasusTwo
 contributors:

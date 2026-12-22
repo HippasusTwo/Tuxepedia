@@ -30,6 +30,7 @@ recharge: 1
 animation_target: User
 tags:
 - Plant
+sort: damage
 sources:
 - Sanglorian
 - HippasusTwo

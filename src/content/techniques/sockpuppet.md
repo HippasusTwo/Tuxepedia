@@ -36,6 +36,7 @@ tags:
 - Shielded
 - Weak
 - Gadgets
+sort: damage
 sources:
 - HippasusTwo
 contributors:

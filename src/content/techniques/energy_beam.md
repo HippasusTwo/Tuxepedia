@@ -37,6 +37,7 @@ animation_target: Target
 tags:
 - Calamity
 - Fury
+sort: damage
 sources:
 - HippasusTwo
 contributors:

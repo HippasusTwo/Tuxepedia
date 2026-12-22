@@ -12,6 +12,7 @@ stat_modifiers:
   speed:
     value: 0.5
     operation: '*'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

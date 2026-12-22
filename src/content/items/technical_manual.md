@@ -180,6 +180,9 @@ conditions:
   parameters:
   - '{name}'
   operator: not
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Tamashihoshi
 - Sanglorian

@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Arthro
 fusion_second: bolt
+gender_weights:
+  neuter: 1.0
 sources:
 - Leo
 - josepharaoh99

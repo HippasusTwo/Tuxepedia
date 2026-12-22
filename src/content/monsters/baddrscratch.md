@@ -38,6 +38,9 @@ tags:
 - Universal
 fusion_first: Baddr
 fusion_second: scratch
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - DarkMilkyWay1701
 - HippasusTwo

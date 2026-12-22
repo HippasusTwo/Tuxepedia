@@ -36,6 +36,7 @@ animation_target: Target
 tags:
 - Electricity
 - Sound
+sort: damage
 sources:
 - Sanglorian
 - Tamashihoshi

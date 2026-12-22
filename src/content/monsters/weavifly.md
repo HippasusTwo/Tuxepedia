@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Weavi
 fusion_second: fly
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - Sanglorian

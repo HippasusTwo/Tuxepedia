@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Leg
 fusion_second: ko
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chairry-Art
 - DevilDman

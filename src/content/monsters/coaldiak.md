@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Coal
 fusion_second: diak
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - OPMon

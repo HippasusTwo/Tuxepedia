@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Hot
 fusion_second: line
+gender_weights:
+  neuter: 1.0
+randomly: false
 sources:
 - Jaskrendix
 - Serpexnessie

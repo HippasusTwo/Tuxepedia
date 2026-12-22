@@ -33,6 +33,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Ground
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

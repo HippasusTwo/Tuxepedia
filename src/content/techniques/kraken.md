@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Pseudopod
 - Summoner
+sort: damage
 sources:
 - Jaskrendix
 contributors:

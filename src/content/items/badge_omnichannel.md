@@ -12,6 +12,7 @@ conditions:
   parameters:
   - omnichannel_badge
   operator: is
+sort: utility
 sources:
 - Icycatelf
 - Sanglorian

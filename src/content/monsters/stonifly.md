@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Stoni
 fusion_second: fly
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

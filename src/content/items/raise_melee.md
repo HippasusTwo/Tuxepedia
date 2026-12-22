@@ -20,6 +20,9 @@ conditions:
   parameters:
   - melee
   operator: is
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Sanglorian
 - MELLE

@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Celestial
 - Light
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

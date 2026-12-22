@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Golden-rich cream pressed from sun-petal blooms. Warm, smooth, and faintly herbal—used to soften, shine, and enrich any dish.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

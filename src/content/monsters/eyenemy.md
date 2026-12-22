@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Eye
 fusion_second: nemy
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Cavalcadeur
 source_explanation: Original design and sprites by Cavalcadeur.

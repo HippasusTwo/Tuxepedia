@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Poly
 fusion_second: rock
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

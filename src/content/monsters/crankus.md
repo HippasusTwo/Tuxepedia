@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Cran
 fusion_second: kus
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - WaterTrainer

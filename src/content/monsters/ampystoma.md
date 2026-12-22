@@ -40,6 +40,9 @@ tags:
 - Universal
 fusion_first: Ampy
 fusion_second: stoma
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - DevilDman
 - HippasusTwo

@@ -36,6 +36,7 @@ animation_target: Target
 tags:
 - Bird
 - Healing
+sort: damage
 sources:
 - Jaskrendix
 contributors:

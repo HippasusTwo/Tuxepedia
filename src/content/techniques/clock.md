@@ -33,6 +33,7 @@ tags:
 - Gadgets
 - Leadership
 - Mental
+sort: damage
 sources:
 - Jaskrendix
 contributors:

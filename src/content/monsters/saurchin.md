@@ -30,6 +30,9 @@ tags:
 - Universal
 fusion_first: Saur
 fusion_second: chin
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - PandiRocks-17
 - Sanglorian

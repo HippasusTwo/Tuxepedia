@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Crushed crystals infused with latent fire and zingfruit essence. Flickers on the tongue and wakes up any dish with a dazzling spark.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

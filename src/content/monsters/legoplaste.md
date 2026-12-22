@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Lego
 fusion_second: plaste
+gender_weights:
+  neuter: 1.0
 sources:
 - Catch Challenger
 - HippasusTwo

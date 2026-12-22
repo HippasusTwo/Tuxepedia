@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Sad
 fusion_second: dito
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Serpexnessie

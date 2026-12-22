@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Pseudopod
 - Toxic
+sort: damage
 sources:
 - Jaskrendix
 contributors:

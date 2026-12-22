@@ -30,6 +30,7 @@ tags:
 - Plant
 - Machine
 - Steel
+sort: damage
 sources:
 - HippasusTwo
 contributors:

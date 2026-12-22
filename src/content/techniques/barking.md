@@ -33,6 +33,7 @@ tags:
 - Shapeshifter
 - Fury
 - Sound
+sort: damage
 sources:
 - Jaskrendix
 contributors:

@@ -35,6 +35,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Weather
+sort: damage
 sources:
 - Sanglorian
 contributors:

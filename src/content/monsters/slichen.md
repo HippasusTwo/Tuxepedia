@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Sli
 fusion_second: chen
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

@@ -21,6 +21,9 @@ conditions:
   - '>'
   - '0'
   operator: is
+sort: potion
+behaviors:
+  resellable: true
 contributors:
 - Sanglorian
 - ShadowApex

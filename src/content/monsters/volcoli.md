@@ -29,6 +29,8 @@ tags:
 - Universal
 fusion_first: Vol
 fusion_second: coli
+gender_weights:
+  neuter: 1.0
 sources:
 - Catch Challenger
 - Sanglorian

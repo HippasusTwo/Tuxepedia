@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: A storage device showing strange data in an unreadable language.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

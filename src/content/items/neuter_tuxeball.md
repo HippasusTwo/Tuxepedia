@@ -21,6 +21,10 @@ conditions:
   - species
   - '!threat'
   operator: is
+sort: utility
+behaviors:
+  throwable: true
+  resellable: true
 sources:
 - Tamashihoshi
 - Jaskrendix

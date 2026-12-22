@@ -29,6 +29,7 @@ target:
 recharge: 1
 tags:
 - Fists
+sort: damage
 sources:
 - Sanglorian
 contributors:

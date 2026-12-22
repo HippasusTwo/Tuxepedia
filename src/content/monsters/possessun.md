@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Possess
 fusion_second: sun
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Spalding004

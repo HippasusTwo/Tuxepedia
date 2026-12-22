@@ -12,6 +12,9 @@ effects:
 - type: repellent
   parameters:
   - '100'
+sort: utility
+behaviors:
+  requires_monster_menu: false
 sources:
 - Jaskrendix
 contributors:

@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Lam
 fusion_second: bert
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Bonny John
 - Chairry-Art

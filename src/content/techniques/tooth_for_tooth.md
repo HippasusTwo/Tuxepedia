@@ -33,6 +33,7 @@ target:
 recharge: 3
 tags:
 - Reserved
+sort: damage
 sources:
 - Sanglorian
 contributors:

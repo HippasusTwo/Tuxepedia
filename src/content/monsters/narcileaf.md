@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Narci
 fusion_second: leaf
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Sanglorian
 - Spalding004

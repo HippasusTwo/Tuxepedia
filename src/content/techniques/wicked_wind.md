@@ -36,6 +36,7 @@ recharge: 1
 animation_target: Middle of the screen
 tags:
 - Weather
+sort: damage
 contributors:
 - HippasusTwo
 wiki_title: Wicked Wind

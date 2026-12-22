@@ -10,6 +10,7 @@ effects:
 - type: wasting
   parameters:
   - '16'
+sort: meta
 contributors:
 - Jaskrendix
 - Sanglorian

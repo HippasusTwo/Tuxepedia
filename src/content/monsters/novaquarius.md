@@ -31,6 +31,8 @@ tags:
 - Universal
 fusion_first: Nova
 fusion_second: aquarius
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

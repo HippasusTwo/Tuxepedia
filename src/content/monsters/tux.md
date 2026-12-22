@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Tu
 fusion_second: Tux
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Hyperdriveguy
 - Jaskrendix

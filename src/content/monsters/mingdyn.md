@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Ming
 fusion_second: dyn
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Spalding004

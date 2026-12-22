@@ -33,6 +33,9 @@ conditions:
   - types
   - '{name}'
   operator: not
+sort: utility
+behaviors:
+  resellable: true
 sources:
 - Sanglorian
 - Josepharaoh99

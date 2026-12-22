@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Vivi
 fusion_second: phyta
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Face sprites tweaked by Sanglorian.

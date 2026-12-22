@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Ang
 fusion_second: esnow
+gender_weights:
+  neuter: 1.0
 sources:
 - Giovani rubio
 - Jaskrendix

@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Sera
 fusion_second: phice
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

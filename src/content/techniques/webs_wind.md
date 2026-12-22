@@ -37,6 +37,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Reserved
+sort: damage
 sources:
 - Jaskrendix
 contributors:

@@ -10,6 +10,7 @@ effects:
 - type: confused
   parameters:
   - '0.5'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Confused

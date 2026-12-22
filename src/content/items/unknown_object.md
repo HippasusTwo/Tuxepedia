@@ -3,6 +3,9 @@ title: Unknown Object
 item_category:
 - Crafting Item
 description: Unknown origin and use. Must be identified before being applied.
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

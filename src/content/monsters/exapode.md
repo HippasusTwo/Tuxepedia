@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Exa
 fusion_second: pode
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Sanglorian

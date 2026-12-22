@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Flame
 - Gadgets
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

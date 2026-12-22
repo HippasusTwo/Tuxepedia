@@ -22,6 +22,8 @@ catch_resistance:
   upper: 1.05
 fusion_first: Agn
 fusion_second: sher
+gender_weights:
+  neuter: 1.0
 sources:
 - Aviculor
 - HippasusTwo

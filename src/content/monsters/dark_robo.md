@@ -21,6 +21,8 @@ catch_resistance:
   upper: 1.05
 fusion_first: Dark
 fusion_second: robo
+gender_weights:
+  neuter: 1.0
 sources:
 - Redshrike
 techniques:

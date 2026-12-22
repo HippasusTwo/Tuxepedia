@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Tur
 fusion_second: nipper
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - DarkySG
 - Levaine

@@ -2,6 +2,9 @@
 title: Rosarin
 alternative_names: []
 first_url: https://opmon-game.ga/
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
   - OPMon
   - Sanglorian

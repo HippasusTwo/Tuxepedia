@@ -33,6 +33,7 @@ recharge: 1
 animation_target: Target
 tags:
 - Ice
+sort: damage
 sources:
 - HippasusTwo
 contributors:

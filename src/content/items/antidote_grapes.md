@@ -11,6 +11,10 @@ description: Pop a few of these and you'll laugh in the face of poison! Deliciou
 spyder_campaign: Given randomly by Eliane in Candy Town
 immunity_to_status:
 - poison
+sort: utility
+behaviors:
+  consumable: false
+  holdable: true
 sources:
 - Sanglorian
 - Henrique Lazarini

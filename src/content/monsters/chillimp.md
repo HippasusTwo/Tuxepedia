@@ -38,6 +38,9 @@ tags:
 - Universal
 fusion_first: Chil
 fusion_second: limp
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Chickenshowman
 source_explanation: Original design and sprites by Chickenshowman.

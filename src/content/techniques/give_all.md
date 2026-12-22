@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Fury
 - Leadership
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

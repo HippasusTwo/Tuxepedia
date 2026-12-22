@@ -31,6 +31,9 @@ tags:
 - Universal
 fusion_first: Rabbito
 fusion_second: saur
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - NikitaKurylev
 source_explanation: Original design and sprites by NikitaKurylev.

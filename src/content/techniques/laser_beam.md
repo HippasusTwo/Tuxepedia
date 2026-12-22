@@ -35,6 +35,7 @@ tags:
 - Machine
 - Electricity
 - Light
+sort: damage
 sources:
 - HippasusTwo
 contributors:

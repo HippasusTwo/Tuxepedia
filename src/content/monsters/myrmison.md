@@ -39,6 +39,9 @@ tags:
 - Universal
 fusion_first: Myrm
 fusion_second: ison
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - HippasusTwo
 - WDFA-Final

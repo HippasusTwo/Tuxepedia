@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: UF
 fusion_second: '0'
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - JustinNuggets

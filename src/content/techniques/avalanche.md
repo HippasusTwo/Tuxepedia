@@ -37,6 +37,7 @@ tags:
 - Calamity
 - Ice
 - Rock
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

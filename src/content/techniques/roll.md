@@ -36,6 +36,7 @@ animation_target: User
 tags:
 - Shielded
 - Speed
+sort: damage
 contributors:
 - HippasusTwo
 - Jaskrendix

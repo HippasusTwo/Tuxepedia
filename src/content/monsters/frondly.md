@@ -35,6 +35,9 @@ tags:
 - Universal
 fusion_first: Frond
 fusion_second: ly
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Leo
 - Levaine

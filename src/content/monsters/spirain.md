@@ -37,6 +37,8 @@ tags:
 - Universal
 fusion_first: Spi
 fusion_second: rain
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Rubberduck

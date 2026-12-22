@@ -36,6 +36,7 @@ tags:
 - Flame
 - Toxic
 - Bite
+sort: damage
 sources:
 - Sanglorian
 - Ansimuz

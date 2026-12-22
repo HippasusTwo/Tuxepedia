@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Dune
 fusion_second: Pincher
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - tamashihoshi
 source_explanation: Original design and sprites by tamashihoshi.

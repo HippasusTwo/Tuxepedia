@@ -34,6 +34,9 @@ tags:
 - Universal
 fusion_first: Imbrick
 fusion_second: cile
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Serpexnessie

@@ -37,6 +37,7 @@ recharge: 4
 animation_target: Target
 tags:
 - Shapeshifter
+sort: damage
 sources:
 - Jaskrendix
 contributors:

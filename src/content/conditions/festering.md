@@ -7,6 +7,7 @@ response_to_negative_condition: Replace
 text_when_gained: NAME's wounds fester.
 effects:
 - type: festering
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Festering

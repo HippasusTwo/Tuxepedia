@@ -30,6 +30,7 @@ recharge: 1
 animation_target: Middle of the screen
 tags:
 - Machine
+sort: damage
 sources:
 - HippasusTwo
 contributors:

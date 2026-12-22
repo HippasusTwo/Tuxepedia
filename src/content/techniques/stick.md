@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Plant
 - Staff
+sort: damage
 sources:
 - HippasusTwo
 contributors:

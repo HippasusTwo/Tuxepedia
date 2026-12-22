@@ -32,6 +32,9 @@ tags:
 - Universal
 fusion_first: Urch
 fusion_second: eedle
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Jaskrendix
 - Serpexnessie

@@ -35,6 +35,7 @@ tags:
 - Machine
 - Steel
 - Electricity
+sort: damage
 sources:
 - HippasusTwo
 contributors:

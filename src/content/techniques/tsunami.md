@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Water
 - Calamity
+sort: damage
 sources:
 - Jaskrendix
 contributors:

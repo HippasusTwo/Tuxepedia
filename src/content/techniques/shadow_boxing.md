@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Fists
 - Darkness
+sort: damage
 sources:
 - Sanglorian
 - Catch Challenger

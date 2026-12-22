@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Yam
 fusion_second: ada
+gender_weights:
+  neuter: 1.0
 sources:
 - Piacarrot
 source_explanation: 'Design and original sprite by Piacarrot. Attribution must include full credit as always, and a link to Piacarrot''s DeviantArt page: <https://www.deviantart.com/piacarrot>

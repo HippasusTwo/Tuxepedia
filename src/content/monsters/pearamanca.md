@@ -28,6 +28,8 @@ tags:
 - Universal
 fusion_first: Pear
 fusion_second: amanca
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Serpexnessie

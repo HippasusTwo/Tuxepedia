@@ -33,6 +33,7 @@ animation_target: User
 tags:
 - Celestial
 - Staff
+sort: damage
 sources:
 - HippasusTwo
 contributors:

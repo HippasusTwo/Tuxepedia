@@ -41,6 +41,7 @@ tags:
 - Amphibian
 - Bomber
 - Water
+sort: damage
 sources:
 - Jaskrendix
 contributors:

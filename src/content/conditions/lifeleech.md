@@ -15,6 +15,8 @@ translations:
     name: Chupavidas
     text_when_gained: '{user} está absorbiendo la vida de {target}.'
     end_of_round_text: ¡{user} perdió salud por chupavidas!
+sort: meta
+bond: true
 contributors:
 - Sanglorian
 wiki_title: Lifeleech

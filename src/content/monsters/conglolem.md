@@ -30,6 +30,8 @@ tags:
 - Universal
 fusion_first: Conglo
 fusion_second: lem
+gender_weights:
+  neuter: 1.0
 sources:
 - Jaskrendix
 - Spalding004

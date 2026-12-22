@@ -36,6 +36,9 @@ tags:
 - Universal
 fusion_first: Pyra
 fusion_second: minx
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Josepharaoh99
 - Leo

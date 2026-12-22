@@ -33,6 +33,9 @@ tags:
 - Universal
 fusion_first: Dug
 fusion_second: got
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Georg Eckert
 - HippasusTwo

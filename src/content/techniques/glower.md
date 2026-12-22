@@ -34,6 +34,7 @@ animation_target: Target
 tags:
 - Gaze
 - Fury
+sort: damage
 sources:
 - Sanglorian
 contributors:

@@ -24,6 +24,25 @@ export const MONSTER_OPTIONS = {
     'Urban', 'Woodland', 'Other'],
 };
 
+// Gameplay fields the wiki copies from the game (tools/import_game_fields.py), under the game's names.
+const gameModifiers = z.array(z.record(z.string(), z.any())).nullish();
+const gameRecord = z.record(z.string(), z.any()).nullish();
+const gameItemFields = {
+  sort: z.string().nullish(),
+  rarity: z.string().nullish(),
+  modifiers: gameModifiers,
+  behaviors: gameRecord,
+  element_resistances: z.record(z.string(), z.number()).nullish(),
+  granted_techniques: z.array(z.string()).nullish(),
+  granted_statuses: z.array(z.string()).nullish(),
+  max_wear: z.number().nullish(),
+  break_chance: z.number().nullish(),
+  break_into_item: z.string().nullish(),
+  reward_method: z.string().nullish(),
+  money_multiplier: z.number().nullish(),
+  dynamic_menu: gameRecord,
+};
+
 const monsters = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/monsters' }),
   schema: z.object({
@@ -130,6 +149,11 @@ const monsters = defineCollection({
       file: z.string().nullish(),
       conflicts_with: z.string().nullish(),
     })).default([]),
+    // From the game (tools/import_game_fields.py).
+    gender_weights: z.record(z.string(), z.number()).nullish(),
+    randomly: z.boolean().nullish(),
+    max_moves: z.number().nullish(),
+    flairs: z.array(z.string()).nullish(),
     // Wiki template fields the form doesn't define (kept so nothing is lost).
     other_fields: z.record(z.string(), z.string()).default({}),
   }),
@@ -209,6 +233,14 @@ const techniques = defineCollection({
       file: z.string().nullish(),
       conflicts_with: z.string().nullish(),
     })).default([]),
+    // From the game (tools/import_game_fields.py).
+    sort: z.string().nullish(),
+    modifiers: gameModifiers,
+    behaviors: gameRecord,
+    min_recharge: z.number().nullish(),
+    initial_delay: z.number().nullish(),
+    starting_charge: z.number().nullish(),
+    cooldown_multiplier: z.number().nullish(),
     // Wiki template fields the form doesn't define (kept so nothing is lost).
     other_fields: z.record(z.string(), z.string()).default({}),
   }),
@@ -280,6 +312,16 @@ const conditions = defineCollection({
       file: z.string().nullish(),
       conflicts_with: z.string().nullish(),
     })).default([]),
+    // From the game (tools/import_game_fields.py).
+    sort: z.string().nullish(),
+    duration: z.number().nullish(),
+    max_stacks: z.number().nullish(),
+    step_interval: z.number().nullish(),
+    step_effect_type: z.string().nullish(),
+    step_effect_value: z.number().nullish(),
+    modifiers: gameModifiers,
+    behaviors: gameRecord,
+    bond: z.any().nullish(),
     // Wiki template fields the form doesn't define (kept so nothing is lost).
     other_fields: z.record(z.string(), z.string()).default({}),
   }),
@@ -344,6 +386,7 @@ const items = defineCollection({
       obtain: z.string().nullish(),       // how ("Sold by Scoop vendor")
       cost: z.number().nullish(),
       in_game: z.boolean().nullish(),     // false: planned, not in the game yet
+      ...gameItemFields,                  // where the variants differ (tools/import_game_fields.py)
       conditions: conditionRules,         // usable only if, as well as the page's (a TM's tags)
     })).default([]),
     sources: list,
@@ -358,6 +401,8 @@ const items = defineCollection({
       file: z.string().nullish(),
       conflicts_with: z.string().nullish(),
     })).default([]),
+    // From the game (tools/import_game_fields.py).
+    ...gameItemFields,
     // Wiki template fields the form doesn't define (kept so nothing is lost).
     other_fields: z.record(z.string(), z.string()).default({}),
   }),

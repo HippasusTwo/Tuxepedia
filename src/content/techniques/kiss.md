@@ -29,6 +29,7 @@ animation_target: Target
 tags:
 - Tongue
 - Love
+sort: damage
 sources:
 - HippasusTwo
 contributors:

@@ -4,6 +4,9 @@ item_category:
 - Ingredient Item
 description: Thick moss found clinging to ancient creatures and sacred stones. Chewy, earthy, and perfect in flakey wraps or hearty pies.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

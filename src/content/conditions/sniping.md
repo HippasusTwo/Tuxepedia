@@ -16,6 +16,7 @@ stat_modifiers:
   ranged:
     value: 2
     operation: '*'
+sort: meta
 contributors:
 - Sanglorian
 wiki_title: Sniping

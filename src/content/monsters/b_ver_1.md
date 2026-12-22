@@ -32,6 +32,8 @@ tags:
 - Universal
 fusion_first: B-
 fusion_second: ver.1
+gender_weights:
+  neuter: 1.0
 sources:
 - Leo
 - Sanglorian

@@ -11,6 +11,18 @@ effects:
   parameters:
   - '8'
   - weakest
+sort: meta
+step_interval: 10
+step_effect_type: flat_damage
+step_effect_value: 1.0
+modifiers:
+- attribute: type
+  values:
+  - venom
+  multiplier: 0.0
+  source: poison immunity
+behaviors:
+  persists_after_combat: true
 contributors:
 - Sanglorian
 wiki_title: Poisoned

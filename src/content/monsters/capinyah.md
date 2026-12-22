@@ -28,6 +28,9 @@ tags:
 - Universal
 fusion_first: Cap
 fusion_second: inyah
+gender_weights:
+  male: 0.5
+  female: 0.5
 sources:
 - Catch Challenger
 - Jaskrendix

@@ -7,6 +7,15 @@ usable_in:
 description: Use this on your phone to see where you are.
 key_item: true
 spyder_campaign: Given by Mom in Cotton Town alongside the Nu Phone; adds a map to the phone.
+sort: utility
+behaviors:
+  consumable: false
+  visible: false
+dynamic_menu:
+  position: 2
+  label_key: app_map
+  menu_type: phone
+  state: NuPhoneMap
 contributors:
 - Jaskrendix
 - Sanglorian

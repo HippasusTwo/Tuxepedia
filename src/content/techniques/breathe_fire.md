@@ -28,6 +28,7 @@ recharge: 2
 animation_target: Target
 tags:
 - Flame
+sort: damage
 sources:
 - Sanglorian
 - Daneeklu

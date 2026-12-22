@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Cack
 fusion_second: leen
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Jaskrendix

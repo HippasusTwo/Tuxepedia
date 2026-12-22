@@ -33,6 +33,8 @@ tags:
 - Universal
 fusion_first: Neu
 fusion_second: trito
+gender_weights:
+  neuter: 1.0
 sources:
 - Sanglorian
 - Serpexnessie

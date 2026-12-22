@@ -34,6 +34,8 @@ tags:
 - Universal
 fusion_first: Bewh
 fusion_second: ich
+gender_weights:
+  neuter: 1.0
 sources:
 - HippasusTwo
 - Piacarrot

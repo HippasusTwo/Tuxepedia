@@ -34,6 +34,7 @@ potency: 1.0
 recharge: 2
 tags:
 - Healing
+sort: damage
 sources:
 - Sanglorian
 contributors:

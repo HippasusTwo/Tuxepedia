@@ -5,6 +5,7 @@ item_category:
 usable_in:
 - world
 consumable: true
+sort: utility
 sources:
 - Icycatelf
 - Sanglorian

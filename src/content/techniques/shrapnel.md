@@ -31,6 +31,7 @@ animation_target: Target
 tags:
 - Bomber
 - Steel
+sort: damage
 sources:
 - Sanglorian
 - Superpowers Asset Packs

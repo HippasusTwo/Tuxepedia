@@ -37,6 +37,7 @@ tags:
 - Ice
 - Soldier
 - Shielded
+sort: damage
 sources:
 - Jaskrendix
 contributors:

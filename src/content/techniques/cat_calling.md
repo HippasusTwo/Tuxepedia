@@ -33,6 +33,7 @@ tags:
 - Love
 - Sound
 - Leadership
+sort: damage
 sources:
 - Jaskrendix
 contributors:
