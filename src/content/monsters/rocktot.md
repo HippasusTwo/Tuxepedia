@@ -46,6 +46,15 @@ techniques:
   level: 37
 - technique: Lust
   level: 40
+connections:
+- monster: rockitten
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
+- monster: grintot
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -53,5 +62,3 @@ wiki_title: Rocktot
 sub_elements:
 - Earth
 ---
-
-Fusion of <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> and <a href="Grintot" class="wikilink" title="Grintot">Grintot</a>

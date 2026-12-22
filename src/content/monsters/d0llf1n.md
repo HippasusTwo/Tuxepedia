@@ -45,6 +45,11 @@ techniques:
   level: 37
 - technique: Proboscis
   level: 40
+connections:
+- monster: dollfin
+  connection: Glitched version of
+  reverse_connection: Glitched version
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian

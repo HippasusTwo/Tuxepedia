@@ -126,6 +126,28 @@ collections:
       - { name: fusion_first, label: Fusion first, widget: string, required: false }
       - { name: fusion_second, label: Fusion second, widget: string, required: false }
 
+      - name: connections
+        label: Connected tuxemon
+        label_singular: Connected tuxemon
+        hint: Other monsters this one is connected to, such as its counterpart or what it's a fusion of (not evolutions). Only add it to one of the two. The other's page shows it too.
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{connection}}: {{monster}}'
+        fields:
+          - name: monster
+            label: Monster
+            widget: relation
+            collection: monsters
+            value_field: "{{slug}}"
+            search_fields: [title]
+            display_fields: [title]
+          - { name: connection, label: Connection, widget: string, hint: "What this page calls the other monster, e.g. Counterpart, Fusion of" }
+          - { name: reverse_connection, label: Connection the other way, widget: string, required: false,
+              hint: "What the other monster's page calls this one, e.g. Fusions. Leave blank if it's the same both ways (Counterpart)." }
+          - { name: inherit_tags, label: Gets its tags, widget: boolean, required: false,
+              hint: "Tick if this monster gets the other's tags, as a fusion does. Then only list extra ones under Tags." }
+
       # --- TXMN evolutions (repeatable, was {{Evolutions}}) ---
       - name: evolutions
         label: Evolves into

@@ -17,6 +17,9 @@ design_origin: 'They are based on Blobfish (first form) and Ocean Sunfish (secon
 
 
   May also be based on the fact that blobfish look like normal fish at the correct depth - or this may be a happy coincidence.'
+connections:
+- monster: uglip
+  connection: Also based on a blobfish
 contributors:
 - Jaskrendix
 - Sanglorian

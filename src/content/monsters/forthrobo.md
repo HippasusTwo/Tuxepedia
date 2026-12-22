@@ -30,6 +30,10 @@ techniques:
   level: 30
 - technique: Charge
   level: 40
+connections:
+- monster: arthrobolt
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - HippasusTwo
 - Jaskrendix

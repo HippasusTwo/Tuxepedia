@@ -61,6 +61,9 @@ techniques:
   level: 37
 - technique: Slice
   level: 40
+connections:
+- monster: sampsack
+  connection: Counterpart
 contributors:
 - Jaskrendix
 - Sanglorian

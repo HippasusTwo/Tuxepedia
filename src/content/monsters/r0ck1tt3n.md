@@ -45,6 +45,11 @@ techniques:
   level: 37
 - technique: Avalanche
   level: 40
+connections:
+- monster: rockitten
+  connection: Glitched version of
+  reverse_connection: Glitched version
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian

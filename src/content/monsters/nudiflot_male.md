@@ -58,6 +58,9 @@ techniques:
   level: 25
 - technique: Caustic Spray
   level: 28
+connections:
+- monster: nudiflot_female
+  connection: Counterpart
 contributors:
 - Jaskrendix
 - Sanglorian

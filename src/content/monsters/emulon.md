@@ -57,6 +57,9 @@ techniques:
   level: 31
 - technique: Laser Beam
   level: 34
+connections:
+- monster: torrentaur
+  connection: Rival
 contributors:
 - HippasusTwo
 - Jaskrendix

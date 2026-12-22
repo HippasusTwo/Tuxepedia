@@ -47,6 +47,15 @@ techniques:
   level: 37
 - technique: Supernova
   level: 40
+connections:
+- monster: foxfire
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
+- monster: legko
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -55,5 +64,3 @@ sub_elements:
 - Fire
 - Wood
 ---
-
-Fusion of <a href="Foxfire" class="wikilink" title="Foxfire">Foxfire</a> and <a href="Legko" class="wikilink" title="Legko">Legko</a>

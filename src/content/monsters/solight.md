@@ -66,6 +66,9 @@ techniques:
   level: 37
 - technique: Supernova
   level: 40
+connections:
+- monster: lunight
+  connection: Counterpart
 contributors:
 - Jaskrendix
 - Lejun

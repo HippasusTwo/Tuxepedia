@@ -31,6 +31,10 @@ evolutions:
   form: Eastern
 - to: azuron
   form: Western
+connections:
+- monster: heronquak
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

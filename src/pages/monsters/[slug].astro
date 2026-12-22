@@ -11,7 +11,7 @@ import NeedsFixing from '../../components/NeedsFixing.astro';
 import FileImg from '../../components/FileImg.astro';
 import SheetImg from '../../components/SheetImg.astro';
 import {
-  allMonsters, allTechniques, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
+  allMonsters, allTechniques, connectionsOf, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
   call, faintCall, linker, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
@@ -48,6 +48,13 @@ const faint = await faintCall(m);
 // Items that come from this monster or turn into it (its fossil, its dung…), with their sprite.
 const relatedItems = (await getCollection('items')).filter((it) => it.data.monsters.includes(m.id))
   .map((it) => ({ title: it.data.title, href: url(`/items/${it.id}/`), icon: mainSprite(it) }));
+// Monsters connected to this one (its counterpart, its fusions…), a line for each kind of connection.
+const connected = new Map<string, { title: string; href?: string; icon?: string }[]>();
+for (const c of connectionsOf(all, m)) {
+  const x = byId.get(c.monster);
+  connected.set(c.connection, [...(connected.get(c.connection) ?? []),
+    { title: x?.data.title ?? c.monster, href: x && monsterUrl(x.id), icon: x && sprite(x, 'face-sprite-1-24px') }]);
+}
 
 // Infobox values link where the wiki links them.
 // Wild encounters (the game's db/encounter) in The Spyder in the Cathedral's maps that this monster
@@ -243,6 +250,11 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
 
   <Fragment set:html={md(m.body)} />
 
+  {connected.size > 0 && <><h3>Connected tuxemon</h3>
+  {[...connected].map(([label, xs]) => (
+    <p class="connected"><strong>{label}:</strong> {xs.map((x, i) => <>{i > 0 && ', '}{x.icon && <img class="px" src={x.icon} alt="" />}{x.href ? <a href={x.href}>{x.title}</a> : x.title}</>)}</p>
+  ))}</>}
+
   {nonEmpty(d.design_origin) && <><h3>Design Origin</h3>
   <Fragment set:html={md(d.design_origin)} /></>}
 
@@ -435,6 +447,8 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   .chip.warn { border-color:var(--red); color:var(--red); }
   .extra { clear:both; margin-top:2rem; }
   .fusion { width:128px; height:auto; }
+  .connected { margin:.3rem 0; }
+  .connected img { vertical-align:middle; margin-right:.3rem; }
   .alloc { margin:.25rem 0; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
   h2 { clear:none; }

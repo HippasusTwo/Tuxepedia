@@ -12,6 +12,10 @@ design_origin: Based on <a href="Grintot" class="wikilink" title="Grintot">Grint
 evolutions:
 - to: gringite
 - to: gracklin
+connections:
+- monster: grintot
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

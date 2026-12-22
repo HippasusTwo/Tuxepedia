@@ -13,9 +13,32 @@ import { slugify } from './resolve';
 export { slugify };
 
 export async function allMonsters(): Promise<Monster[]> {
-  const ms = await getCollection('monsters');
+  const ms = withInheritedTags(await getCollection('monsters'));
   return ms.sort((a, b) =>
     (a.data.txmn_id ?? 1e9) - (b.data.txmn_id ?? 1e9) || a.data.title.localeCompare(b.data.title));
+}
+
+/** Gives a monster the tags of those it inherits them from (a fusion's parents), after its own. "Universal" stays last. */
+function withInheritedTags(ms: Monster[]): Monster[] {
+  const byId = new Map(ms.map((m) => [m.id, m]));
+  return ms.map((m) => {
+    const from = m.data.connections.filter((c) => c.inherit_tags);
+    if (!from.length) return m;
+    const all = new Set([...m.data.tags, ...from.flatMap((c) => byId.get(c.monster)?.data.tags ?? [])]);
+    const tags = [...all].filter((t) => t !== 'Universal');
+    if (all.has('Universal')) tags.push('Universal');
+    return { ...m, data: { ...m.data, tags } };
+  });
+}
+
+/** The monsters connected to this one, from its own page and from theirs. Its own entry for a monster wins. */
+export function connectionsOf(ms: Monster[], m: Monster) {
+  const own = m.data.connections.map((c) => ({ monster: c.monster, connection: c.connection }));
+  const listed = new Set(own.map((c) => c.monster));
+  const theirs = ms.filter((x) => x.id !== m.id && !listed.has(x.id)).flatMap((x) => x.data.connections
+    .filter((c) => c.monster === m.id)
+    .map((c) => ({ monster: x.id, connection: c.reverse_connection || c.connection })));
+  return [...own, ...theirs];
 }
 
 /** Evolution graph, with inverse links computed (SMW's "Evolves from ..."). */

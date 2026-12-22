@@ -49,6 +49,9 @@ techniques:
   level: 25
 - technique: Energy Beam
   level: 40
+connections:
+- monster: konuit
+  connection: Rival
 contributors:
 - HippasusTwo
 - Jaskrendix

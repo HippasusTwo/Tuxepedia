@@ -59,6 +59,10 @@ techniques:
   level: 37
 - technique: Constrict
   level: 40
+connections:
+- monster: squabbit
+  connection: Domesticated form of
+  reverse_connection: Domesticated form
 contributors:
 - Jaskrendix
 - Sanglorian

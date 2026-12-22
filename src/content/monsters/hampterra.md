@@ -62,6 +62,9 @@ techniques:
   level: 37
 - technique: Strangulation
   level: 40
+connections:
+- monster: pharavion
+  connection: Part of a trio with
 contributors:
 - HippasusTwo
 wiki_title: Hampterra

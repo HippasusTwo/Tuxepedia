@@ -16,6 +16,10 @@ first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back
 evolves_from: tungrub
 name_origin: '*worm* + *bolt* *wyrm* + *bolt* (Wyrbolt)'
 design_origin: Based on <a href="Bolt" class="wikilink" title="Bolt">Bolt</a> by <a href="TacoBot" class="wikilink" title="TacoBot">TacoBot</a>.
+connections:
+- monster: bolt
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -9,6 +9,10 @@ sources:
 source_explanation: Design and front sprite by Chairry-Art.
 first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back_i_came_upon_an_opensource/
 evolves_from: grubble
+connections:
+- monster: grinflare
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

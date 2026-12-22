@@ -90,6 +90,9 @@ techniques:
     on_evolution: false
 translations: null
 needs_fixing: []
+connections:
+- monster: furnursus
+  connection: Related to
 contributors:
   - HippasusTwo
   - Jaskrendix

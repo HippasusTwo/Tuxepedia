@@ -50,6 +50,9 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   A form can have its own body shape, height, weight, catch rate and techniques (extra ones, and ones
   it doesn't learn). It evolves into the next stage's form of the same name (Eastern Delichick into
   Eastern Herotint) unless **Evolves into form** says otherwise.
+- Monsters connected in some way other than evolution (counterparts, a fusion and its parents) go under
+  **Connected tuxemon** on one of the two pages; the other's page shows it too. Give the name for each
+  direction if they differ ("Fusion of" and "Fusions"). A monster can also get the other's tags, as fusions do.
 - A trainer's colourings and alternative outfits go under **Variants** on its page. A variant's sprites
   illustrate the variant (`adventurer_blue`) and fill its own slots. To bring in the game's, run
   `npm run import:trainer-variants -- path/to/tuxemon` (add `--dry-run` first).

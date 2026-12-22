@@ -65,6 +65,9 @@ techniques:
   level: 28
 - technique: Sands of Time
   level: 32
+connections:
+- monster: patchgeist
+  connection: Rival
 contributors:
 - HippasusTwo
 - Jaskrendix

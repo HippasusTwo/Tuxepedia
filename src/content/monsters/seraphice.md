@@ -66,6 +66,9 @@ techniques:
   level: 46
 - technique: Divinity Beam
   level: 52
+connections:
+- monster: lucifice
+  connection: Counterpart
 contributors:
 - HippasusTwo
 - Jaskrendix

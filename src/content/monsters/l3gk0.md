@@ -45,6 +45,11 @@ techniques:
   level: 37
 - technique: Chameleon
   level: 40
+connections:
+- monster: legko
+  connection: Glitched version of
+  reverse_connection: Glitched version
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian

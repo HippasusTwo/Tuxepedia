@@ -47,6 +47,15 @@ techniques:
   level: 37
 - technique: Arcane Eye
   level: 40
+connections:
+- monster: moloch
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
+- monster: rebarr
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -55,5 +64,3 @@ sub_elements:
 - Metal
 - Wood
 ---
-
-Fusion of <a href="Moloch" class="wikilink" title="Moloch">Moloch</a> and <a href="Rebarr" class="wikilink" title="Rebarr">Rebarr</a>

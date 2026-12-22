@@ -52,6 +52,14 @@ const monsters = defineCollection({
     source_explanation: z.string().nullish(),
     first_url: z.string().nullish(),
     evolves_from: z.string().nullish(),
+    // Other monsters this one is connected to: its counterpart, what it's a fusion of. Only one
+    // of the two needs the entry: the other's page shows it too (see connectionsOf).
+    connections: z.array(z.object({
+      monster: z.string(),                       // the other monster's page id
+      connection: z.string(),                    // what this page calls it ("Fusion of")
+      reverse_connection: z.string().nullish(),  // what the other's page calls this one ("Fusions"); left out: the same
+      inherit_tags: z.boolean().nullish(),       // this monster gets the other's tags (see allMonsters)
+    })).default([]),
     // Forms: shinies, colourings, regional forms, sub-species. The page itself is the default
     // form; each form lists only what's different. Its sprites illustrate the form ("delichick_eastern").
     default_form: z.string().nullish(),   // the page's own form's name, when it has forms ("Western")

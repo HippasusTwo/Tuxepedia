@@ -25,6 +25,10 @@ first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back
 design_origin: Based on <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a> by <a href="Leo" class="wikilink" title="Leo">Leo</a>, and the Great White Heron and the Great Blue Heron.
 evolutions:
 - to: herotint
+connections:
+- monster: tweesher
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -53,6 +53,15 @@ techniques:
   level: 37
 - technique: Firestorm
   level: 40
+connections:
+- monster: agnite
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
+- monster: tweesher
+  connection: Fusion of
+  reverse_connection: Fusions
+  inherit_tags: true
 contributors:
 - Jaskrendix
 - Sanglorian
@@ -61,5 +70,3 @@ sub_elements:
 - Fire
 - Water
 ---
-
-Fusion of <a href="Agnite" class="wikilink" title="Agnite">Agnite</a> and <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>

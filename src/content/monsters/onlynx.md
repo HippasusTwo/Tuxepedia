@@ -13,6 +13,10 @@ evolves_from: minynx
 design_origin: Based on <a href="Rockat" class="wikilink" title="Rockat">Rockat</a> by <a href="ShadowApex" class="wikilink" title="ShadowApex">ShadowApex</a>.
 evolutions:
 - to: monolynx
+connections:
+- monster: rockat
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian

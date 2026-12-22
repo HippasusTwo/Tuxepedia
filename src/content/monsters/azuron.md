@@ -20,6 +20,10 @@ source_explanation: Design and front sprite by Chairry-Art. Face sprites by Jask
 first_url: https://www.reddit.com/r/fakemon/comments/b35551/a_couple_months_back_i_came_upon_an_opensource/
 evolves_from: herotint
 design_origin: Based on <a href="Eaglace" class="wikilink" title="Eaglace">Eaglace</a> by <a href="Leo" class="wikilink" title="Leo">Leo</a>.
+connections:
+- monster: eaglace
+  connection: Design based on
+  reverse_connection: Inspired
 contributors:
 - Jaskrendix
 - Sanglorian
