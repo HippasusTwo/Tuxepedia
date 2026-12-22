@@ -644,3 +644,10 @@ export const LICENCE_NAMES: Record<string, [string, string?]> = {
   'GPL': ['GNU GPL', 'https://www.gnu.org/licenses/gpl-3.0.html'],
   'Fair-use': ['Fair use'],
 };
+
+/** The licence for everything that doesn't state another one (as in the site's footer). */
+export const WIKI_LICENCE = 'CC-BY-SA-3.0';
+export const licenceUrl = (key: string) => url(`/licenses/${key.toLowerCase()}/`);
+/** Files under the wiki-wide licence because their source states none. */
+export const isWikiWide = (d: { license?: string | null; license_stated?: boolean | null }) =>
+  d.license === WIKI_LICENCE && !d.license_stated;

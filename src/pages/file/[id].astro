@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
-import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, AI_CATEGORY, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
+import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, licenceUrl, isWikiWide, AI_CATEGORY, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
 import LastEdited from '../../components/LastEdited.astro';
 import { spritesOf, galleryOf, slotConflicts } from '../../lib/slots';
 
@@ -92,7 +92,8 @@ const anim = isImg && d.animation?.columns && d.width && d.height ? (() => {
 
   <h2>Licensing</h2>
   <p>{lic && (lic[1] ? <a href={lic[1]}>{lic[0]}</a> : lic[0])}
-    {lic && !d.license_stated && <span class="muted small"> (assumed: not stated by the source)</span>}</p>
+    {isWikiWide(d) && <> (<a href={url('/licenses/')}>wiki-wide license</a>)</>}
+    {lic && d.license !== 'Unknown' && <span class="muted small"> · <a href={licenceUrl(d.license!)}>All files under this license</a></span>}</p>
   {d.credits.length > 0 && (
     <p>Credits: {d.credits.map((c, i) => { const id = slugify(c); return <>{i > 0 && ', '}<a href={people.has(id) ? contributorUrl(id) : cat(c)}>{c}</a></>; })}</p>
   )}

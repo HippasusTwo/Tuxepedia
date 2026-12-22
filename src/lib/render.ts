@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { resolveFilesInHtml } from './files.mjs';
 import {
   url, slugify, pageIndex, contributorUrl, categoryIndex, categoryUrl, filePageUrl, articleUrl, typeUrl,
-  decodeEntities, stripCategoryTags,
+  decodeEntities, stripCategoryTags, LICENCE_NAMES, licenceUrl,
 } from './wiki';
 export { categoryTags } from './wiki';
 import { askContext, runAsk } from './ask';
@@ -21,7 +21,7 @@ const GENERATED: Record<string, string> = {
   monsters: '/monsters/', items: '/items/', trainers: '/trainers/',
   characters: '/characters/', conditions: '/conditions/', types: '/types/', contributors: '/contributors/',
   body_shapes: '/body-shapes/', environments: '/environments/', island_sheets: '/island-sheets/', effects: '/effects/', needs_fixing: '/needs-fixing/',
-  shops: '/shops/', tastes: '/tastes/',
+  shops: '/shops/', tastes: '/tastes/', licenses: '/licenses/', licences: '/licenses/',
 };
 
 export type { Resolved } from './resolve';
@@ -60,6 +60,14 @@ export function linkTables() {
       if (to) href.set(r.id, to);
     }
     for (const [k, v] of Object.entries(GENERATED)) if (!href.has(k)) href.set(k, url(v));
+    // Licences by code and by name ("CC-BY-SA-3.0", "CC BY-SA 3.0"), and CC0 without its version.
+    const licences = new Set((await getCollection('files')).map((f) => f.data.license));
+    for (const [k, [name]] of Object.entries(LICENCE_NAMES)) {
+      if (!licences.has(k)) continue;
+      for (const n of [k, name.replace(/\s*\(.*\)$/, ''), ...(k === 'CC0-1.0' ? ['CC0'] : [])]) {
+        if (!href.has(slugify(n))) href.set(slugify(n), licenceUrl(k));
+      }
+    }
     // Category pages first, then types ("Category:Fire" is the Fire type page).
     const categories = new Map<string, string>();
     for (const s of cats.keys()) categories.set(s, categoryUrl(s));

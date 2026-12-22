@@ -1,0 +1,54 @@
+---
+// The files under one licence. Under the wiki-wide licence, says which files state it themselves.
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { url, pageIndex, filePageUrl, LICENCE_NAMES, WIKI_LICENCE, isWikiWide } from '../../lib/wiki';
+
+export async function getStaticPaths() {
+  const files = await getCollection('files');
+  const keys = [...new Set(files.map((f) => f.data.license).filter((k): k is string => !!k))];
+  return keys.map((k) => ({ params: { id: k.toLowerCase() }, props: { k } }));
+}
+const { k } = Astro.props;
+const files = (await getCollection('files')).filter((f) => f.data.license === k)
+  .sort((a, b) => a.data.file.localeCompare(b.data.file));
+const pages = await pageIndex();
+const [name, text] = LICENCE_NAMES[k] ?? [k];
+const wide = k === WIKI_LICENCE;
+---
+<Base title={name} search={false}>
+  <h1>{name} <span class="muted">({files.length})</span></h1>
+  <p>{text && <><a href={text}>License text</a> · </>}<a href={url('/licenses/')}>All licenses</a></p>
+  <p><input id="fq" type="search" placeholder="Filter by file name, page or credit" /></p>
+  <table id="files" class="cards" data-title-col="1">
+    <thead><tr><th></th><th>File</th><th>Illustrates</th><th>Credits</th>{wide && <th>Applies as</th>}</tr></thead>
+    <tbody>
+      {files.map((f) => {
+        const d = f.data;
+        const file = decodeURIComponent(d.file.split('/').pop() ?? '');
+        const page = filePageUrl(f.id);
+        return (
+          <tr data-q={`${file} ${d.illustrates.join(' ')} ${d.credits.join(' ')}`.toLowerCase()}>
+            <td>{d.mime?.startsWith('image/') && <a href={page}><img class="px" src={url(d.file)} alt="" width="48" height="48" loading="lazy" /></a>}</td>
+            <td><a href={page}>{file}</a></td>
+            <td>{d.illustrates.map((s, i) => { const pg = pages.get(s); return <>{i > 0 && ', '}{pg ? <a href={pg.href}>{pg.title}</a> : s}</>; })}</td>
+            <td><small>{d.credits.join(', ')}</small></td>
+            {wide && <td><small>{isWikiWide(d) ? 'Wiki-wide license' : 'Stated by the source'}</small></td>}
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</Base>
+<script>
+  const input = document.getElementById('fq') as HTMLInputElement;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#files tbody tr')];
+  input.addEventListener('input', () => {
+    const q = input.value.toLowerCase().trim();
+    for (const r of rows) r.hidden = !r.dataset.q!.includes(q);
+  });
+</script>
+<style>
+  #fq { font:inherit; padding:.35rem .5rem; min-width:20rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  td { font-size:.9rem; }
+</style>

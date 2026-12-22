@@ -42,7 +42,7 @@ def squash(text: str) -> str:
 def licence(page: dict) -> str:
     key = page.get("license") or "no licence"
     name = NAMES.get(key) or re.sub(r"^CC-(BY(?:-SA)?)-", r"CC \1 ", key)
-    return name if page.get("license_stated") else f"{name} (assumed)"
+    return f"{name} (wiki-wide license)" if page.get("license") == "CC-BY-SA-3.0" and not page.get("license_stated") else name
 
 
 def sources(page: dict) -> list[str]:

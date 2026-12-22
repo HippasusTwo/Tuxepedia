@@ -111,7 +111,7 @@ export const SECTIONS: Section[] = [
     subsections: [
       { key: 'start', title: 'Getting started', links: [{ title: 'Needs fixing', href: '/needs-fixing/' }, { title: 'Files to sort', href: '/files/?unsorted' }] },
       { key: 'creating', title: 'Creating content' },
-      { key: 'art', title: 'Art', links: [{ title: 'All files', href: '/files/' }, { title: 'Songs', href: '/category/song/' }, { title: 'Game sounds', href: '/category/game_sound/' }, { title: 'Interface art', href: '/category/interface_art/' }] },
+      { key: 'art', title: 'Art', links: [{ title: 'All files', href: '/files/' }, { title: 'Licenses', href: '/licenses/' }, { title: 'Songs', href: '/category/song/' }, { title: 'Game sounds', href: '/category/game_sound/' }, { title: 'Interface art', href: '/category/interface_art/' }] },
       { key: 'code', title: 'Code, maps and events' },
     ],
   },
@@ -174,6 +174,7 @@ const LISTS: [prefix: string, section: string, subsection: string, title: string
   ['/types/', 'monsters', 'properties', 'Elements'],
   ['/needs-fixing/', 'contributing', 'start', 'Needs fixing'],
   ['/files/', 'contributing', 'art', 'All files'],
+  ['/licenses/', 'contributing', 'art', 'Licenses'],
   // File pages sit at /file/<Name>/, but their list is /files/ (there is no /file/ page).
   ['/file/', 'contributing', 'art', 'All files', undefined, '/files/'],
   ['/unused/overland-sprites/', 'trainers', 'art', 'Unused overland sprites'],
