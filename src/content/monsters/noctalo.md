@@ -48,8 +48,6 @@ techniques:
   level: 13
 - technique: Starfall
   level: 25
-- technique: Font
-  level: 28
 - technique: Chill Mist
   level: 31
 - technique: Shadow Blast

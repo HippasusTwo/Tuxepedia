@@ -44,7 +44,7 @@ techniques:
   level: 1
 - technique: Chill Mist
   level: 1
-- technique: Breathe Fire
+- technique: Muddle
   level: 4
 - technique: Invictus
   level: 7

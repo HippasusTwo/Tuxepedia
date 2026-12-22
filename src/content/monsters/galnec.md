@@ -40,7 +40,7 @@ techniques:
   level: 1
 - technique: Ram
   level: 1
-- technique: Rock
+- technique: Mudslide
   level: 4
 - technique: Stampede
   level: 7
