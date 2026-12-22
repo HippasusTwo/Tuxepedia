@@ -48,6 +48,10 @@ techniques:
   level: 19
 - technique: Earthquake
   level: 28
+connections:
+- monster: cardinale
+  connection: Preyed on by
+  reverse_connection: Preys on
 contributors:
 - HippasusTwo
 - Jaskrendix

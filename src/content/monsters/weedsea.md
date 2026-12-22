@@ -69,6 +69,10 @@ techniques:
   level: 40
 - technique: Energy Beam
   level: 55
+connections:
+- monster: shrab
+  connection: Pollinated by
+  reverse_connection: Pollinates
 contributors:
 - HippasusTwo
 - Jaskrendix

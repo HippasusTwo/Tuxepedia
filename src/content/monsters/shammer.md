@@ -59,6 +59,10 @@ techniques:
   level: 37
 - technique: Earthquake
   level: 40
+connections:
+- monster: rhincus
+  connection: Preys on
+  reverse_connection: Preyed on by
 contributors:
 - HippasusTwo
 - Jaskrendix

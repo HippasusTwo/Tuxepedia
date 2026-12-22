@@ -59,6 +59,10 @@ techniques:
   level: 31
 - technique: Gourmet
   level: 37
+connections:
+- monster: glomon
+  connection: Threatened by
+  reverse_connection: Threat to
 contributors:
 - HippasusTwo
 - Jaskrendix

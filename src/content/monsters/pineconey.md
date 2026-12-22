@@ -65,6 +65,9 @@ techniques:
   level: 36
 - technique: Frostbite
   level: 40
+connections:
+- monster: conifrost
+  connection: Often found with
 contributors:
 - HippasusTwo
 - Jaskrendix

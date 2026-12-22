@@ -61,6 +61,13 @@ techniques:
   level: 31
 - technique: Flower Bloom
   level: 40
+connections:
+- monster: cackleen
+  connection: Follows
+  reverse_connection: Followed by
+- monster: bewhich
+  connection: Follows
+  reverse_connection: Followed by
 contributors:
 - HippasusTwo
 - Jaskrendix

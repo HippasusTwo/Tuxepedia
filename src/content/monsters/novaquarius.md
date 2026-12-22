@@ -49,6 +49,10 @@ techniques:
   level: 10
 - technique: Spit Poison
   level: 19
+connections:
+- monster: bubbitoise
+  connection: Preyed on by
+  reverse_connection: Preys on
 contributors:
 - HippasusTwo
 - Jaskrendix

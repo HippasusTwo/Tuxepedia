@@ -57,6 +57,13 @@ techniques:
   level: 40
 - technique: Woodsmash
   level: 55
+connections:
+- monster: tumblebee
+  connection: Supports
+  reverse_connection: Supported by
+- monster: chickadee
+  connection: Supports
+  reverse_connection: Supported by
 contributors:
 - HippasusTwo
 - Jaskrendix

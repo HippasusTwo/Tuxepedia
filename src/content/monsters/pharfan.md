@@ -64,6 +64,11 @@ techniques:
   level: 40
 - technique: Divinity Beam
   level: 55
+connections:
+- monster: rinocereed
+  connection: Friend
+- monster: hampotamos
+  connection: Friend
 contributors:
 - HippasusTwo
 - Jaskrendix

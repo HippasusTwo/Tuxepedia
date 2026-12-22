@@ -60,6 +60,10 @@ translations:
     name: Doumouche
   pt:
     name: Duplomosca
+connections:
+- monster: tumblebee
+  connection: Parasite of
+  reverse_connection: Parasite
 contributors:
 - HippasusTwo
 - Jaskrendix

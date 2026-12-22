@@ -62,6 +62,10 @@ techniques:
   level: 37
 - technique: Strangulation
   level: 40
+connections:
+- monster: rinocereed
+  connection: Cleans
+  reverse_connection: Cleaned by
 contributors:
 - HippasusTwo
 - Jaskrendix

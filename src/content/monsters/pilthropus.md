@@ -59,6 +59,9 @@ techniques:
   level: 37
 - technique: Berserk
   level: 40
+connections:
+- monster: rhincus
+  connection: Found alongside
 contributors:
 - Jaskrendix
 - Sanglorian

@@ -62,6 +62,10 @@ techniques:
   level: 34
 - technique: Sands of Time
   level: 37
+connections:
+- monster: pawsand
+  connection: Flag for the castles of
+  reverse_connection: Castle flag
 contributors:
 - HippasusTwo
 - Jaskrendix

@@ -62,6 +62,13 @@ techniques:
   level: 31
 - technique: Tornado
   level: 40
+connections:
+- monster: scarlant
+  connection: Tricks into feeding it
+  reverse_connection: Tricked by
+- monster: myrmison
+  connection: Tricks into feeding it
+  reverse_connection: Tricked by
 contributors:
 - HippasusTwo
 - Jaskrendix
