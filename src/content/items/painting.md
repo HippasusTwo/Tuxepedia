@@ -23,13 +23,9 @@ variants:
 sort: utility
 behaviors:
   consumable: false
-needs_fixing:
-- issue: 'No credit or licence for this sprite: added from the game, artist unknown.'
-  file: /files/Painting - Eyes Meet.png
-- issue: 'No credit or licence for this sprite: added from the game, artist unknown.'
-  file: /files/Painting - Starry Night.png
-- issue: 'No credit or licence for this sprite: added from the game, artist unknown.'
-  file: /files/Painting - Trepidation.png
+sources:
+- ArMM1998
+source_explanation: Sprites adapted from wall paintings in ArMM1998's Interior Tiles (CC0).
 ---
 
 The barmaid in the <a href="Cotton_Town" class="wikilink" title="Cotton Town">Cotton Town</a> art shop sells three paintings for 1,000 each. Before you have bought any, she also offers all three for 3,000.

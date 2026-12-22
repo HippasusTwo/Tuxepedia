@@ -9,9 +9,13 @@ kinds:
 sizes:
 - 24px
 status: main
-description: The game's sprite for Eyes Meet (mods/tuxemon/gfx/items/monsters_eyes.png). Who drew it, and its licence, are not yet known.
-other_categories:
-- Source Unknown
+based_on:
+- /files/Interior Tiles by ArMM1998.png
+credits:
+- ArMM1998
+license: CC0-1.0
+license_stated: true
+description: Adapted from a wall painting in Interior Tiles by ArMM1998, [CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites). Who shrank it to an item sprite isn't recorded; it was added to the game in 2023.
 mime: image/png
 bytes: 10104
 width: 24

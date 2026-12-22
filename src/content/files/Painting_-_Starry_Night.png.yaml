@@ -11,9 +11,13 @@ kinds:
 sizes:
 - 24px
 status: main
-description: The game's sprite for Starry Night (mods/tuxemon/gfx/items/starry_night.png). Who drew it, and its licence, are not yet known.
-other_categories:
-- Source Unknown
+based_on:
+- /files/Interior Tiles by ArMM1998.png
+credits:
+- ArMM1998
+license: CC0-1.0
+license_stated: true
+description: Adapted from a wall painting in Interior Tiles by ArMM1998, [CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites). Who shrank it to an item sprite isn't recorded; it was added to the game in 2023.
 mime: image/png
 bytes: 9715
 width: 24
