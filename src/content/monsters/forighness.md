@@ -42,6 +42,9 @@ techniques:
   level: 40
 - technique: Psychic Puppets
   level: 50
+connections:
+- monster: sovereice
+  connection: Fellow Sovereign
 contributors:
 - HippasusTwo
 - Jaskrendix

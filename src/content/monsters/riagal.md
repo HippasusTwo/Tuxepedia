@@ -40,6 +40,13 @@ techniques:
   level: 40
 - technique: Summon Water Spirits
   level: 50
+connections:
+- monster: magjestic
+  connection: Fellow Sovereign
+- monster: forighness
+  connection: Fellow Sovereign
+- monster: sovereice
+  connection: Fellow Sovereign
 contributors:
 - HippasusTwo
 - Jaskrendix

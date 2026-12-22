@@ -45,6 +45,11 @@ techniques:
   level: 30
 - technique: Mind Explosion
   level: 40
+connections:
+- monster: forighness
+  connection: Fellow Sovereign
+- monster: sovereice
+  connection: Fellow Sovereign
 contributors:
 - HippasusTwo
 - Jaskrendix
