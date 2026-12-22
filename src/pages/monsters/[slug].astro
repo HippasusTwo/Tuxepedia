@@ -325,7 +325,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   {[{ title: 'Tuxemon Standard', rows: standard }, { title: 'Other Standards', rows: others }].filter((b) => b.rows.length).map((block) => (
     <>
       <h3>{block.title}</h3>
-      <table class="wikitable sprites">
+      <div class="table-scroll"><table class="wikitable sprites">
         {block.rows.map((r) => (
           <tr>
             <th>{r.label}</th>
@@ -335,13 +335,13 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
             ))}
           </tr>
         ))}
-      </table>
+      </table></div>
     </>
   ))}
   {fusionBlank && <p><FileImg class="px fusion" src={fusionBlank} alt={`${d.title} fusion blank`} /></p>}
 
   {formRows.length > 0 && <><h2>Forms</h2>
-  <table class="wikitable forms">
+  <div class="table-scroll"><table class="wikitable forms">
     <tr><th>Form</th><th>Front</th><th>Back</th><th>Face sprites</th>{elementsVary && <th>Element(s)</th>}<th>How it differs</th></tr>
     {formRows.map((r) => (
       <tr id={r.anchor}>
@@ -356,7 +356,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
         </td>
       </tr>
     ))}
-  </table></>}
+  </table></div></>}
 
   {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
   {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
@@ -451,6 +451,8 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   @keyframes faceone { 0% { opacity:1; } 50% { opacity:0; } }
   @keyframes facetwo { 0% { opacity:0; } 50% { opacity:1; } }
   .evo td { text-align:center; vertical-align:middle; }
+  /* On a phone, a long evolution line wraps. */
+  @media (max-width: 640px) { .evo tr { display:flex; flex-wrap:wrap; align-items:center; } }
   .evo-step { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem .4rem; }
   .evo-mon { margin:0; display:flex; flex-direction:column; align-items:center; min-width:72px; }
   .evo-mon figcaption { margin-top:.2rem; }

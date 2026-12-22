@@ -15,14 +15,14 @@ const rows = [...languages, ...extra].filter(([code]) => has(code));
 ---
 {rows.length > 0 && <>
 {heading && <h2>{heading}</h2>}
-<table class="formtable">
+<div class="table-scroll"><table class="formtable">
   <thead><tr><th>Language</th>{columns.map(([, l]) => <th>{l}</th>)}</tr></thead>
   <tbody>
     {rows.map(([code, label]) => (
       <tr><th>{label}</th>{columns.map(([k]) => <td>{translations[code]?.[k] ?? ''}</td>)}</tr>
     ))}
   </tbody>
-</table>
+</table></div>
 </>}
 <style>
   .formtable { width:auto; min-width:60%; }
