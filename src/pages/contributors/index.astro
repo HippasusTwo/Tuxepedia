@@ -22,9 +22,9 @@ const [cs, credits] = await Promise.all([allContributors(), creditIndex()]);
         const f = credits.files(c.id);
         const nFiles = f.art.length + f.sprites.length + f.other.length;
         return (
-          <tr data-q={`${c.data.title} ${c.data.preferred_attribution ?? ''}`.toLowerCase()} data-type={c.data.contributor_types.join('|')}>
+          <tr data-q={[c.data.title, c.data.preferred_attribution, ...c.data.other_names].filter(Boolean).join(' ').toLowerCase()} data-type={c.data.contributor_types.join('|')}>
             <td><a href={contributorUrl(c.id)}>{c.data.title}</a>
-              {c.data.preferred_attribution && <><br /><small class="muted">{c.data.preferred_attribution}</small></>}</td>
+              {(c.data.preferred_attribution || c.data.other_names.length > 0) && <><br /><small class="muted">{[c.data.preferred_attribution, ...c.data.other_names].filter(Boolean).join(', ')}</small></>}</td>
             <td><small>{c.data.contributor_types.join('; ')}</small></td>
             <td>{credits.pages(c.id).length || ''}</td>
             <td>{nFiles || ''}</td>

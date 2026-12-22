@@ -259,6 +259,7 @@ const contributors = defineCollection({
   schema: z.object({
     title: z.string(),
     preferred_attribution: z.string().nullish(),
+    other_names: list,
     main_website: z.string().nullish(),
     contributor_types: list,
     contributors: list,

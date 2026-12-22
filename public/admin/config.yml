@@ -1705,6 +1705,7 @@ collections:
     fields:
       - { name: title, label: Name, hint: The name used in Sources fields and file credits, widget: string }
       - { name: preferred_attribution, label: Preferred attribution, widget: string, required: false }
+      - { name: other_names, label: Other names, hint: Other names the same person is credited under, widget: list, required: false }
       - { name: main_website, label: Main website, widget: string, required: false }
       - { name: contributor_types, label: Nature of contribution, widget: select, multiple: true, required: false,
           options: [Contributed to Tuxemon project, Commissioned to create, Released works under a free and open licence,

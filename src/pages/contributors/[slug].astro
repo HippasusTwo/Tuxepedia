@@ -30,7 +30,7 @@ const todo = credited.filter((m) => m.data.completed.length === 0);
 ---
 <Base title={d.title}>
   <h1>{d.title}</h1>
-  {d.preferred_attribution && <p><strong>Other Names:</strong> {d.preferred_attribution}</p>}
+  {(d.preferred_attribution || d.other_names.length > 0) && <p><strong>Other Names:</strong> {[d.preferred_attribution, ...d.other_names].filter(Boolean).join(', ')}</p>}
   {d.main_website && <p><strong>Main Website:</strong> <a href={d.main_website} rel="nofollow">{d.main_website}</a></p>}
   <p><strong>Nature of Contribution:</strong> {d.contributor_types.map((t, i) => <>{i > 0 && ', '}<a href={url(`/contributors/?type=${encodeURIComponent(t)}`)}>{t}</a></>)}</p>
   <Fragment set:html={md(c.body)} />

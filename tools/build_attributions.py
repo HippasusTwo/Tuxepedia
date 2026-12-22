@@ -70,11 +70,12 @@ def main() -> int:
         d = yaml.load(f.read_text(encoding="utf-8"), Loader=Loader)
         pages[d["file"]] = d
         keys[d["file"]] = f.stem
-    preferred = {}
+    preferred, aliases = {}, {}
     for f in (ROOT / "src/content/contributors").glob("*.md"):
         head = yaml.load(f.read_text(encoding="utf-8").split("---")[1], Loader=Loader)
         if head.get("preferred_attribution"):
             preferred[head["title"]] = head["preferred_attribution"]
+        aliases[squash(head["title"])] = [n for n in (head.get("preferred_attribution"), *(head.get("other_names") or [])) if n]
 
     monsters = {}
     for f in (ROOT / "src/content/monsters").glob("*.md"):
@@ -94,8 +95,11 @@ def main() -> int:
         """Whether the wording already names everyone credited for this file."""
         page, flat = pages[path], squash(wording)
         names = page.get("credits") or []
+        def found(n: str) -> bool:
+            return squash(n) in flat if len(n) > 4 else bool(re.search(rf"\b{re.escape(n)}\b", wording, re.I))
+
         return bool(names) and not page.get("based_on") and all(
-            squash(n) in flat if len(n) > 4 else re.search(rf"\b{re.escape(n)}\b", wording, re.I) for n in names)
+            any(found(x) for x in (n, *aliases.get(squash(n), []))) for n in names)
 
     def link_to(name: str, path: str) -> str:
         return f"[{name}]({args.site.rstrip('/')}/file/{keys[path]}/)" if args.site else name
