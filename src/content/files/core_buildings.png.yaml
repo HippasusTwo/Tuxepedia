@@ -1,0 +1,55 @@
+file: /files/core_buildings.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_buildings.png
+based_on:
+- /files/Fancy House.png
+- /files/MK buildings.png
+- /files/Set Pieces by Kelvin Shadewing.png
+- /files/Doors - Kelvin Shadewing.png
+- /files/Superpowers Tilesheet.png
+- /files/Tilemap 0.png
+credits:
+- Kelvin Shadewing
+- Mircea Kitsune
+- Sanglorian
+- Superpowers Asset Packs
+- Red Voxel
+- Jaskrendix
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_buildings.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Buildings"] based on:
+
+
+  ["Fancy house"](https://wiki.tuxemon.org/index.php?title=File:Fancy_House.png) by Kelvin Shadewing is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["MK Buildings"](https://wiki.tuxemon.org/index.php?title=File:MK_buildings.png) adapted by Mircea Kitsune from Buildings and Features and Doors by Kelvin Shadewing. Hospital adapted by Sanglorian.
+
+
+  ["Kelvin Buildings"](https://wiki.tuxemon.org/File:Set_Pieces_by_Kelvin_Shadewing.png) by [Kelvin Shadewing](http://kelvinshadewing.net) is licensed under [XYG Open Source License v1.1](http://kelvinshadewing.net/?id=license)
+
+
+  ["Kelvin Doors"](https://wiki.tuxemon.org/File:Doors_-_Kelvin_Shadewing.png) by [Kelvin Shadewing](http://kelvinshadewing.net) from https://github.com/KelvinShadewing/pixels is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Superpowers Assets Ninja Tilesheet"](https://wiki.tuxemon.org/index.php?title=File:Superpowers_Tilesheet.png) by Superpower Asset Packs is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Inspired 16x16 Tiles"](https://wiki.tuxemon.org/File:Tilemap_0.png) based on https://opengameart.org/content/pokemon-inspired-16x16-tiles by ["RedVoxel"](https://red-voxel.itch.io/), roofs adapted by Jaskrendix. is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  Licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 65520
+width: 760
+height: 800

@@ -3,6 +3,12 @@ kinds:
 - Technique Animation
 sizes:
 - 64px
+game_files:
+- animations/technique/misc_hit_preview1.png
+- animations/technique/misc_hit_preview2.png
+- animations/technique/misc_hit_preview3.png
+- animations/technique/misc_hit_preview4.png
+- animations/technique/misc_hit_preview5.png
 credits:
 - Viktor Hahn
 license: CC-BY-4.0

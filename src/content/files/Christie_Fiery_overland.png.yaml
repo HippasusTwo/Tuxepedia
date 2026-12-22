@@ -1,0 +1,32 @@
+file: /files/Christie Fiery overland.png
+illustrates:
+  characters:
+  - christie
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/christie_fiery.png
+based_on:
+- /files/Mum trainer.gif
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/christie_fiery.png`.
+
+
+  Recolour of [Mum trainer.gif](/files/Mum%20trainer.gif) by Catch Challenger. Recolourist not recorded.'
+mime: image/png
+bytes: 2188
+width: 48
+height: 128

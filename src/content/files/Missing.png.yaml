@@ -9,6 +9,22 @@ sizes:
 status: main
 game_files:
 - gfx/sprites/battle/missing.png
+- gfx/sprites/player/noclass.png
+- gfx/sprites/player/robot.png
+- gfx/sprites/player/shopkeeper.png
+- 'gfx/sprites/battle/bearloch-sheet.png#back'
+- 'gfx/sprites/battle/chrome_robo-sheet.png#back'
+- 'gfx/sprites/battle/dark_robo-sheet.png#back'
+- 'gfx/sprites/battle/foxko-sheet.png#back'
+- 'gfx/sprites/battle/mk01_alpha-sheet.png#back'
+- 'gfx/sprites/battle/mk01_beta-sheet.png#back'
+- 'gfx/sprites/battle/mk01_delta-sheet.png#back'
+- 'gfx/sprites/battle/mk01_gamma-sheet.png#back'
+- 'gfx/sprites/battle/mk01_omega-sheet.png#back'
+- 'gfx/sprites/battle/mk01_proto-sheet.png#back'
+- 'gfx/sprites/battle/rocktot-sheet.png#back'
+- 'gfx/sprites/battle/xeon-sheet.png#back'
+- 'gfx/sprites/battle/xeon_2-sheet.png#back'
 license: CC-BY-SA-3.0
 mime: image/png
 bytes: 16639

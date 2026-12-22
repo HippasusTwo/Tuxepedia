@@ -1,0 +1,18 @@
+file: /files/gothicvania.png
+kinds:
+- Tilesheet
+game_files:
+- gfx/tilesets/gothicvania.png
+credits:
+- Ansimuz
+- Ultidonki
+license: CC0-1.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/gothicvania.png`.
+
+
+  [GothicVania](https://opengameart.org/content/gothicvania-town) adapted by ultidonki from ansimuz''s GothicVania Town assets, originally released into the Public Domain. ultidonki''s changes released under CC0.'
+mime: image/png
+bytes: 22643
+width: 272
+height: 204

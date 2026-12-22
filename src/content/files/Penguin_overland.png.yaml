@@ -1,0 +1,27 @@
+file: /files/Penguin overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/penguin.png
+credits:
+- Ultidonki
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sprites/penguin.png`.
+
+
+  By ultidonki, made for Tuxemon. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).'
+mime: image/png
+bytes: 1840
+width: 48
+height: 128

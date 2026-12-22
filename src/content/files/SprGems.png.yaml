@@ -27,6 +27,13 @@ game_files:
 - gfx/items/gem_yellow_emerald.png
 - gfx/items/gem_yellow_triangular.png
 - gfx/items/gem_yellow_triangular2.png
+- gfx/items/gem_blue_assymetrical.png
+- gfx/items/gem_cyan_assymetrical.png
+- gfx/items/gem_gray_assymetrical.png
+- gfx/items/gem_green_assymetrical.png
+- gfx/items/gem_pink_assymetrical.png
+- gfx/items/gem_red_assymetrical.png
+- gfx/items/gem_yellow_assymetrical.png
 credits:
 - Kelvin Shadewing
 license: XYG-1.1

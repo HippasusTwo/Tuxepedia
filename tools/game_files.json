@@ -30,8 +30,16 @@
   "gfx/sprites/battle/spoilurm-sheet.png#back": "4ccade4a67553cc4 64c4d9166940cef2"
  },
  "12 hits for separation.gif": {
+  "animations/technique/12_hits_for_separation1.png": "6e79121c9f4e6b8c 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation10.png": "5678bf4cd5d05e62 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation2.png": "f9bcbd07a98dc11d 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation3.png": "127230eb15ab4cd0 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation4.png": "7475323ce6afdf95 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation5.png": "7b37c869681b96a8 61ed0f9eeb0d9664",
   "animations/technique/12_hits_for_separation6.png": "764b21707c396de6 61ed0f9eeb0d9664",
-  "animations/technique/12_hits_for_separation7.png": "172d2bfe157d7e13 61ed0f9eeb0d9664"
+  "animations/technique/12_hits_for_separation7.png": "172d2bfe157d7e13 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation8.png": "dcf8261233f2f873 61ed0f9eeb0d9664",
+  "animations/technique/12_hits_for_separation9.png": "45a6be2316efa284 61ed0f9eeb0d9664"
  },
  "13-0 64px1.png": {
   "gfx/sprites/battle/taupypus-sheet.png#back": "1120eb6ed0c41553 31896f4af57c05cc"
@@ -144,11 +152,17 @@
  "5 by levaine-dam2fdf.png": {
   "gfx/sprites/battle/frondly-sheet.png#front": "01e2c0ecfaca13e8 fd2028740b592bcd"
  },
+ "5-0 64px1.png": {
+  "gfx/sprites/battle/statursus-sheet.png#back": "99f2b240371f0f62 bcea22262e5ca85a"
+ },
  "5-0 64px2.png": {
   "gfx/sprites/battle/statursus-sheet.png#front": "99f2b240371f0f62 1d23a5ef0d340634"
  },
  "5.png": {
   "gfx/ui/icons/element/wood_type_small.png": "cf484c4bff504356 cf484c4bff504356"
+ },
+ "50561__broumbroum__sf3-sfx-menu-select.ogg": {
+  "sounds/interface/originals/50561__broumbroum__sf3-sfx-menu-select.ogg": "b629d0f80720e1db b629d0f80720e1db"
  },
  "6 by levaine-damt69o.png": {
   "gfx/sprites/battle/fancair-sheet.png#front": "560e83109b99782e b3b2fa5bb4fcb7e7"
@@ -524,6 +538,11 @@
  "Babysnitch-menu02.png": {
   "gfx/sprites/battle/babysnitch-sheet.png#menu02": "18f67710782b487c 8b3775298ba6bd4e"
  },
+ "Background zpstcxpw68m - Leo.JPG": {
+  "gfx/test/back00.png": "91792911e3300224 4000fc30c4b3c5cc",
+  "gfx/test/back01.png": "f5a3edafa0bfe578 4000fc30c4b3c5cc",
+  "gfx/test/back02.png": "5a50358e23c619a7 4000fc30c4b3c5cc"
+ },
  "Backs1.png": {
   "gfx/sprites/battle/tikoal-sheet.png#back": "85d9f2c32a292d92 66868f9dbe67d351"
  },
@@ -661,6 +680,9 @@
  },
  "Basic Buch Tiles (Teal Palette).png": {
   "gfx/tilesets/mountain.png": "44c46883e31205c4 61cb5a42915997a7"
+ },
+ "Basic Buch Tiles Compiled.png": {
+  "gfx/tilesets/Basic_Buch_Tiles_Compiled.png": "d452ba6e7eb3105d e15dd3431aacad37"
  },
  "Battle interior background (256px).png": {
   "gfx/ui/combat/battle_interior.png": "b0a071a01c536b26 b0a071a01c536b26"
@@ -958,6 +980,9 @@
  },
  "Boss orange.gif": {
   "sprites/boss_orange.png": "b49f0e96ca47f609 27a0983d36c52344"
+ },
+ "Boss overland.png": {
+  "sprites/boss.png": "a58bdb96afb9b29b a58bdb96afb9b29b"
  },
  "Boss red.gif": {
   "sprites/boss_red.png": "7af680a6312579fc b796e98b4997b890"
@@ -1483,6 +1508,27 @@
  "Chloragon.png": {
   "gfx/sprites/battle/chloragon-sheet.png#front": "4f9146e7a7c55d10 21a5379b0ff7bfa4"
  },
+ "Christie Black overland.png": {
+  "sprites/christie_black.png": "f1e9273e12e79c75 f1e9273e12e79c75"
+ },
+ "Christie Blue overland.png": {
+  "sprites/christie_blue.png": "11303dd97c0a3fd8 11303dd97c0a3fd8"
+ },
+ "Christie Brown overland.png": {
+  "sprites/christie_brown.png": "221c46baee9ade1b 221c46baee9ade1b"
+ },
+ "Christie Fiery overland.png": {
+  "sprites/christie_fiery.png": "1c5bf3a82b808e39 1c5bf3a82b808e39"
+ },
+ "Christie Green overland.png": {
+  "sprites/christie_green.png": "712352b8b4c94dd2 712352b8b4c94dd2"
+ },
+ "Christie Lapi overland.png": {
+  "sprites/christie_lapi.png": "e0a053df5a3e4116 e0a053df5a3e4116"
+ },
+ "Christie overland.png": {
+  "sprites/christie.png": "2751e4b5dc9f7260 2751e4b5dc9f7260"
+ },
  "Chromeye back fakemon by serpexnessie-davwttz.png": {
   "gfx/sprites/battle/chromeye-sheet.png#back": "e23addb757725227 68b4d84bc2291e96"
  },
@@ -1760,6 +1806,9 @@
  },
  "Cosmic Berry.png": {
   "gfx/items/cosmic_berry.png": "d3913b9255d7f124 831df6ccc3f8f7e1"
+ },
+ "Cosmic Mantle.png": {
+  "gfx/items/mantle_cosmic.png": "ac143df7bca7ebd9 5f90f21f4c48f290"
  },
  "Cosmic2.png": {
   "gfx/ui/icons/element/cosmic_type_small.png": "2cddbe64d0743603 c346c243fbefb4d2"
@@ -2277,6 +2326,9 @@
  "Dunepincher-menu-02.png": {
   "gfx/sprites/battle/dune_pincher-sheet.png#menu02": "56c7650d84ef38b7 6c6a8d57a1dd882a"
  },
+ "Dynamic dynasts sheet.png": {
+  "gfx/sprites/player/dynamic_dynasts.png": "46a1e1c70f15a2f3 46a1e1c70f15a2f3"
+ },
  "EIrKq2Y.png": {
   "gfx/sprites/battle/flambear-sheet.png#menu02": "e76c3c1dff975d27 555cf8441b9995f8"
  },
@@ -2294,6 +2346,9 @@
  },
  "Earth M (Gladiolus) 64px.png": {
   "gfx/sprites/player/earthnymph.png": "731fa2a94f91dd5e 62c3bc66cdc0b2a6"
+ },
+ "Earth Mantle.png": {
+  "gfx/items/mantle_earth.png": "43c8d9ecd7eebfbf e9fdb2552b38c966"
  },
  "Earth b.png": {
   "gfx/items/earth_booster.png": "04dcdad49bf53117 04dcdad49bf53117"
@@ -2394,6 +2449,12 @@
  "Emerald radiate.gif": {
   "animations/technique/emerald_radiate.png": "08bb5ec8e7ea841e 6771a6ebd4509fcc"
  },
+ "Emo Front 64.png": {
+  "gfx/sprites/player/goth.png": "40e4aaf23a6eacb0 1bb0a53ab405071d"
+ },
+ "Emo trainer.gif": {
+  "sprites/goth.png": "485b0ecba0d9294e 1adaf6b18abcce1c"
+ },
  "Enbyasian-back.png": {
   "gfx/sprites/player/enbyasian.png": "ba369884cf7eb339 7ea3448adc93e4bb"
  },
@@ -2409,6 +2470,12 @@
  },
  "Energybeam.gif": {
   "animations/technique/energy_beam.png": "79f3276fba81e43c 6abef4ee8432edba"
+ },
+ "Enforcer pair sheet.png": {
+  "gfx/sprites/player/enforcer_pair.png": "13c67e0ede3d2a90 13c67e0ede3d2a90"
+ },
+ "Enforcer rookie sheet.png": {
+  "gfx/sprites/player/enforcer_rookie.png": "742a50498f0a1849 742a50498f0a1849"
  },
  "Enforcer-female.png": {
   "gfx/sprites/player/enforcer_agent.png": "e4bd0774f3107e38 0706afc3e64f4ce1"
@@ -2545,6 +2612,9 @@
  "FW456fG.png": {
   "gfx/sprites/battle/allagon-sheet.png#menu02": "401fd62e19830bf8 1deb181d8ca22471"
  },
+ "Factory.png": {
+  "gfx/tilesets/factory.png": "7df09984a267edee c2807e02befb7fd4"
+ },
  "Faint.ogg": {
   "sounds/technique/faint.ogg": "6978685b216afae6 6978685b216afae6"
  },
@@ -2616,6 +2686,9 @@
  "Female-trainer-alt-egypt.png": {
   "gfx/sprites/player/desert_female.png": "f833faf172f5025a 76bd41c3888bbed8"
  },
+ "Female-trainer-back-alternative.png": {
+  "gfx/sprites/player/heroine.png#back": "5063ae01d1a8b628 ff19b4cc1e909fbc"
+ },
  "Ferricran back.png": {
   "gfx/sprites/battle/ferricran-sheet.png#back": "bd800a4a59198551 403553237347ee5b"
  },
@@ -2639,6 +2712,9 @@
  },
  "Fire F (Ignia) 64.png": {
   "gfx/sprites/player/firenymph.png": "825550d06de08b3c f1e52adaff3b5d6e"
+ },
+ "Fire Mantle.png": {
+  "gfx/items/mantle_fire.png": "66294e898410f678 e2f4057d7da5c791"
  },
  "Fire big 156.gif": {
   "animations/technique/fire_big_156.png": "6263ce20fe86db99 57f2fe43b346d5b7"
@@ -2988,6 +3064,9 @@
  "Frost Berry.png": {
   "gfx/items/frost_berry.png": "0f958f0045944180 6cb43cf1adf59215"
  },
+ "Frost Mantle.png": {
+  "gfx/items/mantle_frost.png": "7b253ab271d4cd74 8e63e40d6437ec28"
+ },
  "Frost alt.png": {
   "gfx/ui/icons/element/frost_type_small.png": "5819a000f489a6b5 7dd4e32603fbf74d"
  },
@@ -3113,6 +3192,9 @@
  },
  "Ghosteeth-menu-02.png": {
   "gfx/sprites/battle/ghosteeth-sheet.png#menu02": "f2433b0eadf9e344 60843dba7a5adad3"
+ },
+ "Girl 1 overland.png": {
+  "sprites/girl1.png": "e51aeeb99f4d0903 e51aeeb99f4d0903"
  },
  "Girl Front (64x64).png": {
   "gfx/sprites/player/picnicker.png": "673b3ed770c259f6 a709da11944fc5bf"
@@ -3522,6 +3604,9 @@
  },
  "Heroic Berry.png": {
   "gfx/items/heroic_berry.png": "83ed20d6b49de9c4 494f1eef1054ea29"
+ },
+ "Heroic Mantle.png": {
+  "gfx/items/mantle_heroic.png": "a3d9527d6cf3ab39 158b20c89a7c2b58"
  },
  "Heroic-12px.png": {
   "gfx/ui/icons/element/heroic_type_small.png": "4e42c02b303c1901 4e42c02b303c1901"
@@ -4198,6 +4283,9 @@
  "Lightning Berry.png": {
   "gfx/items/lightning_berry.png": "d90f373020035544 051f087444f4546d"
  },
+ "Lightning Mantle.png": {
+  "gfx/items/mantle_lightning.png": "f59450f54fcd91d6 d2cbce9449a064e3"
+ },
  "Lightning bolt 138.gif": {
   "animations/technique/lightning_bolt_138.png": "f2fd2379be86eb4d 948c07d2956bc46e"
  },
@@ -4230,6 +4318,9 @@
  },
  "Loliferno.png": {
   "gfx/sprites/battle/loliferno-sheet.png#front": "21900c6a3179d436 39ba4cd052a3620a"
+ },
+ "Lord and rookie sheet.png": {
+  "gfx/sprites/player/lord_rookie.png": "4e0227c28b5b2cb1 4e0227c28b5b2cb1"
  },
  "Lucifice-back.png": {
   "gfx/sprites/battle/lucifice-sheet.png#back": "b6f22b469865551f d38c9122d15fd561"
@@ -4344,6 +4435,21 @@
  },
  "Maniac front.png": {
   "gfx/sprites/player/maniac.png": "5e12e83250c23de0 b9f57f1d7dada899"
+ },
+ "Maniac green.gif": {
+  "sprites/maniac_green.png": "996b3b96050cdb4a 0976c24a32e31080"
+ },
+ "Maniac rose.gif": {
+  "sprites/maniac_rose.png": "e52ba6458c07c118 36d58641448c0a92"
+ },
+ "Maniac violet.gif": {
+  "sprites/maniac_violet.png": "f1908cdd407f6d52 2768e28c43620e38"
+ },
+ "Maniac yellow.gif": {
+  "sprites/maniac_yellow.png": "f79abcec3b30250e bb6163e7764b6706"
+ },
+ "Maniac.gif": {
+  "sprites/maniac.png": "d522837dc85c6e9b acaf660f5b7b0255"
  },
  "Manosting face 1.png": {
   "gfx/sprites/battle/manosting-sheet.png#menu01": "55e71df24ba751d8 b96484ee2843c908"
@@ -4489,6 +4595,9 @@
  "Metal Delete.gif": {
   "animations/technique/metal_delete.png": "789c9aa330c62701 c8c0f468f47f43b0"
  },
+ "Metal Mantle.png": {
+  "gfx/items/mantle_metal.png": "2198a496d351973c 0c9d5df58d5795fb"
+ },
  "Metal b.png": {
   "gfx/items/metal_booster.png": "2d7246578fb5660f 2d7246578fb5660f"
  },
@@ -4561,6 +4670,9 @@
  "Miner red.gif": {
   "sprites/miner_red.png": "c3dbed1d3e9113d7 41ac10d9e336aa93"
  },
+ "Miner sheet.png": {
+  "gfx/sprites/player/miner.png": "de6c842c46d0dbc1 de6c842c46d0dbc1"
+ },
  "Miner yellow.gif": {
   "sprites/miner_yellow.png": "4e1e7d2f534648ff 5ec3e5a7ea5b303f"
  },
@@ -4594,8 +4706,59 @@
  "Misc 12.ogg": {
   "sounds/monster/misc_12.ogg": "ed5de5a1a5e624d4 ed5de5a1a5e624d4"
  },
+ "Misc Hit preview.gif": {
+  "animations/technique/misc_hit_preview1.png": "69dc5c0f8276c812 f950e5c85c0de29e",
+  "animations/technique/misc_hit_preview2.png": "672fc8c24149339d f950e5c85c0de29e",
+  "animations/technique/misc_hit_preview3.png": "61fb64bd1fe66456 f950e5c85c0de29e",
+  "animations/technique/misc_hit_preview4.png": "e86b0c6d1cc77bc9 f950e5c85c0de29e",
+  "animations/technique/misc_hit_preview5.png": "e514ffddae817d8c f950e5c85c0de29e"
+ },
+ "Missing Face.png": {
+  "gfx/sprites/battle/bearloch-sheet.png#menu01": "9cba45e3e9ea99ec 3721e62bcd71741c",
+  "gfx/sprites/battle/bearloch-sheet.png#menu02": "9cba45e3e9ea99ec 3721e62bcd71741c",
+  "gfx/sprites/battle/chrome_robo-sheet.png#menu01": "4dd17573feb58412 3721e62bcd71741c",
+  "gfx/sprites/battle/chrome_robo-sheet.png#menu02": "4dd17573feb58412 3721e62bcd71741c",
+  "gfx/sprites/battle/dark_robo-sheet.png#menu01": "3450247cbff93bf0 3721e62bcd71741c",
+  "gfx/sprites/battle/dark_robo-sheet.png#menu02": "3450247cbff93bf0 3721e62bcd71741c",
+  "gfx/sprites/battle/foxko-sheet.png#menu01": "3c465e59e8b28378 3721e62bcd71741c",
+  "gfx/sprites/battle/foxko-sheet.png#menu02": "3c465e59e8b28378 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_alpha-sheet.png#menu01": "329fe9c3b159e9fa 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_alpha-sheet.png#menu02": "329fe9c3b159e9fa 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_beta-sheet.png#menu01": "6b6b5142e0cafdb0 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_beta-sheet.png#menu02": "6b6b5142e0cafdb0 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_delta-sheet.png#menu01": "828502e35561a7d1 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_delta-sheet.png#menu02": "828502e35561a7d1 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_gamma-sheet.png#menu01": "1a327f44a7744a23 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_gamma-sheet.png#menu02": "1a327f44a7744a23 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_omega-sheet.png#menu01": "929feb962f3897db 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_omega-sheet.png#menu02": "929feb962f3897db 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_proto-sheet.png#menu01": "10fe4aaf87c2d617 3721e62bcd71741c",
+  "gfx/sprites/battle/mk01_proto-sheet.png#menu02": "10fe4aaf87c2d617 3721e62bcd71741c",
+  "gfx/sprites/battle/rocktot-sheet.png#menu01": "a7f34e8c9551a670 3721e62bcd71741c",
+  "gfx/sprites/battle/rocktot-sheet.png#menu02": "a7f34e8c9551a670 3721e62bcd71741c",
+  "gfx/sprites/battle/xeon-sheet.png#menu01": "749229802f20099d 3721e62bcd71741c",
+  "gfx/sprites/battle/xeon-sheet.png#menu02": "749229802f20099d 3721e62bcd71741c",
+  "gfx/sprites/battle/xeon_2-sheet.png#menu01": "639ce30bb3296963 3721e62bcd71741c",
+  "gfx/sprites/battle/xeon_2-sheet.png#menu02": "639ce30bb3296963 3721e62bcd71741c"
+ },
  "Missing.png": {
-  "gfx/sprites/battle/missing.png": "1c6515293634158d fd142023a94a873a"
+  "gfx/sprites/battle/bearloch-sheet.png#back": "9cba45e3e9ea99ec fd142023a94a873a",
+  "gfx/sprites/battle/chrome_robo-sheet.png#back": "4dd17573feb58412 fd142023a94a873a",
+  "gfx/sprites/battle/dark_robo-sheet.png#back": "3450247cbff93bf0 fd142023a94a873a",
+  "gfx/sprites/battle/foxko-sheet.png#back": "3c465e59e8b28378 fd142023a94a873a",
+  "gfx/sprites/battle/missing.png": "1c6515293634158d fd142023a94a873a",
+  "gfx/sprites/battle/mk01_alpha-sheet.png#back": "329fe9c3b159e9fa fd142023a94a873a",
+  "gfx/sprites/battle/mk01_beta-sheet.png#back": "6b6b5142e0cafdb0 fd142023a94a873a",
+  "gfx/sprites/battle/mk01_delta-sheet.png#back": "828502e35561a7d1 fd142023a94a873a",
+  "gfx/sprites/battle/mk01_gamma-sheet.png#back": "1a327f44a7744a23 fd142023a94a873a",
+  "gfx/sprites/battle/mk01_omega-sheet.png#back": "929feb962f3897db fd142023a94a873a",
+  "gfx/sprites/battle/mk01_proto-sheet.png#back": "10fe4aaf87c2d617 fd142023a94a873a",
+  "gfx/sprites/battle/rocktot-sheet.png#back": "a7f34e8c9551a670 fd142023a94a873a",
+  "gfx/sprites/battle/xeon-sheet.png#back": "749229802f20099d fd142023a94a873a",
+  "gfx/sprites/battle/xeon_2-sheet.png#back": "639ce30bb3296963 fd142023a94a873a",
+  "gfx/sprites/player/noclass.png": "49dd1af65577bc19 fd142023a94a873a",
+  "gfx/sprites/player/robot.png": "49dd1af65577bc19 fd142023a94a873a",
+  "gfx/sprites/player/shopkeeper.png": "49dd1af65577bc19 fd142023a94a873a"
  },
  "Mk01 alpha.png": {
   "gfx/sprites/battle/mk01_alpha-sheet.png#front": "329fe9c3b159e9fa 00d695231a84ce1c"
@@ -4714,6 +4877,9 @@
  "Monster 19.ogg": {
   "sounds/monster/monster_19.ogg": "97305b59150e8690 97305b59150e8690"
  },
+ "Monsters eyes.png": {
+  "gfx/items/monsters_eyes.png": "66e4da9b07e1a1e3 66e4da9b07e1a1e3"
+ },
  "Moon 64px.png": {
   "gfx/sprites/player/rocker.png": "95b78a399f5e73ae 2570ca35b867c13b"
  },
@@ -4807,6 +4973,9 @@
  },
  "Nemo03-front.png": {
   "gfx/sprites/battle/cateye-sheet.png#front": "f7a1089e75e072e3 e9af201ab9cedf65"
+ },
+ "NenadSimic_Click.ogg": {
+  "sounds/interface/NenadSimic_Click.ogg": "4dd9bd77a3597252 4dd9bd77a3597252"
  },
  "NeunoeuilPetit.png": {
   "gfx/sprites/battle/eyenemy-sheet.png#menu01": "55da2202c8a53d59 85b8c5935a865781"
@@ -4908,6 +5077,9 @@
  "Ninja Green front.png": {
   "gfx/sprites/player/ninja_green.png": "928f4ae027b887dd abce70eeaa651571"
  },
+ "Ninja Green overland.png": {
+  "sprites/ninja.png": "5a3c8618f61c7098 5a3c8618f61c7098"
+ },
  "Ninja Red front.png": {
   "gfx/sprites/player/ninja_red.png": "1e4da35b677fbccf bd971acb75cab19e"
  },
@@ -4964,6 +5136,9 @@
  },
  "Normal Berry.png": {
   "gfx/items/normal_berry.png": "e1df1ede6ba40978 2c16f7583549adb7"
+ },
+ "Normal Mantle.png": {
+  "gfx/items/mantle_normal.png": "544e026ba396110d f3e7c186db943ff9"
  },
  "Normal type small.png": {
   "gfx/ui/icons/element/normal_type_small.png": "59ebcde496b1ee58 59ebcde496b1ee58"
@@ -5112,8 +5287,14 @@
  "Omnichannel CEO trainer.gif": {
   "sprites/ceo.png": "beb1fb9e7a7b2a11 2fa7f2c4aaccf215"
  },
+ "Omnichannel allie overland.png": {
+  "sprites/omnichannelallie.png": "1960b067cf920e48 1960b067cf920e48"
+ },
  "Omnichannel badge.png": {
   "gfx/items/omnichannel_badge.png": "0b6a2b3ead8162f8 0b6a2b3ead8162f8"
+ },
+ "Omnichannel female overland.png": {
+  "sprites/omnichannelfemale.png": "0feb6e92d2db3b41 0feb6e92d2db3b41"
  },
  "Onaclov back.png": {
   "gfx/sprites/battle/eruptibus-sheet.png#back": "3fe3df9f12a15fb0 4b1b9372571c3cea"
@@ -5266,6 +5447,15 @@
  },
  "Pearamanca.png": {
   "gfx/sprites/battle/pearamanca-sheet.png#front": "32639c5f0a483a45 6ce5fa7fb904ed69"
+ },
+ "Penguin back.png": {
+  "gfx/sprites/player/penguin.png#back": "5204d44799de3b13 d414c93e76799504"
+ },
+ "Penguin overland.png": {
+  "sprites/penguin.png": "7ffe60169d2e5b16 7ffe60169d2e5b16"
+ },
+ "Penguin.png": {
+  "gfx/sprites/player/penguin.png#front": "5204d44799de3b13 24a36c4e09488cd7"
  },
  "Petbot back.gif": {
   "gfx/sprites/battle/k9-sheet.png#back": "80541a9011aef1fb 76407b852252e929"
@@ -6244,6 +6434,9 @@
  "Sapsnap face 2.png": {
   "gfx/sprites/battle/sapsnap-sheet.png#menu01": "48bb870ec38617d9 588b2be49d737d90"
  },
+ "Sapsnap.png": {
+  "gfx/sprites/battle/sapsnap-sheet.png#front": "48bb870ec38617d9 cba94203b0e0f3fe"
+ },
  "Sapsnap3.png": {
   "gfx/sprites/battle/sapsnap-sheet.png#back": "48bb870ec38617d9 a8a2e6705dff4587"
  },
@@ -6301,6 +6494,9 @@
  },
  "Scientist Fiery front.png": {
   "gfx/sprites/player/scientist_fiery.png": "8fc6114aa7a5401a 745d3f5002fd36c8"
+ },
+ "Scientist Front (64x64).png": {
+  "gfx/sprites/player/scientist.png": "8f81ef7b094bc6d6 3b899a7c74e2ca3e"
  },
  "Scientist Violet front.png": {
   "gfx/sprites/player/scientist_violet.png": "5908de619c3c8c2e 42508087ae7f3132"
@@ -6394,6 +6590,9 @@
  },
  "Shadow Berry.png": {
   "gfx/items/shadow_berry.png": "fa7bff72a93af8e7 018b24fec19844ee"
+ },
+ "Shadow Mantle.png": {
+  "gfx/items/mantle_shadow.png": "432a8acbe36e3240 e695b2dc89e3d44c"
  },
  "Shadowblast.gif": {
   "animations/technique/shadow_blast.png": "323b22a89e16be55 462bc620b033e4be"
@@ -6525,6 +6724,9 @@
  "Shop Assistant Rose front.png": {
   "gfx/sprites/player/shopassistant_rose.png": "e708de55bd38b894 1037eddc14591238"
  },
+ "Shopassist black.gif": {
+  "sprites/shopassistant_black.png": "bf8fd0f298b915bb d0eee5c481e2afbd"
+ },
  "Shopkeeper Blonde overland.png": {
   "sprites/shopkeeper_blonde.png": "0bd73b31474befb9 34cb59d88fd951e9"
  },
@@ -6604,6 +6806,9 @@
  },
  "Sky Berry.png": {
   "gfx/items/sky_berry.png": "428bc26c570a9d14 918f2621dcba390b"
+ },
+ "Sky Mantle.png": {
+  "gfx/items/mantle_sky.png": "6b406cd3ac435fbb bb9ead0d872a2923"
  },
  "Sky island sheet.png": {
   "gfx/ui/island_sheet/sky_island_sheet.png": "35f41c9652cfa931 35f41c9652cfa931"
@@ -6876,25 +7081,35 @@
  "Spit 02.ogg": {
   "sounds/monster/spit_02.ogg": "aa65f01311e914d2 aa65f01311e914d2"
  },
+ "Splash small.png": {
+  "animations/tileset/splash_small.png": "20007653071cb586 20007653071cb586"
+ },
  "SprGems.png": {
+  "gfx/items/gem_blue_assymetrical.png": "65e6ae24e46f3373 b3608db167612e22",
   "gfx/items/gem_blue_emerald.png": "2d1feca2eb357a9f b3608db167612e22",
   "gfx/items/gem_blue_triangular.png": "7ace2a74487252d5 b3608db167612e22",
   "gfx/items/gem_blue_triangular2.png": "8a90eaefc6138e57 b3608db167612e22",
+  "gfx/items/gem_cyan_assymetrical.png": "fad150ba4a879fa2 b3608db167612e22",
   "gfx/items/gem_cyan_emerald.png": "28f30b0036206fc3 b3608db167612e22",
   "gfx/items/gem_cyan_triangular.png": "793e999d11ea1e0c b3608db167612e22",
   "gfx/items/gem_cyan_triangular2.png": "93a90b742c78e5cd b3608db167612e22",
+  "gfx/items/gem_gray_assymetrical.png": "3412636d4de133fc b3608db167612e22",
   "gfx/items/gem_gray_emerald.png": "e33ddeecf0dc34b0 b3608db167612e22",
   "gfx/items/gem_gray_triangular.png": "5ed44ca390e3fab4 b3608db167612e22",
   "gfx/items/gem_gray_triangular2.png": "975022b114befd36 b3608db167612e22",
+  "gfx/items/gem_green_assymetrical.png": "8065b89ba4a7ea8b b3608db167612e22",
   "gfx/items/gem_green_emerald.png": "4660c7dfe99d02ac b3608db167612e22",
   "gfx/items/gem_green_triangular.png": "3a76e82db03c5536 b3608db167612e22",
   "gfx/items/gem_green_triangular2.png": "f2c861d43c3d177d b3608db167612e22",
+  "gfx/items/gem_pink_assymetrical.png": "fd15836c9f7830ba b3608db167612e22",
   "gfx/items/gem_pink_emerald.png": "881ffc94d199d864 b3608db167612e22",
   "gfx/items/gem_pink_triangular.png": "ef4d1cbddbd38215 b3608db167612e22",
   "gfx/items/gem_pink_triangular2.png": "0b70423465175ea8 b3608db167612e22",
+  "gfx/items/gem_red_assymetrical.png": "15d6f7c85d231a90 b3608db167612e22",
   "gfx/items/gem_red_emerald.png": "3e8bcfa258f659d7 b3608db167612e22",
   "gfx/items/gem_red_triangular.png": "25261439af3c8607 b3608db167612e22",
   "gfx/items/gem_red_triangular2.png": "2adf8790de3d5cd1 b3608db167612e22",
+  "gfx/items/gem_yellow_assymetrical.png": "d2b2194d3f1269d1 b3608db167612e22",
   "gfx/items/gem_yellow_emerald.png": "2d2f3f2d1b7774da b3608db167612e22",
   "gfx/items/gem_yellow_triangular.png": "46fa4bf079f15582 b3608db167612e22",
   "gfx/items/gem_yellow_triangular2.png": "c5635274e64db0b6 b3608db167612e22"
@@ -6950,11 +7165,23 @@
  "Spyder boss 64 fiery.png": {
   "gfx/sprites/player/spyder_boss_fiery.png": "ac317b785378edb1 a561b8bf4861f10f"
  },
+ "Spyder boss trainer.gif": {
+  "sprites/spyderboss.png": "531377795d603bff 30a3cf48e0fd0216"
+ },
  "Spyder pair.gif": {
   "gfx/sprites/player/spyder_pair.png": "7157e5199494abba c9e4a91b8daed0ea"
  },
+ "Spyder rookie trainer.gif": {
+  "sprites/spyderrookie.png": "e7fbf7e28a81e811 a408796e6d5c87a6"
+ },
  "Spyderbite-small.png": {
   "gfx/ui/icons/status/icon_spyderbite.png": "8c9dcb5bf7285988 d2d727c686728bad"
+ },
+ "Spyderboss blonde.gif": {
+  "sprites/spyderboss_blonde.png": "bf1766a3341d5bd5 67041961889b4c10"
+ },
+ "Spyderboss fiery.gif": {
+  "sprites/spyderboss_fiery.png": "0e92081290938cc8 d554bfddb6c2ad31"
  },
  "Squabbit back.png": {
   "gfx/sprites/battle/squabbit-sheet.png#back": "4e9419181dda2ae7 fe33468ee06fad44"
@@ -6994,6 +7221,9 @@
  },
  "Starfall.gif": {
   "animations/technique/starfall.png": "f4de283dfd819174 7cd501610b707597"
+ },
+ "Starry night.png": {
+  "gfx/items/starry_night.png": "eeb66ff8bd49f825 eeb66ff8bd49f825"
  },
  "Stars.png": {
   "gfx/sprites/flairs/common/stars.png": "e84835c86819cfb3 e84835c86819cfb3"
@@ -7246,6 +7476,9 @@
  "Tamashihoshi confusion.png": {
   "gfx/ui/icons/status/icon_wild.png": "339a33fe23fb021e 13f74b3a0beecc0d"
  },
+ "Tamashihoshi frozen2.png": {
+  "gfx/ui/icons/status/icon_feedback.png": "6d0f1738d3368295 ecb769d0fe0a8a8c"
+ },
  "Tamashihoshi grabbed.png": {
   "gfx/ui/icons/status/icon_lockdown.png": "30945810e4bbc50e 30945810e4bbc50e"
  },
@@ -7279,6 +7512,9 @@
  },
  "Tea 7.png": {
   "gfx/items/ancient_tea.png": "41c442f770f8a2f3 41c442f770f8a2f3"
+ },
+ "Teamxerogrunt.gif": {
+  "sprites/xerogrunt.png": "af879996a4af7d2c 39a2ed736e9c3b3c"
  },
  "Technique category buttons.png": {
   "gfx/ui/icons/range/melee.png": "d192668a64631182 394a0572476e08a3",
@@ -7371,6 +7607,10 @@
  },
  "Terrain by George.png": {
   "gfx/tilesets/Terrain_by_George.png": "0fa300828d46d583 94f47e01431c8bbc"
+ },
+ "Terrain by KelvinShadewing.png": {
+  "gfx/tilesets/KelvinShadewing_Terrain.png": "08c4173da0f3b191 f153315814a6dfa2",
+  "gfx/tilesets/Terrain_by_KelvinShadewing.png": "fe66ba1b35519f36 f153315814a6dfa2"
  },
  "Terranite front.png": {
   "gfx/sprites/player/terranite.png": "61d26014231764fa 1b3c36091dbf2451"
@@ -7545,6 +7785,9 @@
  },
  "Trapsnap3.png": {
   "gfx/sprites/battle/trapsnap-sheet.png#back": "278ea894c0790c29 4768911e5171ac64"
+ },
+ "Trepidation.png": {
+  "gfx/items/trepidation.png": "58e4cf0024f1d088 58e4cf0024f1d088"
  },
  "Triforce 163.gif": {
   "animations/technique/triforce_163.png": "57d02ec0282c8115 17ad53fb527cce1d"
@@ -7939,6 +8182,9 @@
  "Venom Berry.png": {
   "gfx/items/venom_berry.png": "71f39c9b3f1817c4 712d0f005cccadb8"
  },
+ "Venom Mantle.png": {
+  "gfx/items/mantle_venom.png": "c21ffd85be8f25d2 19dc330c704818a5"
+ },
  "Verpomme face 1.png": {
   "gfx/sprites/battle/spoilurm-sheet.png#menu01": "4ccade4a67553cc4 790559e8e381d375"
  },
@@ -8144,6 +8390,9 @@
  "Water F (Nadzeya) 64.png": {
   "gfx/sprites/player/waternymph.png": "418c3533ac0cf45d e8a1e258d5541849"
  },
+ "Water Mantle.png": {
+  "gfx/items/mantle_water.png": "ef19f7257dbbc95b c68cc569ddcceca9"
+ },
  "Water b.png": {
   "gfx/items/water_booster.png": "3de1f18ca300513e 3de1f18ca300513e"
  },
@@ -8270,6 +8519,9 @@
  "Wood Berry.png": {
   "gfx/items/wood_berry.png": "6a58bd011ba06e4b 6159125e68aae6c0"
  },
+ "Wood Mantle.png": {
+  "gfx/items/mantle_wood.png": "0f147fb5dbad95b4 6e8273163be611ee"
+ },
  "Wood nymph.gif": {
   "gfx/sprites/player/woodnymph.png": "d70f3549e73e212d 992af17cce5a1369"
  },
@@ -8278,6 +8530,12 @@
  },
  "Woodoor-back.png": {
   "gfx/sprites/battle/woodoor-sheet.png#back": "01ef5b83ad6daf85 4cce05fb74b31b82"
+ },
+ "Woodoor-menu01.png": {
+  "gfx/sprites/battle/woodoor-sheet.png#menu01": "01ef5b83ad6daf85 16a17684f9d0fbf8"
+ },
+ "Woodoor-menu02.png": {
+  "gfx/sprites/battle/woodoor-sheet.png#menu02": "01ef5b83ad6daf85 e362a9359b331958"
  },
  "Woodoor.png": {
   "gfx/sprites/battle/woodoor-sheet.png#front": "01ef5b83ad6daf85 1113e6c94f04bc47"
@@ -8321,6 +8579,15 @@
  },
  "Xero Grunt White overland.png": {
   "sprites/xerogrunt_white.png": "436d4713730c81f7 daa73b433010799b"
+ },
+ "Xerogrunt green.gif": {
+  "sprites/xerogrunt_green.png": "7b34e4961f263e3e 2913f470f57ae687"
+ },
+ "Xerogrunt red.gif": {
+  "sprites/xerogrunt_red.png": "462142ef0c728494 34402c6e2e8faa51"
+ },
+ "Xerogrunt yellow.gif": {
+  "sprites/xerogrunt_yellow.png": "84a97e93fbb6e9d6 e0162c686c49bf40"
  },
  "Yaanyiin.gif": {
   "gfx/sprites/player/yaangyiin.png": "bb4a867d74cf0b46 79e5824e4d7fa188"
@@ -8382,16 +8649,118 @@
  "Zunna face 2.png": {
   "gfx/sprites/battle/zunna-sheet.png#menu02": "faccf6774f0e57db 104607a0df80a793"
  },
+ "babyAnimal.ogg": {
+  "sounds/monster/babyAnimal.ogg": "59ade690e4db9a97 59ade690e4db9a97"
+ },
+ "babyPony.ogg": {
+  "sounds/monster/babyPony.ogg": "8203f04650d2f676 8203f04650d2f676"
+ },
  "back34.mp3": {
   "music/back34.mp3": "51aa4c50ac9d9249 51aa4c50ac9d9249"
+ },
+ "climb.ogg": {
+  "sounds/player/climb.ogg": "08e19e9993d6bb76 08e19e9993d6bb76"
+ },
+ "coinecho.wav": {
+  "sounds/setting/coinecho.wav": "b8a0b5252563faf5 b8a0b5252563faf5"
+ },
+ "confirm.ogg": {
+  "sounds/interface/confirm.ogg": "a34fb3ba231f0789 a34fb3ba231f0789"
+ },
+ "core_buildings.png": {
+  "gfx/tilesets/core_buildings.png": "4aee172f7c545c21 4aee172f7c545c21"
+ },
+ "core_indoor_floors.png": {
+  "gfx/tilesets/core_indoor_floors.png": "8aa73d2655894bbe 8aa73d2655894bbe"
+ },
+ "core_indoor_stairs.png": {
+  "gfx/tilesets/core_indoor_stairs.png": "795ce050a74c712a 795ce050a74c712a"
+ },
+ "core_indoor_walls.png": {
+  "gfx/tilesets/core_indoor_walls.png": "651f1d35ac8d840f 651f1d35ac8d840f"
+ },
+ "core_outdoor.png": {
+  "gfx/tilesets/core_outdoor.png": "a3b62b7113408450 a3b62b7113408450"
+ },
+ "core_outdoor_nature.png": {
+  "gfx/tilesets/core_outdoor_nature.png": "c1c58c5115c35a73 c1c58c5115c35a73"
+ },
+ "core_outdoor_water.png": {
+  "gfx/tilesets/core_outdoor_water.png": "571fc2ad3a648424 571fc2ad3a648424"
+ },
+ "core_set pieces.png": {
+  "gfx/tilesets/core_set pieces.png": "4a517b928fc62e3b 4a517b928fc62e3b"
+ },
+ "cry1.ogg": {
+  "sounds/monster/cry1.ogg": "68c9dca9a27ac500 68c9dca9a27ac500"
+ },
+ "cry2.ogg": {
+  "sounds/monster/cry2.ogg": "eb340ae9b1c9ae64 eb340ae9b1c9ae64"
+ },
+ "gothicvania.png": {
+  "gfx/tilesets/gothicvania.png": "344b11306dfd7d46 344b11306dfd7d46"
+ },
+ "iceBug.ogg": {
+  "sounds/monster/iceBug.ogg": "ca9ba7302af7ef14 ca9ba7302af7ef14"
+ },
+ "japanese_temple_bell_small.mp3": {
+  "sounds/setting/japanese_temple_bell_small.mp3": "716f57b2c8ae9201 716f57b2c8ae9201"
+ },
+ "jump.ogg": {
+  "sounds/player/jump.ogg": "2ae18e322d8bf91c 2ae18e322d8bf91c"
+ },
+ "menu-select.ogg": {
+  "sounds/interface/menu-select.ogg": "4be32538c7538f20 4be32538c7538f20"
+ },
+ "oddGrowl.ogg": {
+  "sounds/monster/oddGrowl.ogg": "3523c94a5c475c3f 3523c94a5c475c3f"
+ },
+ "owo.ogg": {
+  "sounds/monster/owo.ogg": "8c44b0e6597b7c79 8c44b0e6597b7c79"
  },
  "peasant_kingdom.ogg": {
   "music/peasant_kingdom.ogg": "fd52f417f4acfa75 fd52f417f4acfa75"
  },
+ "reverse_babyAnimal.ogg": {
+  "sounds/monster/reverse_babyAnimal.ogg": "993d5fde6a99ada5 993d5fde6a99ada5"
+ },
+ "reverse_babyPony.ogg": {
+  "sounds/monster/reverse_babyPony.ogg": "f496908f47302c17 f496908f47302c17"
+ },
+ "reverse_cry1.ogg": {
+  "sounds/monster/reverse_cry1.ogg": "ad0f5e66a79f8140 ad0f5e66a79f8140"
+ },
+ "reverse_cry2.ogg": {
+  "sounds/monster/reverse_cry2.ogg": "56a2ab2b82b7f9e5 56a2ab2b82b7f9e5"
+ },
+ "reverse_iceBug.ogg": {
+  "sounds/monster/reverse_iceBug.ogg": "5b07006087e7499b 5b07006087e7499b"
+ },
+ "reverse_oddGrowl.ogg": {
+  "sounds/monster/reverse_oddGrowl.ogg": "42addcc149585bf4 42addcc149585bf4"
+ },
+ "reverse_owo.ogg": {
+  "sounds/monster/reverse_owo.ogg": "2d6874a8b985cf05 2d6874a8b985cf05"
+ },
+ "ship_bell.mp3": {
+  "sounds/setting/ship_bell.mp3": "e66f79bce52dbc1a e66f79bce52dbc1a"
+ },
  "stand_with_us.ogg": {
   "music/stand_with_us.ogg": "8b1cd38f7e6ae087 8b1cd38f7e6ae087"
  },
+ "step.ogg": {
+  "sounds/player/step.ogg": "6125be3a1fe68201 6125be3a1fe68201"
+ },
+ "step2.ogg": {
+  "sounds/player/step2.ogg": "a319164979d64752 a319164979d64752"
+ },
  "taking_poison.ogg": {
   "music/taking_poison.ogg": "f41421f152126cf2 f41421f152126cf2"
+ },
+ "temple_bell.mp3": {
+  "sounds/setting/temple_bell.mp3": "f27fa7a73d5bfc34 f27fa7a73d5bfc34"
+ },
+ "throw.ogg": {
+  "sounds/player/throw.ogg": "68598d2b0146d935 68598d2b0146d935"
  }
 }

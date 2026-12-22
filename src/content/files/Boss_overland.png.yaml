@@ -1,0 +1,27 @@
+file: /files/Boss overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/boss.png
+credits:
+- Josepharaoh99
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sprites/boss.png`.
+
+
+  By [josepharaoh99](https://forum.tuxemon.org/thread.php?pid=285#p285). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).'
+mime: image/png
+bytes: 1851
+width: 48
+height: 128

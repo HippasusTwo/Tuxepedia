@@ -1,6 +1,8 @@
 file: /files/Basic Buch Tiles Compiled.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/Basic_Buch_Tiles_Compiled.png
 credits:
 - Buch
 - Luke83

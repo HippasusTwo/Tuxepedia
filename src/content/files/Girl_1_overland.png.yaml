@@ -1,0 +1,27 @@
+file: /files/Girl 1 overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/girl1.png
+credits:
+- Josepharaoh99
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sprites/girl1.png`.
+
+
+  By [josepharaoh99](https://forum.tuxemon.org/thread.php?pid=308#p308). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).'
+mime: image/png
+bytes: 3037
+width: 48
+height: 128

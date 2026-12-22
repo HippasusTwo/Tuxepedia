@@ -1,0 +1,64 @@
+file: /files/core_outdoor_water.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_outdoor_water.png
+based_on:
+- /files/Updated ground tiles by rubberduck.png
+- /files/Sand n water.png
+- /files/PastTheFuture Grass Sand Snow.png
+- /files/Basic Buch Tiles Compiled.png
+- /files/Outdoor Tiles - City and Country - by ArMM1998.png
+- /files/Terrain by George.png
+- /files/Waterfall by George.png
+credits:
+- Rubberduck
+- Buch
+- Luke83
+- PastTheFuture
+- George
+- Midi
+- ArMM1998
+- ZaPaper
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_outdoor_water.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Outdoor Nature"], ["Core Outdoor Water"] by rubberduck, based on
+
+
+  ["Updated Ground Tiles"](https://wiki.tuxemon.org/index.php?title=File:Updated_ground_tiles_by_rubberduck.png) by rubberduck, based on original tiles by Buch, commissioned by luke83 (changes and additions by luke83 and Past the Future), and original tiles by George_.
+
+
+  ["Sand n Water"](https://wiki.tuxemon.org/File:Sand_n_water.png) by [luke83](http://tuxemon.weebly.com/) based on ["Kyrodian Legends Overworld Tileset"](http://opengameart.org/content/kyrodian-legends-overworld-props) by [Midi](http://opengameart.org/users/midi) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Grass, Sand, Snow"](https://wiki.tuxemon.org/File:PastTheFuture_Grass_Sand_Snow.png) by [PastTheFuture](https://forum.tuxemon.org/profile.php?id=43) based on ["Kyrodian Legends Overworld Tileset"](http://opengameart.org/content/kyrodian-legends-overworld-props) by [Midi](http://opengameart.org/users/midi) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+  ["Basic Buch Tiles Compiled"](https://wiki.tuxemon.org/index.php?title=File:Basic_Buch_Tiles_Compiled.png) by Buch, commissioned by luke83, some changes and additions by luke83 and Past the Future is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Outdoor Tiles - City and Country"](https://wiki.tuxemon.org/index.php?title=File:Outdoor_Tiles_-_City_and_Country_-_by_ArMM1998.png) by ArMM1998 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Terrain"](https://wiki.tuxemon.org/index.php?title=File:Terrain_by_George.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Waterfall"] based on https://opengameart.org/content/lpc-animated-water-and-waterfalls by ZaPaper is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Waterfall"](https://wiki.tuxemon.org/index.php?title=File:Waterfall_by_George.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  Licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 196925
+width: 1024
+height: 2048

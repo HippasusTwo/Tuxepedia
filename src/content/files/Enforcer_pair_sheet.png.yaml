@@ -1,0 +1,23 @@
+file: /files/Enforcer pair sheet.png
+kinds:
+- Front Sprite
+sizes:
+- 64px
+game_files:
+- gfx/sprites/player/enforcer_pair.png
+based_on:
+- /files/Enforcer-female.png
+- /files/Spyder boss 64 fiery.png
+credits:
+- Leo
+- Sanglorian
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/enforcer_pair.png`.
+
+
+  Combines [Enforcer-female.png](/files/Enforcer-female.png) and [Spyder boss 64 fiery.png](/files/Spyder%20boss%2064%20fiery.png).'
+mime: image/png
+bytes: 2812
+width: 128
+height: 64

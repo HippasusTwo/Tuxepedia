@@ -1,0 +1,22 @@
+file: /files/Starry night.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+game_files:
+- gfx/items/starry_night.png
+based_on:
+- /files/Interior Tiles by ArMM1998.png
+credits:
+- ArMM1998
+- Jaskrendix
+license: CC0-1.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/items/starry_night.png`.
+
+
+  Cut and resized by Jaskrendix from the interior tileset by ArMM1998. Licensed under CC0.'
+mime: image/png
+bytes: 9715
+width: 24
+height: 24

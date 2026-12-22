@@ -1,0 +1,20 @@
+file: /files/reverse_babyAnimal.ogg
+kinds:
+- Call
+reverse_of: /files/babyAnimal.ogg
+sound_effect_slugs:
+- sound_aether_faint
+game_files:
+- sounds/monster/reverse_babyAnimal.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/reverse_babyAnimal.ogg`.
+
+
+  [babyAnimal.ogg](/files/babyAnimal.ogg) played backwards. [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 13703
+width: 0
+height: 0

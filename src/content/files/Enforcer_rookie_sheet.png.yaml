@@ -1,0 +1,24 @@
+file: /files/Enforcer rookie sheet.png
+illustrates:
+  trainers:
+  - enforcer_rookie
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+game_files:
+- gfx/sprites/player/enforcer_rookie.png
+based_on:
+- /files/Enforcer-front.png
+credits:
+- Leo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/enforcer_rookie.png`.
+
+
+  Recolour of [Enforcer-front.png](/files/Enforcer-front.png) by Leo. Recolourist not recorded.'
+mime: image/png
+bytes: 1292
+width: 128
+height: 64

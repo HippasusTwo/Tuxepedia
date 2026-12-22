@@ -1,0 +1,23 @@
+file: /files/Splash small.png
+kinds:
+- Other Sprite
+sizes:
+- 16px
+animation:
+  columns: 4
+  rows: 1
+game_files:
+- animations/tileset/splash_small.png
+credits:
+- Jesse McCarthy
+- Sanglorian
+license: CC-BY
+license_stated: true
+description: 'From the game: `mods/tuxemon/animations/tileset/splash_small.png`.
+
+
+  [Fishing Splash](https://opengameart.org/content/splash-effect-32x32) by Jesse McCarthy under CC BY, adapted for 16px by Sanglorian.'
+mime: image/png
+bytes: 404
+width: 64
+height: 16

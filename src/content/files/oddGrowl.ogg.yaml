@@ -1,0 +1,27 @@
+file: /files/oddGrowl.ogg
+kinds:
+- Call
+sound_effect_slugs:
+- sound_fire_call
+- sound_sky_call
+- sound_shadow_call
+- sound_cosmic_call
+- sound_frost_call
+- sound_heroic_call
+- sound_lightning_call
+- sound_normal_call
+- sound_venom_call
+game_files:
+- sounds/monster/oddGrowl.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/oddGrowl.ogg`.
+
+
+  [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 14124
+width: 0
+height: 0

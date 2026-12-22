@@ -1,0 +1,19 @@
+file: /files/babyAnimal.ogg
+kinds:
+- Call
+sound_effect_slugs:
+- sound_aether_call
+game_files:
+- sounds/monster/babyAnimal.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/babyAnimal.ogg`.
+
+
+  [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 25464
+width: 0
+height: 0

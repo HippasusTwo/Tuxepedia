@@ -1,0 +1,19 @@
+file: /files/coinecho.wav
+kinds:
+- Game Sound
+sound_effect_slugs:
+- coinecho
+game_files:
+- sounds/setting/coinecho.wav
+credits:
+- NenadSimic
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/setting/coinecho.wav`.
+
+
+  [Picked coin echo 2](https://opengameart.org/content/picked-coin-echo-2), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: audio/wav
+bytes: 454926
+width: 0
+height: 0

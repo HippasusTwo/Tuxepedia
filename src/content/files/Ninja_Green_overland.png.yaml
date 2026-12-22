@@ -1,0 +1,31 @@
+file: /files/Ninja Green overland.png
+illustrates:
+  trainers:
+  - ninja
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/ninja.png
+credits:
+- Superpowers Asset Packs
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/ninja.png`.
+
+
+  By Superpowers Asset Packs, adapted by Sanglorian.'
+mime: image/png
+bytes: 1532
+width: 48
+height: 128

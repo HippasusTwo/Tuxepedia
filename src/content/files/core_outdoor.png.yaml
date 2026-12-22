@@ -1,0 +1,84 @@
+file: /files/core_outdoor.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_outdoor.png
+based_on:
+- /files/Updated ground tiles by rubberduck.png
+- /files/Sand n water.png
+- /files/PastTheFuture Grass Sand Snow.png
+- /files/Statues, Buddha.png
+- /files/Truck-red-all.png
+- /files/Car, Black by Isaiah658.png
+- /files/Outdoor odds and ends by Isaiah658.png
+- /files/Warmachine black and yellow.png
+- /files/Warmachine yellow demilitarised.png
+- /files/Interiors 2 by Redshrike.PNG
+- /files/Cave Tiles by George .png
+- /files/Drokoro overland update.png
+- /files/Cave Tiles by ArMM1998 (Tuxemon Style).png
+credits:
+- Rubberduck
+- Buch
+- Luke83
+- PastTheFuture
+- George
+- Midi
+- Isaiah658
+- Drummyfish
+- Sanglorian
+- ArMM1998
+- Redshrike
+license: CC-BY-SA-4.0
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_outdoor.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Outdoor"] based on:
+
+
+  ["Updated Ground Tiles"](https://wiki.tuxemon.org/index.php?title=File:Updated_ground_tiles_by_rubberduck.png) by rubberduck, based on original tiles by Buch, commissioned by luke83 (changes and additions by luke83 and Past the Future), and original tiles by George_.
+
+
+  ["Sand n Water"](https://wiki.tuxemon.org/File:Sand_n_water.png) by [luke83](http://tuxemon.weebly.com/) based on ["Kyrodian Legends Overworld Tileset"](http://opengameart.org/content/kyrodian-legends-overworld-props) by [Midi](http://opengameart.org/users/midi) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Grass, Sand, Snow"](https://wiki.tuxemon.org/File:PastTheFuture_Grass_Sand_Snow.png) by [PastTheFuture](https://forum.tuxemon.org/profile.php?id=43) based on ["Kyrodian Legends Overworld Tileset"](http://opengameart.org/content/kyrodian-legends-overworld-props) by [Midi](http://opengameart.org/users/midi) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+  ["Buddha Statues"](https://wiki.tuxemon.org/File:Statues,_Buddha.png) from http://opengameart.org/content/buddha-statues-16x16 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Red truck"](https://wiki.tuxemon.org/index.php?title=File:Truck-red-all.png) by Isaiah658 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Black car"](https://wiki.tuxemon.org/index.php?title=File:Car,_Black_by_Isaiah658.png) by Isaiah658 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Outdoor odds and ends"](https://wiki.tuxemon.org/index.php?title=File:Outdoor_odds_and_ends_by_Isaiah658.png) by Isaiah658 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Warmachine"](https://wiki.tuxemon.org/index.php?title=File:Warmachine_black_and_yellow.png) by Drummyfish is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Warmachine, demilitarised"](https://wiki.tuxemon.org/index.php?title=File:Warmachine_yellow_demilitarised.png) by Drummyfish adapted by Sanglorian. is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Cave tiles"](https://wiki.tuxemon.org/index.php?title=File:Cave_Tiles_by_ArMM1998_(Tuxemon_Style).png) by ArMM1998 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Interiors"](https://wiki.tuxemon.org/index.php?title=File:Interiors_2_by_Redshrike.PNG) by Redshrike is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Cave tiles"](https://wiki.tuxemon.org/index.php?title=File:Cave_Tiles_by_George_.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Drokoro"](https://wiki.tuxemon.org/index.php?title=File:Drokoro_overland_update.png) updated to fit Drokoro by Sanglorian, from http://opengameart.org/content/10-fantasy-rpg-enemies is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ### Tuxemon'
+mime: image/png
+bytes: 198871
+width: 592
+height: 1200

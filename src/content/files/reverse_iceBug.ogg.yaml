@@ -1,0 +1,20 @@
+file: /files/reverse_iceBug.ogg
+kinds:
+- Call
+reverse_of: /files/iceBug.ogg
+sound_effect_slugs:
+- sound_ice_bug_faint
+game_files:
+- sounds/monster/reverse_iceBug.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/reverse_iceBug.ogg`.
+
+
+  [iceBug.ogg](/files/iceBug.ogg) played backwards. [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 8710
+width: 0
+height: 0

@@ -1,0 +1,21 @@
+file: /files/menu-select.ogg
+kinds:
+- Game Sound
+sound_effect_slugs:
+- sound_menu_select2
+game_files:
+- sounds/interface/menu-select.ogg
+based_on:
+- /files/50561__broumbroum__sf3-sfx-menu-select.ogg
+credits:
+- Broumbroum
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/interface/menu-select.ogg`.
+
+
+  [sf3-sfx-menu-select](https://www.freesound.org/people/broumbroum/sounds/50561/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 8371
+width: 0
+height: 0

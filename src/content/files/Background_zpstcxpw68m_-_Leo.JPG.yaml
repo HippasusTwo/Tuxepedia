@@ -1,6 +1,10 @@
 file: /files/Background zpstcxpw68m - Leo.JPG
 kinds:
 - Art
+game_files:
+- gfx/test/back00.png
+- gfx/test/back01.png
+- gfx/test/back02.png
 credits:
 - Leo
 license: CC-BY-SA-3.0

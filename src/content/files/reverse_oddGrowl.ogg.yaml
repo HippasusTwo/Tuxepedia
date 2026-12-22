@@ -1,0 +1,28 @@
+file: /files/reverse_oddGrowl.ogg
+kinds:
+- Call
+reverse_of: /files/oddGrowl.ogg
+sound_effect_slugs:
+- sound_fire_faint
+- sound_sky_faint
+- sound_shadow_faint
+- sound_cosmic_faint
+- sound_frost_faint
+- sound_heroic_faint
+- sound_lightning_faint
+- sound_normal_faint
+- sound_venom_faint
+game_files:
+- sounds/monster/reverse_oddGrowl.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/reverse_oddGrowl.ogg`.
+
+
+  [oddGrowl.ogg](/files/oddGrowl.ogg) played backwards. [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 8485
+width: 0
+height: 0

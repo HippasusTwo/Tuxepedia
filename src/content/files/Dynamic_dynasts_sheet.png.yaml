@@ -1,0 +1,21 @@
+file: /files/Dynamic dynasts sheet.png
+kinds:
+- Front Sprite
+sizes:
+- 64px
+game_files:
+- gfx/sprites/player/dynamic_dynasts.png
+based_on:
+- /files/Nimrod boss.gif
+- /files/Florist.png
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/dynamic_dynasts.png`.
+
+
+  Combines [Nimrod boss.gif](/files/Nimrod%20boss.gif) and [Florist.png](/files/Florist.png).'
+mime: image/png
+bytes: 2421
+width: 128
+height: 64

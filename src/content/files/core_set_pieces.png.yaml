@@ -1,0 +1,75 @@
+file: /files/core_set pieces.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_set pieces.png
+based_on:
+- /files/Set Pieces by Kelvin Shadewing.png
+- /files/Factory.png
+- /files/Plants.png
+- /files/Interior Tiles by Mike Bramson.png
+- /files/Electronics.png
+- /files/Furniture.png
+- /files/Kitchen.png
+- /files/Interior Tiles by ArMM1998.png
+- /files/Interiors by Redshrike.png
+- /files/Furniture and Fittings by George.png
+- /files/City tiles.png
+credits:
+- Kelvin Shadewing
+- Keith karnage
+- Mike Bramson
+- ArMM1998
+- Redshrike
+- George
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_set pieces.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Set Pieces"] based on:
+
+
+  ["Kelvin Buildings"](https://wiki.tuxemon.org/File:Set_Pieces_by_Kelvin_Shadewing.png) by [Kelvin Shadewing](http://kelvinshadewing.net) is licensed under [XYG Open Source License v1.1](http://kelvinshadewing.net/?id=license)
+
+
+  ["Factory"](https://wiki.tuxemon.org/index.php?title=File:Factory.png) by Keith Karnage is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Plants Tileset"](https://wiki.tuxemon.org/File:Plants.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Floors and Walls Tileset"](https://wiki.tuxemon.org/File:Interior_Tiles_by_Mike_Bramson.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Electronics Tileset"](https://wiki.tuxemon.org/File:Electronics.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Furniture Tileset"](https://wiki.tuxemon.org/File:Furniture.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Kitchen Tileset"](https://wiki.tuxemon.org/File:Kitchen.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Interior tiles"](https://wiki.tuxemon.org/index.php?title=File:Interior_Tiles_by_ArMM1998.png) by ArMM1998 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Interiors"](https://wiki.tuxemon.org/index.php?title=File:Interiors_by_Redshrike.png) by Redshrike is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Furniture and fittings"](https://wiki.tuxemon.org/index.php?title=File:Furniture_and_Fittings_by_George.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["City Tiles"](https://wiki.tuxemon.org/File:City_tiles.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  Licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 113103
+width: 496
+height: 800

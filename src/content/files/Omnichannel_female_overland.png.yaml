@@ -1,0 +1,28 @@
+file: /files/Omnichannel female overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/omnichannelfemale.png
+based_on:
+- /files/Emo trainer.gif
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/omnichannelfemale.png`.
+
+
+  Recolour of [Emo trainer.gif](/files/Emo%20trainer.gif) by Catch Challenger. Recolourist not recorded.'
+mime: image/png
+bytes: 2013
+width: 48
+height: 128

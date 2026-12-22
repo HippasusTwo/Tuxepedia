@@ -1,0 +1,41 @@
+file: /files/core_indoor_stairs.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_indoor_stairs.png
+based_on:
+- /files/Interior Tiles by ArMM1998.png
+- /files/Interiors by Redshrike.png
+- /files/Stairs.png
+credits:
+- Rubberduck
+- ArMM1998
+- Redshrike
+- Mike Bramson
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_indoor_stairs.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Indoor Stairs"] by rubberduck, based on:
+
+
+  ["Interior tiles"](https://wiki.tuxemon.org/index.php?title=File:Interior_Tiles_by_ArMM1998.png) by ArMM1998 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Interiors"](https://wiki.tuxemon.org/index.php?title=File:Interiors_by_Redshrike.png) by Redshrike is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Stairs Tileset"](https://wiki.tuxemon.org/File:Stairs.png) by [Mike Bramson](mailto:mnbramson@gmail.com) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  Licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 79714
+width: 720
+height: 1056

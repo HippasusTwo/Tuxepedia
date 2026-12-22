@@ -1,0 +1,20 @@
+file: /files/reverse_cry1.ogg
+kinds:
+- Call
+reverse_of: /files/cry1.ogg
+sound_effect_slugs:
+- sound_faint1
+game_files:
+- sounds/monster/reverse_cry1.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/monster/reverse_cry1.ogg`.
+
+
+  [cry1.ogg](/files/cry1.ogg) played backwards. [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 7845
+width: 0
+height: 0

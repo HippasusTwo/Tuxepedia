@@ -6,6 +6,14 @@ sizes:
 game_files:
 - animations/technique/12_hits_for_separation6.png
 - animations/technique/12_hits_for_separation7.png
+- animations/technique/12_hits_for_separation1.png
+- animations/technique/12_hits_for_separation2.png
+- animations/technique/12_hits_for_separation3.png
+- animations/technique/12_hits_for_separation4.png
+- animations/technique/12_hits_for_separation5.png
+- animations/technique/12_hits_for_separation8.png
+- animations/technique/12_hits_for_separation9.png
+- animations/technique/12_hits_for_separation10.png
 credits:
 - Viktor Hahn
 license: CC-BY-4.0

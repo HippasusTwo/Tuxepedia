@@ -1,0 +1,22 @@
+file: /files/Lord and rookie sheet.png
+kinds:
+- Front Sprite
+sizes:
+- 64px
+game_files:
+- gfx/sprites/player/lord_rookie.png
+based_on:
+- /files/Captain1.png
+- /files/Rookie.png
+credits:
+- Antifarea
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/lord_rookie.png`.
+
+
+  Combines [Captain1.png](/files/Captain1.png) (CC BY) and [Rookie.png](/files/Rookie.png).'
+mime: image/png
+bytes: 2969
+width: 128
+height: 64

@@ -1900,6 +1900,7 @@ collections:
       - Island Sheet
       - Tilesheet
       - Song
+      - Game Sound
     - name: sizes
       label: Size
       hint: Pick every size it's tagged with. Leave empty for art, calls and animations.

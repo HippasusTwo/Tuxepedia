@@ -1,0 +1,17 @@
+file: /files/jump.ogg
+kinds:
+- Game Sound
+game_files:
+- sounds/player/jump.ogg
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/player/jump.ogg`.
+
+
+  [Kelvin Shadewing''s Soundpacks Vol. 1, 2 and 3](http://www.kelvinshadewing.net/res/sounds), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).'
+mime: application/ogg
+bytes: 10636
+width: 0
+height: 0

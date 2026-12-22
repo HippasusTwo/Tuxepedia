@@ -1,6 +1,9 @@
 file: /files/Terrain by KelvinShadewing.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/KelvinShadewing_Terrain.png
+- gfx/tilesets/Terrain_by_KelvinShadewing.png
 credits:
 - Kelvin Shadewing
 license: CC-BY-3.0

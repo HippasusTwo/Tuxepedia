@@ -3,6 +3,8 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+game_files:
+- gfx/tilesets/factory.png
 credits:
 - Keith karnage
 license: CC0-1.0

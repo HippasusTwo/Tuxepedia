@@ -15,6 +15,33 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- 'gfx/sprites/battle/bearloch-sheet.png#menu01'
+- 'gfx/sprites/battle/bearloch-sheet.png#menu02'
+- 'gfx/sprites/battle/chrome_robo-sheet.png#menu01'
+- 'gfx/sprites/battle/chrome_robo-sheet.png#menu02'
+- 'gfx/sprites/battle/dark_robo-sheet.png#menu01'
+- 'gfx/sprites/battle/dark_robo-sheet.png#menu02'
+- 'gfx/sprites/battle/foxko-sheet.png#menu01'
+- 'gfx/sprites/battle/foxko-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_alpha-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_alpha-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_beta-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_beta-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_delta-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_delta-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_gamma-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_gamma-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_omega-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_omega-sheet.png#menu02'
+- 'gfx/sprites/battle/mk01_proto-sheet.png#menu01'
+- 'gfx/sprites/battle/mk01_proto-sheet.png#menu02'
+- 'gfx/sprites/battle/rocktot-sheet.png#menu01'
+- 'gfx/sprites/battle/rocktot-sheet.png#menu02'
+- 'gfx/sprites/battle/xeon-sheet.png#menu01'
+- 'gfx/sprites/battle/xeon-sheet.png#menu02'
+- 'gfx/sprites/battle/xeon_2-sheet.png#menu01'
+- 'gfx/sprites/battle/xeon_2-sheet.png#menu02'
 based_on:
 - /files/Missing.png
 license: CC-BY-SA-3.0

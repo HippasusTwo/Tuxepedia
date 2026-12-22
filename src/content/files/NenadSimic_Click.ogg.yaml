@@ -1,0 +1,19 @@
+file: /files/NenadSimic_Click.ogg
+kinds:
+- Game Sound
+sound_effect_slugs:
+- sound_button_click
+game_files:
+- sounds/interface/NenadSimic_Click.ogg
+credits:
+- NenadSimic
+license: CC0-1.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sounds/interface/NenadSimic_Click.ogg`.
+
+
+  [Click](https://www.freesound.org/people/NenadSimic/sounds/157539/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).'
+mime: application/ogg
+bytes: 7874
+width: 0
+height: 0

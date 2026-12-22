@@ -1,0 +1,82 @@
+file: /files/core_indoor_walls.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/core_indoor_walls.png
+based_on:
+- /files/Interior Walls by George.png
+- /files/Interior Floors by George.png
+- /files/Interior Tiles by Mike Bramson.png
+- /files/Interior Tiles by ArMM1998.png
+- /files/Pacheesi Tiles.png
+- /files/Terrain by KelvinShadewing.png
+credits:
+- Rubberduck
+- George
+- Mike Bramson
+- ArMM1998
+- Nikkita31
+- Sanglorian
+- Kelvin Shadewing
+- Bluecarrot16
+- Lanea Zimmerman
+- William.Thompsonj
+- Hyptosis
+- SpiderDave
+- Cougarmint
+- Redshrike
+- Bonsaiheldin
+- Tyler Olsen
+- Jetrel
+- Jestan
+- Open Surge team
+- Gaurav Munjal
+- Reemax
+- Silveira Neto
+- Bleutailfly
+- Casper Nilsson
+- NaRNeRZz
+- Buch
+- Keith karnage
+- Arthur Carvalho
+- Guilherme Vieira
+- Chris Hamons
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/core_indoor_walls.png`.
+
+
+  The game''s ATTRIBUTIONS.md:
+
+
+  ["Core Indoor Walls"],["Core Indoor Floors"] by rubberduck, based on
+
+
+  ["Interior Walls"](https://wiki.tuxemon.org/index.php?title=File:Interior_Walls_by_George.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Interior floors"](https://wiki.tuxemon.org/index.php?title=File:Interior_Floors_by_George.png) by George_ is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+
+  ["Interior Floors"](https://wiki.tuxemon.org/File:Interior_Tiles_by_Mike_Bramson.png) by Mike Bramson is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+  ["Interior Tiles"](https://wiki.tuxemon.org/index.php?title=File:Interior_Tiles_by_ArMM1998.png) by ArMM1998 is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Pacheesi tiles"](https://wiki.tuxemon.org/index.php?title=File:Pacheesi_Tiles.png) by Nikkita31 and adapted by Sanglorian is licensed under [Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+  ["Kelvin Terrain"](https://wiki.tuxemon.org/File:Terrain_by_KelvinShadewing.png) by [Kelvin Shadewing](http://kelvinshadewing.net) is licensed under [XYG Open Source License v1.1](http://kelvinshadewing.net/?id=license).
+
+
+  ["LPC Floors"](https://opengameart.org/content/lpc-floors) by bluecarrot16, Lanea Zimmerman (Sharm), William Thompson (William.Thompsonj),Hyptosis, SpiderDave, Cougarmint, Stephen Challener (Redshrike), Bonsaiheldin, Tyler Olsen (Roots), Jetrel, jestan, the Open Surge team (http://opensnc.sourceforge.net), Gaurav Munjal, Reemax, Silveira Neto, bleutailfly, Casper Nilsson, NaRNeRZz, Buch, keith karnage, Arthur Carvalho, Guilherme Vieira (n2liquid), Chris Hamons (maintainer). is licensed under CC BY-SA 4.0 tuxemon-themed walls are based on: fruitera-sheet.png, rockitten-sheet.png and ghosteeth-sheet.png
+
+
+  Licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
+mime: image/png
+bytes: 70993
+width: 736
+height: 1344
