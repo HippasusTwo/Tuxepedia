@@ -17,6 +17,8 @@ sizes:
 status: main
 game_files:
 - gfx/items/tm_generic.png
+based_on:
+- /files/Item1.png
 credits:
 - Sanglorian
 - Tamashihoshi
@@ -24,7 +26,7 @@ license: CC-BY-SA-3.0
 description: '## Summary
 
 
-  Sprite by tamashihoshi, colors tweaked by Sanglorian, possibly others too?'
+  [Sprite](/files/Item1.png) by tamashihoshi, colors tweaked by Sanglorian, possibly others too?'
 mime: image/png
 bytes: 482
 width: 24

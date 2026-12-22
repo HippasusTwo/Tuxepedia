@@ -10,11 +10,13 @@ sizes:
 status: main
 game_files:
 - gfx/items/tm_metal.png
+based_on:
+- /files/Item1.png
 credits:
 - Sanglorian
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: Adapted by Sanglorian from a sprite by tamashihoshi.
+description: Adapted by Sanglorian from [a sprite](/files/Item1.png) by tamashihoshi.
 mime: image/png
 bytes: 467
 width: 24

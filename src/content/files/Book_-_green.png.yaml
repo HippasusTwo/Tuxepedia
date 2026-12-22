@@ -12,11 +12,13 @@ sizes:
 status: main
 game_files:
 - gfx/items/tm_wood.png
+based_on:
+- /files/Item2.png
 credits:
 - Sanglorian
 - Tamashihoshi
 license: CC-BY-SA-3.0
-description: Adapted by Sanglorian from a sprite by tamashihoshi.
+description: Adapted by Sanglorian from [a sprite](/files/Item2.png) by tamashihoshi.
 mime: image/png
 bytes: 533
 width: 24
