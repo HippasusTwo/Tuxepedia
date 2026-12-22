@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Foom 0.wav
 sound_effect_slugs:
 - sound_foom_0_faint
+game_files:
+- sounds/monster/reverse_Foom_0.ogg
 credits:
 - Bart
 license: CC-BY-3.0
+license_stated: true
 description: '[Foom 0.wav](/files/Foom%200.wav) played backwards: the fainting sound of monsters whose call is Foom 0.wav, as in the game.'
 mime: application/ogg
 bytes: 22464

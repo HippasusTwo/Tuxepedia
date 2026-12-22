@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/imperial_potion.png
 credits:
 - Programmer16
 license: CC0-1.0
+license_stated: true
 description: '[CC0](http://opengameart.org/content/potions-3)'
 mime: image/png
 bytes: 344

@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/caper-sheet.png#front
 license: CC-BY-SA-3.0
 description: '## Summary
 

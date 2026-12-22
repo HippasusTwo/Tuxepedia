@@ -1,6 +1,9 @@
 file: /files/Updated ground tiles by rubberduck.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/rubberduck_outdoor.png
+- gfx/tilesets/updated_ground_tiles_by_rubberduck.png
 credits:
 - Rubberduck
 - Buch

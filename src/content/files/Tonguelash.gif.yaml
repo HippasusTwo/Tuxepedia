@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/tonguelash.png
 license: CC-BY-SA-3.0
 mime: image/gif
 bytes: 805

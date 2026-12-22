@@ -1829,6 +1829,7 @@ collections:
       - Island 2
       - Island Sheet
       - Tilesheet
+      - Song
     - name: sizes
       label: Size
       hint: Pick every size it's tagged with. Leave empty for art, calls and animations.
@@ -1915,6 +1916,21 @@ collections:
       - title
       multiple: true
       required: false
+    - name: music_slugs
+      label: Music slugs
+      hint: 'For a song: the game''s slugs for it, e.g. music_home.'
+      widget: list
+      required: false
+    - name: game_files
+      label: Files in the game
+      hint: 'The game''s files made from this one, as paths under mods/tuxemon. For part of a sheet add #front, #back, #menu01 or #menu02, e.g. gfx/sprites/battle/budaye-sheet.png#front.'
+      widget: list
+      required: false
+    - name: based_on
+      label: Based on
+      hint: 'Files this one was adapted from, e.g. /files/Sparks gold.gif.'
+      widget: list
+      required: false
     - name: license
       label: Licence
       widget: select
@@ -1930,6 +1946,11 @@ collections:
       - OGA-BY-3.0
       - GPL
       - Fair-use
+    - name: license_stated
+      label: Licence stated
+      hint: Tick if the source or the description states this licence and version. Leave unticked if it's assumed.
+      widget: boolean
+      required: false
     - name: description
       label: Description
       hint: Credit and source, as on the old wiki's file page

@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/firomenis-sheet.png#front
 credits:
 - Princess-phoenix
 - Sanglorian
 license: CC-BY-SA-3.0
+license_stated: true
 description: 'princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.
 
 

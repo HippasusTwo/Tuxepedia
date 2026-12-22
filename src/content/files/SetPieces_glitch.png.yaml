@@ -1,6 +1,10 @@
 file: /files/SetPieces glitch.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/setPieces_glitch.png
+based_on:
+- /files/Set Pieces by Kelvin Shadewing.png
 credits:
 - Kelvin Shadewing
 - Mircea Kitsune

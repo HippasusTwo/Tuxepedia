@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/vivitron-sheet.png#menu02
 credits:
 - Catch Challenger
 - Sanglorian

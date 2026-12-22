@@ -1,0 +1,17 @@
+file: /files/10 - The Empire.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_10_empire
+game_files:
+- music/JRPG-OSTR2/10 - The Empire.ogg
+credits:
+- AVGVSTA
+license: CC-BY-3.0
+license_stated: true
+description: From [Generic 8-bit JRPG Soundtrack](https://opengameart.org/content/generic-8-bit-jrpg-soundtrack), CC BY 3.0.
+mime: application/ogg
+bytes: 1244990
+width: 0
+height: 0

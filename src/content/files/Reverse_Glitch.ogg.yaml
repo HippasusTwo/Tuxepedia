@@ -4,6 +4,8 @@ kinds:
 reverse_of: /files/Glitch.ogg
 sound_effect_slugs:
 - sound_glitch_faint
+game_files:
+- sounds/monster/reverse_glitch.ogg
 license: CC-BY-SA-3.0
 description: '[Glitch.ogg](/files/Glitch.ogg) played backwards: the fainting sound of monsters whose call is Glitch.ogg, as in the game.'
 mime: application/ogg

@@ -12,7 +12,10 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_yehehe
+game_files:
+- sounds/monster/yehehe.ogg
 license: Public-Domain
+license_stated: true
 description: '## Summary
 
 

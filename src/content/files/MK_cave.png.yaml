@@ -1,6 +1,8 @@
 file: /files/MK cave.png
 kinds:
 - Tilesheet
+based_on:
+- /files/Outdoor Tiles - City and Country - by ArMM1998.png
 credits:
 - Mircea Kitsune
 - ArMM1998

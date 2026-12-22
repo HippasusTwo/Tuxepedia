@@ -2,6 +2,8 @@ file: /files/Fire big 156.gif
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/fire_big_156.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

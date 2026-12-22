@@ -11,9 +11,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_foom_0
+game_files:
+- sounds/monster/Foom_0.wav
 credits:
 - Bart
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0](https://opengameart.org/content/spell-4-fire)'
 mime: audio/wav
 bytes: 304940

@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: alternative
+game_files:
+- sprites/postboy.png
 credits:
 - Catch Challenger
 - Jaskrendix

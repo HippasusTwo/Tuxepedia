@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/drashimi-sheet.png#menu01
 credits:
 - Sanglorian
 - Master Of Chaos

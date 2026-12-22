@@ -7,9 +7,13 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/key-card.png
+- gfx/items/spyder_pass.png
 credits:
 - Tamashihoshi
 license: CC-BY-SA-4.0
+license_stated: true
 description: adapted by Sanglorian from a sprite by tamashihoshi, licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 mime: image/png
 bytes: 429

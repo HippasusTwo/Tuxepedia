@@ -1,9 +1,17 @@
 file: /files/Statues, Buddha.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/buddha-statues.png
+- sprites_obj/statue_blue.png
+- sprites_obj/statue_green.png
+- sprites_obj/statue_grey.png
+- sprites_obj/statue_orange.png
+- sprites_obj/statue_red.png
 credits:
 - MoikMellah
 license: CC0-1.0
+license_stated: true
 description: '[CC0](http://opengameart.org/content/buddha-statues-16x16)'
 mime: image/png
 bytes: 2125

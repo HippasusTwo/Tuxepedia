@@ -1,6 +1,9 @@
 file: /files/Interior Tiles by Mike Bramson.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/Interior_Tiles_by_Mike_Bramson.png
+- gfx/tilesets/floorsandwalls.png
 credits:
 - Mike Bramson
 license: CC-BY-SA-3.0

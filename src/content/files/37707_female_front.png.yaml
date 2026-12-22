@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+based_on:
+- /files/Sara.gif
 credits:
 - Mircea Kitsune
 - Sanglorian

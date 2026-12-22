@@ -1,0 +1,17 @@
+file: /files/peasant_kingdom.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_the_wild_places
+game_files:
+- music/peasant_kingdom.ogg
+credits:
+- Spring
+license: CC-BY-3.0
+license_stated: true
+description: '[Peasant Kingdom](https://opengameart.org/content/peasant-kingdom), CC BY 3.0.'
+mime: application/ogg
+bytes: 3755231
+width: 0
+height: 0

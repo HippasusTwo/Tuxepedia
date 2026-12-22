@@ -7,6 +7,8 @@ illustrates:
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/heal_burst_120.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

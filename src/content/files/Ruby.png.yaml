@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/raise_melee.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs

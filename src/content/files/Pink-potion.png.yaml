@@ -3,6 +3,8 @@ kinds:
 - Main Sprite
 sizes:
 - 24px
+game_files:
+- gfx/items/pink-potion.png
 credits:
 - Ryanhanli
 license: CC-BY-SA-3.0

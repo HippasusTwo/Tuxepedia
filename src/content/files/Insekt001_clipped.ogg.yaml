@@ -15,9 +15,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_insekt001
+game_files:
+- sounds/monster/Insekt001.ogg
 credits:
 - Tim Mortimer
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0](https://opengameart.org/content/chirp-loop)
 
 

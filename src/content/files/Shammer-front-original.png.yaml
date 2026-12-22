@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 64px
 status: alternative
+game_files:
+- gfx/sprites/battle/shammer-sheet.png#front
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0

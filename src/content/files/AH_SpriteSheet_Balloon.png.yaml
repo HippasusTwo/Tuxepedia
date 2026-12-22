@@ -4,6 +4,17 @@ kinds:
 - Other Sprite
 sizes:
 - 16px
+game_files:
+- gfx/bubbles/angry.png
+- gfx/bubbles/confused.png
+- gfx/bubbles/dots.png
+- gfx/bubbles/drop.png
+- gfx/bubbles/exclamation.png
+- gfx/bubbles/fireworks.png
+- gfx/bubbles/heart.png
+- gfx/bubbles/note.png
+- gfx/bubbles/question.png
+- gfx/bubbles/sleep.png
 credits:
 - BilouMaster
 license: CC-BY-SA-3.0

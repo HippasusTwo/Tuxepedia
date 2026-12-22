@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/tentacles_water.png
 credits:
 - Daneeklu
 - Sanglorian
 license: CC-BY-SA-3.0
+license_stated: true
 description: 'By daneeklu, adapted by Sanglorian for 64x64px.
 
 

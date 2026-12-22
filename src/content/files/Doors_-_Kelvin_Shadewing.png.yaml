@@ -1,9 +1,12 @@
 file: /files/Doors - Kelvin Shadewing.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/doors.png
 credits:
 - Kelvin Shadewing
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0](https://github.com/KelvinShadewing/pixels).'
 mime: image/png
 bytes: 6336

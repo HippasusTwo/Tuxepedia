@@ -4,6 +4,8 @@ kinds:
 sizes:
 - 24px
 status: alternative
+game_files:
+- gfx/items/banana.png
 credits:
 - Josepharaoh99
 - Sanglorian

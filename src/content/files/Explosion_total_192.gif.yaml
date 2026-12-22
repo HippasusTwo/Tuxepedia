@@ -5,9 +5,12 @@ illustrates:
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/explosion_total_192.png
 credits:
 - Ansimuz
 license: CC0-1.0
+license_stated: true
 description: '[CC0 on OGA](https://opengameart.org/content/animated-explosions)'
 mime: image/gif
 bytes: 8563

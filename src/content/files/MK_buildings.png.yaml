@@ -1,6 +1,10 @@
 file: /files/MK buildings.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/MK_buildings.png
+based_on:
+- /files/Buildings and Features - Kelvin Shadewing.png
 credits:
 - Kelvin Shadewing
 - Mircea Kitsune

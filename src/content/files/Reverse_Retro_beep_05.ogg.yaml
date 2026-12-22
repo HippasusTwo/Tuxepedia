@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Retro beep 05.ogg
 sound_effect_slugs:
 - sound_retro_beep_05_faint
+game_files:
+- sounds/monster/reverse_retro_beep_05.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Retro beep 05.ogg](/files/Retro%20beep%2005.ogg) played backwards: the fainting sound of monsters whose call is Retro beep 05.ogg, as in the game.'
 mime: application/ogg
 bytes: 19174

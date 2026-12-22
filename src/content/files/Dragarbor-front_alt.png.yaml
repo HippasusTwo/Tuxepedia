@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/dragarbor-sheet.png#front
 credits:
 - HippasusTwo
 - Spalding004
 license: CC-BY-4.0
+license_stated: true
 description: 'Update by HippasusTwo: The back sprite seems to have a longer neck. Also, one of the paws was missing claws - or, if intentional, the other paw has claws that don''t match the other paw''s lack. Also, the curve of the horn was hard to see, at least on my screen, making it look like the horn was shorter than the back sprite version. Soften Dragarbor''s horn curve.
 
 

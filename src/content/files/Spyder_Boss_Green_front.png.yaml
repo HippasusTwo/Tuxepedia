@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/spyder_boss_green.png
 credits:
 - Sanglorian
 - Jaskrendix

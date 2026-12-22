@@ -8,6 +8,7 @@
     "preview": "astro preview",
     "export": "python3 tools/export_wiki.py",
     "export:fixtures": "python3 tools/export_wiki.py --fixtures tools/fixtures",
+    "check:game-files": "python3 tools/check_game_files.py",
     "import:environments": "python3 tools/import_environments.py",
     "import:effects": "python3 tools/import_effects.py",
     "import:game-tables": "python3 tools/import_game_tables.py",

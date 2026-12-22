@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/ui/icons/element/lightning_type.png
 credits:
 - Thekingphoenix
 license: CC0-1.0
+license_stated: true
 description: '[CC0 on OGA](https://opengameart.org/content/icons-items-1)'
 mime: image/png
 bytes: 364

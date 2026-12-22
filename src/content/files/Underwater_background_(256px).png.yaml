@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/underwater_background.png
 credits:
 - Jaskrendix
 - Ansimuz
 license: CC-BY-3.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/underwater_background.png`.
 
 

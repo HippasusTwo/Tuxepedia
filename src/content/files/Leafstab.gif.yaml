@@ -10,6 +10,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/leafstab.png
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0

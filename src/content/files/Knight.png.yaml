@@ -18,6 +18,8 @@ animation:
   - 1
   - 2
   - 1
+game_files:
+- sprites/knight.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs

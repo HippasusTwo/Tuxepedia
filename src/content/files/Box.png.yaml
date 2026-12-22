@@ -76,6 +76,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/box.png
 license: CC-BY-SA-3.0
 description: Extracted and resized from core_set pieces tileset.
 mime: image/png

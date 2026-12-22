@@ -7,10 +7,14 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/Drokoro_overland_update.png
+- sprites_obj/drokoro.png
 credits:
 - CharlesGabriel
 - Sanglorian
 license: CC-BY-3.0
+license_stated: true
 description: Updated to fit Drokoro by Sanglorian, from [CC BY 3.0 OGA](http://opengameart.org/content/10-fantasy-rpg-enemies)
 mime: image/png
 bytes: 2857

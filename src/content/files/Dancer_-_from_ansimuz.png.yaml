@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/dancer.png
 credits:
 - Sanglorian
 - Ansimuz
 license: CC0-1.0
+license_stated: true
 description: '## Summary
 
 

@@ -1,0 +1,17 @@
+file: /files/Digital Native.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_sphalian_theme
+game_files:
+- music/Digital Native.ogg
+credits:
+- Eric Skiff
+license: CC-BY-SA-4.0
+license_stated: true
+description: '[Eric Skiff](http://EricSkiff.com/music), CC BY-SA 4.0.'
+mime: application/ogg
+bytes: 2733474
+width: 0
+height: 0

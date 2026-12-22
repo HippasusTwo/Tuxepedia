@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/earth_berry.png
 credits:
 - Josepharaoh99
 - Sanglorian
 license: CC-BY-SA-4.0
+license_stated: true
 description: '## Summary
 
 

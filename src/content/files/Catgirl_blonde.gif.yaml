@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/catgirl_blonde.png
 credits:
 - Jaskrendix
 - Pboop

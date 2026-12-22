@@ -1,0 +1,17 @@
+file: /files/JRPG_winBattleBoss.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_win_battle_boss
+game_files:
+- music/JRPGCollection2/ogg/JRPG_winBattleBoss.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: From [JRPG Collection 2](https://opengameart.org/content/jrpg-collection-2), CC BY 3.0.
+mime: application/ogg
+bytes: 155384
+width: 0
+height: 0

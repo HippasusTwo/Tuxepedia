@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: alternative
+game_files:
+- gfx/sprites/battle/conileaf-sheet.png#front
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

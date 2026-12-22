@@ -1,0 +1,17 @@
+file: /files/JRPG_gameOver.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_gameover
+game_files:
+- music/JRPGCollection/ogg/JRPG_gameOver.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: From [JRPG Collection](https://opengameart.org/content/jrpg-collection), CC BY 3.0.
+mime: application/ogg
+bytes: 90022
+width: 0
+height: 0

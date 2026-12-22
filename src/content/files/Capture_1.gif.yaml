@@ -5,6 +5,8 @@ illustrates:
 sizes:
 - 64px
 status: alternative
+game_files:
+- animations/item/capture_1.png
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0

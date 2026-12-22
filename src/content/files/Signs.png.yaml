@@ -1,9 +1,12 @@
 file: /files/Signs.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/signs.png
 credits:
 - ItsBobberson
 license: Public-Domain
+license_stated: true
 description: In public domain, apparently.
 mime: image/png
 bytes: 614

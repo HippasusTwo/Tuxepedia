@@ -1,6 +1,8 @@
 file: /files/Superpowers Tilesheet.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/Superpowers_Tilesheet.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

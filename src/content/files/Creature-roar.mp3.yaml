@@ -21,9 +21,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_creature_roar
+game_files:
+- sounds/monster/creature-roar.mp3
 credits:
 - Josepharaoh99
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://www.freesound.org/people/josepharaoh99/sounds/354182/)'
 mime: audio/mpeg
 bytes: 116157

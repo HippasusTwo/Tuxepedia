@@ -13,9 +13,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_misc_07_metal
+game_files:
+- sounds/monster/Misc_07_metal.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 40617

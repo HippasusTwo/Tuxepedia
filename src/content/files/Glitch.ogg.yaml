@@ -16,6 +16,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_glitch_call
+game_files:
+- sounds/monster/glitch.ogg
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 46502

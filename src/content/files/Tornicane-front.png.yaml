@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/tornicane-sheet.png#front
 credits:
 - HippasusTwo
 - Rubberduck

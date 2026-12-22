@@ -16,9 +16,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_woosh_1
+game_files:
+- sounds/monster/Woosh-1.wav
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
+license_stated: true
 description: CC0
 mime: audio/wav
 bytes: 37100

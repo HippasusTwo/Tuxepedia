@@ -7,11 +7,14 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/dancer_alt1_fiery.png
 credits:
 - Sanglorian
 - Ansimuz
 - Jaskrendix
 license: CC0-1.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/sprites/player/dancer_alt1_fiery.png`.
 
 

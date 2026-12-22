@@ -1,0 +1,17 @@
+file: /files/Come and Find Me.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_come_and_find_me
+game_files:
+- music/Come and Find Me.ogg
+credits:
+- Eric Skiff
+license: CC-BY-SA-4.0
+license_stated: true
+description: '[Eric Skiff](http://EricSkiff.com/music), CC BY-SA 4.0.'
+mime: application/ogg
+bytes: 3030976
+width: 0
+height: 0

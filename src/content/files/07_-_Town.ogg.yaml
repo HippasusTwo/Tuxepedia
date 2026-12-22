@@ -1,0 +1,17 @@
+file: /files/07 - Town.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_07_town
+game_files:
+- music/JRPG-OSTR2/07 - Town.ogg
+credits:
+- AVGVSTA
+license: CC-BY-3.0
+license_stated: true
+description: From [Generic 8-bit JRPG Soundtrack](https://opengameart.org/content/generic-8-bit-jrpg-soundtrack), CC BY 3.0.
+mime: application/ogg
+bytes: 1258637
+width: 0
+height: 0

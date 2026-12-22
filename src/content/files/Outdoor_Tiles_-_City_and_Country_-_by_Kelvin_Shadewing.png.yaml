@@ -1,6 +1,8 @@
 file: /files/Outdoor Tiles - City and Country - by Kelvin Shadewing.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/Outdoor_Tiles_-_City_and_Country_-_by_Kelvin_Shadewing.png
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

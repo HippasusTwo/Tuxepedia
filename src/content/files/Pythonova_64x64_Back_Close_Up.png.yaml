@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/pythonova-sheet.png#back
 credits:
 - Princess-phoenix
 license: CC-BY-SA-3.0

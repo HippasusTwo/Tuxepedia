@@ -7,9 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/chrome_robo-sheet.png#front
+- gfx/sprites/player/chrome_robo.png
 credits:
 - Redshrike
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0 on OGA](https://opengameart.org/content/fighting-robot-for-ultimate-smash-friends)'
 mime: image/png
 bytes: 2425

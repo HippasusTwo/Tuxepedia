@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/krokivip-sheet.png#front
 credits:
 - Georg Eckert
 - Sanglorian
 license: CC-BY-4.0
+license_stated: true
 description: '[Licence and source](https://github.com/limbusdev/guardian_monsters_artwork)
 
 

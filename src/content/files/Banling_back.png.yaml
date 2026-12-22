@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/banling-sheet.png#back
 credits:
 - WDFA-Final
 license: CC-BY-SA-3.0

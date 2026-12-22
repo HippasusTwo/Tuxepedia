@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/tarpeur-sheet.png#menu01
+- gfx/sprites/battle/tarpeur-sheet.png#menu02
 credits:
 - Catch Challenger
 - Sanglorian

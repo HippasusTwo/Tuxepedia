@@ -9,9 +9,12 @@ kinds:
 sizes:
 - 96px
 status: main
+game_files:
+- animations/technique/explosion_dusty_96.png
 credits:
 - J-Robot
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0](http://opengameart.org/content/pixel-explosion-12-frames), found by <a href="josepharaoh99" class="wikilink" title="josepharaoh99">josepharaoh99</a>'
 mime: image/gif
 bytes: 8946

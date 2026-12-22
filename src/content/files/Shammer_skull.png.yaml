@@ -10,10 +10,14 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/shammer_fossil.png
+- gfx/sprites/battle/shammer-sheet.png#menu01
 credits:
 - Redshrike
 - Sanglorian
 license: CC-BY-3.0
+license_stated: true
 description: Adapted by Sanglorian from a [CC BY 3.0 sprite by Redshrike, OGA](http://opengameart.org/content/fossil-undead-rpg-enemy-sprites)
 mime: image/png
 bytes: 1304

@@ -7,7 +7,10 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/drip_red_alt.png
 license: CC-BY-SA-4.0
+license_stated: true
 description: adapted by JaskRendix (Drip Animations) is licensed under \[CC-BY-SA 4.0\](https://creativecommons.org/licenses/by-sa/4.0/)
 mime: image/gif
 bytes: 1105

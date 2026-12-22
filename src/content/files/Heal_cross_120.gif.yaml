@@ -2,6 +2,8 @@ file: /files/Heal cross 120.gif
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/heal_cross_120.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

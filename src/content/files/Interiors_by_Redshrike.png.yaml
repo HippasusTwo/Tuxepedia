@@ -3,9 +3,12 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+game_files:
+- gfx/tilesets/Interiors by Redshrike.png
 credits:
 - Redshrike
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0 on OGA](https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline)'
 mime: image/png
 bytes: 13172

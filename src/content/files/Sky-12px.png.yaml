@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 12px
 status: main
+game_files:
+- gfx/ui/icons/element/sky_type_small.png
 credits:
 - AngryMeteor.com
 license: CC-BY-SA-3.0

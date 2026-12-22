@@ -9,6 +9,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sfx_freeze
+game_files:
+- sounds/technique/freeze.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

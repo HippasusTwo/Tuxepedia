@@ -6,6 +6,8 @@ kinds:
 - Overland Sprite
 sizes:
 - 16px
+game_files:
+- animations/tileset/dragonbirth.png
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

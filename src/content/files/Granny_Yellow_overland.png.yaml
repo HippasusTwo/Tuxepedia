@@ -15,10 +15,13 @@ animation:
   - 1
   - 2
   - 1
+game_files:
+- sprites/granny_yellow.png
 credits:
 - Pixel Scuba
 - Jaskrendix
 license: CC0-1.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/sprites/granny_yellow.png`.
 
 

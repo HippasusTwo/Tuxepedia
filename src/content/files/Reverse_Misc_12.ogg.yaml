@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Misc 12.ogg
 sound_effect_slugs:
 - sound_misc_12_faint
+game_files:
+- sounds/monster/reverse_misc_12.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Misc 12.ogg](/files/Misc%2012.ogg) played backwards: the fainting sound of monsters whose call is Misc 12.ogg, as in the game.'
 mime: application/ogg
 bytes: 8825

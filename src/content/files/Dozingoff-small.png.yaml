@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 9px
 status: main
+game_files:
+- gfx/ui/icons/status/icon_dozing.png
+- gfx/ui/icons/status/icon_noddingoff.png
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

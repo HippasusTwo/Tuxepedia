@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/leviadile-sheet.png#menu02
 credits:
 - Georg Eckert
 license: CC-BY-4.0
+license_stated: true
 description: '## Summary
 
 

@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/jemuar-sheet.png#menu01
 credits:
 - Farwater
 license: CC-BY-SA-3.0

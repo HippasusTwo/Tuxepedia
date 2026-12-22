@@ -4,9 +4,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/sparks_white_alt.png
 credits:
 - Clint Bellanger
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0, on OpenGameArt](http://opengameart.org/content/sparks-fire-ice-blood)'
 mime: image/gif
 bytes: 1722

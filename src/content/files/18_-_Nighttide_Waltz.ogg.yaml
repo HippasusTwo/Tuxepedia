@@ -1,0 +1,17 @@
+file: /files/18 - Nighttide Waltz.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_18_nighttide_waltz
+game_files:
+- music/JRPG-OSTR2/18 - Nighttide Waltz.ogg
+credits:
+- AVGVSTA
+license: CC-BY-3.0
+license_stated: true
+description: From [Generic 8-bit JRPG Soundtrack](https://opengameart.org/content/generic-8-bit-jrpg-soundtrack), CC BY 3.0.
+mime: application/ogg
+bytes: 1660303
+width: 0
+height: 0

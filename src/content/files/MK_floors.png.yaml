@@ -1,6 +1,8 @@
 file: /files/MK floors.png
 kinds:
 - Tilesheet
+based_on:
+- /files/Terrain by KelvinShadewing.png
 credits:
 - Kelvin Shadewing
 - Mircea Kitsune

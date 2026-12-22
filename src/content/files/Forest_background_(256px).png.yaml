@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/forest_background.png
 credits:
 - Sanglorian
 - Catch Challenger
 license: CC-BY-4.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/forest_background.png`.
 
 

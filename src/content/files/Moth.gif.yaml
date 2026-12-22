@@ -9,6 +9,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/moth.png
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0

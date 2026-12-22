@@ -19,6 +19,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_whistle
+game_files:
+- sounds/monster/whistle.ogg
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 11350

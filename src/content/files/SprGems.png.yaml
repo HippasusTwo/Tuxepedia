@@ -5,6 +5,28 @@ illustrates:
 kinds:
 - Main Sprite
 status: alternative
+game_files:
+- gfx/items/gem_blue_emerald.png
+- gfx/items/gem_blue_triangular.png
+- gfx/items/gem_blue_triangular2.png
+- gfx/items/gem_cyan_emerald.png
+- gfx/items/gem_cyan_triangular.png
+- gfx/items/gem_cyan_triangular2.png
+- gfx/items/gem_gray_emerald.png
+- gfx/items/gem_gray_triangular.png
+- gfx/items/gem_gray_triangular2.png
+- gfx/items/gem_green_emerald.png
+- gfx/items/gem_green_triangular.png
+- gfx/items/gem_green_triangular2.png
+- gfx/items/gem_pink_emerald.png
+- gfx/items/gem_pink_triangular.png
+- gfx/items/gem_pink_triangular2.png
+- gfx/items/gem_red_emerald.png
+- gfx/items/gem_red_triangular.png
+- gfx/items/gem_red_triangular2.png
+- gfx/items/gem_yellow_emerald.png
+- gfx/items/gem_yellow_triangular.png
+- gfx/items/gem_yellow_triangular2.png
 license: CC-BY-SA-3.0
 other_categories:
 - Gem

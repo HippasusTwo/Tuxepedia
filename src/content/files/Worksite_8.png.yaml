@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/tectonic_drill.png
 credits:
 - Thekingphoenix
 license: CC0-1.0
+license_stated: true
 description: '[CC0 in OGA](https://opengameart.org/content/minery-icons)'
 mime: image/png
 bytes: 479

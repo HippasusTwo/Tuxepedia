@@ -4,10 +4,13 @@ kinds:
 reverse_of: /files/Ice.wav
 sound_effect_slugs:
 - sound_ice_faint
+game_files:
+- sounds/monster/reverse_Ice.ogg
 credits:
 - Bart
 - Stephan
 license: CC0-1.0
+license_stated: true
 description: '[Ice.wav](/files/Ice.wav) played backwards: the fainting sound of monsters whose call is Ice.wav, as in the game.'
 mime: application/ogg
 bytes: 28659

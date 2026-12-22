@@ -7,6 +7,7 @@ sound_effect_slugs:
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Shoot 02.ogg](/files/Shoot%2002.ogg) played backwards: the fainting sound of monsters whose call is Shoot 02.ogg. Made for Tuxepedia in the same format as the game''s reverses. The game has the slug but still plays a stand-in.'
 mime: application/ogg
 bytes: 7422

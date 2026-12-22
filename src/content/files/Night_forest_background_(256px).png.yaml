@@ -7,11 +7,14 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/night_forest_background.png
 credits:
 - Sanglorian
 - Catch Challenger
 - Jaskrendix
 license: CC-BY-4.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/night_forest_background.png`.
 
 

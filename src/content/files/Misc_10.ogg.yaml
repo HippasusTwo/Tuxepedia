@@ -3,9 +3,12 @@ kinds:
 - Call
 sound_effect_slugs:
 - sound_misc_10
+game_files:
+- sounds/monster/misc_10.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/users/rubberduck): `misc_10.ogg` from [80 CC0 Creature SFX #2](https://opengameart.org/content/80-cc0-creture-sfx-2), as used in the game. Not the same sound as [Misc 10 sci-fi.ogg](/files/Misc%2010%20sci-fi.ogg).'
 mime: application/ogg
 bytes: 20665

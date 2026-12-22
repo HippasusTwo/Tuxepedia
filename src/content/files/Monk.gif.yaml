@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/monk.png
 credits:
 - Catch Challenger
 - Sanglorian

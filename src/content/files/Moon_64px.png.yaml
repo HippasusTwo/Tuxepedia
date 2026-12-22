@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/rocker.png
 credits:
 - Diamonddmgirl
 license: CC-BY-4.0
+license_stated: true
 description: 'A sprite by diamonddmgirl on [OGA](https://opengameart.org/content/24x32-supernatural-creatures#comment-80898), CC BY.
 
 

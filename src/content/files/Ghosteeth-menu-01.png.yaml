@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/ghosteeth-sheet.png#menu01
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0

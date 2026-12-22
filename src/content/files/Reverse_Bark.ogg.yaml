@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Bark.wav
 sound_effect_slugs:
 - sound_bark_faint
+game_files:
+- sounds/monster/reverse_Bark.ogg
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
+license_stated: true
 description: '[Bark.wav](/files/Bark.wav) played backwards: the fainting sound of monsters whose call is Bark.wav, as in the game.'
 mime: application/ogg
 bytes: 11039

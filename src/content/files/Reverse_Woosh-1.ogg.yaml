@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Woosh-1.wav
 sound_effect_slugs:
 - sound_woosh_1_faint
+game_files:
+- sounds/monster/reverse_Woosh-1.ogg
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
+license_stated: true
 description: '[Woosh-1.wav](/files/Woosh-1.wav) played backwards: the fainting sound of monsters whose call is Woosh-1.wav, as in the game.'
 mime: application/ogg
 bytes: 8082

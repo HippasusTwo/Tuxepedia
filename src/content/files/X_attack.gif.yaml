@@ -17,6 +17,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/x_attack.png
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0

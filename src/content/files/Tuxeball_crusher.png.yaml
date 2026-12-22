@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/tuxeball_crusher.png
 credits:
 - Jaskrendix
 - Tamashihoshi

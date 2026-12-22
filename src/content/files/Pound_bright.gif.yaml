@@ -9,6 +9,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/pound_bright.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

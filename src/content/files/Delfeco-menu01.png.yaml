@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/delfeco-sheet.png#menu01
 credits:
 - Chairry-Art
 - HippasusTwo

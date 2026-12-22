@@ -9,9 +9,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_robotic_pig
+game_files:
+- sounds/monster/robotic-pig.mp3
 credits:
 - Josepharaoh99
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://www.freesound.org/people/josepharaoh99/sounds/354183/)'
 mime: audio/mpeg
 bytes: 44929

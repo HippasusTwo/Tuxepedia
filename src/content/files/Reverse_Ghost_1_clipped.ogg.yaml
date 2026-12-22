@@ -7,6 +7,7 @@ sound_effect_slugs:
 credits:
 - The Berklee College of Music
 license: CC-BY-3.0
+license_stated: true
 description: '[Ghost 1 clipped.ogg](/files/Ghost%201%20clipped.ogg) played backwards: the fainting sound of monsters whose call is Ghost 1 clipped.ogg. Made for Tuxepedia in the same format as the game''s reverses. The game has the slug but still plays a stand-in.'
 mime: application/ogg
 bytes: 11934

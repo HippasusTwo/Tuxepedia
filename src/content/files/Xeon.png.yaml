@@ -7,10 +7,14 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/xeon-sheet.png#front
+- gfx/sprites/player/xeon.png
 credits:
 - Redshrike
 - Bart
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0 on OGA](https://opengameart.org/content/xeon-ultimate-smash-friends)'
 mime: image/png
 bytes: 2819

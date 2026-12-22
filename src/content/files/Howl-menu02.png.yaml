@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/howl-sheet.png#menu02
 credits:
 - Isaiah658
 - Jaskrendix
 license: CC0-1.0
+license_stated: true
 description: Adapted by Jaskrendix [CC0](https://opengameart.org/content/isaiah658s-pixel-pack-2)
 mime: image/png
 bytes: 12786

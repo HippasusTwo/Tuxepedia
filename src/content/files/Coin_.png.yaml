@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/good_penny.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs

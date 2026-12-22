@@ -1,8 +1,16 @@
 file: /files/Technique category buttons.png
+game_files:
+- gfx/ui/icons/range/melee.png
+- gfx/ui/icons/range/ranged.png
+- gfx/ui/icons/range/reach.png
+- gfx/ui/icons/range/reliable.png
+- gfx/ui/icons/range/special.png
+- gfx/ui/icons/range/touch.png
 credits:
 - Clint Bellanger
 - Sanglorian
 license: CC0-1.0
+license_stated: true
 description: '## Summary
 
 

@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/mystery_tea.png
 credits:
 - Fleurman
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/content/infusions-icons)'
 mime: image/png
 bytes: 618

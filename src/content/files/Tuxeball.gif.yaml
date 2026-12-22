@@ -5,6 +5,8 @@ illustrates:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/item/tuxeball.png
 credits:
 - Jaskrendix
 - Tamashihoshi

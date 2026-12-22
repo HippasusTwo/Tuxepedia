@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/app_map.png
 credits:
 - Sanglorian
 license: CC-BY-3.0
+license_stated: true
 description: 'Modified by Sanglorian from original sprites by Ocean.
 
 

@@ -13,9 +13,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_bark
+game_files:
+- sounds/monster/Bark.wav
 credits:
 - Superpowers Asset Packs
 license: CC0-1.0
+license_stated: true
 description: CC0
 mime: audio/wav
 bytes: 61804

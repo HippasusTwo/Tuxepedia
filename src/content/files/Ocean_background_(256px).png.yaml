@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/ocean_background.png
 credits:
 - KnoblePersona
 license: CC-BY-3.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/ocean_background.png`.
 
 

@@ -2,6 +2,8 @@ file: /files/Stars.png
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/flairs/common/stars.png
 license: CC-BY-SA-3.0
 description: '## Summary
 

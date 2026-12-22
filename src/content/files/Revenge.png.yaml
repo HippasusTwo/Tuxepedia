@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 9px
 status: main
+game_files:
+- gfx/ui/icons/status/icon_revenge.png
 credits:
 - Sanglorian
 - AngryMeteor.com
 license: CC-BY-3.0
+license_stated: true
 description: '## Summary
 
 

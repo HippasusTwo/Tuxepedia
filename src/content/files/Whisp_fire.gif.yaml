@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/whisp_fire.png
 credits:
 - Ansimuz
 license: CC0-1.0
+license_stated: true
 description: By ansimuz, [CC0 on OGA](https://opengameart.org/content/gothicvania-cemetery-pack)
 mime: image/gif
 bytes: 1211

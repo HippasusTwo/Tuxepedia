@@ -1,6 +1,8 @@
 file: /files/PastTheFuture Grass Sand Snow.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/PastTheFuture_Grass_Sand_Snow.png
 license: CC-BY-SA-3.0
 description: Compiled elsewhere.
 mime: image/png

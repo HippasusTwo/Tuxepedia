@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/yellowbelt.png
 credits:
 - KinGabe
 - Sanglorian
 license: CC-BY-4.0
+license_stated: true
 description: Created by Sanglorian from [the CC BY 4.0 template by KinGabe](https://telles0808.itch.io/isometric-template).
 mime: image/png
 bytes: 1358

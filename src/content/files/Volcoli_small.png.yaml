@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 32px
 status: main
+game_files:
+- gfx/tilesets/volcoli.png
+- sprites_obj/volcoli.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

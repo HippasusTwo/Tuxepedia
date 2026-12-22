@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Human 06.ogg
 sound_effect_slugs:
 - sound_human_06_faint
+game_files:
+- sounds/monster/reverse_human_06.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Human 06.ogg](/files/Human%2006.ogg) played backwards: the fainting sound of monsters whose call is Human 06.ogg, as in the game.'
 mime: application/ogg
 bytes: 12178

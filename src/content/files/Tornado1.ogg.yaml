@@ -34,6 +34,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sfx_tornado
+game_files:
+- sounds/technique/tornado1.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

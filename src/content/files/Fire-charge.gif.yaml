@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/fire_charge.png
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

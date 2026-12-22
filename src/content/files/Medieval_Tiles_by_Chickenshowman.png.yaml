@@ -4,6 +4,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/Medieval_Tiles_by_Chickenshowman.png
 credits:
 - Chickenshowman
 license: CC-BY-SA-3.0

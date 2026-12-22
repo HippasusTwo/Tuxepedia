@@ -7,6 +7,8 @@ kinds:
 - Technique Animation
 sizes:
 - 112px
+game_files:
+- animations/technique/skull_fire.png
 credits:
 - Ansimuz
 license: CC-BY-SA-3.0

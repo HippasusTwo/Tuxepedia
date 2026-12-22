@@ -7,10 +7,17 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/tuxeball_diurnal.png
+- gfx/items/tuxeball_gambler.png
+- gfx/items/tuxeball_grand.png
+- gfx/items/tuxeball_majestic.png
+- gfx/items/tuxeball_noble.png
 credits:
 - Jaskrendix
 - Tamashihoshi
 license: CC-BY-SA-4.0
+license_stated: true
 description: 'Credit from the game''s ATTRIBUTIONS.md, for its version of this picture (`mods/tuxemon/gfx/items/tuxeball_diurnal.png`): ["Tuxeball Diurnal"] adapted by JaskRendix from a sprite by tamashihoshi, licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
 mime: image/png
 bytes: 5765

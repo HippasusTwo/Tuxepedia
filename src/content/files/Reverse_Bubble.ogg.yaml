@@ -4,6 +4,8 @@ kinds:
 reverse_of: /files/Bubble.ogg
 sound_effect_slugs:
 - sfx_bubbles_faint
+game_files:
+- sounds/monster/reverse_bubble.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

@@ -1,0 +1,18 @@
+file: /files/JRPG_mysticIsle_reverse.ogg
+kinds:
+- Song
+status: main
+reverse_of: /files/JRPG_mysticIsle.ogg
+music_slugs:
+- music_mystic_island_reverse
+game_files:
+- music/JRPG_mysticIsle_reverse.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: '[JRPG_mysticIsle.ogg](/files/JRPG_mysticIsle.ogg) played backwards, CC BY 3.0.'
+mime: application/ogg
+bytes: 1736902
+width: 0
+height: 0

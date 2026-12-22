@@ -11,9 +11,12 @@ kinds:
 sizes:
 - 96px
 status: main
+game_files:
+- animations/technique/disintegrate_83.png
 credits:
 - Superjoe
 license: CC0-1.0
+license_stated: true
 description: '[CC0](http://opengameart.org/content/electrical-disintegration-animation), found by <a href="josepharaoh99" class="wikilink" title="josepharaoh99">josepharaoh99</a>'
 mime: image/gif
 bytes: 3487

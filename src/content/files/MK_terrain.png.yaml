@@ -1,6 +1,8 @@
 file: /files/MK terrain.png
 kinds:
 - Tilesheet
+based_on:
+- /files/Set Pieces by Kelvin Shadewing.png
 credits:
 - Kelvin Shadewing
 - Mircea Kitsune

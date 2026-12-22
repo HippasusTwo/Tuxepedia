@@ -2,6 +2,8 @@ file: /files/Power arc 154.gif
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/power_arc_154.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

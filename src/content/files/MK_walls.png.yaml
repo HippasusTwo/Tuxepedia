@@ -1,6 +1,8 @@
 file: /files/MK walls.png
 kinds:
 - Tilesheet
+based_on:
+- /files/Interior Walls by George.png
 credits:
 - Mircea Kitsune
 - George

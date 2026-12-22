@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/agnigon-sheet.png#front
 credits:
 - Levaine
 license: CC-BY-SA-4.0
+license_stated: true
 description: Commissioned by Sanglorian from Levaine (CC BY-SA 4.0), working off of an artwork by exty.
 mime: image/png
 bytes: 2525

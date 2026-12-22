@@ -14,10 +14,13 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_ice
+game_files:
+- sounds/monster/Ice.wav
 credits:
 - Bart
 - Stephan
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/content/ice-spells)'
 mime: audio/wav
 bytes: 205356

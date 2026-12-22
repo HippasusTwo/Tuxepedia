@@ -3,6 +3,8 @@ kinds:
 - Technique Animation
 sizes:
 - 64px
+game_files:
+- animations/technique/drip_blue_alt.png
 license: CC-BY-SA-3.0
 description: Artist unknown - found in source code by Sanglorian.
 mime: image/gif

@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Monster 17.ogg
 sound_effect_slugs:
 - sound_monster_17_faint
+game_files:
+- sounds/monster/reverse_monster_17.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Monster 17.ogg](/files/Monster%2017.ogg) played backwards: the fainting sound of monsters whose call is Monster 17.ogg, as in the game.'
 mime: application/ogg
 bytes: 19148

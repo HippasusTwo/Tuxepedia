@@ -3,9 +3,12 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+game_files:
+- gfx/tilesets/Interior_Walls_by_George.png
 credits:
 - George
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0 at OpenGameArt](http://opengameart.org/content/16x16-game-assets)'
 mime: image/png
 bytes: 5205

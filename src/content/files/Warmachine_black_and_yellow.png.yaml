@@ -4,9 +4,12 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/Warmachine_black_and_yellow.png
 credits:
 - Drummyfish
 license: CC0-1.0
+license_stated: true
 description: '[From OGA, CC0](https://opengameart.org/content/warmachine-sprite)'
 mime: image/png
 bytes: 4873

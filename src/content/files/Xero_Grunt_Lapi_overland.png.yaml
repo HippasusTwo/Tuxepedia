@@ -15,6 +15,8 @@ animation:
   - 1
   - 2
   - 1
+game_files:
+- sprites/xerogrunt_lapi.png
 credits:
 - Qiangong2
 - Jaskrendix

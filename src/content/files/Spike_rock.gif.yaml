@@ -4,9 +4,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/spike_rock.png
 credits:
 - Daneeklu
 license: CC-BY-SA-3.0
+license_stated: true
 description: By daneeklu [CC BY-SA 3.0, on OpenGameArt](http://opengameart.org/content/extended-lpc-magic-pack)
 mime: image/gif
 bytes: 1000

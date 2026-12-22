@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Cute 02.ogg
 sound_effect_slugs:
 - sound_cute_02_faint
+game_files:
+- sounds/monster/reverse_cute_02.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Cute 02.ogg](/files/Cute%2002.ogg) played backwards: the fainting sound of monsters whose call is Cute 02.ogg, as in the game.'
 mime: application/ogg
 bytes: 10151

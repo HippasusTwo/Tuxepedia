@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/sheye-sheet.png#menu02
 credits:
 - Georg Eckert
 - Jaskrendix
 license: CC-BY-SA-4.0
+license_stated: true
 description: 'This work is published under Creative-Commons-BY-SA-4.0
 
 

@@ -22,6 +22,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sfx_squeak
+game_files:
+- sounds/technique/squeak.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

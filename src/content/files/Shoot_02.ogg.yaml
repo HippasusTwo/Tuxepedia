@@ -11,6 +11,7 @@ sound_effect_slugs:
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/users/rubberduck)'
 mime: application/ogg
 bytes: 12085

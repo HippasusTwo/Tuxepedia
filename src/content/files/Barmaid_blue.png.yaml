@@ -7,6 +7,10 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/barmaid_blue.png
+based_on:
+- /files/15.png
 credits:
 - Jaskrendix
 - Superpowers Asset Packs

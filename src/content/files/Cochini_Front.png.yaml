@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 80px
 status: main
+game_files:
+- gfx/sprites/battle/cochini-sheet.png#front
+- gfx/sprites/player/cochini.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

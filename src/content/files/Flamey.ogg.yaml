@@ -14,6 +14,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sfx_flames1
+game_files:
+- sounds/technique/flamey.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

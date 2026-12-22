@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/snowplain_background.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs
 license: CC0-1.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/snowplain_background.png`.
 
 

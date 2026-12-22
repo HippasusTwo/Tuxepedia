@@ -1,0 +1,17 @@
+file: /files/JRPG_battle_loop.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_battle_loop
+game_files:
+- music/JRPGCollection/ogg/JRPG_battle_loop.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: From [JRPG Collection](https://opengameart.org/content/jrpg-collection), CC BY 3.0.
+mime: application/ogg
+bytes: 1248183
+width: 0
+height: 0

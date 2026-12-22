@@ -1,0 +1,17 @@
+file: /files/TheAdventureBegins8bitRemix.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_adventure_begins
+game_files:
+- music/TheAdventureBegins8bitRemix.ogg
+credits:
+- Bart
+license: CC-BY-3.0
+license_stated: true
+description: '[The Adventure Begins 8-bit Remix](https://opengameart.org/content/the-adventure-begins-8-bit-remix), CC BY 3.0.'
+mime: application/ogg
+bytes: 1795404
+width: 0
+height: 0

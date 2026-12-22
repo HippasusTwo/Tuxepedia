@@ -15,9 +15,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_splash_1
+game_files:
+- sounds/monster/splash-1.wav
 credits:
 - FreqMan
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0](https://www.freesound.org/people/FreqMan/sounds/25819/)
 
 

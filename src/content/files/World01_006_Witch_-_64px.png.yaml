@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/witch.png
 credits:
 - JosephSeraph
 - Sanglorian
 license: CC-BY-SA-3.0
+license_stated: true
 description: '[CC BY-SA 3.0](https://opengameart.org/content/js-monster-pack-4-ascent)
 
 

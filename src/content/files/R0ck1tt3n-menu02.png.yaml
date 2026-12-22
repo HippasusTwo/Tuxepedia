@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/r0ck1tt3n-sheet.png#menu02
 credits:
 - Mircea Kitsune
 license: CC-BY-SA-3.0

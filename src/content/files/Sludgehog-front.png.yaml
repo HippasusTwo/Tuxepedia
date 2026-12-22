@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/sludgehog-sheet.png#front
+- gfx/sprites/player/sludgehog.png
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0

@@ -7,11 +7,14 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/faun_lapi.png
 credits:
 - Diamonddmgirl
 - Sanglorian
 - Jaskrendix
 license: CC-BY-4.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/sprites/player/faun_lapi.png`.
 
 

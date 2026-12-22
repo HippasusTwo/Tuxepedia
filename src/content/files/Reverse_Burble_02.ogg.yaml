@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Burble 02.ogg
 sound_effect_slugs:
 - sound_burble_02_faint
+game_files:
+- sounds/monster/reverse_burble_02.ogg
 credits:
 - Rubberduck
 license: CC0-1.0
+license_stated: true
 description: '[Burble 02.ogg](/files/Burble%2002.ogg) played backwards: the fainting sound of monsters whose call is Burble 02.ogg, as in the game.'
 mime: application/ogg
 bytes: 15675

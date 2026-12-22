@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/asudopt-sheet.png#menu01
+- gfx/sprites/battle/asudopt-sheet.png#menu02
 credits:
 - HippasusTwo
 - Tamashihoshi

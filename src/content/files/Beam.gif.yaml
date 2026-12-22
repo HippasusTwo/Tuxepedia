@@ -6,6 +6,8 @@ illustrates:
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/beam.png
 credits:
 - HippasusTwo
 license: CC-BY-SA-3.0

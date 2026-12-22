@@ -3,6 +3,8 @@ kinds:
 - Technique Animation
 sizes:
 - 64px
+game_files:
+- animations/technique/gloop_blue.png
 credits:
 - Catch Challenger
 - Sanglorian

@@ -3,6 +3,8 @@ kinds:
 - Technique Animation
 sizes:
 - 80px
+game_files:
+- animations/technique/join_80.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

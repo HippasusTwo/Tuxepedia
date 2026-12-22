@@ -24,8 +24,8 @@ export const UNUSED_KINDS: UnusedKind[] = [
 ];
 
 /** Kinds with a page of their own, which "Files to sort" leaves out: the unused lists above,
- *  and tilesheets, all of which are on the Tilesheets page. */
-export const HOMED_KINDS = new Set([...UNUSED_KINDS.map((k) => k.kind), 'Tilesheet']);
+ *  tilesheets, all of which are on the Tilesheets page, and songs, which are on the Song page. */
+export const HOMED_KINDS = new Set([...UNUSED_KINDS.map((k) => k.kind), 'Tilesheet', 'Song']);
 
 /** Files of one kind that nothing uses. */
 export async function unusedOfKind(k: UnusedKind): Promise<FileInfo[]> {

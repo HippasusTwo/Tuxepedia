@@ -5,6 +5,8 @@ illustrates:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/items/tuxeball_metal.png
 credits:
 - Jaskrendix
 - Tamashihoshi

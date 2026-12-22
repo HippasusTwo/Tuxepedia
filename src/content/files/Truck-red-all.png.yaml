@@ -4,6 +4,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/Truck-red-all.png
 credits:
 - Isaiah658
 license: CC-BY-SA-3.0

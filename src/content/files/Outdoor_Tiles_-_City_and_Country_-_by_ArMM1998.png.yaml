@@ -4,9 +4,12 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/core_city_and_country.png
 credits:
 - ArMM1998
 license: CC0-1.0
+license_stated: true
 description: '[CC0 on OGA](http://opengameart.org/content/zelda-like-tilesets-and-sprites)'
 mime: image/png
 bytes: 100846

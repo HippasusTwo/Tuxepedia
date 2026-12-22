@@ -1,0 +1,17 @@
+file: /files/Jester Theme.mp3
+kinds:
+- Song
+status: main
+music_slugs:
+- music_jester_theme
+game_files:
+- music/Jester Theme.mp3
+credits:
+- Hydrogene
+license: CC0-1.0
+license_stated: true
+description: '[Jester Theme](https://hydrogene.itch.io/high-quality-8-bit-musics), CC0.'
+mime: audio/mpeg
+bytes: 2604986
+width: 0
+height: 0

@@ -5,6 +5,10 @@ illustrates:
 kinds:
 - Other Sprite
 status: main
+game_files:
+- gfx/ui/icons/party/party_icon01.png
+- gfx/ui/icons/party/party_icon02.png
+- gfx/ui/icons/party/party_icon03.png
 credits:
 - Tamashihoshi
 license: CC-BY-SA-3.0

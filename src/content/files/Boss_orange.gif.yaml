@@ -4,6 +4,8 @@ kinds:
 sizes:
 - 16px
 status: alternative
+game_files:
+- sprites/boss_orange.png
 credits:
 - Jaskrendix
 - Josepharaoh99

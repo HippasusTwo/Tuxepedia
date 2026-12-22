@@ -6,6 +6,8 @@ illustrates:
 kinds:
 - Technique Animation
 status: main
+game_files:
+- animations/technique/bite.png
 credits:
 - Josepharaoh99
 license: CC-BY-SA-3.0

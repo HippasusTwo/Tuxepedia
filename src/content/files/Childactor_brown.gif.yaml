@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/childactor_brown.png
 credits:
 - Jaskrendix
 - Pboop

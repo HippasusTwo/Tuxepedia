@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/battle_interior.png
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

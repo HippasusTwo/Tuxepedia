@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/vigueur-sheet.png#back
 credits:
 - Catch Challenger
 - Sanglorian

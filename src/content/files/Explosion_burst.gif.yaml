@@ -1,9 +1,12 @@
 file: /files/Explosion burst.gif
 kinds:
 - Technique Animation
+game_files:
+- animations/technique/explosion_burst.png
 credits:
 - Ansimuz
 license: CC0-1.0
+license_stated: true
 description: '[CC0 on OGA](https://opengameart.org/content/animated-explosions)'
 mime: image/gif
 bytes: 1869

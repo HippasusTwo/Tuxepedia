@@ -12,9 +12,12 @@ kinds:
 status: main
 sound_effect_slugs:
 - sound_cat_meow3
+game_files:
+- sounds/monster/cat-meow3.wav
 credits:
 - Steffcaffrey
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://www.freesound.org/people/steffcaffrey/sounds/262314/)'
 mime: audio/wav
 bytes: 168286

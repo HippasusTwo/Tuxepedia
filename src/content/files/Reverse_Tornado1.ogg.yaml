@@ -4,6 +4,8 @@ kinds:
 reverse_of: /files/Tornado1.ogg
 sound_effect_slugs:
 - sfx_tornado_faint
+game_files:
+- sounds/monster/reverse_tornado1.ogg
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

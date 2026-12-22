@@ -7,6 +7,9 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/scarlant-sheet.png#menu01
+- gfx/sprites/battle/scarlant-sheet.png#menu02
 credits:
 - HippasusTwo
 - WDFA-Final

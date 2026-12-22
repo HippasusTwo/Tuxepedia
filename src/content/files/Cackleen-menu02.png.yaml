@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/cackleen-sheet.png#menu02
 credits:
 - Jaskrendix
 - Piacarrot

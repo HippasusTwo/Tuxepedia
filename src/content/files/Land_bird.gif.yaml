@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 16px
 status: alternative
+game_files:
+- sprites/landbird.png
 credits:
 - Superpowers Asset Packs
 license: CC-BY-SA-3.0

@@ -7,7 +7,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/sparks_green_alt.png
+based_on:
+- /files/Sparks gold alt.gif
 license: CC-BY-3.0
+license_stated: true
 description: adapted by JaskRendix (Sparks Gold Alt) \[<http://opengameart.org/> content/sparks-fire-ice-blood CC BY 3.0, on OpenGameArt\]
 mime: image/gif
 bytes: 717

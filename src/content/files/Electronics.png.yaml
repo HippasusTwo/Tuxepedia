@@ -1,6 +1,8 @@
 file: /files/Electronics.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/electronics.png
 credits:
 - Mike Bramson
 license: CC-BY-SA-3.0

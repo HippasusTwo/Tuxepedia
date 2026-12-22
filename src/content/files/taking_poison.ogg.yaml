@@ -1,0 +1,17 @@
+file: /files/taking_poison.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_dojo_theme
+game_files:
+- music/taking_poison.ogg
+credits:
+- Trevor Lentz
+license: CC-BY-SA-3.0
+license_stated: true
+description: '[Taking Poison](https://opengameart.org/content/taking-poison), CC BY-SA 3.0.'
+mime: application/ogg
+bytes: 10193301
+width: 0
+height: 0

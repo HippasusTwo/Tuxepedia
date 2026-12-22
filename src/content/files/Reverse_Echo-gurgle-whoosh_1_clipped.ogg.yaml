@@ -4,9 +4,12 @@ kinds:
 reverse_of: /files/Echo-gurgle-whoosh 1 clipped.wav
 sound_effect_slugs:
 - sound_echo_gurgle_whoosh_1_faint
+game_files:
+- sounds/monster/reverse_Echo-gurgle-whoosh_1.ogg
 credits:
 - Arthur
 license: CC-BY-SA-3.0
+license_stated: true
 description: '[Echo-gurgle-whoosh 1 clipped.wav](/files/Echo-gurgle-whoosh%201%20clipped.wav) played backwards: the fainting sound of monsters whose call is Echo-gurgle-whoosh 1 clipped.wav, as in the game.'
 mime: application/ogg
 bytes: 20612

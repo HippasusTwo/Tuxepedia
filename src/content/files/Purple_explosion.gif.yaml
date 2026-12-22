@@ -9,7 +9,10 @@ kinds:
 sizes:
 - 96px
 status: main
+game_files:
+- animations/technique/purple_explosion.png
 license: CC-BY-3.0
+license_stated: true
 description: '## Summary
 
 

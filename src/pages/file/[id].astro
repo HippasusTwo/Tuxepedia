@@ -35,6 +35,10 @@ const d = f.data;
 const reverseOf = d.reverse_of ? { page: await filePageFor(d.reverse_of), name: d.reverse_of.split('/').pop() } : undefined;
 const reversedBy = (await getCollection('files')).find((x) => x.data.reverse_of && x.data.reverse_of === d.file);
 const reversedByPage = reversedBy ? { page: await filePageFor(reversedBy.data.file), name: reversedBy.data.file.split('/').pop() } : undefined;
+// Files this one was adapted from, and files adapted from it.
+const linked = async (paths: string[]) => Promise.all(paths.map(async (p) => ({ page: await filePageFor(p), name: decodeURIComponent(p.split('/').pop() ?? '') })));
+const basedOn = await linked(d.based_on);
+const basis = await linked((await getCollection('files')).filter((x) => x.data.based_on.includes(d.file)).map((x) => x.data.file));
 const name = decodeURIComponent(d.file.split('/').pop() ?? '');
 const src = url(d.file);
 const pages = await pageIndex();
@@ -88,8 +92,7 @@ const anim = isImg && d.animation?.columns && d.width && d.height ? (() => {
 
   <h2>Licensing</h2>
   <p>{lic && (lic[1] ? <a href={lic[1]}>{lic[0]}</a> : lic[0])}
-    {d.license === 'CC-BY-SA-3.0' && !/sa[^a-z]*3\.0|share ?alike/i.test(d.description ?? '') &&
-      <span class="muted small"> (the wiki's default; the description doesn't name a licence)</span>}</p>
+    {lic && !d.license_stated && <span class="muted small"> (assumed: not stated by the source)</span>}</p>
   {d.credits.length > 0 && (
     <p>Credits: {d.credits.map((c, i) => { const id = slugify(c); return <>{i > 0 && ', '}<a href={people.has(id) ? contributorUrl(id) : cat(c)}>{c}</a></>; })}</p>
   )}
@@ -111,6 +114,10 @@ const anim = isImg && d.animation?.columns && d.width && d.height ? (() => {
     <tr><th>Size</th><td>{d.sizes.map((s, i) => <>{i > 0 && ', '}<a href={cat(s)}>{s}</a></>)}</td></tr>
     <tr><th>Status</th><td>{d.status === 'main' ? <a href={cat('Main')}>Main</a> : d.status === 'alternative' ? <a href={cat('Alternative')}>Alternative</a> : ''}</td></tr>
     {d.sound_effect_slugs.length > 0 && <tr><th>Sound effect slugs</th><td>{d.sound_effect_slugs.map((s, i) => <>{i > 0 && ', '}<code>{s}</code></>)}</td></tr>}
+    {d.music_slugs.length > 0 && <tr><th>Music slugs</th><td>{d.music_slugs.map((s, i) => <>{i > 0 && ', '}<code>{s}</code></>)}</td></tr>}
+    {d.game_files.length > 0 && <tr><th>Files in the game</th><td>{d.game_files.map((g, i) => <>{i > 0 && <br />}<code>{g}</code></>)}</td></tr>}
+    {basedOn.length > 0 && <tr><th>Based on</th><td>{basedOn.map((b, i) => <>{i > 0 && ', '}<a href={b.page}>{b.name}</a></>)}</td></tr>}
+    {basis.length > 0 && <tr><th>Basis for</th><td>{basis.map((b, i) => <>{i > 0 && ', '}<a href={b.page}>{b.name}</a></>)}</td></tr>}
     {reverseOf && <tr><th>Reverse of</th><td><a href={reverseOf.page}>{reverseOf.name}</a></td></tr>}
     {reversedByPage && <tr><th>Reverse</th><td><a href={reversedByPage.page}>{reversedByPage.name}</a></td></tr>}
     <tr><th>Variant</th><td>{d.variant ? <a href={cat('Variant')}>Yes</a> : ''}</td></tr>

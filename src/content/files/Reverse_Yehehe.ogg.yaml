@@ -3,6 +3,7 @@ kinds:
 - Call
 reverse_of: /files/Yehehe.ogg
 license: Public-Domain
+license_stated: true
 description: '[Yehehe.ogg](/files/Yehehe.ogg) played backwards: the fainting sound of monsters whose call is Yehehe.ogg. Made for Tuxepedia in the same format as the game''s reverses; the game has no reverse of this sound yet.'
 mime: application/ogg
 bytes: 18948

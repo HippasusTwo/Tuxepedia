@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/crystal_absorb.png
 license: CC-BY-SA-3.0
 description: by JaskRendix
 mime: image/gif

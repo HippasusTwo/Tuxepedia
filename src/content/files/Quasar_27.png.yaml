@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 56px
 status: main
+game_files:
+- gfx/sprites/battle/yamada-sheet.png#front
 credits:
 - Piacarrot
 license: CC-BY-SA-3.0

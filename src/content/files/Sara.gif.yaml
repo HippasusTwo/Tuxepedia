@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/heroine.png
 credits:
 - CharlesGabriel
 - Redshrike
@@ -14,6 +16,7 @@ credits:
 - Mandi Paugh
 - William.Thompsonj
 license: CC-BY-3.0
+license_stated: true
 description: 'Freshly sprited by Sanglorian from the ["Sara" design.](https://wiki.tuxemon.org/index.php?title=File:Sara_16x18_source.gif)
 
 

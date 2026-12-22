@@ -4,9 +4,12 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/spikes_fire.png
 credits:
 - Stealthix
 license: CC0-1.0
+license_stated: true
 description: '[CC0](https://opengameart.org/content/animated-traps)'
 mime: image/gif
 bytes: 2445

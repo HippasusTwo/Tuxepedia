@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 12px
 status: main
+game_files:
+- gfx/ui/icons/element/cosmic_type_small.png
 credits:
 - Winternaut
 license: CC0-1.0
+license_stated: true
 description: '## Summary
 
 

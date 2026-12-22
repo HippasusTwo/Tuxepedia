@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 256px
 status: main
+game_files:
+- gfx/ui/combat/cavern_background.png
 credits:
 - Leo
 license: CC-BY-SA-4.0
+license_stated: true
 description: 'From the game: `mods/tuxemon/gfx/ui/combat/cavern_background.png`.
 
 

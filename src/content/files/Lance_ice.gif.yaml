@@ -10,6 +10,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/lance_ice.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs

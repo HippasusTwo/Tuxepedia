@@ -1,4 +1,6 @@
 file: /files/My tuxemon sheet.png
+game_files:
+- gfx/tilesets/My_tuxemon_sheet.png
 license: CC-BY-SA-3.0
 description: Compiled elsewhere.
 mime: image/png

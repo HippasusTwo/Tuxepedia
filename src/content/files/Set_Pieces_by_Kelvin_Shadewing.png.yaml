@@ -1,6 +1,10 @@
 file: /files/Set Pieces by Kelvin Shadewing.png
 kinds:
 - Tilesheet
+game_files:
+- animations/tileset/sign01.png
+- gfx/tilesets/Set_Pieces_by_Kelvin_Shadewing.png
+- gfx/tilesets/setPiecesTSR.png
 credits:
 - Kelvin Shadewing
 license: CC-BY-SA-3.0

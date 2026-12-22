@@ -3,9 +3,13 @@ kinds:
 - Technique Animation
 sizes:
 - 64px
+game_files:
+- animations/technique/12_hits_for_separation6.png
+- animations/technique/12_hits_for_separation7.png
 credits:
 - Viktor Hahn
 license: CC-BY-4.0
+license_stated: true
 description: '[CC BY on OGA](https://opengameart.org/content/more-pixelated-attackhit-animations)
 
 

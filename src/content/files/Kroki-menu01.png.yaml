@@ -7,10 +7,13 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/kroki-sheet.png#menu01
 credits:
 - Georg Eckert
 - Jaskrendix
 license: CC-BY-4.0
+license_stated: true
 description: '[Licence and source](https://github.com/limbusdev/guardian_monsters_artwork)
 
 

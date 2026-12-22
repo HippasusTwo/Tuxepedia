@@ -3,6 +3,8 @@ kinds:
 - Technique Animation
 sizes:
 - 160px
+game_files:
+- animations/technique/breath_fire.png
 credits:
 - Ansimuz
 license: CC-BY-SA-3.0

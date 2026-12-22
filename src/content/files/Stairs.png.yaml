@@ -1,6 +1,8 @@
 file: /files/Stairs.png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/stairs.png
 credits:
 - Mike Bramson
 license: CC-BY-SA-3.0

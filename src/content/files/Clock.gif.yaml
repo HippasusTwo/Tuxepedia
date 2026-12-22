@@ -8,7 +8,10 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/clock.png
 license: CC0-1.0
+license_stated: true
 description: \[Alarm Clock\](https://commons.wikimedia.org/wiki/File:Alarm_clock.png) adapted by JaskRendix licensed under \[CC0 1.0\](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
 mime: image/gif
 bytes: 2036

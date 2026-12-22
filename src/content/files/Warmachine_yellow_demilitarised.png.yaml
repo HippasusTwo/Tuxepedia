@@ -4,10 +4,13 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- gfx/tilesets/Warmachine_yellow_demilitarised.png
 credits:
 - Sanglorian
 - Drummyfish
 license: CC0-1.0
+license_stated: true
 description: '[From OGA, CC0](https://opengameart.org/content/warmachine-sprite)
 
 

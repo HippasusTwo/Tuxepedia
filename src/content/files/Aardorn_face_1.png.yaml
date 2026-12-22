@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/sprites/battle/aardorn-sheet.png#menu01
 credits:
 - Sanglorian
 - Magic-Purple-Hermit

@@ -7,9 +7,12 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/ui/icons/element/aether_type.png
 credits:
 - OwlishMedia
 license: CC0-1.0
+license_stated: true
 description: '[CC0 on OGA](https://opengameart.org/content/rpg-ui-icons)'
 mime: image/png
 bytes: 11474

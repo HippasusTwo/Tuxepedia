@@ -4,6 +4,8 @@ kinds:
 status: main
 sound_effect_slugs:
 - sfx_faint
+game_files:
+- sounds/technique/faint.ogg
 license: CC-BY-SA-3.0
 mime: application/ogg
 bytes: 43069

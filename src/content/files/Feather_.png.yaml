@@ -9,6 +9,9 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/feather.png
+- gfx/ui/icons/element/sky_type.png
 credits:
 - Sanglorian
 - Superpowers Asset Packs

@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/tuxeball_neuter.png
 credits:
 - Jaskrendix
 - Tamashihoshi

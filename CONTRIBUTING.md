@@ -60,6 +60,10 @@ Clone, edit, `npm run dev` to preview, and open a pull request.
   can have both), **Island 1** (the back island: the left half of the game's island sheet) or **Island 2**
   (the front island: the right half). The islands themselves are **island sheets** (`src/content/island_sheets/`),
   as in the game's `gfx/ui/island_sheet`.
+- A file's **Files in the game** lists the game files made from it. To check them, run
+  `npm run check:game-files -- path/to/tuxemon`. It lists game files with no page, links to files that
+  are gone, and files that have changed on either side since the last check. Once you've looked at the
+  changes, add `--accept` to record them in `tools/game_files.json`. It never edits a page.
 - To bring in the game's environments, backgrounds and island sheets, clone the game and run
   `npm run import:environments -- path/to/tuxemon` (add `--dry-run` to see what would change first).
   It updates the environments' game fields and adds the game's pictures with their credits from its

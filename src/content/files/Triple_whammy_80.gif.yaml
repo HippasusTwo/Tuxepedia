@@ -9,6 +9,8 @@ kinds:
 sizes:
 - 80px
 status: main
+game_files:
+- animations/technique/triple_whammy_80.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

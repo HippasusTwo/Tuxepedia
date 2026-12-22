@@ -9,6 +9,8 @@ kinds:
 - Tilesheet
 - Other Sprite
 status: alternative
+based_on:
+- /files/Buildings and Features - Kelvin Shadewing.png
 credits:
 - Isaiah658
 - Kelvin Shadewing

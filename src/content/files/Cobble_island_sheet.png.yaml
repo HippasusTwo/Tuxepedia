@@ -6,6 +6,8 @@ kinds:
 - Island Sheet
 sizes: []
 status: main
+game_files:
+- gfx/ui/island_sheet/cobble_island_sheet.png
 credits:
 - Pixel32
 license: CC-BY-SA-3.0

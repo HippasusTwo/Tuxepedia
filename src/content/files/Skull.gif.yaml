@@ -10,6 +10,8 @@ kinds:
 sizes:
 - 112px
 status: main
+game_files:
+- animations/technique/skull.png
 credits:
 - Ansimuz
 license: CC-BY-SA-3.0

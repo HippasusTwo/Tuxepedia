@@ -3,9 +3,14 @@ kinds:
 - Tilesheet
 sizes:
 - 16px
+game_files:
+- gfx/tilesets/Vegetation_and_Outdoor_Fittings_by_George.png
+- sprites_obj/boulder.png
+- sprites_obj/log.png
 credits:
 - George
 license: CC-BY-3.0
+license_stated: true
 description: '[CC BY 3.0 at OpenGameArt](http://opengameart.org/content/16x16-game-assets)'
 mime: image/png
 bytes: 6357

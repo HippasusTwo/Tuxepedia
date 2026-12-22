@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/surfboard.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

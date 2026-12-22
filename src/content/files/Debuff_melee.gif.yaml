@@ -4,10 +4,13 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/debuff_melee.png
 credits:
 - Henrique Lazarini
 - Sanglorian
 license: CC0-1.0
+license_stated: true
 description: Adapted by Sanglorian from a sprite by Henrique Lazarini from the CC0 "496 pixel art icons for medieval/fantasy RPG" set.
 mime: image/gif
 bytes: 3373

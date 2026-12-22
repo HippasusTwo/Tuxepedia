@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/soldier.png
 credits:
 - Catch Challenger
 - Sanglorian

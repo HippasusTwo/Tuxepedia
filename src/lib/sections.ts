@@ -112,7 +112,7 @@ export const SECTIONS: Section[] = [
     subsections: [
       { key: 'start', title: 'Getting started', links: [{ title: 'Needs fixing', href: '/needs-fixing/' }, { title: 'Files to sort', href: '/files/?unsorted' }] },
       { key: 'creating', title: 'Creating content' },
-      { key: 'art', title: 'Art', links: [{ title: 'All files', href: '/files/' }] },
+      { key: 'art', title: 'Art', links: [{ title: 'All files', href: '/files/' }, { title: 'Songs', href: '/category/song/' }] },
       { key: 'code', title: 'Code, maps and events' },
     ],
   },

@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 16px
 status: main
+game_files:
+- sprites/firefighter.png
 credits:
 - Sanglorian
 license: CC-BY-SA-3.0

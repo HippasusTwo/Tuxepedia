@@ -7,6 +7,7 @@ sound_effect_slugs:
 credits:
 - Josepharaoh99
 license: CC0-1.0
+license_stated: true
 description: '[Crow-caw.mp3](/files/Crow-caw.mp3) played backwards: the fainting sound of monsters whose call is Crow-caw.mp3. Made for Tuxepedia in the same format as the game''s reverses. The game has the slug but still plays a stand-in.'
 mime: application/ogg
 bytes: 12224

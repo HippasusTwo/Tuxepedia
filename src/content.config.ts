@@ -474,11 +474,16 @@ const files = defineCollection({
     illustrates: z.union([z.record(z.string(), list), list]).nullish()
       .transform((v) => (Array.isArray(v) ? v : Object.values(v ?? {}).flat())),
     role: z.string().nullish(),        // (older exports: a single slot)
-    kinds: list,                       // Front Sprite, Art, Call, …; several if it's e.g. Art and a Front Sprite
+    kinds: list,                       // Front Sprite, Art, Call, Song, …; several if it's e.g. Art and a Front Sprite
     sizes: list,                       // 64px, 24px, …
     status: z.enum(['main', 'alternative']).nullish(),
     reverse_of: z.string().nullish(),  // audio: the file this one is played backwards from ("/files/X.ogg"); used as a fainting sound
     sound_effect_slugs: list,          // audio: the game's slugs for this sound (mods/tuxemon/db/sounds), most specific first
+    music_slugs: list,                 // songs: the game's slugs for this song (mods/tuxemon/db/music)
+    // The game's files made from this one, as paths under mods/tuxemon. "#front" (back, menu01, menu02)
+    // names the part of a sheet. tools/check_game_files.py checks them.
+    game_files: list,
+    based_on: list,                    // files this one was adapted from ("/files/X.gif"), whose authors need credit too
     // A sprite sheet: its grid of frames, each row played as an animation on the file's page.
     // sequence: the frames of a row in the order played, counted from 0 (default: left to right).
     animation: z.object({
@@ -492,6 +497,7 @@ const files = defineCollection({
     ai_assisted: z.boolean().nullish(), // made wholly or partly with an AI tool (Category:AI assisted or generated)
     credits: list,                     // contributor names
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
+    license_stated: z.boolean().nullish(), // the source or the description states this licence and version; unset: assumed
     description: z.string().nullish(),
     other_categories: list,            // wiki categories with no field of their own (e.g. projects)
     mime: z.string().nullish(),

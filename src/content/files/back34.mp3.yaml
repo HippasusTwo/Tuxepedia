@@ -1,0 +1,17 @@
+file: /files/back34.mp3
+kinds:
+- Song
+status: main
+music_slugs:
+- music_city_park
+game_files:
+- music/back34.mp3
+credits:
+- Tom Peter
+license: CC-BY-SA-3.0
+license_stated: true
+description: '[back34](https://opengameart.org/content/8bit-style-music), CC BY-SA 3.0.'
+mime: audio/mpeg
+bytes: 1467479
+width: 0
+height: 0

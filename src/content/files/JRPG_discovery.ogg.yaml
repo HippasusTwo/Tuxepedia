@@ -1,0 +1,17 @@
+file: /files/JRPG_discovery.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_discovery
+game_files:
+- music/JRPGCollection2/ogg/JRPG_discovery.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: From [JRPG Collection 2](https://opengameart.org/content/jrpg-collection-2), CC BY 3.0.
+mime: application/ogg
+bytes: 33645
+width: 0
+height: 0

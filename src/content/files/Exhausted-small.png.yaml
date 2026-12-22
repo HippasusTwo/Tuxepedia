@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 9px
 status: main
+game_files:
+- gfx/ui/icons/status/icon_exhausted.png
 credits:
 - Sanglorian
 - KnoblePersona

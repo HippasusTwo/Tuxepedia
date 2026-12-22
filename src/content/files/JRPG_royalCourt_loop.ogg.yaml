@@ -1,0 +1,17 @@
+file: /files/JRPG_royalCourt_loop.ogg
+kinds:
+- Song
+status: main
+music_slugs:
+- music_cathedral_theme
+game_files:
+- music/JRPG_royalCourt_loop.ogg
+credits:
+- Yubatake
+license: CC-BY-3.0
+license_stated: true
+description: From [JRPG Collection](https://opengameart.org/content/jrpg-collection) or [JRPG Collection 2](https://opengameart.org/content/jrpg-collection-2), CC BY 3.0.
+mime: application/ogg
+bytes: 735572
+width: 0
+height: 0

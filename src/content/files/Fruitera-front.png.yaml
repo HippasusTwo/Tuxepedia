@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/battle/fruitera-sheet.png#front
 credits:
 - Rawng
 license: CC-BY-SA-3.0

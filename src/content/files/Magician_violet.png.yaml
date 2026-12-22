@@ -7,6 +7,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/magician_violet.png
 credits:
 - Catch Challenger
 - Jaskrendix

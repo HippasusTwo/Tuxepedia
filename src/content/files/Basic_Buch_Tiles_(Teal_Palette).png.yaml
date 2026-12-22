@@ -1,6 +1,8 @@
 file: /files/Basic Buch Tiles (Teal Palette).png
 kinds:
 - Tilesheet
+game_files:
+- gfx/tilesets/mountain.png
 credits:
 - Josepharaoh99
 - Buch

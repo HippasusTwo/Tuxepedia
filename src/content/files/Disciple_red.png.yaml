@@ -7,11 +7,14 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/sprites/player/disciple_red.png
 credits:
 - Balmer
 - Jaskrendix
 - Redshrike
 license: CC-BY-3.0
+license_stated: true
 description: Recolored by Jaskrendix. [CC BY 3.0 on OGA](https://opengameart.org/content/bosses-and-monsters-spritesheets-ars-notoria)
 mime: image/png
 bytes: 1281

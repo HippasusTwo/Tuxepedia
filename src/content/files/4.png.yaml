@@ -18,6 +18,8 @@ sizes:
   - 12px
 status: main
 variant: false
+game_files:
+- gfx/ui/icons/element/earth_type_small.png
 credits:
   - Superpowers Asset Packs
 license: CC-BY-SA-3.0
