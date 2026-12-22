@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: A shard of corrupted digital memory from a lost archive.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

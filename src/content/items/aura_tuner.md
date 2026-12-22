@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Measures psychic and emotional energy near mysterious objects.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Appears blank, but faint circuitry pulses with hidden energy.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

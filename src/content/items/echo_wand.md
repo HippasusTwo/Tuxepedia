@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Traces vibration patterns in cave systems and ancient zones.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:

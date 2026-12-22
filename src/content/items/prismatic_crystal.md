@@ -4,6 +4,9 @@ item_category:
 - Crafting Item
 description: Refracts light oddly; may store biological data.
 consumable: true
+sort: utility
+behaviors:
+  consumable: true
 sources:
 - Jaskrendix
 contributors:

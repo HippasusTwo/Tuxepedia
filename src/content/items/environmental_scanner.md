@@ -4,6 +4,7 @@ item_category:
 - Tool Item
 description: Analyzes pollution and ecosystem health for lore effects.
 key_item: true
+sort: utility
 sources:
 - Jaskrendix
 contributors:
