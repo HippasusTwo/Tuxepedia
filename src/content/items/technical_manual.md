@@ -171,6 +171,61 @@ variants:
     - tags
     - plant:light
     operator: is
+- technique: blood_bond
+  sprite: Water
+  place: leather_town
+  obtain: Given by the old man in the museum if your favourite monster is Rockitten (he gives only one TM)
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - love
+    operator: is
+- technique: mudslide
+  sprite: Earth
+  place: leather_town
+  obtain: Given by the old man in the museum if your favourite monster is Agnite (he gives only one TM)
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - ground
+    operator: is
+- technique: egg_smash
+  sprite: Generic
+  place: leather_town
+  obtain: Given by the old man in the museum if your favourite monster is Tweesher (he gives only one TM)
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - food:bird:amphibian
+    operator: is
+- technique: sleep_bomb
+  sprite: Generic
+  place: leather_town
+  obtain: Given by the old man in the museum if your favourite monster is Nut (he gives only one TM)
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - bomber
+    operator: is
+- technique: healing_herb
+  sprite: Wood
+  place: leather_town
+  obtain: Given by the old man in the museum if your favourite monster is Lambert (he gives only one TM)
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - plant
+    operator: is
 effects:
 - type: learn_tm
   parameters:
