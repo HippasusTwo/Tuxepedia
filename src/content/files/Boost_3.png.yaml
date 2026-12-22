@@ -1,6 +1,6 @@
 file: /files/Boost 3.png
 illustrates:
-  items:
+  item_variants:
   - boost_melee
 kinds:
 - Main Sprite

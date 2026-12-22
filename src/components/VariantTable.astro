@@ -5,6 +5,7 @@ import type { NamedVariant } from '../lib/variants';
 import { pageIndex, techniqueUrl, typeUrl } from '../lib/wiki';
 import { effectLinks } from '../lib/effects';
 import { readCondition } from '../lib/readable';
+const STATS: Record<string, string> = { hp: 'HP', armour: 'Armour', dodge: 'Dodge', melee: 'Melee', ranged: 'Ranged', speed: 'Speed' };
 interface Props { variants: NamedVariant[] }
 const { variants } = Astro.props;
 const pages = await pageIndex();
@@ -14,7 +15,7 @@ const has = (k: keyof NamedVariant) => variants.some((v) => v[k] != null && v[k]
 const val = (v: NamedVariant, k: 'sprite' | 'obtain' | 'cost') => (v[k] == null || v[k] === '' ? undefined : String(v[k]));
 const varies = (k: 'sprite' | 'obtain' | 'cost') => new Set(variants.map((v) => val(v, k))).size > 1;
 const shared = (k: 'sprite' | 'obtain' | 'cost') => (!varies(k) && variants.length > 1 ? val(variants[0], k) : undefined);
-const cols = { technique: has('technique'), element: has('element'), sprite: has('image') || varies('sprite'), obtain: varies('obtain'),
+const cols = { technique: has('technique'), element: has('element'), stat: has('stat'), description: has('description'), sprite: has('image') || varies('sprite'), obtain: varies('obtain'),
   cost: varies('cost'), conditions: variants.some((v) => v.conditions.length > 0) };
 const common = ([['Sprite', shared('sprite')], ['How to obtain', shared('obtain')], ['Price', shared('cost')]] as const)
   .filter(([, v]) => v != null);
@@ -40,7 +41,9 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
     <th>Item</th>
     {cols.technique && <th>Teaches</th>}
     {cols.element && !cols.technique && <th>Element</th>}
+    {cols.stat && <th>Stat</th>}
     {cols.sprite && <th>Sprite</th>}
+    {cols.description && <th>Description</th>}
     {cols.obtain && <th>How to obtain</th>}
     {cols.cost && <th>Price</th>}
     {cols.conditions && <th>Also usable only if</th>}
@@ -53,7 +56,9 @@ const span = 1 + Object.values(cols).filter(Boolean).length - (cols.technique ||
           <td>{v.label}</td>
           {cols.technique && <td>{v.technique && <a href={techniqueUrl(v.technique)}>{v.subject}</a>}</td>}
           {cols.element && !cols.technique && <td>{v.element && <a href={typeUrl(v.element)}>{v.subject}</a>}</td>}
+          {cols.stat && <td>{v.stat && (STATS[v.stat] ?? v.stat)}</td>}
           {cols.sprite && <td class="sprite">{v.image && <a href={v.image.page}><img class="px" src={v.image.src} alt="" loading="lazy" /></a>}{v.sprite && varies('sprite') && <span>{v.sprite}</span>}</td>}
+          {cols.description && <td><em>{v.description}</em></td>}
           {cols.obtain && <td>{v.obtain}</td>}
           {cols.cost && <td>{v.cost}</td>}
           {cols.conditions && <td set:html={v.conditions.map((c) => readCondition(c, links)).join('<br />')} />}

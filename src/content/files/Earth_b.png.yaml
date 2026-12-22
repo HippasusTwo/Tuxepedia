@@ -1,6 +1,8 @@
 file: /files/Earth b.png
 illustrates:
   items:
+  - element_booster
+  item_variants:
   - earth_booster
 kinds:
 - Main Sprite

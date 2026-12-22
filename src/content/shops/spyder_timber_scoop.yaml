@@ -41,48 +41,57 @@ items:
   slug: boost_armour
   price: 550
   wiki_name: Boost Armor
-  wiki_page: boost_armor
+  wiki_page: boost
 - cost: 275
   slug: boost_dodge
   price: 550
   wiki_name: Boost Dodge
+  wiki_page: boost
 - cost: 275
   slug: boost_melee
   price: 550
   wiki_name: Boost Melee
+  wiki_page: boost
 - cost: 275
   slug: boost_ranged
   price: 550
   wiki_name: Boost Ranged
+  wiki_page: boost
 - cost: 275
   slug: boost_speed
   price: 550
   wiki_name: Boost Speed
+  wiki_page: boost
 - cost: 5000
   slug: raise_hp
   price: 10000
   wiki_name: Raise HP
+  wiki_page: raise
 - cost: 5000
   slug: raise_armour
   price: 10000
   wiki_name: Raise Armor
-  wiki_page: raise_armor
+  wiki_page: raise
 - cost: 5000
   slug: raise_dodge
   price: 10000
   wiki_name: Raise Dodge
+  wiki_page: raise
 - cost: 5000
   slug: raise_melee
   price: 10000
   wiki_name: Raise Melee
+  wiki_page: raise
 - cost: 5000
   slug: raise_ranged
   price: 10000
   wiki_name: Raise Ranged
+  wiki_page: raise
 - cost: 5000
   slug: raise_speed
   price: 10000
   wiki_name: Raise Speed
+  wiki_page: raise
 monsters: []
 resale_multiplier: 0.5
 maps:

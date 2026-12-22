@@ -1,0 +1,3 @@
+from: 'Badge: Scoop'
+to: Badge
+to_slug: badge_scoop

@@ -1,6 +1,6 @@
 file: /files/Amethyst.png
 illustrates:
-  items:
+  item_variants:
   - raise_dodge
 kinds:
 - Art

@@ -1,6 +1,6 @@
 file: /files/Boost 5.png
 illustrates:
-  items:
+  item_variants:
   - boost_speed
 kinds:
 - Main Sprite

@@ -1,6 +1,6 @@
 file: /files/Greenwash.png
 illustrates:
-  items:
+  item_variants:
   - badge_greenwash
 kinds:
 - Art

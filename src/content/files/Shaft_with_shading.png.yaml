@@ -1,6 +1,6 @@
 file: /files/Shaft with shading.png
 illustrates:
-  items:
+  item_variants:
   - badge_shaft
 kinds:
 - Main Sprite

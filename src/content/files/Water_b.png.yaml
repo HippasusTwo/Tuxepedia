@@ -1,6 +1,6 @@
 file: /files/Water b.png
 illustrates:
-  items:
+  item_variants:
   - water_booster
 kinds:
 - Main Sprite

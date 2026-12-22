@@ -1,0 +1,21 @@
+---
+// Item pages that were merged into a family page (Raise HP is now a variant of Raise):
+// the old address sends the reader on to the item's row on its family page.
+import { getCollection } from 'astro:content';
+import { pageIndex, url } from '../../lib/wiki';
+import RedirectPage from '../../components/RedirectPage.astro';
+
+export async function getStaticPaths() {
+  const items = new Set((await getCollection('items')).map((i) => i.id));
+  const index = await pageIndex();
+  return (await getCollection('redirects'))
+    .filter((r) => !items.has(r.id))
+    .flatMap((r) => {
+      const to = index.get(r.data.to_slug);
+      // Only names that lead to an item or one of its variants.
+      return to && to.href.startsWith(url('/items/')) ? [{ params: { moved: r.id }, props: { from: r.data.from, to: to.title, href: to.href } }] : [];
+    });
+}
+const { from, to, href } = Astro.props;
+---
+<RedirectPage from={from} to={to} href={href} />

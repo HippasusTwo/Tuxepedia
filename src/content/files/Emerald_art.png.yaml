@@ -1,6 +1,6 @@
 file: /files/Emerald art.png
 illustrates:
-  items:
+  item_variants:
   - raise_ranged
 kinds:
 - Art

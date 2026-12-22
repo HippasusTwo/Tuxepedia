@@ -1,6 +1,8 @@
 file: /files/Boost 2.png
 illustrates:
   items:
+  - boost
+  item_variants:
   - boost_armor
 kinds:
 - Main Sprite

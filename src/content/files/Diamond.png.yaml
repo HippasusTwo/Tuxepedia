@@ -1,6 +1,6 @@
 file: /files/Diamond.png
 illustrates:
-  items:
+  item_variants:
   - raise_armor
 kinds:
 - Art

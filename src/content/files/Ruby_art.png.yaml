@@ -1,6 +1,6 @@
 file: /files/Ruby art.png
 illustrates:
-  items:
+  item_variants:
   - raise_melee
 kinds:
 - Art

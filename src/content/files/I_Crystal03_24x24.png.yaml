@@ -1,6 +1,6 @@
 file: /files/I Crystal03 24x24.png
 illustrates:
-  items:
+  item_variants:
   - raise_hp
 kinds:
 - Main Sprite

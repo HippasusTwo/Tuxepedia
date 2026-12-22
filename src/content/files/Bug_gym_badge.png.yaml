@@ -1,6 +1,8 @@
 file: /files/Bug gym badge.png
 illustrates:
   items:
+  - badge
+  item_variants:
   - badge_greenwash
 kinds:
 - Main Sprite

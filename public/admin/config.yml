@@ -515,6 +515,8 @@ collections:
           - { name: technique, label: Technique, widget: relation, collection: techniques, value_field: '{{slug}}', search_fields: [title], display_fields: [title], required: false }
           - { name: element, label: Element, widget: relation, collection: types, value_field: '{{slug}}', search_fields: [title], display_fields: [title], required: false }
           - { name: name, label: Name, widget: string, required: false, hint: Only if it isn't named the usual way }
+          - { name: stat, label: Stat, widget: select, options: [armour, dodge, hp, melee, ranged, speed], required: false, hint: 'The stat it is for: what "{name}" stands for in the effects' }
+          - { name: description, label: Description, widget: text, required: false, hint: Its in-game description, when it differs from the page's }
           - { name: sprite, label: Sprite, widget: string, required: false, hint: Which picture on the sprite sheet }
           - { name: place, label: Place, widget: relation, collection: pages, value_field: '{{slug}}', search_fields: [title], display_fields: [title], required: false }
           - { name: obtain, label: How to obtain, widget: string, required: false }

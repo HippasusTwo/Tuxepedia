@@ -1,6 +1,6 @@
 file: /files/Emerald - Clint Bellanger.png
 illustrates:
-  items:
+  item_variants:
   - raise_ranged
 kinds:
 - Main Sprite

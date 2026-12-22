@@ -1,6 +1,6 @@
 file: /files/Nimrod badge.png
 illustrates:
-  items:
+  item_variants:
   - badge_nimrod
 kinds:
 - Main Sprite

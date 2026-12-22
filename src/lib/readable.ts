@@ -14,13 +14,13 @@ export type TechNumbers = { power?: number | null; potency?: number | null; heal
 export const SHOWS_POWER = new Set(['damage', 'splash', 'money', 'multiattack']);
 export const SHOWS_POTENCY = new Set(['give', 'remove', 'statchange']);
 /** On a page for several game items, what "{name}" stands for. */
-export type Named = 'technique' | 'element' | undefined;
+export type Named = 'technique' | 'element' | 'stat' | undefined;
 
 const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const a = (l: Link, fallback: string) => (l ? `<a href="${l.href}">${esc(l.title)}</a>` : esc(fallback));
 const cap = (s: string) => s.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 const STATS: Record<string, string> = { hp: 'HP', current_hp: 'HP', armour: 'Armour', dodge: 'Dodge', melee: 'Melee', ranged: 'Ranged', speed: 'Speed' };
-const stat = (s: string) => STATS[s] ?? cap(s);
+const stat = (s: string) => (s === '{name}' ? "The item's stat" : STATS[s] ?? cap(s));
 const pct = (x: string | number) => `${Math.round(Number(x) * 100)}%`;
 const fraction = (d: string) => `1/${d}`;
 const list = (xs: string[], or = 'or') => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${or} ${xs.at(-1)}`);
@@ -86,7 +86,7 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
     case 'evolve': return 'Evolves the monster';
     case 'food_preference': return `Bond up if the monster's tastes match ${cap(p[0])} and ${cap(p[1])}, down if they're the opposite`;
     case 'gain_xp': return `+${Number(p[0]).toLocaleString('en')} XP`;
-    case 'give_tp': return `+${p[1]} ${stat(p[0])} training points`;
+    case 'give_tp': return p[0] === '{name}' ? `+${p[1]} training points in the item's stat` : `+${p[1]} ${stat(p[0])} training points`;
     case 'learn_tm': return `Teaches ${subject(p[0], 'technique')}`;
     case 'switch_type': return `Changes the monster's element to ${p[0] === 'random' ? 'a random one' : subject(p[0], 'element')}`;
     case 'repellent': return `No wild encounters for ${Number(p[0])} steps`;
@@ -192,7 +192,11 @@ function conditionWords(c: LogicRule, links: EffectLinks, named: Named): string 
       return yes(`The monster knows ${t}`, `The monster doesn't already know ${t}`);
     }
     case 'has_path': return yes('The monster evolves with this item', "The monster doesn't evolve with this item");
-    case 'has_tp_room': return yes(`The monster can still gain ${stat(p[0])} training points`, `The monster can't gain more ${stat(p[0])} training points`);
+    case 'has_tp_room': {
+      const s = p[0] === '{name}' ? " in the item's stat" : '';
+      const t = s ? '' : `${stat(p[0])} `;
+      return yes(`The monster can still gain ${t}training points${s}`, `The monster can't gain more ${t}training points${s}`);
+    }
     case 'current_hp': {
       const [op, v] = [p[0], Number(p[1])];
       const hp = v === 1 ? 'full' : v === 0 ? '0' : pct(v);

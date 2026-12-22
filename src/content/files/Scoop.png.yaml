@@ -1,6 +1,6 @@
 file: /files/Scoop.png
 illustrates:
-  items:
+  item_variants:
   - badge_scoop
 kinds:
 - Main Sprite

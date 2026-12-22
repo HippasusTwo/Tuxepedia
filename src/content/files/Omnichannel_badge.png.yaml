@@ -1,6 +1,6 @@
 file: /files/Omnichannel badge.png
 illustrates:
-  items:
+  item_variants:
   - badge_omnichannel
 kinds:
 - Main Sprite

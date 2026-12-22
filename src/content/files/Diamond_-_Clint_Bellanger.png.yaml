@@ -1,6 +1,8 @@
 file: /files/Diamond - Clint Bellanger.png
 illustrates:
   items:
+  - raise
+  item_variants:
   - raise_armor
 kinds:
 - Main Sprite

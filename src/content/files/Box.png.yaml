@@ -2,75 +2,78 @@ file: /files/Box.png
 illustrates:
   items:
   - alpha_seep
-  - archeologists_sensor
-  - aura_tuner
   - beastmoss
-  - bio_sample
   - bite_of_despair
-  - buzz_resonator
   - cheesecake
   - crackle_salt
+  - crafting_item
   - cream_puffs
   - crepes
   - croissants
   - dread_omelette
-  - dusty_datalog
-  - echo_core
-  - echo_wand
-  - encoded_chip
-  - encrypted_fragment
-  - environmental_scanner
   - field_greens
-  - field_transcriber
   - flamehorn_shank
-  - flickering_drive
   - glowfat
   - hash
   - honey_cake
   - inferno_custard
-  - latent_relic
   - mashed_potatoes
   - meal_dust
   - meatballs
   - mille_feuille
   - mistflour_eggs
   - moo_bloom
-  - mysterious_data_slate
-  - mystery_analyzer
   - pancakes
   - pastry
   - phyllo
   - pie
   - pita
-  - pollen_decoder
   - potato_casserole
   - potato_fries
   - pretzels
-  - prismatic_crystal
   - pudding
   - repellent
-  - researchers_stylus
+  - research_tool
   - root_beast_bark
   - rub_chicken
   - rub_pork_chops
   - rub_ribs
   - rub_steak
   - shell_tacos
-  - signal_node
   - sky_feather
   - souffle
   - spice_dust
-  - starlight_lens
   - starpepper
   - stonefruit_bulbs
   - suncrust_butter
   - sweetroot
-  - tachyon_collector
-  - unknown_object
   - whispersoup
   - wings
   - zestroot_wraps
   - zestsap
+  item_variants:
+  - archeologists_sensor
+  - aura_tuner
+  - bio_sample
+  - buzz_resonator
+  - dusty_datalog
+  - echo_core
+  - echo_wand
+  - encoded_chip
+  - encrypted_fragment
+  - environmental_scanner
+  - field_transcriber
+  - flickering_drive
+  - latent_relic
+  - mysterious_data_slate
+  - mystery_analyzer
+  - pollen_decoder
+  - prismatic_crystal
+  - researchers_stylus
+  - signal_node
+  - starlight_lens
+  - tachyon_collector
+  - unknown_object
 kinds:
 - Main Sprite
 sizes:

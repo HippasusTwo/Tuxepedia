@@ -1,6 +1,6 @@
 file: /files/Metal b.png
 illustrates:
-  items:
+  item_variants:
   - metal_booster
 kinds:
 - Main Sprite
