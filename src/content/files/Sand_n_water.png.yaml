@@ -5,10 +5,14 @@ game_files:
 - gfx/tilesets/Sand_n_water.png
 credits:
 - Luke83
+- Buch
 - Midi
 license: CC-BY-3.0
 license_stated: true
-description: 'By Luke83, based on [Kyrodian Legends Overworld Tileset](http://opengameart.org/content/kyrodian-legends-overworld-props) by Midi.
+description: 'By luke83, adapted from a tilesheet by [Buch](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83.
+
+
+  The game''s ATTRIBUTIONS.md: based on [Kyrodian Legends Overworld Tileset](http://opengameart.org/content/kyrodian-legends-overworld-props) by Midi.
 
 
   Compiled elsewhere.'

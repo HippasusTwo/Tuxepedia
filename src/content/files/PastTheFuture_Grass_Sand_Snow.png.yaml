@@ -5,10 +5,14 @@ game_files:
 - gfx/tilesets/PastTheFuture_Grass_Sand_Snow.png
 credits:
 - PastTheFuture
+- Buch
 - Midi
 license: CC-BY-4.0
 license_stated: true
-description: 'By PastTheFuture, based on [Kyrodian Legends Overworld Tileset](http://opengameart.org/content/kyrodian-legends-overworld-props) by Midi.
+description: 'By PastTheFuture, based on [Buch''s Tuxemon tileset](http://opengameart.org/content/tuxemon-tileset), commissioned by luke83. [Found here](https://forum.tuxemon.org/thread.php?pid=280)
+
+
+  The game''s ATTRIBUTIONS.md: based on [Kyrodian Legends Overworld Tileset](http://opengameart.org/content/kyrodian-legends-overworld-props) by Midi.
 
 
   Compiled elsewhere.'
