@@ -1,0 +1,16 @@
+file: /files/Game icon (32px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/icon_32.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/icon_32.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 357
+width: 32
+height: 32

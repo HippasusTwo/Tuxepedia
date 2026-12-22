@@ -1,0 +1,19 @@
+file: /files/LimeZu - Interiors 16x16.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/Interiors_16x16.png
+credits:
+- LimeZu
+license: CC-BY
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/Interiors_16x16.png`.
+
+
+  CC BY on Itch.io. By LimeZu.'
+mime: image/png
+bytes: 118361
+width: 256
+height: 2592

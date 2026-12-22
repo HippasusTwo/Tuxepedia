@@ -1,0 +1,19 @@
+file: /files/Heroic watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/heroic_type_watermark.png
+based_on:
+- /files/Heroic-12px.png
+credits:
+- Sanglorian
+- AngryMeteor.com
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/heroic_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Heroic-12px.png](/files/Heroic-12px.png).'
+mime: image/png
+bytes: 554
+width: 16
+height: 16

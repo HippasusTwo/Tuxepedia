@@ -1,0 +1,18 @@
+file: /files/Speech bubble tuxeball.png
+kinds:
+- Other Sprite
+game_files:
+- gfx/bubbles/tuxeball.png
+based_on:
+- /files/AH SpriteSheet Balloon.png
+credits:
+- BilouMaster
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/bubbles/tuxeball.png`.
+
+
+  Adapted from [AH SpriteSheet Balloon.png](/files/AH%20SpriteSheet%20Balloon.png). Adapter not recorded.'
+mime: image/png
+bytes: 5990
+width: 16
+height: 16

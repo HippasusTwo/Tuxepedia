@@ -1,0 +1,16 @@
+file: /files/Party tray opponent.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/opponent_party_tray.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/opponent_party_tray.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 173
+width: 104
+height: 6

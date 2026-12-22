@@ -1,0 +1,16 @@
+file: /files/Monster menu background (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/monster/monster_menu_240.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/monster/monster_menu_240.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 310
+width: 240
+height: 160

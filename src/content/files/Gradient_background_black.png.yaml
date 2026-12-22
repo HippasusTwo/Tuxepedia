@@ -1,0 +1,16 @@
+file: /files/Gradient background black.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/gradient_black.png
+based_on:
+- /files/Gradient background black (240px).png
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/gradient_black.png`.
+
+
+  Added by Jaskrendix, 2023. Resized by Sanglorian, 2025. Artist not recorded.'
+mime: image/png
+bytes: 1482
+width: 256
+height: 144

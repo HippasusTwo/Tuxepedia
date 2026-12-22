@@ -1,0 +1,18 @@
+file: /files/Outdoor by Kelvin Shadewing.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/outdoor.png
+credits:
+- Kelvin Shadewing
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/tilesets/outdoor.png`.
+
+
+  By Kelvin Shadewing.'
+mime: image/png
+bytes: 7413
+width: 256
+height: 256

@@ -1,0 +1,16 @@
+file: /files/Menu icon save.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/menu/save.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/menu/save.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 567
+width: 16
+height: 16

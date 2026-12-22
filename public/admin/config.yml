@@ -1901,6 +1901,7 @@ collections:
       - Tilesheet
       - Song
       - Game Sound
+      - Interface Art
     - name: sizes
       label: Size
       hint: Pick every size it's tagged with. Leave empty for art, calls and animations.

@@ -1,0 +1,18 @@
+file: /files/ding.wav
+kinds:
+- Game Sound
+sound_effect_slugs:
+- sound_ding
+game_files:
+- sounds/ding.wav
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sounds/ding.wav`.
+
+
+  Added by bitcraft.'
+mime: audio/wav
+bytes: 47970
+width: 0
+height: 0

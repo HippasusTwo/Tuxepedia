@@ -1,0 +1,23 @@
+file: /files/Old menu frame.png
+kinds:
+- Interface Art
+game_files:
+- gfx/menu-left-top.png
+- gfx/menu-top.png
+- gfx/menu-right-top.png
+- gfx/menu-left.png
+- gfx/menu-right.png
+- gfx/menu-left-bottom.png
+- gfx/menu-bottom.png
+- gfx/menu-right-bottom.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/menu-left-top.png`.
+
+
+  Added by William Edwards. The eight pieces shown together.'
+mime: image/png
+bytes: 199
+width: 18
+height: 18

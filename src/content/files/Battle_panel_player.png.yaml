@@ -1,0 +1,16 @@
+file: /files/Battle panel player.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/hp_player_nohp.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/hp_player_nohp.png`.
+
+
+  Added by bitcraft. Changed by Mircea Kitsune, 2020, and Giorgio, 2023.'
+mime: image/png
+bytes: 7095
+width: 104
+height: 37

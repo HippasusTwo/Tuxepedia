@@ -1,0 +1,19 @@
+file: /files/Metal watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/metal_type_watermark.png
+based_on:
+- /files/Metal.png
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/metal_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Metal.png](/files/Metal.png).'
+mime: image/png
+bytes: 560
+width: 16
+height: 16

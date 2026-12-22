@@ -1,0 +1,30 @@
+file: /files/Bob overland (game).png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/bob.png
+based_on:
+- /files/Bob black.gif
+credits:
+- Jaskrendix
+- Mircea Kitsune
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/bob.png`.
+
+
+  Adapted from [Bob black.gif](/files/Bob%20black.gif). Adapter not recorded.'
+mime: image/png
+bytes: 1814
+width: 48
+height: 128

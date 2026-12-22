@@ -1,0 +1,25 @@
+file: /files/Monster slot filled border.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/monster/filled_monster_slot_border.png
+- gfx/ui/monster/pieces/filled_monster_slot_left-top.png
+- gfx/ui/monster/pieces/filled_monster_slot_top.png
+- gfx/ui/monster/pieces/filled_monster_slot_right-top.png
+- gfx/ui/monster/pieces/filled_monster_slot_left.png
+- gfx/ui/monster/pieces/filled_monster_slot_right.png
+- gfx/ui/monster/pieces/filled_monster_slot_left-bottom.png
+- gfx/ui/monster/pieces/filled_monster_slot_bottom.png
+- gfx/ui/monster/pieces/filled_monster_slot_right-bottom.png
+credits:
+- William Edwards
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/monster/filled_monster_slot_border.png`.
+
+
+  Pieces added by William Edwards. Combined version added by bitcraft.'
+mime: image/png
+bytes: 137
+width: 6
+height: 6

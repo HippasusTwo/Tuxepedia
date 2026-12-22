@@ -1,0 +1,21 @@
+file: /files/Sand n water black and white.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/My_tuxemon_sheet_BW.png
+based_on:
+- /files/Sand n water.png
+credits:
+- Luke83
+- Midi
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/tilesets/My_tuxemon_sheet_BW.png`.
+
+
+  Adapted from [Sand n water.png](/files/Sand%20n%20water.png). Adapter not recorded.'
+mime: image/png
+bytes: 16442
+width: 128
+height: 208

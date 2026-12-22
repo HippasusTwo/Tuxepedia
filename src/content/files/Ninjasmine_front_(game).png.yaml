@@ -1,0 +1,26 @@
+file: /files/Ninjasmine front (game).png
+illustrates:
+  monsters:
+  - ninjasmine
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: alternative
+game_files:
+- gfx/sprites/battle/ninjasmine-sheet.png#front
+based_on:
+- /files/Ninjasmine-front.png
+credits:
+- Jaskrendix
+- OPMon
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/sprites/battle/ninjasmine-sheet.png`.
+
+
+  Adapted from [Ninjasmine-front.png](/files/Ninjasmine-front.png). Adapter not recorded.'
+mime: image/png
+bytes: 1748
+width: 64
+height: 64

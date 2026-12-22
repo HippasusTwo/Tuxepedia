@@ -125,8 +125,14 @@
  "37707 Male Missing overland.png": {
   "sprites/37707_male_missing.png": "e4d0275aa9146a7d 2ac794c19ef9bfe6"
  },
+ "37707 female overland.png": {
+  "sprites/37707_female.png": "6bc4365e2693b777 6bc4365e2693b777"
+ },
  "37707 island sheet.png": {
   "gfx/ui/island_sheet/37707_island_sheet.png": "26d9877a6d7281a7 26d9877a6d7281a7"
+ },
+ "37707 male overland.png": {
+  "sprites/37707_male.png": "234981bb8e78511b 234981bb8e78511b"
  },
  "3ctmN8R.png": {
   "gfx/sprites/battle/sampsack-sheet.png#back": "c5134f4d6fab90d9 c4accf86b19d7bb5"
@@ -543,6 +549,9 @@
   "gfx/test/back01.png": "f5a3edafa0bfe578 4000fc30c4b3c5cc",
   "gfx/test/back02.png": "5a50358e23c619a7 4000fc30c4b3c5cc"
  },
+ "Backpack.png": {
+  "gfx/ui/item/backpack.png": "105c894a256b34a8 a1e3bcf5ab8a4c63"
+ },
  "Backs1.png": {
   "gfx/sprites/battle/tikoal-sheet.png#back": "85d9f2c32a292d92 66868f9dbe67d351"
  },
@@ -612,6 +621,9 @@
  "Bansaken-back.png": {
   "gfx/sprites/battle/bansaken-sheet.png#back": "c23828012c2bb1c7 710b54b2ab4cb359"
  },
+ "Bansaken-front.png": {
+  "gfx/sprites/battle/bansaken-sheet.png#front": "c23828012c2bb1c7 ed26b44767b369a1"
+ },
  "Bansaken-menu01.png": {
   "gfx/sprites/battle/bansaken-sheet.png#menu01": "c23828012c2bb1c7 0de53766674973b9"
  },
@@ -620,6 +632,15 @@
  },
  "Banvengeance-back.png": {
   "gfx/sprites/battle/banvengeance-sheet.png#back": "800b9f04e24a9a98 e12002bca82fbcc8"
+ },
+ "Banvengeance-front.png": {
+  "gfx/sprites/battle/banvengeance-sheet.png#front": "800b9f04e24a9a98 ef2f9cfbf736cb33"
+ },
+ "Banvengeance-menu01.png": {
+  "gfx/sprites/battle/banvengeance-sheet.png#menu01": "800b9f04e24a9a98 34c06cf699c1108e"
+ },
+ "Banvengeance-menu02.png": {
+  "gfx/sprites/battle/banvengeance-sheet.png#menu02": "800b9f04e24a9a98 0e72481f9f398208"
  },
  "Baobaraffe - face icon1.png": {
   "gfx/sprites/battle/baobaraffe-sheet.png#menu01": "55086d0679708595 223ab48b6e0ee391"
@@ -689,6 +710,24 @@
  },
  "Battle pair.gif": {
   "gfx/sprites/player/battle_pair.png": "425cdc3b93bd1271 bb424bee22760dad"
+ },
+ "Battle panel double opponent.png": {
+  "gfx/ui/combat/double_opponent.png": "6f7d90776b6500cb 6f7d90776b6500cb"
+ },
+ "Battle panel double player.png": {
+  "gfx/ui/combat/double_player.png": "5faea3c34b6d1f1d 5faea3c34b6d1f1d"
+ },
+ "Battle panel opponent.png": {
+  "gfx/ui/combat/hp_opponent_nohp.png": "78c96933d8d7d456 78c96933d8d7d456"
+ },
+ "Battle panel park opponent.png": {
+  "gfx/ui/combat/park_hp_opponent.png": "3ce74499cbcd94a2 3ce74499cbcd94a2"
+ },
+ "Battle panel park player.png": {
+  "gfx/ui/combat/park_hp_player.png": "fdca27c76108fe2b fdca27c76108fe2b"
+ },
+ "Battle panel player.png": {
+  "gfx/ui/combat/hp_player_nohp.png": "07cdd14051db48b4 07cdd14051db48b4"
  },
  "Beach background (256px).png": {
   "gfx/ui/combat/beach_background.png": "c7877f50b2e5c6e4 c7877f50b2e5c6e4"
@@ -924,6 +963,9 @@
  "Blue-potion.png": {
   "gfx/items/blue-potion.png": "f9b60da5ea39df6e abd86a3b6360f762"
  },
+ "Bob overland (game).png": {
+  "sprites/bob.png": "d466fa359e575667 d466fa359e575667"
+ },
  "Boioing.ogg": {
   "sounds/technique/boioing.ogg": "3673c1f4481c6b0c 3673c1f4481c6b0c"
  },
@@ -1097,6 +1139,9 @@
  },
  "Bridge background (256px).png": {
   "gfx/ui/combat/bridge_background.png": "3a68ad122fceaeb1 3a68ad122fceaeb1"
+ },
+ "Brownheroine brown overland.png": {
+  "sprites/brownheroine_brown.png": "fa569ced44d3b9a1 fa569ced44d3b9a1"
  },
  "Brumi-back.png": {
   "gfx/sprites/battle/brumi-sheet.png#back": "16732a42ac09dc8a 4c3105fc3caecdb6"
@@ -1508,6 +1553,12 @@
  "Chloragon.png": {
   "gfx/sprites/battle/chloragon-sheet.png#front": "4f9146e7a7c55d10 21a5379b0ff7bfa4"
  },
+ "Choose your character background (240px).png": {
+  "gfx/ui/background/choice_gender_240.png": "d64d6322a3e805d7 d64d6322a3e805d7"
+ },
+ "Choose your character background.png": {
+  "gfx/ui/background/choice_gender.png": "b2683f161d479e07 b2683f161d479e07"
+ },
  "Christie Black overland.png": {
   "sprites/christie_black.png": "f1e9273e12e79c75 f1e9273e12e79c75"
  },
@@ -1810,8 +1861,14 @@
  "Cosmic Mantle.png": {
   "gfx/items/mantle_cosmic.png": "ac143df7bca7ebd9 5f90f21f4c48f290"
  },
+ "Cosmic watermark.png": {
+  "gfx/ui/icons/element/cosmic_type_watermark.png": "0b7d6e7d3de2c2e5 0b7d6e7d3de2c2e5"
+ },
  "Cosmic2.png": {
   "gfx/ui/icons/element/cosmic_type_small.png": "2cddbe64d0743603 c346c243fbefb4d2"
+ },
+ "Couch tiles.png": {
+  "gfx/tilesets/couch.png": "1d9d12e2802607df 1d9d12e2802607df"
  },
  "Cowpigno nback.png": {
   "gfx/sprites/battle/cowpignon-sheet.png#back": "cc1eed80147e8f9e bed587d640718eb4"
@@ -1839,6 +1896,9 @@
  },
  "Crankus-menu02.png": {
   "gfx/sprites/battle/crankus-sheet.png#menu02": "2e29bb56c0d210b2 74f85c38b9013e64"
+ },
+ "Creative Commons logo.png": {
+  "gfx/ui/intro/creative_commons.png": "3cb5cfa5d4b98105 3cb5cfa5d4b98105"
  },
  "Creature-roar.mp3": {
   "sounds/monster/creature-roar.mp3": "ef484b46ee85601a ef484b46ee85601a"
@@ -1872,6 +1932,9 @@
  },
  "Criniotherme front 64.png": {
   "gfx/sprites/battle/criniotherme-sheet.png#front": "aa896ecabb4134aa 6ae39837c10581d4"
+ },
+ "Crosshairs.png": {
+  "gfx/ui/combat/crosshairs.png": "88964efd660da673 88964efd660da673"
  },
  "Crumble.ogg": {
   "sounds/technique/crumble.ogg": "50083019c503e20c 50083019c503e20c"
@@ -2177,11 +2240,17 @@
  "Doll 64px.png": {
   "gfx/sprites/player/creepydoll.png": "3d820d20bf6be28b 5dd66f98dde95a9a"
  },
+ "Dollfin-back-Hipp.png": {
+  "gfx/sprites/battle/dollfin-sheet.png#back": "755a9ed3de592a97 29e831494e4bf3b9"
+ },
  "Dollfin-face-lighter.png": {
   "gfx/sprites/battle/dollfin-sheet.png#menu02": "755a9ed3de592a97 5a149247ff43db6b"
  },
  "Dollfin-face-lighter2.png": {
   "gfx/sprites/battle/dollfin-sheet.png#menu01": "755a9ed3de592a97 8d06cfe7ded47b39"
+ },
+ "Dollfin-front-Hipp.png": {
+  "gfx/sprites/battle/dollfin-sheet.png#front": "755a9ed3de592a97 9ddbdf3ae14f7f80"
  },
  "Dollfin-front.png": {
   "gfx/sprites/battle/bigfin-sheet.png#front": "595df3ad428eb60e 196065c3ddf819e8"
@@ -2302,6 +2371,9 @@
   "gfx/tilesets/Drokoro_overland_update.png": "04c71f941ed5b74b c534c19ff84934f8",
   "sprites_obj/drokoro.png": "4eb55372faa32321 c534c19ff84934f8"
  },
+ "Drop shadow.png": {
+  "sprites/drop_shadow.png": "8732e6dd278fde52 8732e6dd278fde52"
+ },
  "Duggot-back.png": {
   "gfx/sprites/battle/duggot-sheet.png#back": "2c7014669b0a73db 89a71a85c55288c3"
  },
@@ -2352,6 +2424,9 @@
  },
  "Earth b.png": {
   "gfx/items/earth_booster.png": "04dcdad49bf53117 04dcdad49bf53117"
+ },
+ "Earth watermark.png": {
+  "gfx/ui/icons/element/earth_type_watermark.png": "d51a909b597b6613 d51a909b597b6613"
  },
  "Easteregg-blue.png": {
   "gfx/items/mm_water.png": "d13cc427e3c70b2e d13cc427e3c70b2e"
@@ -2707,6 +2782,9 @@
  "Fibers island sheet.png": {
   "gfx/ui/island_sheet/fibers_island_sheet.png": "523102d3c99548d9 523102d3c99548d9"
  },
+ "Final Animation-256.webp": {
+  "animations/intro/intro.png": "e25c25ef752f86dd b8bc2453e2178191"
+ },
  "Fire Berry.png": {
   "gfx/items/fire_berry.png": "3bcc5ebb501e5343 83dc648df1a3c5e5"
  },
@@ -2727,6 +2805,9 @@
  },
  "Fire storm.gif": {
   "animations/technique/fire_storm.png": "3b243c9efbfd6725 99f583d6151e0c4d"
+ },
+ "Fire watermark.png": {
+  "gfx/ui/icons/element/fire_type_watermark.png": "d608615e6d255862 d608615e6d255862"
  },
  "Fire-charge.gif": {
   "animations/technique/fire_charge.png": "8639b1d2f62b258f 52ea2fcc001203f3"
@@ -2957,13 +3038,16 @@
   "gfx/items/flute.png": "ff6293faf106a674 ff6293faf106a674"
  },
  "Fluttaflap Face 2.png": {
-  "gfx/sprites/battle/fluttaflap-sheet.png#menu02": "f9a6986da2ca282a ac6a01e643785dab"
+  "gfx/sprites/battle/fluttaflap-sheet.png#menu02": "7ab97035499458b2 ac6a01e643785dab"
  },
  "Fluttaflap Face.png": {
-  "gfx/sprites/battle/fluttaflap-sheet.png#menu01": "f9a6986da2ca282a b27ecdf8d139230a"
+  "gfx/sprites/battle/fluttaflap-sheet.png#menu01": "7ab97035499458b2 b27ecdf8d139230a"
+ },
+ "Fluttaflap-back-new.png": {
+  "gfx/sprites/battle/fluttaflap-sheet.png#back": "7ab97035499458b2 b6a0a38b81604164"
  },
  "Fluttaflap-new.png": {
-  "gfx/sprites/battle/fluttaflap-sheet.png#front": "f9a6986da2ca282a 5a408eef129c02d4"
+  "gfx/sprites/battle/fluttaflap-sheet.png#front": "7ab97035499458b2 5a408eef129c02d4"
  },
  "Focused-small.png": {
   "gfx/ui/icons/status/icon_focused.png": "de8c6528a46113de 1f9028f0b686b06e"
@@ -3070,6 +3154,9 @@
  "Frost alt.png": {
   "gfx/ui/icons/element/frost_type_small.png": "5819a000f489a6b5 7dd4e32603fbf74d"
  },
+ "Frost watermark.png": {
+  "gfx/ui/icons/element/frost_type_watermark.png": "7baeb22d5af355f5 7baeb22d5af355f5"
+ },
  "Frostuce-back.png": {
   "gfx/sprites/battle/frostuce-sheet.png#back": "afa279e1644c289d b52a1ca373e8f266"
  },
@@ -3148,6 +3235,12 @@
  "Galnec front 64.png": {
   "gfx/sprites/battle/galnec-sheet.png#front": "c8ad362ff05684d4 23a4c1b8771aeb9e"
  },
+ "Game icon (32px).png": {
+  "gfx/icon_32.png": "19676ad724cbfd9f 19676ad724cbfd9f"
+ },
+ "Game icon.png": {
+  "gfx/icon.png": "a4f2f0af57677d44 a4f2f0af57677d44"
+ },
  "Game-shot-light-gun.wav": {
   "sounds/monster/game-shot-light-gun.wav": "60b8f8954a5fc189 60b8f8954a5fc189"
  },
@@ -3177,6 +3270,9 @@
  },
  "Generic island sheet.png": {
   "gfx/ui/island_sheet/generic_island_sheet.png": "2df88fbb82e38425 2df88fbb82e38425"
+ },
+ "Ghost overland (game).png": {
+  "sprites/ghost.png": "4f7512cb89f4553b 4f7512cb89f4553b"
  },
  "Ghost-halo-64.png": {
   "gfx/sprites/player/willowhisp.png": "4d834af0a3407590 862b77eb42f77ec0"
@@ -3340,6 +3436,54 @@
  "Grabbed-small.png": {
   "gfx/ui/icons/status/icon_grabbed.png": "877564daac0380de 877564daac0380de"
  },
+ "Gradient background black (240px).png": {
+  "gfx/ui/background/gradient_black_240.png": "fa9aca48dfc1ae41 fa9aca48dfc1ae41"
+ },
+ "Gradient background black.png": {
+  "gfx/ui/background/gradient_black.png": "c2399aac58850a74 c2399aac58850a74"
+ },
+ "Gradient background blue (240px).png": {
+  "gfx/ui/background/gradient_blue_240.png": "11e309b80e34359b 11e309b80e34359b"
+ },
+ "Gradient background blue.png": {
+  "gfx/ui/background/gradient_blue.png": "d7909edea4d06b36 d7909edea4d06b36"
+ },
+ "Gradient background brown (240px).png": {
+  "gfx/ui/background/gradient_brown_240.png": "c5fe0e083ba7fc8b c5fe0e083ba7fc8b"
+ },
+ "Gradient background brown.png": {
+  "gfx/ui/background/gradient_brown.png": "5ec5a8d3571bc4fb 5ec5a8d3571bc4fb"
+ },
+ "Gradient background green (240px).png": {
+  "gfx/ui/background/gradient_green_240.png": "27870d0f953cc248 27870d0f953cc248"
+ },
+ "Gradient background green.png": {
+  "gfx/ui/background/gradient_green.png": "3ce1cc5c960a71c0 3ce1cc5c960a71c0"
+ },
+ "Gradient background orange (240px).png": {
+  "gfx/ui/background/gradient_orange_240.png": "e60dea07c76b98d4 e60dea07c76b98d4"
+ },
+ "Gradient background orange.png": {
+  "gfx/ui/background/gradient_orange.png": "3d7db650cc6e8617 3d7db650cc6e8617"
+ },
+ "Gradient background red (240px).png": {
+  "gfx/ui/background/gradient_red_240.png": "514b9e84c97f9dbd 514b9e84c97f9dbd"
+ },
+ "Gradient background red.png": {
+  "gfx/ui/background/gradient_red.png": "23e1778b2cfd5a85 23e1778b2cfd5a85"
+ },
+ "Gradient background violet (240px).png": {
+  "gfx/ui/background/gradient_violet - Copy.png": "7f5f631afcea614c 7f5f631afcea614c"
+ },
+ "Gradient background violet.png": {
+  "gfx/ui/background/gradient_violet.png": "8effaf93c523f7c0 8effaf93c523f7c0"
+ },
+ "Gradient background yellow (240px).png": {
+  "gfx/ui/background/gradient_yellow_240.png": "dcdd488c7107c085 dcdd488c7107c085"
+ },
+ "Gradient background yellow.png": {
+  "gfx/ui/background/gradient_yellow.png": "e5320ba898ea7da4 e5320ba898ea7da4"
+ },
  "Granite island sheet.png": {
   "gfx/ui/island_sheet/granite_island_sheet.png": "d691d569bee6d6b4 d691d569bee6d6b4"
  },
@@ -3357,6 +3501,9 @@
  },
  "Granny.png": {
   "gfx/sprites/player/granny.png": "06d5b2de43d3a419 ff81fe6f37dedc33"
+ },
+ "Grass animation.png": {
+  "animations/tileset/grass.png": "230d20c45c95472e 230d20c45c95472e"
  },
  "Grass background (256px).png": {
   "gfx/ui/combat/grass_background.png": "2a81e4ac43ac88b2 2a81e4ac43ac88b2"
@@ -3499,6 +3646,15 @@
  "GxktJF8.png": {
   "gfx/sprites/battle/flambear-sheet.png#menu01": "e76c3c1dff975d27 4f1a3f650cb249c1"
  },
+ "HP bar 2.png": {
+  "gfx/ui/monster/hp_bar_2.png": "8f6092eda31e1fbe 8f6092eda31e1fbe"
+ },
+ "HP bar 3.png": {
+  "gfx/ui/monster/hp_bar_3.png": "feb6cc6ca976dac0 feb6cc6ca976dac0"
+ },
+ "HP bar.png": {
+  "gfx/ui/monster/hp_bar.png": "4b62a7eccc5c6468 4b62a7eccc5c6468"
+ },
  "Hampotam osback.png": {
   "gfx/sprites/battle/hampotamos-sheet.png#back": "5050e7f346ea2631 c4eaf2eb462c2659"
  },
@@ -3607,6 +3763,9 @@
  },
  "Heroic Mantle.png": {
   "gfx/items/mantle_heroic.png": "a3d9527d6cf3ab39 158b20c89a7c2b58"
+ },
+ "Heroic watermark.png": {
+  "gfx/ui/icons/element/heroic_type_watermark.png": "3495044ae9736e5c 3495044ae9736e5c"
  },
  "Heroic-12px.png": {
   "gfx/ui/icons/element/heroic_type_small.png": "4e42c02b303c1901 4e42c02b303c1901"
@@ -3901,6 +4060,12 @@
  "Islfin2.png": {
   "gfx/sprites/battle/delfeco-sheet.png#front": "a3864ce84365c112 db56c791d17938cd"
  },
+ "Item menu background (240px).png": {
+  "gfx/ui/item/item_menu_bg_240.png": "41fc0d6a65603c71 41fc0d6a65603c71"
+ },
+ "Item menu background.png": {
+  "gfx/ui/item/item_menu_bg.png": "b0d11882837b2a20 b0d11882837b2a20"
+ },
  "Item1.png": {
   "gfx/items/tm_fire.png": "c209744094305092 c209744094305092"
  },
@@ -4147,6 +4312,9 @@
  "L3gk0-menu02.png": {
   "gfx/sprites/battle/l3gk0-sheet.png#menu02": "e52655827e48c1bb 06634be8f44df27b"
  },
+ "Ladders tiles.png": {
+  "gfx/tilesets/ladders.png": "80201b4426a5cd99 80201b4426a5cd99"
+ },
  "Lambert Evo Take II first attempt.png": {
   "gfx/sprites/battle/legko-sheet.png#front": "92d6e9ee0f5696f6 91efa93c7f75f9eb"
  },
@@ -4298,11 +4466,32 @@
  "Lightning spheres.gif": {
   "animations/technique/lightning_spheres.png": "c03d17aecb953abf 6fbdc7551d959d49"
  },
+ "Lightning watermark.png": {
+  "gfx/ui/icons/element/lightning_type_watermark.png": "14bed08f08016ffb 14bed08f08016ffb"
+ },
  "Lightning.ogg": {
   "sounds/technique/lightning.ogg": "54c323a9160d9c0b 54c323a9160d9c0b"
  },
  "Lightning1.ogg": {
   "sounds/technique/lightning1.ogg": "692bc450be019b23 692bc450be019b23"
+ },
+ "LimeZu - Interiors 16x16.png": {
+  "gfx/tilesets/Interiors_16x16.png": "a045c7d6ac18cc44 a045c7d6ac18cc44"
+ },
+ "LimeZu - Office interiors 16x16.png": {
+  "gfx/tilesets/Office_interiors_16x16.png": "0dad113aaae93dfb 0dad113aaae93dfb"
+ },
+ "LimeZu - Office interiors shadowless 16x16.png": {
+  "gfx/tilesets/Office_interiors_shadowless_16x16.png": "d35c0da10814af6d d35c0da10814af6d"
+ },
+ "LimeZu - Tilesets 16x16.png": {
+  "gfx/tilesets/Tilesets_16x16.png": "cd06940dca58afa7 cd06940dca58afa7"
+ },
+ "LimeZu - screen small.png": {
+  "sprites_obj/screen_small.png": "336fbc2f9cd48f87 336fbc2f9cd48f87"
+ },
+ "LimeZu - screen.png": {
+  "sprites_obj/screen.png": "039a054babfbced4 039a054babfbced4"
  },
  "Little pair.png": {
   "gfx/sprites/player/little_pair.png": "f6fe8425fd8feba6 61b518923e98625d"
@@ -4463,6 +4652,12 @@
  "Manosting3.png": {
   "gfx/sprites/battle/manosting-sheet.png#back": "55e71df24ba751d8 aaf29489830b5688"
  },
+ "Map painting five.png": {
+  "sprites_obj/p_five.png": "313a92453317eaea 313a92453317eaea"
+ },
+ "Map painting four.png": {
+  "sprites_obj/p_four.png": "94f300b08d0144cf 94f300b08d0144cf"
+ },
  "Martialboy-recolor.png": {
   "gfx/sprites/player/yellowbelt.png": "4c2a395cbd3a68db a86782efb232862f"
  },
@@ -4580,6 +4775,51 @@
  "Memnomnom-front.png": {
   "gfx/sprites/battle/memnomnom-sheet.png#front": "c8145e87aa40a778 4b72f13d3960ce68"
  },
+ "Menu arrow.png": {
+  "gfx/arrow.png": "e4dfc02e6af23981 e4dfc02e6af23981"
+ },
+ "Menu border black.png": {
+  "gfx/borders/borders-black.png": "609be1cd3fa63932 609be1cd3fa63932"
+ },
+ "Menu border blue.png": {
+  "gfx/borders/borders-blue.png": "5ff0740c959533fe 5ff0740c959533fe"
+ },
+ "Menu border gray.png": {
+  "gfx/borders/borders-gray.png": "343ee7a99ea54260 343ee7a99ea54260"
+ },
+ "Menu border orange.png": {
+  "gfx/borders/borders-orange.png": "5b21ab5e028987ee 5b21ab5e028987ee"
+ },
+ "Menu border thin.png": {
+  "gfx/borders/borders-thin.png": "7e62be6b36ef4ed2 7e62be6b36ef4ed2"
+ },
+ "Menu border.png": {
+  "gfx/borders/borders.png": "bd14c58a8f04ae7a bd14c58a8f04ae7a"
+ },
+ "Menu icon backpack.png": {
+  "gfx/ui/menu/backpack.png": "83748de07762fc96 83748de07762fc96"
+ },
+ "Menu icon exit.png": {
+  "gfx/ui/menu/exit.png": "01a2523bc48dbb61 01a2523bc48dbb61"
+ },
+ "Menu icon journal.png": {
+  "gfx/ui/menu/journal.png": "c0ef53e6cdc8d747 c0ef53e6cdc8d747"
+ },
+ "Menu icon load.png": {
+  "gfx/ui/menu/load.png": "4d4c4a98d301c71c 4d4c4a98d301c71c"
+ },
+ "Menu icon player.png": {
+  "gfx/ui/menu/player.png": "bed92098ca0e6cc3 bed92098ca0e6cc3"
+ },
+ "Menu icon save.png": {
+  "gfx/ui/menu/save.png": "c8fb78fa190eb4b3 c8fb78fa190eb4b3"
+ },
+ "Menu icon settings.png": {
+  "gfx/ui/menu/settings.png": "25777d28371f1049 25777d28371f1049"
+ },
+ "Menu icon tuxemon.png": {
+  "gfx/ui/menu/tuxemon.png": "aa40c415853871fa aa40c415853871fa"
+ },
  "Merlicun face 1.png": {
   "gfx/sprites/battle/merlicun-sheet.png#menu01": "be1d95bc8cf00248 8de43c0f367c5102"
  },
@@ -4603,6 +4843,9 @@
  },
  "Metal nymph.gif": {
   "gfx/sprites/player/metalnymph.png": "4be4e7063741aaab b8407b021045ba1d"
+ },
+ "Metal watermark.png": {
+  "gfx/ui/icons/element/metal_type_watermark.png": "e10badd596b5efce e10badd596b5efce"
  },
  "Metal.png": {
   "gfx/ui/icons/element/metal_type_small.png": "f14b9a373f1cd93d f14b9a373f1cd93d"
@@ -4652,6 +4895,9 @@
  "Miner Blue front.png": {
   "gfx/sprites/player/miner_blue.png": "86160ed602f995c9 1f1b005420626629"
  },
+ "Miner Front (64x64).png": {
+  "gfx/sprites/player/miner.png": "de6c842c46d0dbc1 0615d77b3eca3165"
+ },
  "Miner Green front.png": {
   "gfx/sprites/player/miner_green.png": "1a33c2ff56ff31b5 8752ebae2f2cafcb"
  },
@@ -4669,9 +4915,6 @@
  },
  "Miner red.gif": {
   "sprites/miner_red.png": "c3dbed1d3e9113d7 41ac10d9e336aa93"
- },
- "Miner sheet.png": {
-  "gfx/sprites/player/miner.png": "de6c842c46d0dbc1 de6c842c46d0dbc1"
  },
  "Miner yellow.gif": {
   "sprites/miner_yellow.png": "4e1e7d2f534648ff 5ec3e5a7ea5b303f"
@@ -4877,8 +5120,53 @@
  "Monster 19.ogg": {
   "sounds/monster/monster_19.ogg": "97305b59150e8690 97305b59150e8690"
  },
- "Monsters eyes.png": {
-  "gfx/items/monsters_eyes.png": "66e4da9b07e1a1e3 66e4da9b07e1a1e3"
+ "Monster menu background (240px).png": {
+  "gfx/ui/monster/monster_menu_240.png": "cf3014639020c0d3 cf3014639020c0d3"
+ },
+ "Monster menu background.png": {
+  "gfx/ui/monster/monster_menu_bg.png": "1ecc9394d0a2dd97 1ecc9394d0a2dd97"
+ },
+ "Monster slot active border.png": {
+  "gfx/ui/monster/active_monster_slot_border.png": "2c18a0adb83afbbf 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_bottom.png": "3b096240cbd855f6 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_left-bottom.png": "37f4b4a234743f63 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_left-top.png": "2ded48b39108d164 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_left.png": "53ee86f197d6882d 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_right-bottom.png": "b0d215823bde1b77 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_right-top.png": "57d038dff0020626 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_right.png": "5302f608ca1e9891 2c18a0adb83afbbf",
+  "gfx/ui/monster/pieces/active_monster_slot_top.png": "0917a6f3982ee9c1 2c18a0adb83afbbf"
+ },
+ "Monster slot active.png": {
+  "gfx/ui/monster/active_monster_slot_bg.png": "ef83ffc2fc4786c0 ef83ffc2fc4786c0"
+ },
+ "Monster slot empty border.png": {
+  "gfx/ui/monster/empty_monster_slot_border.png": "807c2367dfc66466 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_bottom.png": "eecb50ed297d68b2 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_left-bottom.png": "b6c6345921277166 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_left-top.png": "8731ba9f397da3a7 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_left.png": "45f7175afa0a9f00 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_right-bottom.png": "0cad787a1c169ec3 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_right-top.png": "8c1a6ba9a4f2791a 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_right.png": "65a35619327aaba7 807c2367dfc66466",
+  "gfx/ui/monster/pieces/empty_monster_slot_top.png": "b709c0f2e2477b0b 807c2367dfc66466"
+ },
+ "Monster slot empty.png": {
+  "gfx/ui/monster/empty_monster_slot_bg.png": "e3e205f22a629af9 e3e205f22a629af9"
+ },
+ "Monster slot filled border.png": {
+  "gfx/ui/monster/filled_monster_slot_border.png": "2f8e989545168649 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_bottom.png": "c24db6d858a5089f 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_left-bottom.png": "6e029bb1441bbd77 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_left-top.png": "fda7f86f044675c1 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_left.png": "fe93dc07ca273c20 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_right-bottom.png": "860ac8627d538805 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_right-top.png": "13539313f6d46547 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_right.png": "105e949f944fd538 2f8e989545168649",
+  "gfx/ui/monster/pieces/filled_monster_slot_top.png": "ce48874633ad88d4 2f8e989545168649"
+ },
+ "Monster slot filled.png": {
+  "gfx/ui/monster/filled_monster_slot_bg.png": "17d15f4f889e805a 17d15f4f889e805a"
  },
  "Moon 64px.png": {
   "gfx/sprites/player/rocker.png": "95b78a399f5e73ae 2570ca35b867c13b"
@@ -5098,6 +5386,9 @@
  "Ninja1.png": {
   "gfx/sprites/player/ninja.png": "ebfcd4d577031065 dfc242656e7db79a"
  },
+ "Ninjasmine front (game).png": {
+  "gfx/sprites/battle/ninjasmine-sheet.png#front": "ddef857134cc7915 dcda0c5786f0dd5a"
+ },
  "Ninjasmine-back.png": {
   "gfx/sprites/battle/ninjasmine-sheet.png#back": "ddef857134cc7915 06c99bff5e64c951"
  },
@@ -5142,6 +5433,9 @@
  },
  "Normal type small.png": {
   "gfx/ui/icons/element/normal_type_small.png": "59ebcde496b1ee58 59ebcde496b1ee58"
+ },
+ "Normal watermark.png": {
+  "gfx/ui/icons/element/normal_type_watermark.png": "262b13d44f22c9a4 262b13d44f22c9a4"
  },
  "Nostray II face 1.png": {
   "gfx/sprites/battle/nostray-sheet.png#menu01": "c3df6e988985ad59 2e2e055cbe997da2"
@@ -5284,6 +5578,16 @@
  "Octabode front.gif": {
   "gfx/sprites/battle/octabode-sheet.png#front": "3225df564aa4d67b dd0a3c9682512be2"
  },
+ "Old menu frame.png": {
+  "gfx/menu-bottom.png": "bd8ee1111d811977 89799747a1fe6004",
+  "gfx/menu-left-bottom.png": "0af09386a2e61c1a 89799747a1fe6004",
+  "gfx/menu-left-top.png": "f73767e0c7fd3073 89799747a1fe6004",
+  "gfx/menu-left.png": "8ee757517d4360a7 89799747a1fe6004",
+  "gfx/menu-right-bottom.png": "5b25ef3ebb07c83e 89799747a1fe6004",
+  "gfx/menu-right-top.png": "67034849601fb412 89799747a1fe6004",
+  "gfx/menu-right.png": "c84637783f583d17 89799747a1fe6004",
+  "gfx/menu-top.png": "367b2a5711f8c02b 89799747a1fe6004"
+ },
  "Omnichannel CEO trainer.gif": {
   "sprites/ceo.png": "beb1fb9e7a7b2a11 2fa7f2c4aaccf215"
  },
@@ -5347,6 +5651,9 @@
  "Outdoor Tiles - City and Country - by Kelvin Shadewing.png": {
   "gfx/tilesets/Outdoor_Tiles_-_City_and_Country_-_by_Kelvin_Shadewing.png": "c4c024bebb9b86dd f9bb88e70f17d3c9"
  },
+ "Outdoor by Kelvin Shadewing.png": {
+  "gfx/tilesets/outdoor.png": "243012744b8e947f 243012744b8e947f"
+ },
  "Outdoor odds and ends by Isaiah658.png": {
   "gfx/tilesets/Outdoor_odds_and_ends_by_Isaiah658.png": "8e54289c0e67d353 ac33c4f39ddb93b4"
  },
@@ -5383,6 +5690,12 @@
  "Pairagrim head.png": {
   "gfx/sprites/battle/pairagrim-sheet.png#menu01": "9ac2d9a9c8d89af6 cbf3ecbc7224f908"
  },
+ "Pairagrin face 1 (game).png": {
+  "gfx/sprites/battle/pairagrin-sheet.png#menu01": "6d6b240e6ec33c74 d44db276cc67a0a6"
+ },
+ "Pairagrin face 2 (game).png": {
+  "gfx/sprites/battle/pairagrin-sheet.png#menu02": "6d6b240e6ec33c74 e23c139b2b020217"
+ },
  "Pairagrin-back.png": {
   "gfx/sprites/battle/pairagrin-sheet.png#back": "6d6b240e6ec33c74 a5c36879ecfc4a05"
  },
@@ -5416,10 +5729,28 @@
  "Parque island sheet.png": {
   "gfx/ui/island_sheet/parque_island_sheet.png": "a883beed81e3562e a883beed81e3562e"
  },
+ "Party background opponent.png": {
+  "gfx/ui/combat/party_bg_opponent.png": "357e9a317a54f908 357e9a317a54f908"
+ },
+ "Party background player.png": {
+  "gfx/ui/combat/party_bg_player.png": "c900688b40a33156 c900688b40a33156"
+ },
  "Party icon.gif": {
   "gfx/ui/icons/party/party_icon01.png": "64d1516feae2a982 625637968976ff37",
   "gfx/ui/icons/party/party_icon02.png": "17215e225d8c8e2b 625637968976ff37",
   "gfx/ui/icons/party/party_icon03.png": "934038ec2cf8e12f 625637968976ff37"
+ },
+ "Party slot empty.png": {
+  "gfx/ui/icons/party/party_empty.png": "a25b98608b5e09b5 a25b98608b5e09b5"
+ },
+ "Party tray opponent.png": {
+  "gfx/ui/combat/opponent_party_tray.png": "04b2ce8302f883fc 04b2ce8302f883fc"
+ },
+ "Party tray player.png": {
+  "gfx/ui/combat/player_party_tray.png": "e97b259684279e63 e97b259684279e63"
+ },
+ "Passport background.png": {
+  "gfx/ui/background/passportbackground.png": "128c0427cef31f9a 128c0427cef31f9a"
  },
  "PastTheFuture Grass Sand Snow.png": {
   "gfx/tilesets/PastTheFuture_Grass_Sand_Snow.png": "789f7e2704f56cb4 902071edc10a20a2"
@@ -5606,6 +5937,24 @@
  },
  "Plants.png": {
   "gfx/tilesets/plants.png": "2286087be10c6b24 953c776250aca7e5"
+ },
+ "Player info background (240px).png": {
+  "gfx/ui/background/player_info_240.png": "40a11bf42d9f11e8 40a11bf42d9f11e8"
+ },
+ "Player info background 1 (240px).png": {
+  "gfx/ui/background/player_info1_240.png": "cf3c507ce44b44da cf3c507ce44b44da"
+ },
+ "Player info background 1.png": {
+  "gfx/ui/background/player_info1.png": "a12aa2f38e869bff a12aa2f38e869bff"
+ },
+ "Player info background 2 (240px).png": {
+  "gfx/ui/background/player_info2_240.png": "3e461ecb46d0a949 3e461ecb46d0a949"
+ },
+ "Player info background 2.png": {
+  "gfx/ui/background/player_info2.png": "d9a99663e92d4878 d9a99663e92d4878"
+ },
+ "Player info background.png": {
+  "gfx/ui/background/player_info.png": "a12aa2f38e869bff a12aa2f38e869bff"
  },
  "Plushmouboo.png": {
   "gfx/items/toy-bear.png": "ac647a0973998399 ac647a0973998399"
@@ -5831,6 +6180,9 @@
  },
  "Pushtrap right.gif": {
   "animations/technique/pushtrap_right.png": "8a3a346c3c11055f 40c5676436f14240"
+ },
+ "Pygame logo.png": {
+  "gfx/ui/intro/pygame_logo.png": "fd7fbc8d21c30160 fd7fbc8d21c30160"
  },
  "Pyramidion.png": {
   "gfx/items/pyramidion.png": "97c0ab06245ec282 1e4ee6e6591476df"
@@ -6410,6 +6762,9 @@
  "Sand island sheet.png": {
   "gfx/ui/island_sheet/sand_island_sheet.png": "6145e0dfb596d75b 6145e0dfb596d75b"
  },
+ "Sand n water black and white.png": {
+  "gfx/tilesets/My_tuxemon_sheet_BW.png": "f8b18e67baa032bd f8b18e67baa032bd"
+ },
  "Sand n water.png": {
   "gfx/tilesets/Sand_n_water.png": "0ba3c8aaa24adf4b eca0ccccda36fca6"
  },
@@ -6514,13 +6869,16 @@
   "sprites/scientist.png": "449648d31a84a479 8468151939f85350"
  },
  "Sclairus back.png": {
-  "gfx/sprites/battle/sclairus-sheet.png#back": "518105313fa4012b 3cb484d4978ec034"
+  "gfx/sprites/battle/sclairus-sheet.png#back": "e98afa4cdb58c336 3cb484d4978ec034"
  },
  "Sclairus face 1.png": {
-  "gfx/sprites/battle/sclairus-sheet.png#menu02": "518105313fa4012b 6561499f7caaeffb"
+  "gfx/sprites/battle/sclairus-sheet.png#menu01": "e98afa4cdb58c336 6561499f7caaeffb"
+ },
+ "Sclairus face 2.png": {
+  "gfx/sprites/battle/sclairus-sheet.png#menu02": "e98afa4cdb58c336 471d6a3fdc297f51"
  },
  "Sclairus front 64.png": {
-  "gfx/sprites/battle/sclairus-sheet.png#front": "518105313fa4012b e40e8fc8d7443a87"
+  "gfx/sprites/battle/sclairus-sheet.png#front": "e98afa4cdb58c336 e40e8fc8d7443a87"
  },
  "Scoop.png": {
   "gfx/items/scoop_badge.png": "c184d618108676fa c184d618108676fa"
@@ -6593,6 +6951,9 @@
  },
  "Shadow Mantle.png": {
   "gfx/items/mantle_shadow.png": "432a8acbe36e3240 e695b2dc89e3d44c"
+ },
+ "Shadow watermark.png": {
+  "gfx/ui/icons/element/shadow_type_watermark.png": "c57dacb8610428b2 c57dacb8610428b2"
  },
  "Shadowblast.gif": {
   "animations/technique/shadow_blast.png": "323b22a89e16be55 462bc620b033e4be"
@@ -6813,6 +7174,9 @@
  "Sky island sheet.png": {
   "gfx/ui/island_sheet/sky_island_sheet.png": "35f41c9652cfa931 35f41c9652cfa931"
  },
+ "Sky watermark.png": {
+  "gfx/ui/icons/element/sky_type_watermark.png": "0e0e971dcb555f47 0e0e971dcb555f47"
+ },
  "Sky-12px.png": {
   "gfx/ui/icons/element/sky_type_small.png": "57e80bbb7b58c6bc 6fc518078e5ac88e"
  },
@@ -7015,6 +7379,33 @@
  "Spectera-menu02.png": {
   "gfx/sprites/battle/spectera-sheet.png#menu02": "4cecd8610ff9947f 7f6c8b57e851b007"
  },
+ "Speech bubble money.png": {
+  "gfx/bubbles/money.png": "e25e73cbfc71aa4d e25e73cbfc71aa4d"
+ },
+ "Speech bubble tuxeball.png": {
+  "gfx/bubbles/tuxeball.png": "d20882473f31739b d20882473f31739b"
+ },
+ "Speed icon extremely fast.png": {
+  "gfx/ui/icons/speed/extremely_fast.png": "24e6a5ffa1c451dd 24e6a5ffa1c451dd"
+ },
+ "Speed icon extremely slow.png": {
+  "gfx/ui/icons/speed/extremely_slow.png": "cbbc5473d916741e cbbc5473d916741e"
+ },
+ "Speed icon fast.png": {
+  "gfx/ui/icons/speed/fast.png": "e5ccd2713d11946d e5ccd2713d11946d"
+ },
+ "Speed icon normal.png": {
+  "gfx/ui/icons/speed/normal.png": "a34aa5f3d5ddf6dd a34aa5f3d5ddf6dd"
+ },
+ "Speed icon slow.png": {
+  "gfx/ui/icons/speed/slow.png": "46e97ff180161274 46e97ff180161274"
+ },
+ "Speed icon very fast.png": {
+  "gfx/ui/icons/speed/very_fast.png": "e7a607697f934549 e7a607697f934549"
+ },
+ "Speed icon very slow.png": {
+  "gfx/ui/icons/speed/very_slow.png": "2563a5dc7841b7ce 2563a5dc7841b7ce"
+ },
  "Spell fire 06.ogg": {
   "sounds/monster/spell_fire_06.ogg": "66fa753e8033d08f 66fa753e8033d08f"
  },
@@ -7159,6 +7550,24 @@
  "Spyder Boss Lapi overland.png": {
   "sprites/spyderboss_lapi.png": "4bb675e66dd6d429 5be8f3deae45590b"
  },
+ "Spyder background evolution (240px).png": {
+  "gfx/ui/background/spyder_morph_240.png": "f0c40f7d95489782 f0c40f7d95489782"
+ },
+ "Spyder background evolution.png": {
+  "gfx/ui/background/spyder_morph.png": "1b3edc3bd5990a06 1b3edc3bd5990a06"
+ },
+ "Spyder background monsters (240px).png": {
+  "gfx/ui/background/spyder_monsters_240.png": "ce0e74c53c03f9cc ce0e74c53c03f9cc"
+ },
+ "Spyder background monsters.png": {
+  "gfx/ui/background/spyder_monsters.png": "0b6057a41498d40b 0b6057a41498d40b"
+ },
+ "Spyder background tumble (240px).png": {
+  "gfx/ui/background/spyder_tumble_240.png": "fe2b12e514205b59 fe2b12e514205b59"
+ },
+ "Spyder background tumble.png": {
+  "gfx/ui/background/spyder_tumble.png": "ea285f0aa6f30899 ea285f0aa6f30899"
+ },
  "Spyder boss 64 blonde.png": {
   "gfx/sprites/player/spyder_boss_blonde.png": "bd2089459922f674 eb0d272a3db7f252"
  },
@@ -7222,11 +7631,17 @@
  "Starfall.gif": {
   "animations/technique/starfall.png": "f4de283dfd819174 7cd501610b707597"
  },
- "Starry night.png": {
-  "gfx/items/starry_night.png": "eeb66ff8bd49f825 eeb66ff8bd49f825"
- },
  "Stars.png": {
   "gfx/sprites/flairs/common/stars.png": "e84835c86819cfb3 e84835c86819cfb3"
+ },
+ "Stat minus icon.png": {
+  "gfx/ui/icons/plusminus/minus.png": "4716716d80703d15 4716716d80703d15"
+ },
+ "Stat plus icon.png": {
+  "gfx/ui/icons/plusminus/plus.png": "6605fd749171d1af 6605fd749171d1af"
+ },
+ "Statue orange tipped.png": {
+  "sprites_obj/statue_orange_tipped.png": "6ec986d934ca5195 6ec986d934ca5195"
  },
  "Statues, Buddha.png": {
   "gfx/tilesets/buddha-statues.png": "ca1ee23f50eb368a 91766364c85c1593",
@@ -7280,6 +7695,9 @@
  },
  "Stonifly 80.png": {
   "gfx/sprites/battle/stonifly-sheet.png#front": "992d4c2b4c22737a db2cb1d931e06973"
+ },
+ "Stonifly-back.png": {
+  "gfx/sprites/battle/stonifly-sheet.png#back": "992d4c2b4c22737a 2ca793d51043d285"
  },
  "Stonifly-menu01.png": {
   "gfx/sprites/battle/stonifly-sheet.png#menu01": "992d4c2b4c22737a fe0b533b1aa1425d"
@@ -7358,6 +7776,9 @@
  },
  "Super-fishing-rod.png": {
   "gfx/items/neptune.png": "9bd34806c528a8e4 9bd34806c528a8e4"
+ },
+ "Superpowers Tilesheet recoloured.png": {
+  "gfx/tilesets/Tileset.png": "92bba24370493ee1 92bba24370493ee1"
  },
  "Superpowers Tilesheet.png": {
   "gfx/tilesets/Superpowers_Tilesheet.png": "845b2c6b9bd1f515 39aeb6b255c494c2"
@@ -7524,6 +7945,9 @@
   "gfx/ui/icons/range/special.png": "05a571e404eccb2e 394a0572476e08a3",
   "gfx/ui/icons/range/touch.png": "6b106b7ec67e2853 394a0572476e08a3"
  },
+ "Technique info background.png": {
+  "gfx/ui/background/tech_info.png": "e100adecf702d0f2 e100adecf702d0f2"
+ },
  "TechyBeep.ogg": {
   "sounds/technique/techyBeep.ogg": "39bbf3766565da0f 39bbf3766565da0f"
  },
@@ -7618,6 +8042,12 @@
  "Terranite trainer.gif": {
   "sprites/woodnymph.png": "c698d9758a3c41ed d01450a34a377884"
  },
+ "Test back island.png": {
+  "gfx/test/back_island.png": "ce7e45f06c07f40e ce7e45f06c07f40e"
+ },
+ "Test front island.png": {
+  "gfx/test/front_island.png": "03ffde66f5b2c856 03ffde66f5b2c856"
+ },
  "Tetrchimp back.png": {
   "gfx/sprites/battle/tetrchimp-sheet.png#back": "bd67083e0ab10139 c5cc585e808c2aba"
  },
@@ -7702,6 +8132,9 @@
  "Tonguelash.gif": {
   "animations/technique/tonguelash.png": "b871f2d015c7de18 a39c63da61cc5803"
  },
+ "Torchlight.png": {
+  "gfx/ui/overlay/torchlight.png": "dff7835b74b944db dff7835b74b944db"
+ },
  "Tornado basic.gif": {
   "animations/technique/tornado_basic.png": "ceef9e3b5d5e3710 067c8ec83eb8cbaf"
  },
@@ -7738,6 +8171,15 @@
  "Toucanary.png": {
   "gfx/sprites/battle/toucanary-sheet.png#front": "9ad2df645f6befc5 325b8d4c9a876a0a"
  },
+ "Touch button A.png": {
+  "gfx/a-button.png": "62dd560372d723ce 62dd560372d723ce"
+ },
+ "Touch button B.png": {
+  "gfx/b-button.png": "8388127db6ff5079 8388127db6ff5079"
+ },
+ "Touch d-pad.png": {
+  "gfx/d-pad.png": "809b641aae0d5a10 809b641aae0d5a10"
+ },
  "Toufigel back.png": {
   "gfx/sprites/battle/toufigel-sheet.png#back": "4e0b7daa1475fb9a 90e4baa6967ca582"
  },
@@ -7762,6 +8204,12 @@
  "Tourbidi face2.png": {
   "gfx/sprites/battle/tourbidi-sheet.png#menu02": "74562854c951fc88 6509622254673b1c"
  },
+ "Town map cross.png": {
+  "gfx/ui/menu/map_cross.png": "5acc811673adf29d 5acc811673adf29d"
+ },
+ "Town map player.png": {
+  "gfx/ui/menu/map_player.png": "0e41737ad6a19b18 0e41737ad6a19b18"
+ },
  "Toxiris-back.png": {
   "gfx/sprites/battle/toxiris-sheet.png#back": "6d3403e1702e14d4 f31d860584cfdcd8"
  },
@@ -7785,9 +8233,6 @@
  },
  "Trapsnap3.png": {
   "gfx/sprites/battle/trapsnap-sheet.png#back": "278ea894c0790c29 4768911e5171ac64"
- },
- "Trepidation.png": {
-  "gfx/items/trepidation.png": "58e4cf0024f1d088 58e4cf0024f1d088"
  },
  "Triforce 163.gif": {
   "animations/technique/triforce_163.png": "57d02ec0282c8115 17ad53fb527cce1d"
@@ -7950,6 +8395,21 @@
  "Tuxeball omni.png": {
   "gfx/items/tuxeball_omni.png": "c556c17730eb4789 4852b2b72b4b01d9"
  },
+ "Tuxeball on map green.png": {
+  "sprites_obj/tuxeball_green.png": "de153079513ea20e de153079513ea20e"
+ },
+ "Tuxeball on map red.png": {
+  "sprites_obj/tuxeball_red.png": "509719e39855f14e 509719e39855f14e"
+ },
+ "Tuxeball on map violet.png": {
+  "sprites_obj/tuxeball_violet.png": "79040e2777238b78 79040e2777238b78"
+ },
+ "Tuxeball on map yellow.png": {
+  "sprites_obj/tuxeball_yellow.png": "ad510aa59ad59764 ad510aa59ad59764"
+ },
+ "Tuxeball on map.png": {
+  "sprites_obj/tuxeball.png": "2482dcb497f34d1e 2482dcb497f34d1e"
+ },
  "Tuxeball park.png": {
   "gfx/items/tuxeball_park.png": "add1599b590ab8f7 589a2e2b71c9f850"
  },
@@ -8004,6 +8464,24 @@
  },
  "Tuxemon.png": {
   "gfx/sprites/player/pro.png": "ebef57c20eb7464f ba1e56f4aa11d6c9"
+ },
+ "Tuxepedia choice background.png": {
+  "gfx/ui/background/tux_choice.png": "d00aecb058549818 d00aecb058549818"
+ },
+ "Tuxepedia generic background (240px).png": {
+  "gfx/ui/background/tux_generic_240.png": "66052bbf8162f3b5 66052bbf8162f3b5"
+ },
+ "Tuxepedia generic background.png": {
+  "gfx/ui/background/tux_generic.png": "538c3d1f463961e4 538c3d1f463961e4"
+ },
+ "Tuxepedia info background (240px).png": {
+  "gfx/ui/background/tux_info_240.png": "73bedae6a7ffc9a5 73bedae6a7ffc9a5"
+ },
+ "Tuxepedia info background (old).png": {
+  "gfx/ui/background/tux_info_old.png": "5c7028e9d56889ab 5c7028e9d56889ab"
+ },
+ "Tuxepedia info background.png": {
+  "gfx/ui/background/tux_info.png": "071bb7461f615e94 071bb7461f615e94"
  },
  "Tuxepedia.png": {
   "gfx/items/app_tuxepedia.png": "7675a87f5899f9db 7675a87f5899f9db"
@@ -8184,6 +8662,9 @@
  },
  "Venom Mantle.png": {
   "gfx/items/mantle_venom.png": "c21ffd85be8f25d2 19dc330c704818a5"
+ },
+ "Venom watermark.png": {
+  "gfx/ui/icons/element/venom_type_watermark.png": "e817db45d02f3920 e817db45d02f3920"
  },
  "Verpomme face 1.png": {
   "gfx/sprites/battle/spoilurm-sheet.png#menu01": "4ccade4a67553cc4 790559e8e381d375"
@@ -8399,6 +8880,9 @@
  "Water island sheet.png": {
   "gfx/ui/island_sheet/water_island_sheet.png": "c5ac69c8ce528f7c c5ac69c8ce528f7c"
  },
+ "Water watermark.png": {
+  "gfx/ui/icons/element/water_type_watermark.png": "b15d62d0ff7536e9 b15d62d0ff7536e9"
+ },
  "Waterbullet.gif": {
   "animations/technique/waterbullet.png": "5d099b8f3e517957 e189fa93bf653d94"
  },
@@ -8524,6 +9008,9 @@
  },
  "Wood nymph.gif": {
   "gfx/sprites/player/woodnymph.png": "d70f3549e73e212d 992af17cce5a1369"
+ },
+ "Wood watermark.png": {
+  "gfx/ui/icons/element/wood_type_watermark.png": "7c39024449a3e963 7c39024449a3e963"
  },
  "Woodland island sheet.png": {
   "gfx/ui/island_sheet/woodland_island_sheet.png": "f2a1ea173b6958c9 f2a1ea173b6958c9"
@@ -8697,6 +9184,12 @@
  "cry2.ogg": {
   "sounds/monster/cry2.ogg": "eb340ae9b1c9ae64 eb340ae9b1c9ae64"
  },
+ "ding.wav": {
+  "sounds/ding.wav": "8ed34746d397e95a 8ed34746d397e95a"
+ },
+ "falling_Macro.ogg": {
+  "sounds/combat/falling_Macro.ogg": "1894591c515066af 1894591c515066af"
+ },
  "gothicvania.png": {
   "gfx/tilesets/gothicvania.png": "344b11306dfd7d46 344b11306dfd7d46"
  },
@@ -8708,6 +9201,9 @@
  },
  "jump.ogg": {
   "sounds/player/jump.ogg": "2ae18e322d8bf91c 2ae18e322d8bf91c"
+ },
+ "jump1.ogg": {
+  "sounds/player/jump1.ogg": "6180a5d4697c390b 6180a5d4697c390b"
  },
  "menu-select.ogg": {
   "sounds/interface/menu-select.ogg": "4be32538c7538f20 4be32538c7538f20"

@@ -1,0 +1,29 @@
+file: /files/37707 female overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/37707_female.png
+based_on:
+- /files/37707 female front.png
+credits:
+- Mircea Kitsune
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/37707_female.png`.
+
+
+  Walking frames for [37707 female front.png](/files/37707%20female%20front.png).'
+mime: image/png
+bytes: 2185
+width: 48
+height: 128

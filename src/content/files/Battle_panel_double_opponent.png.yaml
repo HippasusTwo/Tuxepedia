@@ -1,0 +1,18 @@
+file: /files/Battle panel double opponent.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/double_opponent.png
+based_on:
+- /files/Battle panel opponent.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/double_opponent.png`.
+
+
+  Adapted from [Battle panel opponent.png](/files/Battle%20panel%20opponent.png). Added by Sanglorian, 2026.'
+mime: image/png
+bytes: 189
+width: 99
+height: 26

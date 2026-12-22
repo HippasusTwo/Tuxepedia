@@ -1,0 +1,16 @@
+file: /files/Creative Commons logo.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/intro/creative_commons.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/intro/creative_commons.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 1442
+width: 88
+height: 31

@@ -1,5 +1,7 @@
 file: /files/Final Animation-256.webp
 status: main
+game_files:
+- animations/intro/intro.png
 credits:
 - Ernest Rivera
 license: CC-BY-SA-4.0

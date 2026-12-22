@@ -1,0 +1,18 @@
+file: /files/Spyder background tumble (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/spyder_tumble_240.png
+based_on:
+- /files/Ceo - taller.gif
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/spyder_tumble_240.png`.
+
+
+  Put together by Sanglorian, with [Ceo - taller.gif](/files/Ceo%20-%20taller.gif).'
+mime: image/png
+bytes: 10932
+width: 240
+height: 160

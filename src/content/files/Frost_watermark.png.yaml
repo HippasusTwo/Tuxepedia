@@ -1,0 +1,19 @@
+file: /files/Frost watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/frost_type_watermark.png
+based_on:
+- /files/Frost alt.png
+credits:
+- Sanglorian
+- OwlishMedia
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/frost_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Frost alt.png](/files/Frost%20alt.png).'
+mime: image/png
+bytes: 1529
+width: 16
+height: 16

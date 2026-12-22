@@ -1,0 +1,16 @@
+file: /files/Party background player.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/party_bg_player.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/party_bg_player.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 187
+width: 104
+height: 12

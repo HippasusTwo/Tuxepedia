@@ -1,0 +1,16 @@
+file: /files/Party slot empty.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/party/party_empty.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/party/party_empty.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 127
+width: 7
+height: 7

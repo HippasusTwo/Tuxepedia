@@ -1,0 +1,17 @@
+file: /files/Town map cross.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/menu/map_cross.png
+credits:
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/ui/menu/map_cross.png`.
+
+
+  By Sanglorian.'
+mime: image/png
+bytes: 267
+width: 12
+height: 12

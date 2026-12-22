@@ -1,0 +1,35 @@
+file: /files/Brownheroine brown overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+status: alternative
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/brownheroine_brown.png
+based_on:
+- /files/Heroine Brown overland.png
+- /files/Sara.gif
+credits:
+- CharlesGabriel
+- Redshrike
+- Sanglorian
+- Mandi Paugh
+- William.Thompsonj
+- Jaskrendix
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/brownheroine_brown.png`.
+
+
+  Adapted from [Heroine Brown overland.png](/files/Heroine%20Brown%20overland.png), a recolour of [Sara.gif](/files/Sara.gif). Adapter not recorded.'
+mime: image/png
+bytes: 2159
+width: 48
+height: 128

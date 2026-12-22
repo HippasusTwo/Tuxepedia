@@ -1,0 +1,19 @@
+file: /files/Cosmic watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/cosmic_type_watermark.png
+based_on:
+- /files/Cosmic2.png
+credits:
+- Sanglorian
+- Winternaut
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/cosmic_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Cosmic2.png](/files/Cosmic2.png).'
+mime: image/png
+bytes: 1533
+width: 16
+height: 16

@@ -1,0 +1,24 @@
+file: /files/Pairagrin face 2 (game).png
+illustrates:
+  monsters:
+  - pairagrin
+kinds:
+- Face Sprite 2
+sizes:
+- 24px
+status: alternative
+game_files:
+- gfx/sprites/battle/pairagrin-sheet.png#menu02
+based_on:
+- /files/Paira-Front2.png
+credits:
+- Tamashihoshi
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/sprites/battle/pairagrin-sheet.png`.
+
+
+  Adapted from [Paira-Front2.png](/files/Paira-Front2.png).'
+mime: image/png
+bytes: 486
+width: 24
+height: 24

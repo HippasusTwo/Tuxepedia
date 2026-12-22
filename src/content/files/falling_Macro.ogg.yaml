@@ -1,0 +1,16 @@
+file: /files/falling_Macro.ogg
+kinds:
+- Game Sound
+game_files:
+- sounds/combat/falling_Macro.ogg
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sounds/combat/falling_Macro.ogg`.
+
+
+  Added by William Edwards.'
+mime: application/ogg
+bytes: 27145
+width: 0
+height: 0

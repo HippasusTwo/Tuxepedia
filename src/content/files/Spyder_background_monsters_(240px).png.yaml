@@ -1,0 +1,29 @@
+file: /files/Spyder background monsters (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/spyder_monsters_240.png
+based_on:
+- /files/4 by levaine-dalforb.png
+- /files/Grintot.png
+- /files/Magmaturtle-front-alt.png
+- /files/Dollfin-front.png
+- /files/Ignibus-front-Hipp.png
+credits:
+- Sanglorian
+- Levaine
+- ReallyDarkandWindie
+- Spalding004
+- Leo
+- Cavalcadeur
+- Kelvin Shadewing
+- HippasusTwo
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/spyder_monsters_240.png`.
+
+
+  Put together by Sanglorian from pictures of Budaye, Grintot, Dollfin, Magmaturtle and Ignibus.'
+mime: image/png
+bytes: 21282
+width: 240
+height: 160

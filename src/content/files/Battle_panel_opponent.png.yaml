@@ -1,0 +1,16 @@
+file: /files/Battle panel opponent.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/hp_opponent_nohp.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/hp_opponent_nohp.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 203
+width: 100
+height: 29

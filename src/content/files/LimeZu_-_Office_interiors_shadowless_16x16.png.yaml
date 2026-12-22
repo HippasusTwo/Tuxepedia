@@ -1,0 +1,19 @@
+file: /files/LimeZu - Office interiors shadowless 16x16.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/Office_interiors_shadowless_16x16.png
+credits:
+- LimeZu
+license: CC-BY
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/tilesets/Office_interiors_shadowless_16x16.png`.
+
+
+  CC BY on Itch.io. By LimeZu.'
+mime: image/png
+bytes: 11360
+width: 352
+height: 384

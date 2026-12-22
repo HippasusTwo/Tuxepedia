@@ -1,0 +1,19 @@
+file: /files/Drop shadow.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+game_files:
+- sprites/drop_shadow.png
+credits:
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/sprites/drop_shadow.png`.
+
+
+  By Sanglorian.'
+mime: image/png
+bytes: 122
+width: 16
+height: 32

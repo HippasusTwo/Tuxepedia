@@ -1,0 +1,17 @@
+file: /files/Test back island.png
+kinds:
+- Back Island
+status: alternative
+game_files:
+- gfx/test/back_island.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/test/back_island.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 115725
+width: 778
+height: 266

@@ -1,0 +1,19 @@
+file: /files/Fire watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/fire_type_watermark.png
+based_on:
+- /files/1.png
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/fire_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [1.png](/files/1.png).'
+mime: image/png
+bytes: 554
+width: 16
+height: 16

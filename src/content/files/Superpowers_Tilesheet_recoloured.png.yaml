@@ -1,0 +1,20 @@
+file: /files/Superpowers Tilesheet recoloured.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/Tileset.png
+based_on:
+- /files/Superpowers Tilesheet.png
+credits:
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/tilesets/Tileset.png`.
+
+
+  Adapted from [Superpowers Tilesheet.png](/files/Superpowers%20Tilesheet.png). Adapter not recorded.'
+mime: image/png
+bytes: 39761
+width: 448
+height: 640

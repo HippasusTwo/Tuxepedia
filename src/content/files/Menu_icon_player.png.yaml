@@ -1,0 +1,16 @@
+file: /files/Menu icon player.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/menu/player.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/menu/player.png`.
+
+
+  Added by William Edwards. Changed by Sanglorian, 2026.'
+mime: image/png
+bytes: 250
+width: 16
+height: 16

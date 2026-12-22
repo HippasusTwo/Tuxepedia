@@ -1,0 +1,17 @@
+file: /files/Stat minus icon.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/plusminus/minus.png
+credits:
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/plusminus/minus.png`.
+
+
+  By Sanglorian.'
+mime: image/png
+bytes: 1327
+width: 6
+height: 6

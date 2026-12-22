@@ -1,0 +1,19 @@
+file: /files/Water watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/water_type_watermark.png
+based_on:
+- /files/2.png
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/water_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [2.png](/files/2.png).'
+mime: image/png
+bytes: 1508
+width: 16
+height: 16

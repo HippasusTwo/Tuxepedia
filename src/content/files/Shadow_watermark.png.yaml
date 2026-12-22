@@ -1,0 +1,19 @@
+file: /files/Shadow watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/shadow_type_watermark.png
+based_on:
+- /files/Darkness-12px.png
+credits:
+- Sanglorian
+- AngryMeteor.com
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/shadow_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Darkness-12px.png](/files/Darkness-12px.png).'
+mime: image/png
+bytes: 1509
+width: 16
+height: 16

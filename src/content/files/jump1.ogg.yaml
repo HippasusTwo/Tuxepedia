@@ -1,0 +1,16 @@
+file: /files/jump1.ogg
+kinds:
+- Game Sound
+game_files:
+- sounds/player/jump1.ogg
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sounds/player/jump1.ogg`.
+
+
+  Added by William Edwards.'
+mime: application/ogg
+bytes: 6842
+width: 0
+height: 0

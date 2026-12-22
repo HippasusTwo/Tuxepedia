@@ -1,0 +1,16 @@
+file: /files/HP bar 2.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/monster/hp_bar_2.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/monster/hp_bar_2.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 183
+width: 66
+height: 7

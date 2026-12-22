@@ -1,0 +1,19 @@
+file: /files/Statue orange tipped.png
+kinds:
+- Other Sprite
+game_files:
+- sprites_obj/statue_orange_tipped.png
+based_on:
+- /files/Statues, Buddha.png
+credits:
+- Sanglorian
+- MoikMellah
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites_obj/statue_orange_tipped.png`.
+
+
+  Adapted by Sanglorian from [Statues, Buddha.png](/files/Statues,%20Buddha.png).'
+mime: image/png
+bytes: 189
+width: 16
+height: 32

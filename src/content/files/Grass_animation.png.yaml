@@ -1,0 +1,19 @@
+file: /files/Grass animation.png
+kinds:
+- Other Sprite
+animation:
+  columns: 2
+  rows: 1
+game_files:
+- animations/tileset/grass.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/animations/tileset/grass.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 247
+width: 32
+height: 16

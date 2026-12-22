@@ -1,0 +1,16 @@
+file: /files/Item menu background (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/item/item_menu_bg_240.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/item/item_menu_bg_240.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 410
+width: 240
+height: 160

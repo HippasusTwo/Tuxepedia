@@ -1,0 +1,16 @@
+file: /files/HP bar.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/monster/hp_bar.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/monster/hp_bar.png`.
+
+
+  Earlier version added by William Edwards. This version added by bitcraft.'
+mime: image/png
+bytes: 322
+width: 30
+height: 12

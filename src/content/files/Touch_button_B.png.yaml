@@ -1,0 +1,16 @@
+file: /files/Touch button B.png
+kinds:
+- Interface Art
+game_files:
+- gfx/b-button.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/b-button.png`.
+
+
+  Added by William Edwards.'
+mime: image/png
+bytes: 1012
+width: 44
+height: 44

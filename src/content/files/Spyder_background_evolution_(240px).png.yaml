@@ -1,0 +1,20 @@
+file: /files/Spyder background evolution (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/spyder_morph_240.png
+based_on:
+- /files/4 by levaine-dalforb.png
+credits:
+- Sanglorian
+- Levaine
+- ReallyDarkandWindie
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/spyder_morph_240.png`.
+
+
+  Put together by Sanglorian, with [Budaye](/files/4%20by%20levaine-dalforb.png).'
+mime: image/png
+bytes: 15469
+width: 240
+height: 160

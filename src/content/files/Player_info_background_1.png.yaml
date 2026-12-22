@@ -1,0 +1,17 @@
+file: /files/Player info background 1.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/player_info1.png
+credits:
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/ui/background/player_info1.png`.
+
+
+  By Sanglorian.'
+mime: image/png
+bytes: 1687
+width: 256
+height: 144

@@ -1,0 +1,16 @@
+file: /files/Gradient background blue.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/gradient_blue.png
+based_on:
+- /files/Gradient background blue (240px).png
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/gradient_blue.png`.
+
+
+  Added by Jaskrendix, 2023. Resized by Sanglorian, 2025. Artist not recorded.'
+mime: image/png
+bytes: 2820
+width: 256
+height: 144

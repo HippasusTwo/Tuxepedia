@@ -8,7 +8,7 @@ sizes:
 - 24px
 status: main
 game_files:
-- gfx/sprites/battle/sclairus-sheet.png#menu02
+- gfx/sprites/battle/sclairus-sheet.png#menu01
 credits:
 - Catch Challenger
 - Sanglorian

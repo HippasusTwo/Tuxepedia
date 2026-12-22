@@ -1,0 +1,19 @@
+file: /files/Earth watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/earth_type_watermark.png
+based_on:
+- /files/4.png
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/earth_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [4.png](/files/4.png).'
+mime: image/png
+bytes: 544
+width: 16
+height: 16

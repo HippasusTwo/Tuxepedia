@@ -1,0 +1,18 @@
+file: /files/Battle panel park opponent.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/park_hp_opponent.png
+based_on:
+- /files/Battle panel opponent.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/park_hp_opponent.png`.
+
+
+  Adapted from [Battle panel opponent.png](/files/Battle%20panel%20opponent.png). Added by Giorgio, 2024.'
+mime: image/png
+bytes: 5763
+width: 100
+height: 29

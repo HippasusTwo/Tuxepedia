@@ -1,0 +1,19 @@
+file: /files/Venom watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/venom_type_watermark.png
+based_on:
+- /files/Poison-type.png
+credits:
+- Sanglorian
+- Superpowers Asset Packs
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/venom_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Poison-type.png](/files/Poison-type.png).'
+mime: image/png
+bytes: 1509
+width: 16
+height: 16

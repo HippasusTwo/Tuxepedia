@@ -1,0 +1,20 @@
+file: /files/Choose your character background (240px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/background/choice_gender_240.png
+based_on:
+- /files/Penguin.png
+credits:
+- Giorgio
+- HippasusTwo
+- JaskRendix
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/background/choice_gender_240.png`.
+
+
+  Assembled by Giorgio from the constituent images. Later versions by Jaskrendix, HippasusTwo and Sanglorian.'
+mime: image/png
+bytes: 7236
+width: 240
+height: 160

@@ -4,6 +4,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- gfx/ui/item/backpack.png
 credits:
 - DitzyDM
 license: CC-BY-SA

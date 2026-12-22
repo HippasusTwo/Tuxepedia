@@ -1,0 +1,18 @@
+file: /files/Item menu background.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/item/item_menu_bg.png
+based_on:
+- /files/Item menu background (240px).png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/item/item_menu_bg.png`.
+
+
+  Added by William Edwards. Resized by Sanglorian, 2025.'
+mime: image/png
+bytes: 542
+width: 256
+height: 144

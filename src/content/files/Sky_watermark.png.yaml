@@ -1,0 +1,19 @@
+file: /files/Sky watermark.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/element/sky_type_watermark.png
+based_on:
+- /files/Sky-12px.png
+credits:
+- Sanglorian
+- AngryMeteor.com
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/element/sky_type_watermark.png`.
+
+
+  Adapted by Sanglorian from [Sky-12px.png](/files/Sky-12px.png).'
+mime: image/png
+bytes: 1558
+width: 16
+height: 16

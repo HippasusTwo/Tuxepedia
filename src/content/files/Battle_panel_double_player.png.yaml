@@ -1,0 +1,18 @@
+file: /files/Battle panel double player.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/combat/double_player.png
+based_on:
+- /files/Battle panel player.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/ui/combat/double_player.png`.
+
+
+  Adapted from [Battle panel player.png](/files/Battle%20panel%20player.png). Added by Sanglorian, 2026.'
+mime: image/png
+bytes: 608
+width: 102
+height: 32

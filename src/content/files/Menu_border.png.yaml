@@ -1,0 +1,16 @@
+file: /files/Menu border.png
+kinds:
+- Interface Art
+game_files:
+- gfx/borders/borders.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/borders/borders.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 176
+width: 18
+height: 18

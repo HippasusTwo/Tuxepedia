@@ -1,0 +1,17 @@
+file: /files/Speed icon fast.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/speed/fast.png
+credits:
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/speed/fast.png`.
+
+
+  By Sanglorian.'
+mime: image/png
+bytes: 5580
+width: 15
+height: 10

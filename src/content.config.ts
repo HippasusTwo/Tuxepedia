@@ -529,7 +529,7 @@ const files = defineCollection({
     illustrates: z.union([z.record(z.string(), list), list]).nullish()
       .transform((v) => (Array.isArray(v) ? v : Object.values(v ?? {}).flat())),
     role: z.string().nullish(),        // (older exports: a single slot)
-    kinds: list,                       // Front Sprite, Art, Call, Song, Game Sound, …; several if it's e.g. Art and a Front Sprite
+    kinds: list,                       // Front Sprite, Art, Call, Song, Game Sound, Interface Art, …; several if it's e.g. Art and a Front Sprite
     sizes: list,                       // 64px, 24px, …
     status: z.enum(['main', 'alternative']).nullish(),
     reverse_of: z.string().nullish(),  // audio: the file this one is played backwards from ("/files/X.ogg"); used as a fainting sound

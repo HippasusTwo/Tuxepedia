@@ -1,0 +1,16 @@
+file: /files/Tuxeball on map green.png
+kinds:
+- Other Sprite
+game_files:
+- sprites_obj/tuxeball_green.png
+credits:
+- Giorgio
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites_obj/tuxeball_green.png`.
+
+
+  By Giorgio.'
+mime: image/png
+bytes: 4525
+width: 16
+height: 32

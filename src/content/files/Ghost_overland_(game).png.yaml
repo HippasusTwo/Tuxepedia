@@ -1,0 +1,28 @@
+file: /files/Ghost overland (game).png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/ghost.png
+based_on:
+- /files/Ghost Trainer.png
+credits:
+- Catch Challenger
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/sprites/ghost.png`.
+
+
+  Adapted from [Ghost Trainer.png](/files/Ghost%20Trainer.png). Adapter not recorded.'
+mime: image/png
+bytes: 1186
+width: 48
+height: 128

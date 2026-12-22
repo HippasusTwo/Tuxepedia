@@ -1,0 +1,17 @@
+file: /files/LimeZu - screen.png
+kinds:
+- Other Sprite
+game_files:
+- sprites_obj/screen.png
+credits:
+- LimeZu
+license: CC-BY
+license_stated: true
+description: 'From the game: `mods/tuxemon/sprites_obj/screen.png`.
+
+
+  CC BY on Itch.io. By LimeZu.'
+mime: image/png
+bytes: 5553
+width: 32
+height: 32

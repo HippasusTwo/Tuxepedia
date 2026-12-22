@@ -1,0 +1,17 @@
+file: /files/Test front island.png
+kinds:
+- Front Island
+status: alternative
+game_files:
+- gfx/test/front_island.png
+credits:
+- Bitcraft
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/gfx/test/front_island.png`.
+
+
+  Added by bitcraft.'
+mime: image/png
+bytes: 169124
+width: 1036
+height: 321
