@@ -7,11 +7,16 @@
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
 //        effects | environments | files | source_counts | monster_maths | sexes | stages |
-//        catch_rates | catch_resistances
+//        catch_rates | catch_resistances | strong_starters | tag_mismatches
 // sexes: a table of which monsters are male and female, male only, female only or neuter.
 // stages: a table of which monsters are at each evolution stage.
 // catch_rates / catch_resistances: a table of which monsters have each catch rate / catch
 //   resistance range, easiest to catch first.
+// strong_starters: a table of the monsters whose starting techniques (learned at level 1) have
+//   at least the given power (default 2). match: all (every starting technique is that strong) |
+//   some (only some are). Takes the monster filters.
+// tag_mismatches: a table of the techniques each monster learns that share no tag with it.
+//   Takes the monster filters.
 // environments: the game's environments, each a row (anchor = its id) with its
 //   background and islands. Filter: unused (yes | no).
 // effects: the technique effects (effect pages with for_techniques), with each page's own
@@ -84,10 +89,10 @@ const HAS: Record<string, (m: Monster) => boolean> = {
 };
 
 function monsters(ctx: AskContext, a: Record<string, string>) {
-  const status = a.status;
+  const statuses = list(a.status);
   return ctx.monsters.filter((m) =>
-    (!status || (status === 'complete' ? isComplete(m) : status === 'threat' ? isThreat(m)
-      : status === 'incomplete' ? m.data.completed.length === 0 : true))
+    (!statuses.length || statuses.some((s) => s === 'complete' ? isComplete(m) : s === 'threat' ? isThreat(m)
+      : s === 'incomplete' ? m.data.completed.length === 0 : true))
     && anyOf(m.data.tags, list(a.tag)) && anyOf(m.data.types, list(a.type))
     && anyOf(m.data.sub_elements, list(a.element)) && anyOf(m.data.body_shape, list(a.body_shape))
     && anyOf(m.data.stages, list(a.stage)) && anyOf(m.data.sources, list(a.source))
@@ -348,6 +353,49 @@ function stages(ctx: AskContext) {
   }));
 }
 
+// Several links in one cell: kept together, as narrow screens lay out each part of a cell separately.
+const together = (html: string) => (html ? `<span>${html}</span>` : '');
+
+// A monster's techniques that have a page, each with the level it learns it at.
+function learnset(ctx: AskContext, m: Monster) {
+  const byId = new Map(ctx.techniques.map((t) => [t.id, t]));
+  return m.data.techniques.flatMap((l) => {
+    const t = byId.get(slugify(l.technique));
+    return t ? [{ t, level: l.level, onEvolution: !!l.on_evolution }] : [];
+  });
+}
+
+// Monsters that start with powerful techniques.
+function strongStarters(ctx: AskContext, a: Record<string, string>) {
+  const min = Number(a.power ?? 2);
+  const isStrong = ({ t }: { t: Technique }) => (t.data.power ?? 0) >= min;
+  const show = (ls: { t: Technique }[]) =>
+    together(ls.map(({ t }) => `${link(techniqueUrl(t.id), t.data.title)}${t.data.power == null ? '' : ` (${esc(t.data.power)})`}`).join(', '));
+  const rows = monsters(ctx, a).sort(byTitle).flatMap((m) => {
+    const start = learnset(ctx, m).filter((l) => l.level === 1 && !l.onEvolution);
+    const strong = start.filter(isStrong);
+    const all = strong.length === start.length;
+    if (!strong.length || (a.match === 'all' && !all) || (a.match === 'some' && all)) return [];
+    return [[link(monsterUrl(m.id), m.data.title), show(strong), show(start.filter((l) => !isStrong(l)))]];
+  });
+  if (a.format === 'count') return String(rows.length);
+  return a.match === 'all' ? table(['Monster', 'Starting techniques (power)'], rows.map((r) => r.slice(0, 2)))
+    : table(['Monster', 'Strong starting techniques (power)', 'Other starting techniques (power)'], rows);
+}
+
+// Techniques that share no tag with the monster that learns them.
+function tagMismatches(ctx: AskContext, a: Record<string, string>) {
+  const rows = monsters(ctx, a).sort(byTitle).flatMap((m) => {
+    const tags = new Set(m.data.tags.map(slugify));
+    const odd = learnset(ctx, m).filter(({ t }) => !t.data.tags.some((x) => tags.has(slugify(x))));
+    if (!odd.length) return [];
+    return [[link(monsterUrl(m.id), m.data.title), esc(m.data.tags.join(', ')),
+      together(odd.map(({ t }) => link(techniqueUrl(t.id), t.data.title)).join(', '))]];
+  });
+  if (a.format === 'count') return String(rows.length);
+  return table(['Monster', 'Its tags', 'Techniques that share none of them'], rows);
+}
+
 // How completed monsters spread across types, body shapes and stages.
 function monsterMaths(ctx: AskContext) {
   const done = ctx.monsters.filter(isComplete);
@@ -386,6 +434,8 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'stages': return stages(ctx);
     case 'catch_rates': return catchRates(ctx);
     case 'catch_resistances': return catchResistances(ctx);
+    case 'strong_starters': return strongStarters(ctx, a);
+    case 'tag_mismatches': return tagMismatches(ctx, a);
     default: return `<p class="missing">Unknown query “${esc(a.query)}”.</p>`;
   }
 }
