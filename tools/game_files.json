@@ -3812,6 +3812,9 @@
  "JRPG_gameOver.ogg": {
   "music/JRPGCollection/ogg/JRPG_gameOver.ogg": "9ecdf58bf796e6ea 9ecdf58bf796e6ea"
  },
+ "JRPG_mainTheme.ogg": {
+  "music/JRPGCollection/ogg/JRPG_mainTheme.ogg": "a04fa2ca091bd439 a04fa2ca091bd439"
+ },
  "JRPG_mysticIsle.ogg": {
   "music/JRPG_mysticIsle.ogg": "323a463fc41ccc80 323a463fc41ccc80"
  },
