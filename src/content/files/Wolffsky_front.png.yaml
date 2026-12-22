@@ -10,7 +10,6 @@ status: main
 game_files:
 - gfx/sprites/battle/wolffsky-sheet.png#front
 credits:
-- Jaskrendix
 - Moritz gunz
 license: CC-BY-SA-3.0
 description: By moritz_gunz.
