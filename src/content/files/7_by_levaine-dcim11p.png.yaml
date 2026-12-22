@@ -12,7 +12,8 @@ game_files:
 credits:
 - DarkySG
 - Levaine
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Commissioned by Sanglorian from Levaine, using art by DarkySG as a base.
 mime: image/png
 bytes: 19231

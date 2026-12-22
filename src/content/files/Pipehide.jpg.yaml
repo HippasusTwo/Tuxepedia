@@ -7,7 +7,8 @@ kinds:
 status: main
 credits:
 - Jai-Ti
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Purchased by Sanglorian for the Tuxemon project
 mime: image/jpeg
 bytes: 305155

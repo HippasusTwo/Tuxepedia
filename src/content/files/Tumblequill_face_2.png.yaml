@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/tumblequill-sheet.png#menu02
 credits:
 - Andre Doruk
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Commissioned by Sanglorian.
 mime: image/png
 bytes: 363

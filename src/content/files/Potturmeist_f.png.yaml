@@ -12,7 +12,8 @@ game_files:
 credits:
 - Kohari nk
 - Fauxlens
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Commissioned by Sanglorian. Based on art by fauxlens.
 mime: image/png
 bytes: 1334

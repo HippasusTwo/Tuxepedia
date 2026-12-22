@@ -10,7 +10,8 @@ status: main
 credits:
 - Infinipede
 - CrisFarias
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Sprited by infinipede from the art by CrisFarias, commissioned by Sanglorian.
 mime: image/png
 bytes: 2554

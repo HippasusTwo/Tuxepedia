@@ -8,9 +8,9 @@ game_files:
 - music/Chibi Ninja.ogg
 credits:
 - Eric Skiff
-license: CC-BY-SA-4.0
+license: CC-BY-4.0
 license_stated: true
-description: '[Eric Skiff](http://EricSkiff.com/music), CC BY-SA 4.0.'
+description: '[Eric Skiff](http://EricSkiff.com/music), CC BY 4.0.'
 mime: application/ogg
 bytes: 1697162
 width: 0

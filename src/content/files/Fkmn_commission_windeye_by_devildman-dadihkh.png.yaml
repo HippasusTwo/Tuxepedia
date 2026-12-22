@@ -7,7 +7,8 @@ kinds:
 status: main
 credits:
 - DevilDman
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 mime: image/png
 bytes: 515700
 width: 1300

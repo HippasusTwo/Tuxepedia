@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/tetrchimp-sheet.png#back
 credits:
 - Involuntary Twitch
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: 'Commissioned by Sanglorian from Involuntary Twitch. Watch making of: <https://www.twitch.tv/videos/461655781#%23>'
 mime: image/png
 bytes: 871

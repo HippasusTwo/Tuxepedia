@@ -12,7 +12,8 @@ game_files:
 credits:
 - Levaine
 - DevilDman
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: By Levaine, from an illustration by DevilDman.
 mime: image/png
 bytes: 16007
