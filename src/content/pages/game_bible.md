@@ -5,7 +5,7 @@ subsection: project
 contributors:
 - Jaskrendix
 - Sanglorian
-- TheStormWeaver
+- Adam Chevalier
 anonymous_edits: 2
 wiki_title: Game Bible
 ---

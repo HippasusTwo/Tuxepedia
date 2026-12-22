@@ -68,7 +68,7 @@ contributors:
 - Jaskrendix
 - Sanglorian
 - Tamashihoshi
-- TheStormWeaver
+- Adam Chevalier
 wiki_title: Pairagrim
 ---
 

@@ -72,7 +72,7 @@ contributors:
 - HippasusTwo
 - Jaskrendix
 - Sanglorian
-- TheStormWeaver
+- Adam Chevalier
 wiki_title: Pairagrin
 ---
 
