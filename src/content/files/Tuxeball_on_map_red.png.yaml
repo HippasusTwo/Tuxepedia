@@ -4,12 +4,12 @@ kinds:
 game_files:
 - sprites_obj/tuxeball_red.png
 credits:
-- Giorgio
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites_obj/tuxeball_red.png`.
 
 
-  By Giorgio.'
+  By Jaskrendix.'
 mime: image/png
 bytes: 4523
 width: 16

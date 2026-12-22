@@ -4,12 +4,12 @@ kinds:
 game_files:
 - sprites_obj/p_five.png
 credits:
-- Giorgio
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: 'From the game: `mods/tuxemon/sprites_obj/p_five.png`.
 
 
-  By Giorgio.'
+  By Jaskrendix.'
 mime: image/png
 bytes: 13799
 width: 48
