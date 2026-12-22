@@ -2,9 +2,13 @@ file: /files/Reverse Yehehe.ogg
 kinds:
 - Call
 reverse_of: /files/Yehehe.ogg
+game_files:
+- sounds/monster/reverse_yehehe.ogg
+credits:
+- HippasusTwo
 license: Public-Domain
 license_stated: true
-description: '[Yehehe.ogg](/files/Yehehe.ogg) played backwards: the fainting sound of monsters whose call is Yehehe.ogg. Made for Tuxepedia in the same format as the game''s reverses; the game has no reverse of this sound yet.'
+description: '[Yehehe.ogg](/files/Yehehe.ogg) played backwards: the fainting sound of monsters whose call is Yehehe.ogg, as in the game.'
 mime: application/ogg
 bytes: 18948
 width: 0

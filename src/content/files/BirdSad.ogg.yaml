@@ -16,7 +16,11 @@ sound_effect_slugs:
 - sound_wood_call
 game_files:
 - sounds/monster/birdSad.ogg
-license: CC-BY-SA-3.0
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From [Kelvin Shadewing''s Soundpacks](http://www.kelvinshadewing.net/res/sounds).'
 mime: application/ogg
 bytes: 9701
 width: 0

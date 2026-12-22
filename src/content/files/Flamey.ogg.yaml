@@ -18,7 +18,8 @@ game_files:
 - sounds/technique/flamey.ogg
 credits:
 - Kelvin Shadewing
-license: CC-BY-SA-3.0
+license: CC-BY-3.0
+license_stated: true
 description: From Kelvin Shadewing's [Sound Pack 3.](http://www.kelvinshadewing.net/res/sounds)
 other_categories:
 - Wall Fire

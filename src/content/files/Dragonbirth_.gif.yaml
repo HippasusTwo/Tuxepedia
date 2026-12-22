@@ -10,7 +10,9 @@ game_files:
 - animations/tileset/dragonbirth.png
 credits:
 - Sanglorian
+- Cabbit
 license: CC-BY-SA-3.0
+description: 'Adapted by Sanglorian from Cabbit''s CC BY [OGA bat sprite](https://opengameart.org/content/24x32-characters-16x16-tiles)'
 mime: image/gif
 bytes: 11129
 width: 48

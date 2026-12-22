@@ -7,7 +7,10 @@ sound_effect_slugs:
 - sound_reverse_whistle
 game_files:
 - sounds/monster/reverse_whistle.ogg
-license: CC-BY-SA-3.0
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
 description: '[Whistle.ogg](/files/Whistle.ogg) played backwards: the fainting sound of monsters whose call is Whistle.ogg, as in the game.'
 mime: application/ogg
 bytes: 6890

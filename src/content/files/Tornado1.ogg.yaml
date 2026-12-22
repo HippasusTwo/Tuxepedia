@@ -38,7 +38,8 @@ game_files:
 - sounds/technique/tornado1.ogg
 credits:
 - Kelvin Shadewing
-license: CC-BY-SA-3.0
+license: CC-BY-3.0
+license_stated: true
 description: From Kelvin Shadewing's [Sound Pack 1.](http://www.kelvinshadewing.net/res/sounds)
 mime: application/ogg
 bytes: 17767

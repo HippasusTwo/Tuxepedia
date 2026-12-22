@@ -11,6 +11,7 @@ game_files:
 - sprites/fisher.png
 credits:
 - Sanglorian
+- Catch Challenger
 license: CC-BY-SA-3.0
 description: Hat adapted from a Catch Challenger sprite.
 mime: image/gif

@@ -14,7 +14,11 @@ sound_effect_slugs:
 - sound_metal_call
 game_files:
 - sounds/monster/robot.ogg
-license: CC-BY-SA-3.0
+credits:
+- Kelvin Shadewing
+license: CC-BY-3.0
+license_stated: true
+description: 'From [Kelvin Shadewing''s Soundpacks](http://www.kelvinshadewing.net/res/sounds).'
 mime: application/ogg
 bytes: 14552
 width: 0
