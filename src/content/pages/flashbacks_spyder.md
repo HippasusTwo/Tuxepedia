@@ -282,7 +282,7 @@ Officer
 Should we send a team immediately?
 
 Commander  
-Yes. We need to move quickly. We have a confirmed outbreak of the Spyderbite at the Wayfarer Inn. We need to assess the situation on the ground first. Is there any chance of containment within the inn?
+Yes. We need to move quickly. We have a confirmed outbreak of the Spyder Bite at the Wayfarer Inn. We need to assess the situation on the ground first. Is there any chance of containment within the inn?
 
 Doc  
 That's a possibility, but we need to be cautious. The inn is isolated, but we can't rule out the possibility of visitors coming or going.

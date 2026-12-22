@@ -121,7 +121,7 @@ then:
 if the player wins against Argon, Zircon shows up.
 
 - Zircon: I see you've defeated Argon, I'm curious, how does it feel to win against an idealist?
-- Argon: Zircon, I.. I didn't think you'd show up here. What do you want?
+- Argon: Zircon, I... I didn't think you'd show up here. What do you want?
 - Zircon: Oh, I just wanted to see how you're doing, Argon. And to remind you of our conversation a while back... (Y/N)
 
 if yes:
@@ -186,7 +186,7 @@ PC
 
 - I want to quit and become a musician.
 - Embazook level 20, AV8R level 20, Komodraw level 25
-- I'll call my band, "Machine Gun Fellows".
+- I'll call my band "Machine Gun Fellows".
 
 <a href="Scientist" class="wikilink" title="Scientist">Scientist</a> Zircon
 

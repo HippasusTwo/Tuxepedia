@@ -2,7 +2,7 @@
 title: Friendship Scroll
 item_category:
 - Functional Item
-description: It allows to deepen your relationship with the monsters.
+description: It allows you to deepen your relationship with the monsters.
 key_item: true
 spyder_campaign: Given at the start of the first rival battle in Paper Town
 contributors:

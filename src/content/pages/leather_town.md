@@ -68,7 +68,7 @@ Sign z
 Trashcan 1
 
 - \*rummages through the trash can, pulling out a banana peel with a few days' worth of mold on it\* Ugh, wait, what's this? A leather notebook...
-- Letter from Dr Henry, Former Nimrod Researcher
+- Letter from Dr. Henry, Former Nimrod Researcher
 - I used to work for Nimrod, but I quit due to their priorities. They care more about profit and power than the well-being of tuxemon and their handlers.
 - I've seen firsthand the devastating effects of Nimrod's tuxemon breeding programs.
 - They're pushing these creatures to their limits, and it's only a matter of time before something goes terribly wrong.
@@ -76,7 +76,7 @@ Trashcan 1
 Trashcan 2
 
 - \*digs deeper into the trash can, pushing aside banana peels and broken pens\* Gross. Okay, what's this? Another notebook...
-- Field Notes of Dr Sophia, Conservation Biologist
+- Field Notes of Dr. Sophia, Conservation Biologist
 - My team and I have been monitoring tuxemon populations in the wild, and our data suggests that their numbers are declining at an alarming rate.
 - This is likely due to habitat destruction and fragmentation, as well as the increasing demand for tuxemon for military and commercial purposes.
 - We've observed that tuxemon are playing a crucial role in maintaining ecosystem balance in certain regions.
@@ -85,7 +85,7 @@ Trashcan 2
 Trashcan 5
 
 - \*pulls out a moldy pizza box and a stack of old newspapers\* This trash can is a treasure trove of grossness. Oh, a journal...
-- Journal of Dr John, Historian
+- Journal of Dr. John, Historian
 - My research on the ancient empire's use of tuxemon has led me to question the official narrative.
 - It appears that the empire's relationship with tuxemon was more complex and nuanced than previously thought... with evidence of both reverence and exploitation.
 - I've discovered a series of ancient texts that suggest the empire's use of tuxemon was not solely for military purposes... but also for spiritual and ceremonial reasons.
@@ -96,7 +96,7 @@ Trashcan 5
 Trashcan 4
 
 - \*reaches to the bottom of the trash can, pulling out a soggy notebook\* Ugh, I hope this one isn't ruined. Ah, it's still legible...
-- Notebook of Dr Maria, Tuxemon Biologist
+- Notebook of Dr. Maria, Tuxemon Biologist
 - Observations of tuxemon behavior in the wild suggest that they are highly social creatures... with complex communication patterns and a strong sense of hierarchy.
 - This challenges the common assumption that tuxemon are simply tools for human use.
 - Preliminary data suggests that tuxemon are capable of experiencing stress and anxiety when subjected to intense training regimens.
@@ -145,7 +145,7 @@ Sign
 
 <a href="Scientist" class="wikilink" title="Scientist">Scientist</a>
 
-- Shaft leader is a thinker and doer. She is not a talker. She has met twice with the miners. It shows quality.
+- Shaft's leader is a thinker and doer. She is not a talker. She has met twice with the miners. It shows quality.
 - It shows his plans for Fondent. Our leader has been consistent when it comes to climate change.
 
 <a href="Scientist" class="wikilink" title="Scientist">Scientist</a>
@@ -160,7 +160,7 @@ Achievement
 
 Papers
 
-- This leaflet from the Shaft aims to gain the trust of the Fondent's people.
+- This leaflet from Shaft aims to gain the trust of Fondent's people.
 
 PC
 
@@ -168,7 +168,7 @@ PC
 
 Receptionist
 
-- Shaft is is one of the largest mining companies in the region, especially those that contribute to the communities.
+- Shaft is one of the largest mining companies in the region, especially those that contribute to the communities.
 
 <a href="Maniac" class="wikilink" title="Maniac">Maniac</a>
 
@@ -223,7 +223,7 @@ The south-east is an outdoor Cafe.
 
 - Morning: An R&B song is playing. It's called Possessuns, Part I
 - Afternoon: An R&B song is playing. It's called Possessuns, Part II
-- Dusk: An Electronic song is playing. It's called Beats Of BotBot
+- Dusk: An Electronic song is playing. It's called Beats Of Botbot
 - Dawn: A Country song is playing. It's called Heavyhearted At Losing My Rockat
 - Night: A song is playing. It's called Fondent Tango
 

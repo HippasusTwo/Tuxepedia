@@ -110,7 +110,7 @@ then:
 
 <a href="Picnicker" class="wikilink" title="Picnicker">Picnicker</a>
 
-- He's so hard on himself, never happy with something he's painted. He's so forgetful, too. Perhaps I could buy a painting
+- He's so hard on himself, never happy with something he's painted. He's so forgetful, too. Perhaps I could buy a painting.
 - \[If the player bought a painting from the <a href="Cotton_Town" class="wikilink" title="Cotton Town">Cotton Town</a> art gallery\]: What? You have a painting. Oooh - would you let me buy it? I have \$2,000.
 
 <!-- -->
@@ -121,7 +121,7 @@ then:
 
 <a href="Maniac" class="wikilink" title="Maniac">Maniac</a>
 
-- Magnificent! I didn't know I had it in me. I don't know what those artist were complaining about - painting is easy!
+- Magnificent! I didn't know I had it in me. I don't know what those artists were complaining about - painting is easy!
 
 <a href="Picnicker" class="wikilink" title="Picnicker">Picnicker</a>
 
@@ -172,11 +172,11 @@ Choose one at random from:
 <a href="Riverboat_Captain" class="wikilink" title="Riverboat Captain">Riverboat Captain</a>
 
 - I'm writing a book about my journey to the Archipelago. It is composed of nine volcanic islands.
-- About 1,400 km (870 mi) west of <a href="Paper_Town" class="wikilink" title="Paper Town">Paper Town</a>, about 1,500 km (930 mi) north west of <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a>.
+- About 1,400 km (870 mi) west of <a href="Paper_Town" class="wikilink" title="Paper Town">Paper Town</a>, about 1,500 km (930 mi) northwest of <a href="Candy_Town" class="wikilink" title="Candy Town">Candy Town</a>.
 
 <a href="Professor" class="wikilink" title="Professor">Professor</a>
 
-- This darn tuxemon is eating me out of house and home. I wish I could trade it for a nice quite tuxemon, like a Cateye.
+- This darn tuxemon is eating me out of house and home. I wish I could trade it for a nice quiet tuxemon, like a Cateye.
 - Trade <a href="Cateye" class="wikilink" title="Cateye">Cateye</a> for <a href="Zunna" class="wikilink" title="Zunna">Zunna</a>
 
 ### <a href="Scoop_Store" class="wikilink" title="Scoop Store">Scoop Store</a>
@@ -265,7 +265,7 @@ then for both
 
 the player gets stung
 
-- Please take this as apology.
+- Please take this as an apology.
 - if not allergic, then the player gets: <a href="Cureall" class="wikilink" title="Cureall">Cureall</a> and <a href="Restoration" class="wikilink" title="Restoration">Restoration</a>
 - if mild allergic, then the player gets: <a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> lv 15
 - if sever allergic, then the player gets: <a href="Tumblebee" class="wikilink" title="Tumblebee">Tumblebee</a> lv 20

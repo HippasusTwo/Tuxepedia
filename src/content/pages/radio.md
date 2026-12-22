@@ -37,7 +37,7 @@ Both are tuned to **Route 101 Rhythms** on **94.7 MHz**, the only broadcasting s
 | Dawn | 04:00–07:59 | Metal – *Dragon's Roar: Percussive Fury* | Country – *Heavyhearted At Losing My Rockat* |
 | Morning | 08:00–11:59 | Pop – *Omni Love: A Journey Through Channels of the Heart* | R&B – *Possessuns, Part I* |
 | Afternoon | 12:00–15:59 | Rock – *Rise to Dominate: The Ultimate Trainer's Anthem* | R&B – *Possessuns, Part II* |
-| Dusk | 16:00–19:59 | Country – *Breaking Chains, Finding Strength: From Fear to Enforcer* | Electronic – *Beats Of BotBot* |
+| Dusk | 16:00–19:59 | Country – *Breaking Chains, Finding Strength: From Fear to Enforcer* | Electronic – *Beats Of Botbot* |
 | Night | 20:00–03:59 | Techno – *Bot Revolution: Rise of the Botbots* | *Fondent Tango* |
 
 ### Modding

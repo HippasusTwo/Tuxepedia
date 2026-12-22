@@ -49,13 +49,13 @@ game_maps:
 
 - Aha, it's too late for you! Just out of the birthing pit ... the perfect monsters! Two extinct dragons dug up by Shaft fused with two killer robos designed by Nimrod. The power of teamwork ... and it's in my hands.
 - <a href="Mk01_Alpha" class="wikilink" title="Mk01 Alpha">Mk01 Alpha</a> level 55, <a href="Mk01_Beta" class="wikilink" title="Mk01 Beta">Mk01 Beta</a> level 55
-- No. It's not possible. Two upstarts, one with off-brand tuxemon, defeating my perfect creations. If I can just make it to my live radio interview, I'll command my enforcers to complete the takeover.
+- No. It's not possible. Two upstarts, one with off-brand tuxemon, defeating my perfect creations. If I can just make it to my live radio interview, I'll command my Enforcers to complete the takeover.
 
 ### Event: Radio Announcement
 
 <a href="37707_Female" class="wikilink" title="37707 Female">37707 Female</a> Worm and <a href="Rogue" class="wikilink" title="Rogue">Rogue</a> The Duke of Dead Air
 
-- This is FUD Radio, DJ Worm here and my co-host, "The Duke of Dead Air", broadcasting live from the brand-spanking-new Omnichannel Radio Tower.
+- This is Radio FUD, DJ Worm here and my co-host, "The Duke of Dead Air", broadcasting live from the brand-spanking-new Omnichannel Radio Tower.
 - We've got a full hour of lolly-pop, soft rock and accessible hip hop for you - but first, an interview with the head of Omnichannel!
 - ...
 - Ah, it looks like Sir Beaverbrook couldn't make it, but in his place has sent a small child. Well, small child, what do you have to say?

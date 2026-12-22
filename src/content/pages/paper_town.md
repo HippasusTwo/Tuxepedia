@@ -55,7 +55,7 @@ The game begins with you in your Bedroom, beside your bed.
 
 <a href="Dante" class="wikilink" title="Dante">Dante</a> comes around the corner.
 
-- Hey, you came! That's great. With the fancy new tuxemon come through from the Cathedral, we just threw all our old ones in the bin! It seems like such a waste, especially when kids like you don't have any! *(rummages)*
+- Hey, you came! That's great. When the fancy new tuxemon came through from the Cathedral, we just threw all our old ones in the bin! It seems like such a waste, especially when kids like you don't have any! *(rummages)*
 - Here we go, five tuxemon! Which would you like?
 
 *(Five <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a>. As you select one, an image comes up, of <a href="Tweesher" class="wikilink" title="Tweesher">Tweesher</a>, <a href="Lambert" class="wikilink" title="Lambert">Lambert</a>, <a href="Nut" class="wikilink" title="Nut">Nut</a>, <a href="Agnite" class="wikilink" title="Agnite">Agnite</a> and <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> - the <a href="Starting_Tuxemon" class="wikilink" title="Starting Tuxemon">Starting Tuxemon</a>.) When one is interacted with:*
@@ -250,11 +250,11 @@ Radio:
 
 Weights:
 
-- There's a diagram on the wall nearby that shows how to use the weight to train a tuxemon's strength.
+- There's a diagram on the wall nearby that shows how to use the weights to train a tuxemon's strength.
 
 Bed:
 
-- Bed is messy, but it looks like she's been sleeping well. There's a tuxemon plushie on her pillow.
+- The bed is messy, but it looks like she's been sleeping well. There's a tuxemon plushie on her pillow.
 
 #### Downstairs
 

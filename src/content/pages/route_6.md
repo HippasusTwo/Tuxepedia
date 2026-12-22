@@ -48,9 +48,9 @@ A. <a href="Florist" class="wikilink" title="Florist">Florist</a> Frances (first
 
 B. <a href="Picnicker" class="wikilink" title="Picnicker">Picnicker</a> Ping
 
-- Psst, have you heard? The enforcers are confiscating tuxemon from everyone in Candy Town.
+- Psst, have you heard? The Enforcers are confiscating tuxemon from everyone in Candy Town.
 - <a href="Tumblequill" class="wikilink" title="Tumblequill">Tumblequill</a> level 30, <a href="Tumbledillo" class="wikilink" title="Tumbledillo">Tumbledillo</a> level 30
-- They won't stop there ... eventually they'll confiscate all tuxemon if they think they can get away with it
+- They won't stop there ... eventually they'll confiscate all tuxemon if they think they can get away with it.
 
 C. <a href="Magician" class="wikilink" title="Magician">Magician</a> Richard
 
@@ -68,7 +68,7 @@ E. <a href="Professor" class="wikilink" title="Professor">Professor</a> Maxwell
 
 - I don't understand! Last month, they were so excited about Fusion technology. And now they say they have to shut it down, destroy it ...
 - <a href="Propellercat" class="wikilink" title="Propellercat">Propellercat</a> 30, <a href="Birdling" class="wikilink" title="Birdling">Birdling</a> 30
-- I just hope they don't decide its safest to put down the tuxemon we fused!
+- I just hope they don't decide it's safest to put down the tuxemon we fused!
 
 F. <a href="Professor" class="wikilink" title="Professor">Professor</a> Orion
 

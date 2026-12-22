@@ -60,7 +60,7 @@ An <a href="Enforcer" class="wikilink" title="Enforcer">Enforcer</a> blocks the 
 
 <a href="Snugglepot" class="wikilink" title="Snugglepot">Snugglepot</a> Cady
 
-- Oh I'd just love to have a souvenier to take back home with me. I just adore those sweet little <a href="Grintot" class="wikilink" title="Grintot">Grintot</a>. Could you get me one? I could give you my <a href="Hampotamos" class="wikilink" title="Hampotamos">Hampotamos</a> in exchange? Y/N
+- Oh I'd just love to have a souvenir to take back home with me. I just adore those sweet little <a href="Grintot" class="wikilink" title="Grintot">Grintot</a>. Could you get me one? I could give you my <a href="Hampotamos" class="wikilink" title="Hampotamos">Hampotamos</a> in exchange? Y/N
 
 <a href="Picnicker" class="wikilink" title="Picnicker">Picnicker</a> Teach
 

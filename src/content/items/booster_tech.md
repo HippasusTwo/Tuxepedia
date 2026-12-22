@@ -4,7 +4,7 @@ item_category:
 - Morph Item
 usable_in:
 - world
-description: An open source technology that allows to morph tuxemon into a different form.
+description: An open source technology that allows you to morph tuxemon into a different form.
 consumable: true
 effects:
 - type: evolve

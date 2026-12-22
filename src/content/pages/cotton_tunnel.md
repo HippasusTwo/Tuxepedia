@@ -59,7 +59,7 @@ then, no matter the result
 
 <a href="Enforcer" class="wikilink" title="Enforcer">Enforcer</a> Lazy Brute:
 
-- I'm exhausted after all that tunnelling.
+- I'm exhausted after all that tunneling.
 
 <a href="Professor" class="wikilink" title="Professor">Professor</a>: (Down a dead end somewhere)
 

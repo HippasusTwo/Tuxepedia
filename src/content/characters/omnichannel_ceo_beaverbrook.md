@@ -26,7 +26,7 @@ Bombastic, Delusional, and Arrogant. Utterly confident in his "perfect creations
 
 ## Focus
 
-A corporate takeover of the entire region using monstrous, fused Tuxemon and media control (FUD Radio). He emphasizes domination through engineered perfection and relies on specialized subordinates (Shaft, Nimrod, Scoop) to execute his plan.
+A corporate takeover of the entire region using monstrous, fused Tuxemon and media control (Radio FUD). He emphasizes domination through engineered perfection and relies on specialized subordinates (Shaft, Nimrod, Scoop) to execute his plan.
 
 ## Role & Actions
 

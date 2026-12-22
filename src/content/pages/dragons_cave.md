@@ -61,7 +61,7 @@ First appearance: <a href="Agnite" class="wikilink" title="Agnite">Agnite</a>, <
 
 A. <a href="Dragonrider" class="wikilink" title="Dragonrider">Dragonrider</a> Tomas
 
-- Once we each rode a dragon. That was long ago. But just recently a new-born dragon appeared above this island, and crawled into this cave.
+- Once we each rode a dragon. That was long ago. But just recently a newborn dragon appeared above this island, and crawled into this cave.
 - <a href="Allagon" class="wikilink" title="Allagon">Allagon</a> level 35
 - As you can see, the age of the dragons has passed. The hatchling dragon is our last hope.
 

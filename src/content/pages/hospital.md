@@ -101,7 +101,7 @@ Email 5: Researcher 2 to Researcher 1
 
 - Like taking candy from a baby.
 - <a href="Galnec" class="wikilink" title="Galnec">Galnec</a> level 36, <a href="Exclawvate" class="wikilink" title="Exclawvate">Exclawvate</a> level 36
-- Waa! What's the point of having so many of us stationed here. No one will get through the DNA blocker.
+- Waa! What's the point of having so many of us stationed here? No one will get through the DNA blocker.
 
 <a href="Spyder_Rookie" class="wikilink" title="Spyder Rookie">Spyder Rookie</a> Zekar:
 
@@ -155,7 +155,7 @@ Email 8: Researcher 1 to Dr. Lee
 
 Email 9: Enforcer to Dr. Lee
 
-- E-mail from Enforcer: 'Dr Lee, we have received intelligence indicating that you're conducting unauthorized research within the company. We have reason to believe that your work poses a significant threat to our organization. You're hereby ordered to cease all research immediately and report to the security office.'
+- E-mail from Enforcer: 'Dr. Lee, we have received intelligence indicating that you're conducting unauthorized research within the company. We have reason to believe that your work poses a significant threat to our organization. You're hereby ordered to cease all research immediately and report to the security office.'
 
 Email 10: Mysterious Informant to Dr. Lee
 

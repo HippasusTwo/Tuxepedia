@@ -73,7 +73,7 @@ if Y:
 
 if N
 
-- \*SNIFF\* I understand. It's easy to get attached, and RUFF looks like he's doing really well. Bye RUFF.
+- \*SNIFF\* I understand. It's easy to get attached, and RUFF looks like she's doing really well. Bye RUFF.
 
 ## Trainers
 

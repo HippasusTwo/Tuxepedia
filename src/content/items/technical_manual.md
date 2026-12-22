@@ -23,7 +23,7 @@ variants:
 - technique: blade
   sprite: Generic
   place: dojo_of_the_elements
-  obtain: Awarded by Hephastus after battle
+  obtain: Awarded by Hephaestus after battle
   cost: 2500
   conditions:
   - type: base

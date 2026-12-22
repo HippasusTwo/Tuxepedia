@@ -48,7 +48,7 @@ if yes <a href="Flashbacks_Spyder#Quarantine_Protocol:_The_Tuxemon_Outbreak" cla
 
 <a href="Beachcomber" class="wikilink" title="Beachcomber">Beachcomber</a> Morton:
 
-- I'm stuck in this room until my tuxemon got better, so there's nothing to do but battle!
+- I'm stuck in this room until my tuxemon gets better, so there's nothing to do but battle!
 - <a href="MRmOswitch" class="wikilink" title="MRmOswitch">MRmOswitch</a> level 14
 - Now there's nothing to do!
 
@@ -122,4 +122,4 @@ TV:
 
 - I wonder how the Enforcers got here so quickly! Nurse Jessie must have called them.
 - <a href="Botbot" class="wikilink" title="Botbot">Botbot</a> level 12, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 12, <a href="B-ver.1" class="wikilink" title="B-ver.1">B-ver.1</a> level 12
-- I'm glad Jessie didn't see my lose like that!
+- I'm glad Jessie didn't see me lose like that!

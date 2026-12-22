@@ -107,7 +107,7 @@ Interacting with the computer:
 
 <a href="Cool_Dude" class="wikilink" title="Cool Dude">Cool Dude</a> Carnegie:
 
-- I run three-week online self-improvement course: Lead Like Elostorm!
+- I run a three-week online self-improvement course: Lead Like Elostorm!
 - <a href="Elofly" class="wikilink" title="Elofly">Elofly</a> level 38, <a href="Elostorm" class="wikilink" title="Elostorm">Elostorm</a> level 38
 - Hey, you should take my course!
 

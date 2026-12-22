@@ -114,7 +114,7 @@ The five Pillars coordinate a multi‑stage scheme:
 
 - **Omnichannel** controls all media. It produces staged marketing videos, manipulates public perception, and directs covert Spyder agents. Omnichannel also sabotages the region’s computer network to suppress independent information and maintain narrative control.
 
-The Cathedral itself supports these efforts through predatory financial practices. Healing services incur high fees, interest, and automatic wage‑garnishing, trapping ordinary citizens in debt and making them more vulnerable to corporate pressure. Enforcers act as corporate police, enforcing quarantines, blocking travel, and confiscating tuxemon under false pretenses. Flashbacks from Enforcers HQ show that officers believed the Spyderbite outbreak was real and acted to contain it, unaware that the Pillars engineered the virus.
+The Cathedral itself supports these efforts through predatory financial practices. Healing services incur high fees, interest, and automatic wage‑garnishing, trapping ordinary citizens in debt and making them more vulnerable to corporate pressure. Enforcers act as corporate police, enforcing quarantines, blocking travel, and confiscating tuxemon under false pretenses. Flashbacks from Enforcers HQ show that officers believed the Spyder Bite outbreak was real and acted to contain it, unaware that the Pillars engineered the virus.
 
 Together, the Pillars aim to monopolize tuxemon ownership, rewrite history, suppress resistance, and consolidate political and economic control over the region.
 

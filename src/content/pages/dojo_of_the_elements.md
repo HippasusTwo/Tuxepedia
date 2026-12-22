@@ -40,7 +40,7 @@ a\. Blackboard
 
 B. <a href="Maniac" class="wikilink" title="Maniac">Maniac</a> Yin *(First time)*
 
-- Let me tell you how Stats works. Monsters have six Stats: HP, Melee, Ranged, Armor, Dodge and Speed. HP determines how much Damage they can take from attacks before passing out. Melee determines how much Damage their melee and touch attacks do. Ranged determines how much Damage their ranged and reach attacks do. Armor reduces Damage from melee and reach attacks. Dodge reduces Damage from ranged and touch attacks. A higher Speed makes it more likely that monster will act first in battle.
+- Let me tell you how Stats work. Monsters have six Stats: HP, Melee, Ranged, Armor, Dodge and Speed. HP determines how much Damage they can take from attacks before passing out. Melee determines how much Damage their melee and touch attacks do. Ranged determines how much Damage their ranged and reach attacks do. Armor reduces Damage from melee and reach attacks. Dodge reduces Damage from ranged and touch attacks. A higher Speed makes it more likely that monster will act first in battle.
 
 b\. Blackboard
 
@@ -150,7 +150,7 @@ B. <a href="Monk" class="wikilink" title="Monk">Monk</a> Orion
 - <a href="Skwib" class="wikilink" title="Skwib">Skwib</a> (level 30), <a href="Miaownolith" class="wikilink" title="Miaownolith">Miaownolith</a> (level 30), <a href="Grimachin" class="wikilink" title="Grimachin">Grimachin</a> (level 30), <a href="Drashimi" class="wikilink" title="Drashimi">Drashimi</a> (level 30)
 - Here is a TM that you may find useful: <a href="Shadow_Boxing" class="wikilink" title="Shadow Boxing">Shadow Boxing</a>. It uses your Melee and their Dodge, allowing your strong melee attackers to get around an enemy with high Armor. I'll also heal you.
 
-C. <a href="Monk" class="wikilink" title="Monk">Monk</a> Hephastus
+C. <a href="Monk" class="wikilink" title="Monk">Monk</a> Hephaestus
 
 - "My team all have excellent Armor, so melee attacks just bounce off of their thick hides.
 - <a href="Mystikapi" class="wikilink" title="Mystikapi">Mystikapi</a> (level 30), <a href="Lightmare" class="wikilink" title="Lightmare">Lightmare</a> (level 30), <a href="Cocrune" class="wikilink" title="Cocrune">Cocrune</a> (level 30), <a href="Embra" class="wikilink" title="Embra">Embra</a> (level 30)
@@ -175,8 +175,8 @@ E. <a href="Monk" class="wikilink" title="Monk">Monk</a> Saturn
 - Congratulations, you have proven yourself an excellent trainer. You will face only one further adversary: me!
 - <a href="Sampsage" class="wikilink" title="Sampsage">Sampsage</a> level 35, <a href="Sampsack" class="wikilink" title="Sampsack">Sampsack</a> level 35
 - You are a true master of battle and have earned a reward. Tell me, do you favor strength or strategy?
-- *(If strength)* In that case, take this <a href="Sampsack" class="wikilink" title="Sampsack">Sampsack</a>. Its power is unrivalled.
-- *(If strategy)* In that case, take this <a href="Sampsage" class="wikilink" title="Sampsage">Sampsage</a>. Its cunning is unrivalled.
+- *(If strength)* In that case, take this <a href="Sampsack" class="wikilink" title="Sampsack">Sampsack</a>. Its power is unrivaled.
+- *(If strategy)* In that case, take this <a href="Sampsage" class="wikilink" title="Sampsage">Sampsage</a>. Its cunning is unrivaled.
 
 Thri heals the Protagonist.
 

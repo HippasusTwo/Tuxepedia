@@ -65,13 +65,13 @@ Six displays with six gemstones:
 
 .
 
-- Opals show flashes of colored light. They form in fissues and dips in rock when water evaporates leaving behind silica.
-- Tuxemon that eat opals benefit from its magical warding are better able to escape magical distant attacks like blasts, sprays and rays.
+- Opals show flashes of colored light. They form in fissures and dips in rock when water evaporates, leaving behind silica.
+- Tuxemon that eat opals benefit from their magical warding, and are better able to escape distant magical attacks like blasts, sprays and rays.
 
 .
 
 - An emerald is a green variety of beryl. Beryl that is blue is called aquamarine instead. A one-carat emerald is larger but less dense than a one-carat diamond.
-- Tuxemon that eat emeralds have their sight and intuition heighten, making their ranged attacks like shots, sprays and blasts more potent.
+- Tuxemon that eat emeralds have their sight and intuition heightened, making their ranged attacks like shots, sprays and blasts more potent.
 
 .
 

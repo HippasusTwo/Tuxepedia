@@ -90,7 +90,7 @@ This is where all the <a href="Gold_Pass" class="wikilink" title="Gold Pass">Gol
 
 - Do you want to buy Tuxcoin?
 - <a href="Miaownolith" class="wikilink" title="Miaownolith">Miaownolith</a> level 50, <a href="Pyraminx" class="wikilink" title="Pyraminx">Pyraminx</a> level 50
-- I wish I have bought Tuxcoin ten years ago.
+- I wish I had bought Tuxcoin ten years ago.
 
 <a href="CEO" class="wikilink" title="CEO">CEO</a> Alexander:
 
