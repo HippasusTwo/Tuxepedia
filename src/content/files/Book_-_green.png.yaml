@@ -1,6 +1,7 @@
 file: /files/Book - green.png
 illustrates:
   item_variants:
+  - technical_manual_wood
   - tm_blossom
   - tm_leaf_barrage
   - tm_solar_synthesis

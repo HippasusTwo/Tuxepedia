@@ -1,0 +1,20 @@
+file: /files/Painting - Starry Night.png
+illustrates:
+  items:
+  - painting
+  item_variants:
+  - starry_night
+game_files:
+- gfx/items/starry_night.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+description: The game's sprite for Starry Night (mods/tuxemon/gfx/items/starry_night.png). Who drew it, and its licence, are not yet known.
+other_categories:
+- Source Unknown
+mime: image/png
+bytes: 9715
+width: 24
+height: 24

@@ -1,6 +1,7 @@
 file: /files/Item2.png
 illustrates:
   item_variants:
+  - technical_manual_water
   - tm_frostbite
   - tm_ice_shield
   - tm_surf

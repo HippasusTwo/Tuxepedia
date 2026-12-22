@@ -1,0 +1,18 @@
+file: /files/Painting - Eyes Meet.png
+illustrates:
+  item_variants:
+  - eyes_meet
+game_files:
+- gfx/items/monsters_eyes.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+description: The game's sprite for Eyes Meet (mods/tuxemon/gfx/items/monsters_eyes.png). Who drew it, and its licence, are not yet known.
+other_categories:
+- Source Unknown
+mime: image/png
+bytes: 10104
+width: 24
+height: 24

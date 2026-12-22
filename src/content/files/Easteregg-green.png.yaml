@@ -2,6 +2,8 @@ file: /files/Easteregg-green.png
 illustrates:
   items:
   - move_module
+  item_variants:
+  - move_module_wood
 kinds:
 - Main Sprite
 sizes:

@@ -1,8 +1,11 @@
 file: /files/Book - leather.png
 illustrates:
   item_variants:
+  - technical_manual_earth
   - tm_altitude
   - tm_avalanche
+  items:
+  - technical_manual_element
 kinds:
 - Main Sprite
 sizes:

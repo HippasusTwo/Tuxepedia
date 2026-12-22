@@ -1,6 +1,8 @@
 file: /files/Item5.png
 illustrates:
   items:
+  - allies_address
+  - registration_papers
   - spyder_pass
 kinds:
 - Main Sprite

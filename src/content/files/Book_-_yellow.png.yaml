@@ -1,6 +1,7 @@
 file: /files/Book - yellow.png
 illustrates:
   item_variants:
+  - technical_manual_metal
   - tm_vorpal
 kinds:
 - Main Sprite

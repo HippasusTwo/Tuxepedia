@@ -2,6 +2,8 @@ file: /files/Easteregg-pink.png
 illustrates:
   items:
   - move_module
+  item_variants:
+  - move_module_metal
 kinds:
 - Main Sprite
 sizes:

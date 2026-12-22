@@ -1,0 +1,18 @@
+file: /files/Painting - Trepidation.png
+illustrates:
+  item_variants:
+  - trepidation
+game_files:
+- gfx/items/trepidation.png
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+description: The game's sprite for Trepidation (mods/tuxemon/gfx/items/trepidation.png). Who drew it, and its licence, are not yet known.
+other_categories:
+- Source Unknown
+mime: image/png
+bytes: 10230
+width: 24
+height: 24

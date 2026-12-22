@@ -5181,6 +5181,15 @@
  "P Blue02 - 24x24.png": {
   "gfx/items/elixir_of_life.png": "cf37f91891a76bf6 cf37f91891a76bf6"
  },
+ "Painting - Eyes Meet.png": {
+  "gfx/items/monsters_eyes.png": "66e4da9b07e1a1e3 66e4da9b07e1a1e3"
+ },
+ "Painting - Starry Night.png": {
+  "gfx/items/starry_night.png": "eeb66ff8bd49f825 eeb66ff8bd49f825"
+ },
+ "Painting - Trepidation.png": {
+  "gfx/items/trepidation.png": "58e4cf0024f1d088 58e4cf0024f1d088"
+ },
  "Pairagrim back full.png": {
   "gfx/sprites/battle/pairagrim-sheet.png#back": "9ac2d9a9c8d89af6 2e0f07910e63957e"
  },
