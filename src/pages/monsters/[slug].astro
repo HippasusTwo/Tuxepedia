@@ -68,7 +68,7 @@ const encounters = (await getCollection('encounters')).filter((e) => e.data.maps
 });
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
 // Types and elements show their icon, as in the game.
-const typeIcons = new Map((await getCollection('types')).map((t) => [t.id, sprite(t, 'main-sprite-24px') ?? sprite(t, 'main-sprite-12px')]));
+const typeIcons = new Map((await getCollection('types')).map((t) => [t.id, sprite(t, 'main-sprite-12px') ?? sprite(t, 'main-sprite-24px')]));
 const typeLinks = (vals: string[], f: (v: string) => string | undefined) =>
   links(vals, f).map((l) => ({ ...l, icon: typeIcons.get(slugify(l.title)) }));
 

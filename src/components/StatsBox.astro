@@ -21,7 +21,9 @@ const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ .
       <tr>
         <th>{typeof label === 'string' ? label : <a href={label.href}>{label.title}</a>}</th>
         <td>{Array.isArray(v)
-          ? v.map((l, i) => <>{i > 0 && (l.icon ? ' ' : ', ')}{l.icon && <img class="px icon" src={l.icon} alt="" />}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)
+          ? v.map((l, i) => <>{i > 0 && (l.icon ? ' ' : ', ')}{l.icon
+            ? <span class="with-icon"><img class="px icon" src={l.icon} alt="" />{l.href ? <a href={l.href}>{l.title}</a> : l.title}</span>
+            : l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)
           : v && typeof v === 'object' && 'html' in v ? <Fragment set:html={v.html} /> : (v ?? '')}</td>
       </tr>
     ))}
@@ -36,6 +38,8 @@ const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ .
   th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--muted); width:42%; vertical-align:top; }
   th.head { text-align:center; color:var(--fg); font-family:var(--heading); font-size:1.1rem; font-weight:600; background:var(--brand-tint);
     border-bottom:2px solid var(--brand); width:auto; }
+  /* An icon and its label wrap to the next line together. */
+  .with-icon { display:inline-block; margin-right:.4rem; }
   td .icon { vertical-align:middle; margin-right:.3rem; }
   td :global(audio) { width:100%; min-width:0; height:2rem; }
 </style>
