@@ -5,7 +5,9 @@
 
 One entry per subject: a monster, item or character for sprites; the animation or the sound
 itself for animations and sounds; the file for everything else. An entry has a line for each
-different credit or licence. It lists what still needs work at the end:
+different credit or licence. A monster's entry opens with the credit wording on its own page
+(source_explanation), copied word for word: it is written by hand and names people, such as the
+designer, whom the file pages may not. It lists what still needs work at the end:
 files with no author named, and files with no wiki page.
 """
 import argparse
@@ -65,6 +67,20 @@ def main() -> int:
         if head.get("preferred_attribution"):
             preferred[head["title"]] = head["preferred_attribution"]
 
+    monsters = {}
+    for f in (ROOT / "src/content/monsters").glob("*.md"):
+        head = yaml.load(f.read_text(encoding="utf-8").split("\n---")[0].removeprefix("---"), Loader=Loader)
+        monsters[f.stem] = head
+
+    def monster_note(slug: str, lines: dict) -> str:
+        """The monster page's own wording, or failing that any name it lists that the files don't."""
+        page = monsters.get(slug, {})
+        if wording := " ".join((page.get("source_explanation") or "").split()):
+            return wording
+        shown = " ".join(who for who, _, _ in lines).lower()
+        extra = [n for n in page.get("sources") or [] if n.lower() not in shown]
+        return f"Also credited on the wiki: {', '.join(extra)}." if extra else ""
+
     def link_to(name: str, path: str) -> str:
         return f"[{name}]({args.site.rstrip('/')}/file/{keys[path]}/)" if args.site else name
 
@@ -104,10 +120,16 @@ def main() -> int:
             continue
         out += [f"## {title}", ""]
         for subject, lines in sorted(entries[title].items(), key=lambda x: x[0].lower()):
+            note = monster_note(subject.replace(" ", "_"), lines) if title == "Monsters" else ""
+            if note:
+                out.append(f"* {subject}: {note}")
             for (who, lic, links), items in lines.items():
                 what = ", ".join(dict.fromkeys(w for w, _ in items if w))
                 src = "".join(f" [source{'' if len(links) == 1 else ' ' + str(i)}]({u})" for i, u in enumerate(links, 1))
-                out.append(f"* {link_to(subject, items[0][1])}{f' ({what})' if what else ''}: {who}. {lic}.{src}")
+                if note:
+                    out.append(f"  * {link_to(what or subject, items[0][1])}: {who}. {lic}.{src}")
+                else:
+                    out.append(f"* {link_to(subject, items[0][1])}{f' ({what})' if what else ''}: {who}. {lic}.{src}")
         out.append("")
     wording = sorted((k, v) for k, v in preferred.items() if k in used)
     if wording:
