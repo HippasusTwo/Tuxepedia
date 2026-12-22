@@ -88,6 +88,12 @@ function effectWords(e: Rule, links: EffectLinks, stats: StatModifiers, named: N
     case 'gain_xp': return `+${Number(p[0]).toLocaleString('en')} XP`;
     case 'give_tp': return p[0] === '{name}' ? `+${p[1]} training points in the item's stat` : `+${p[1]} ${stat(p[0])} training points`;
     case 'learn_tm': return `Teaches ${subject(p[0], 'technique')}`;
+    case 'learn_mm': return `Teaches a random ${p[0] === '{name}' ? "technique of the item's element" : `${cap(p[0])} technique`} the monster doesn't know`;
+    case 'bond': {
+      const n = Number(p[0]);
+      const amount = String(p[0]).includes('.') ? pct(Math.abs(n)) + ' of its bond' : String(Math.abs(n));
+      return n < 0 ? `Bond −${amount}` : `Bond +${amount}`;
+    }
     case 'switch_type': return `Changes the monster's element to ${p[0] === 'random' ? 'a random one' : subject(p[0], 'element')}`;
     case 'repellent': return `No wild encounters for ${Number(p[0])} steps`;
     case 'restore': return p[0] === 'positive' ? 'Removes its positive conditions' : p[0] === 'negative' ? 'Removes its negative conditions' : 'Removes all its conditions';
