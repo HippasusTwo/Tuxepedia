@@ -226,7 +226,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Items', relatedItems],
-    ...gameRows(d),
+    ...gameRows('monsters', d),
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

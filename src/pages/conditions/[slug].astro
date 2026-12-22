@@ -64,7 +64,7 @@ const rows: [string, string | number | null | undefined][] = [
         : v}</td></tr>
     ))}
     {effects && <tr><th>Effects</th><td set:html={effects} /></tr>}
-    {gameRows(d).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
+    {gameRows('conditions', d).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
     {Object.entries(d.other_fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}
     <tr><th>Details</th><td><Fragment set:html={md(c.body)} /></td></tr>
   </table>

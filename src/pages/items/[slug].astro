@@ -70,7 +70,7 @@ const soldAt = (await getCollection('shops')).filter((s) => s.data.items.some((x
       ['Animation', anim ? { html: `<a href="${animPage ?? anim}"><img class="px" src="${anim}" alt="${d.title} animation" width="64" height="64" /></a>` } : ''],
       ['Consumable?', yesno(d.consumable)],
       ['Key Item?', yesno(d.key_item)],
-      ...gameRows(d, d.variants),
+      ...gameRows('items', d, d.variants),
       ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
     ]} />
 

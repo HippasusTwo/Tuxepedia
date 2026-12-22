@@ -60,7 +60,7 @@ const placeOf = await pageIndex();
     ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => readTarget(k)))],
     ['Usable only if', lines(d.conditions.map((c) => readCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
-    ...gameRows(d),
+    ...gameRows('techniques', d),
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 
