@@ -59,7 +59,7 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
       <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{done.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
-          <td>{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
           <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
           <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
       ))}</tbody>
@@ -74,7 +74,7 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
       <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{todo.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
-          <td>{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
           <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
           <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
       ))}</tbody>

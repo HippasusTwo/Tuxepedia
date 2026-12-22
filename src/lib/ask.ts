@@ -7,8 +7,13 @@
 //
 // query: monsters | techniques | items | trainers | conditions | types | body_shapes |
 //        effects | environments | files | source_counts | monster_maths | sexes | stages |
-//        catch_rates | catch_resistances | strong_starters | tag_mismatches
+//        catch_rates | catch_resistances | strong_starters | tag_mismatches | sex_ratios |
+//        technique_groups | reserved_techniques
 // sexes: a table of which monsters are male and female, male only, female only or neuter.
+// sex_ratios: a table of which monsters have each sex ratio.
+// technique_groups: a table of which techniques have each value of a property. by: category |
+//   family | accuracy | speed | kind | recharge. Internal techniques are only in by="kind".
+// reserved_techniques: a table of the reserved techniques, with who learns each and when.
 // stages: a table of which monsters are at each evolution stage.
 // catch_rates / catch_resistances: a table of which monsters have each catch rate / catch
 //   resistance range, easiest to catch first.
@@ -35,20 +40,22 @@ import { frameImg } from './sheets';
 import {
   allMonsters, allTechniques, allItems, sorted, allFiles, thumb, call, isComplete, isThreat, setOf,
   monsterUrl, techniqueUrl, itemUrl, trainerUrl, conditionUrl, typeUrl, bodyShapeUrl, effectUrl, slugify, sprite, pick,
-  icon, mainSprite, pct, url, type Monster, type FileInfo,
+  icon, mainSprite, learnedBy, pct, url, type Monster, type FileInfo,
 } from './wiki';
+import { sexRatio, techniqueKind } from './gameFields';
+import { allVariants } from './variants';
 
 const esc = (s: unknown) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s?: string | null) => (s ?? '').replace(/<[^>]+>/g, '').replace(/[*_`]/g, '').trim();
 
 export type AskContext = Awaited<ReturnType<typeof load>>;
 async function load() {
-  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries, effects, environments] = await Promise.all([
+  const [monsters, techniques, items, trainers, conditions, types, shapes, files, fileEntries, effects, environments, variants] = await Promise.all([
     allMonsters(), allTechniques(), allItems(), sorted('trainers'), sorted('conditions'), sorted('types'),
-    sorted('body_shapes'), allFiles(), getCollection('files'), sorted('effects'), sorted('environments'),
+    sorted('body_shapes'), allFiles(), getCollection('files'), sorted('effects'), sorted('environments'), allVariants(),
   ]);
   const descriptions = new Map(fileEntries.map((f) => [f.id, (f.data.description ?? '').toLowerCase()]));
-  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions, effects, environments };
+  return { monsters, techniques, items, trainers, conditions, types, shapes, files, descriptions, effects, environments, variants };
 }
 let _ctx: Promise<AskContext> | undefined;
 export const askContext = () => (_ctx ??= load());
@@ -320,6 +327,14 @@ function groupedTable(ctx: AskContext, head: string, key: (m: Monster) => string
   }));
 }
 
+// Which monsters have which sex ratio: one row for each ratio, evenly split first.
+function sexRatios(ctx: AskContext) {
+  const order = ['Always neuter', 'Always female', 'Always male'];
+  return groupedTable(ctx, 'Sex ratio',
+    (m) => (m.data.gender_weights ? sexRatio(m.data.gender_weights) : undefined),
+    (k) => k, (k) => (order.includes(k) ? order.indexOf(k) : order.length));
+}
+
 // Which monsters have which catch rate: one row for each rate.
 function catchRates(ctx: AskContext) {
   return groupedTable(ctx, 'Catch rate',
@@ -351,6 +366,68 @@ function stages(ctx: AskContext) {
     const names = ms.map((m) => link(monsterUrl(m.id), m.data.title)).join(', ');
     return [esc(k || 'Not set'), String(ms.length), ms.length > 20 ? `<details><summary>Show all</summary>${names}</details>` : names];
   }));
+}
+
+// The damage of each attack category (from the wiki's page on each; the game's range_map.yaml).
+const ATTACK_CATEGORIES: Record<string, string> = {
+  Melee: 'Multiply damage by User Melee/Target Armor',
+  Touch: 'Multiply damage by User Melee/Target Dodge',
+  Ranged: 'Multiply damage by User Ranged/Target Dodge',
+  Reach: 'Multiply damage by User Ranged/Target Armor',
+  Reliable: 'Multiply damage by 1',
+  Special: 'Any technique that does not involve an attack',
+};
+// The properties techniques can be grouped by: heading, a technique's values, and the values'
+// order (listed, or else by number). extra: a column about each value.
+type Grouping = { head: string; values: (t: Technique) => (string | number | null | undefined)[]; order?: string[];
+  desc?: boolean; internal?: boolean; extra?: [string, (ctx: AskContext, k: string) => string] };
+const TECHNIQUE_GROUPS: Record<string, Grouping> = {
+  category: { head: 'Attack category', values: (t) => t.data.category, order: Object.keys(ATTACK_CATEGORIES),
+    extra: ['Damage', (_, k) => esc(ATTACK_CATEGORIES[k] ?? '')] },
+  family: { head: 'Technique family', values: (t) => t.data.family,
+    order: ['Basic', 'Simple', 'Condition imposer', 'Exotic', 'Powerful', 'Reserved', 'Special'] },
+  accuracy: { head: 'Accuracy', values: (t) => [pct(t.data.accuracy)], desc: true },
+  speed: { head: 'Speed', values: (t) => [t.data.speed],
+    order: ['Extremely Fast', 'Very Fast', 'Fast', 'Normal', 'Slow', 'Very Slow', 'Extremely Slow'],
+    extra: ['Icon', (ctx, k) => img(ctx.files.find((f) => slugify(f.name) === slugify(`Speed icon ${k}.png`))?.src)] },
+  kind: { head: 'Kind', values: (t) => [t.data.sort ? techniqueKind(t.data.sort) : ''], internal: true,
+    order: [techniqueKind('damage'), techniqueKind('meta')] },
+  recharge: { head: 'Recharge (turns)', values: (t) => [t.data.recharge] },
+};
+
+// Which techniques have each value of a property: one row for each value.
+function techniqueGroups(ctx: AskContext, a: Record<string, string>) {
+  const g = TECHNIQUE_GROUPS[a.by];
+  if (!g) return `<p class="missing">Unknown technique property “${esc(a.by)}”.</p>`;
+  const by = new Map<string, Technique[]>();
+  for (const t of [...ctx.techniques].sort(byTitle)) {
+    if (t.data.internal && !g.internal) continue;
+    const vs = g.values(t).map((v) => String(v ?? '')).filter(Boolean);
+    for (const k of vs.length ? vs : ['']) by.set(k, [...(by.get(k) ?? []), t]);
+  }
+  const rank = (k: string) => (k === '' ? Infinity : g.order ? (g.order.indexOf(k) + 1 || 99) : (g.desc ? -1 : 1) * parseFloat(k));
+  const keys = [...by.keys()].sort((x, y) => (rank(x) === rank(y) ? x.localeCompare(y) : rank(x) - rank(y)));
+  return table([g.head, ...(g.extra ? [g.extra[0]] : []), 'Number', 'Techniques'], keys.map((k) => {
+    const ts = by.get(k)!;
+    const names = ts.map((t) => link(techniqueUrl(t.id), t.data.title)).join(', ');
+    return [esc(k || 'Not set'), ...(g.extra ? [g.extra[1](ctx, k)] : []), String(ts.length),
+      ts.length > 20 ? `<details><summary>Show all</summary>${names}</details>` : together(names)];
+  }));
+}
+
+// The reserved techniques: the monsters that learn each, and the items that teach it.
+function reservedTechniques(ctx: AskContext) {
+  const users = learnedBy(ctx.monsters);
+  const ts = ctx.techniques.filter((t) => t.data.family.includes('Reserved')).sort(byTitle);
+  const items = (t: Technique) => ctx.variants.filter((v) => v.technique === t.id)
+    .map((v) => link(v.href, v.label) + (v.in_game === false ? ' (not yet in the game)' : '')).join(', ');
+  const anyItems = ts.some((t) => items(t));
+  return table(['Technique', 'Element', 'Learned by', ...(anyItems ? ['Taught by'] : [])], ts.map((t) => [
+    link(techniqueUrl(t.id), t.data.title), esc(t.data.sub_elements.join(', ')),
+    together(users(t.id).map(({ monster: m, level, onEvolution }) => link(monsterUrl(m.id), m.data.title)
+      + (onEvolution ? ' (on evolution)' : level != null ? ` (level ${level})` : '')).join(', ')),
+    ...(anyItems ? [together(items(t))] : []),
+  ]));
 }
 
 // Several links in one cell: kept together, as narrow screens lay out each part of a cell separately.
@@ -431,6 +508,9 @@ export function runAsk(ctx: AskContext, attrs: string): string {
     case 'source_counts': return sourceCounts(ctx, a);
     case 'monster_maths': return monsterMaths(ctx);
     case 'sexes': return sexes(ctx);
+    case 'sex_ratios': return sexRatios(ctx);
+    case 'technique_groups': return techniqueGroups(ctx, a);
+    case 'reserved_techniques': return reservedTechniques(ctx);
     case 'stages': return stages(ctx);
     case 'catch_rates': return catchRates(ctx);
     case 'catch_resistances': return catchResistances(ctx);

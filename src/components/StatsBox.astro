@@ -41,5 +41,8 @@ const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ .
   /* An icon and its label wrap to the next line together. */
   .with-icon { display:inline-block; margin-right:.4rem; }
   td .icon { vertical-align:middle; margin-right:.3rem; }
+  /* A monster's stats from its body shape. */
+  td :global(.shape-stats) { display:grid; grid-template-columns:repeat(3, auto); justify-content:start; gap:0 .4rem; font-size:.7rem; line-height:1.5; white-space:nowrap; color:var(--muted); }
+  @media (max-width: 380px) { td :global(.shape-stats) { grid-template-columns:repeat(2, auto); } }
   td :global(audio) { width:100%; min-width:0; height:2rem; }
 </style>

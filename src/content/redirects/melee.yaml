@@ -1,0 +1,3 @@
+from: Melee
+to: Attack Category
+to_slug: attack_category

@@ -60,7 +60,6 @@ export const SECTIONS: Section[] = [
       { key: 'properties', title: 'Properties', links: [
         { title: 'Elements', href: '/types/' },
       ] },
-      { key: 'categories', title: 'Attack categories' },
       { key: 'art', title: 'Art', links: [
         { title: 'Unused technique animations', href: '/unused/technique-animations/' },
         { title: 'Unused sound effects', href: '/unused/sound-effects/' },

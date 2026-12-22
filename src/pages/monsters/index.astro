@@ -44,7 +44,7 @@ const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[])
           data-set={setOf(m) ?? 'none'}
         >
           <td><a href={url(`/monsters/${m.id}/`)}>{m.data.title}</a></td>
-          <td>{sprite(m, 'art-main') && <img src={sprite(m, 'art-main')} alt="" loading="lazy" class="art" />}</td>
+          <td class="card-art">{sprite(m, 'art-main') && <img src={sprite(m, 'art-main')} alt="" loading="lazy" class="art" />}</td>
           <td class="card-corner">{sprite(m, 'front-sprite-64px') && <img class="px cell" src={sprite(m, 'front-sprite-64px')} alt="" width="48" height="48" loading="lazy" />}</td>
           <td>{m.data.sub_elements.join(', ')}</td>
           <td>{m.data.body_shape.join(', ')}</td>

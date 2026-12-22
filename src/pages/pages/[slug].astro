@@ -34,7 +34,8 @@ const { p, redirect } = Astro.props;
 const d = p?.data;
 const md = await markdown();
 const html = md(p?.body);
-// The category's members go where the text has <x-category></x-category>, or else after it.
+// The category's members go where the text has <x-category></x-category>, or else after it;
+// <x-category hide></x-category> leaves them out (the text has its own table of them).
 // A place's wild encounters and shops, from the game (its game_maps), go where the text has
 // <x-encounters></x-encounters> or <x-shops></x-shops>, or else at the end under their own heading.
 // One shop goes where the text has <x-shop id="spyder_cotton_scoop"></x-shop>; the rest at the end.
@@ -55,6 +56,7 @@ for (const k of ['encounters', 'shops'] as const) {
   if (tag.test(body)) { placed[k] = true; body = body.replace(tag, tables[k]); }
 }
 const [before, after] = body.split(/<x-category\b[^>]*>(?:<\/x-category>)?/, 2);
+const hideMembers = /<x-category\b[^>]*\bhide\b/.test(body);
 const edit = url(`/admin/#/collections/pages/entries/${p?.id}`);
 const cats = await categoryIndex();
 const queries = d?.old_templates.filter((t) => t.startsWith('#')) ?? [];
@@ -77,7 +79,7 @@ const ownFiles = p && !(d?.category && slugify(d.category) === p.id) ? cats.get(
     </aside>
   )}
   <Fragment set:html={before} />
-  {d.category && cats.get(slugify(d.category)) && <CategoryMembers c={cats.get(slugify(d.category))!} heading={`In this category`} />}
+  {!hideMembers && d.category && cats.get(slugify(d.category)) && <CategoryMembers c={cats.get(slugify(d.category))!} heading={`In this category`} />}
   {after && <Fragment set:html={after} />}
   {!placed.encounters && tables.encounters && <><h2 id="wild-encounters">Wild encounters</h2><Fragment set:html={tables.encounters} /></>}
   {!placed.shops && restShops && <><h2 id="shops">Shops</h2><Fragment set:html={restShops} /></>}

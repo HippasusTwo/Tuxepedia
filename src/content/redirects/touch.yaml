@@ -1,0 +1,3 @@
+from: Touch
+to: Attack Category
+to_slug: attack_category

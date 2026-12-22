@@ -3,7 +3,7 @@
 // optionally, a text filter and dropdown filters.
 import Base from '../layouts/Base.astro';
 import { sheetOf, frameImg } from '../lib/sheets';
-export type Cell = { text?: string; href?: string; img?: string; small?: boolean };
+export type Cell = { text?: string; href?: string; img?: string; small?: boolean; art?: boolean };   // art: the main picture, full width on a phone's card
 interface Props {
   title: string;
   intro?: string;
@@ -35,7 +35,7 @@ const { title, intro, columns, rows, filters = [] } = Astro.props;
         {rows.map((r) => (
           <tr id={r.id} data-q={r.q.toLowerCase()} {...Object.fromEntries(Object.entries(r.facets ?? {}).map(([k, v]) => [`data-${k}`, v.join('|')]))}>
             {r.cells.map((c) => (
-              <td class:list={{ small: c.small }}>
+              <td class:list={{ small: c.small, 'card-art': c.art }}>
                 {c.img && (sheetOf(c.img) ? <Fragment set:html={frameImg(c.img, '', '')} /> : <img src={c.img} alt="" loading="lazy" />)}
                 {c.href ? <a href={c.href}>{c.text}</a> : c.text}
               </td>

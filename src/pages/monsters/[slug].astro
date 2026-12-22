@@ -4,7 +4,9 @@ import { markdown, wikiHref } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import StatsBox from '../../components/StatsBox.astro';
-import { gameRows } from '../../lib/gameFields';
+import { gameRows, sexRatio } from '../../lib/gameFields';
+import { matchupsOf } from '../../lib/matchups';
+import { MONSTER_OPTIONS } from '../../content.config';
 import FileGallery from '../../components/FileGallery.astro';
 import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
@@ -69,9 +71,25 @@ const encounters = (await getCollection('encounters')).filter((e) => e.data.maps
 });
 const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
 // Types and elements show their icon, as in the game.
-const typeIcons = new Map((await getCollection('types')).map((t) => [t.id, sprite(t, 'main-sprite-12px') ?? sprite(t, 'main-sprite-24px')]));
+const types = await getCollection('types');
+const typeIcons = new Map(types.map((t) => [t.id, sprite(t, 'main-sprite-12px') ?? sprite(t, 'main-sprite-24px')]));
 const typeLinks = (vals: string[], f: (v: string) => string | undefined) =>
   links(vals, f).map((l) => ({ ...l, icon: typeIcons.get(slugify(l.title)) }));
+
+// Damage taken from each element ("Main Details"), as lines: a multiplier shows unless it's ×1.
+const matchups = matchupsOf(d.sub_elements, MONSTER_OPTIONS.sub_elements, types);
+const matchupLines = matchups ? ([['Weak to', matchups.weak], ['Neutral to', matchups.neutral], ['Resistant to', matchups.resistant]] as const)
+  .map(([label, xs]) => ({ label, items: xs.map((x) => ({ ...typeLinks([x.element], (v) => typePage(v)?.href)[0],
+    times: x.multiplier === 1 ? undefined : `×${x.multiplier}` })) })) : [];
+
+// The stats a monster gets from its body shape (its multipliers), three to a line.
+const shapes = await getCollection('body_shapes');
+const shapeHtml = d.body_shape.map((name) => {
+  const s = shapes.find((x) => x.id === slugify(name))?.data;
+  const stats = s ? ([['HP', s.hp_multiplier], ['Melee', s.melee_multiplier], ['Ranged', s.ranged_multiplier],
+    ['Armour', s.armour_multiplier], ['Dodge', s.dodge_multiplier], ['Speed', s.speed_multiplier]] as const).filter(([, v]) => v != null) : [];
+  return name + (stats.length ? `<span class="shape-stats">${stats.map(([k, v]) => `<span>${k} ${v}</span>`).join('')}</span>` : '');
+}).join('');
 
 // Evolution: up to two steps back and forward.
 const g = evolutionGraph(all);
@@ -170,11 +188,12 @@ const techLink = (t: { technique: string; level?: number | null; on_evolution?: 
 };
 const formLink = (f: NamedForm | undefined, to: string) =>
   f ? { title: f.label, href: f.href } : { title: nameOf(to), href: byId.has(to) ? monsterUrl(to) : undefined };
+const unit = (n: number | null | undefined, u: string) => (n == null ? undefined : `${n} ${u}`);
 function formLines(f: NamedForm): Line[] {
   const lines: Line[] = [];
   const val = (label: string, v: unknown) => { if (v != null && v !== '') lines.push({ label, items: [{ title: String(v) }] }); };
   if (f.body_shape.length) lines.push({ label: 'Body shape', items: f.body_shape.map((title) => ({ title })) });
-  val('Height (cm)', f.height_cm); val('Weight (kg)', f.weight_kg); val('Catch rate', f.catch_rate);
+  val('Height', unit(f.height_cm, 'cm')); val('Weight', unit(f.weight_kg, 'kg')); val('Catch rate', f.catch_rate);
   if (f.techniques.length) lines.push({ label: 'Also learns', items: f.techniques.map(techLink) });
   const dropped = d.techniques.filter((t) => f.drops_techniques.map(slugify).includes(slugify(t.technique)));
   if (dropped.length) lines.push({ label: "Doesn't learn", items: dropped.map(techLink) });
@@ -216,17 +235,17 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
     ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
     ['Faint call', faint ? { html: `<audio controls preload="none" src="${faint}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
-    [{ title: 'Body Shape', href: url('/body-shapes/') }, d.body_shape.join(', ')],
-    ['Height/Length (centimetres)', d.height_cm],
-    ['Weight (kilograms)', d.weight_kg],
+    [{ title: 'Body Shape', href: url('/body-shapes/') }, shapeHtml ? { html: shapeHtml } : ''],
+    ['Height/Length', unit(d.height_cm, 'cm')],
+    ['Weight', unit(d.weight_kg, 'kg')],
     [{ title: 'Catch Rate', href: url('/pages/catch_rate/') }, d.catch_rate],
     [{ title: 'Catch Resistance', href: url('/pages/catch_resistance/') }, d.catch_resistance ? `${d.catch_resistance.lower}–${d.catch_resistance.upper}` : ''],
     [{ title: 'Terrain(s)', href: url('/terrains/') }, d.terrains.join(', ')],
-    [{ title: 'Sex(es)', href: url('/pages/sex/') }, d.sexes.join(', ')],
+    [{ title: 'Sexes', href: url('/pages/sex/') }, d.gender_weights ? sexRatio(d.gender_weights) : d.sexes.join(', ')],
     [{ title: 'Evolution Stage', href: url('/pages/stage/') }, d.stages.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
     ['Items', relatedItems],
-    ...gameRows('monsters', d),
+    ...gameRows('monsters', { ...d, gender_weights: undefined }),   // shown under Sexes
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 
@@ -249,6 +268,10 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
 
   {d.blurb && <p class="blurb"><em>{d.blurb}</em></p>}
   <p><strong>{d.title}</strong>{d.species && <>, the {d.species} tuxemon,</>} is {elementText} monster.</p>
+
+  {matchupLines.map((l) => (
+    <p class="connected"><strong>{l.label}:</strong> {l.items.length ? l.items.map((x, i) => <>{i > 0 && ', '}<span class="matchup">{x.icon && <img class="px" src={x.icon} alt="" />}{x.href ? <a href={x.href}>{x.title}</a> : x.title}{x.times && ` ${x.times}`}</span></>) : '—'}</p>
+  ))}
 
   <Fragment set:html={md(m.body)} />
 
@@ -451,6 +474,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   .fusion { width:128px; height:auto; }
   .connected { margin:.3rem 0; }
   .connected img { vertical-align:middle; margin-right:.3rem; }
+  .matchup { white-space:nowrap; }
   .alloc { margin:.25rem 0; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
   h2 { clear:none; }

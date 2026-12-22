@@ -18,6 +18,8 @@ const SORTS: Record<string, Record<string, string | null>> = {
   items: { potion: 'Potion', utility: 'Utility', quest: 'Quest item' },
   conditions: { meta: null },   // every condition is "meta": nothing to show
 };
+/** A technique's `sort` in words, as its page shows it. */
+export const techniqueKind = (sort: string) => SORTS.techniques[sort] ?? words(sort);
 const REWARDS: Record<string, string> = {
   default: 'Battle experience split evenly between the monsters that fought',
   xp_equal: 'Battle experience shared by how many hits each monster landed',
@@ -58,7 +60,7 @@ const BEHAVIORS: Record<string, [string, string]> = {
 const QUIET = new Set(['show_dialog_on_success', 'show_dialog_on_failure']);
 const MENUS: Record<string, string> = { phone: 'The Nu Phone', world: 'The main menu' };
 
-function sexRatio(v: Record<string, number>): string {
+export function sexRatio(v: Record<string, number>): string {
   const entries = Object.entries(v).filter(([, n]) => n > 0);
   const total = entries.reduce((a, [, n]) => a + n, 0) || 1;
   if (entries.length === 1) return `Always ${entries[0][0]}`;

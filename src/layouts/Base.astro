@@ -155,6 +155,11 @@ const menus = await sectionMenus();
       table.cards td.card-title::before { content:none; }
       table.cards td.card-empty { display:none; }
       table.cards td img { max-width:100%; height:auto; }
+      /* The main image (class "card-art") has no label and fills the card's width, up to a limit. */
+      table.cards td.card-art:not(.card-empty) { display:block; padding:.2rem 0 .5rem; }
+      table.cards td.card-art::before { content:none; }
+      main table.cards td.card-art img { display:block; margin:0 auto; width:min(100%, 22rem) !important; height:auto !important;
+        max-width:100% !important; max-height:22rem !important; object-fit:contain !important; }
       /* A small sprite (class "card-corner") sits in the card's top right corner. */
       table.cards tr:has(> td.card-corner:not(.card-empty)) { position:relative; }
       table.cards tr:has(> td.card-corner:not(.card-empty)) td.card-title { padding-right:3.5rem; }
@@ -210,7 +215,14 @@ const menus = await sectionMenus();
       const MAX = 256;
       // At 125% or 150% scaling, 1 CSS pixel isn't a whole number of screen pixels, so
       // pixel art comes out uneven. Snap to whole screen pixels and align the corner.
+      // On a phone's card the main image fills the card instead (.card-art, in the styles above).
+      const phone = matchMedia('(max-width: 640px)');
+      const fills = (img) => phone.matches && !!img.closest('table.cards td.card-art');
       const size = (img) => {
+        if (fills(img)) {
+          for (const p of ['width', 'height', 'left', 'top']) img.style.removeProperty(p);
+          return;
+        }
         const dpr = window.devicePixelRatio || 1;
         let k = Math.max(1, Math.round(dpr)) / dpr;
         // Don't let snapping push an image past 256px (e.g. 220px art at 150% would
@@ -224,6 +236,7 @@ const menus = await sectionMenus();
       };
       // Use relative offsets (a transform would blur); positioned images use translate.
       const align = (img) => {
+        if (fills(img)) return;
         const dpr = window.devicePixelRatio || 1;
         if (!('pxPos' in img.dataset)) img.dataset.pxPos = getComputedStyle(img).position;
         const own = img.dataset.pxPos === 'static' || img.dataset.pxPos === 'relative';
@@ -258,6 +271,7 @@ const menus = await sectionMenus();
         }, { once: true });
       };
       track();
+      phone.addEventListener('change', () => natives.forEach(size));
       // Anything that moves the layout (window resize, fonts or other images loading)
       // can leave an image between device pixels again.
       let queued = false;

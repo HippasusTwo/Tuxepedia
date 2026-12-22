@@ -1009,7 +1009,7 @@ collections:
       options: [monsters, techniques, items, trainers, world, rules, contributing, about]
     - name: subsection
       label: Subsection
-      hint: 'Monsters: sets, properties, groups, other. Techniques: mechanics, properties, categories, art. Items: using, art. Trainers: details, groups, art. World: regions, settlements, routes, places, environments, factions, story. Rules: mechanics, battle, capturing, activities, design. Contributing: start, creating, art, code. About: project, community.'
+      hint: 'Monsters: sets, properties, groups, other. Techniques: mechanics, properties, art. Items: using, art. Trainers: details, groups, art. World: regions, settlements, routes, places, environments, factions, story. Rules: mechanics, battle, capturing, activities, design. Contributing: start, creating, art, code. About: project, community.'
       widget: string
       required: false
     - name: categories
@@ -1019,7 +1019,7 @@ collections:
       required: false
     - name: category
       label: Main page of category
-      hint: 'If this page is about a category (e.g. Variant), name it here: the page then lists everything in that category, and links to the category lead here'
+      hint: 'If this page is about a category (e.g. Variant), name it here: the page then lists everything in that category (unless the text has <x-category hide></x-category>), and links to the category lead here'
       widget: string
       required: false
     - name: game_maps

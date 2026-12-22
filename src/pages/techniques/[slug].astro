@@ -47,20 +47,21 @@ const placeOf = await pageIndex();
   <StatsBox title={`${d.title} (Tuxemon Episode 1)`} images={[{ src: animation(t), alt: `${d.title} animation` }]} rows={[
     ['ID', d.txmn_id],
     ['Is completed?', d.completed.join(', ')],
-    ['Technique Category', d.category.join(', ')],
+    [{ title: 'Attack Category', href: url('/pages/attack_category/') }, d.category.join(', ')],
     ['Element(s)', ln(d.sub_elements, typePage)],
     ['Sound effect', sfxSrc ? { html: `<audio controls preload="none" src="${sfxSrc}"></audio>` } : ''],
-    ['Technique Family', d.family.join(', ')],
+    [{ title: 'Technique Family', href: url('/pages/technique_family/') }, d.family.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
-    ['Is fast?', d.speed],
-    ['Accuracy', pct(d.accuracy)],
+    [{ title: 'Speed', href: url('/pages/technique_speed/') }, d.speed],
+    [{ title: 'Accuracy', href: url('/pages/accuracy/') }, pct(d.accuracy)],
     ['Power', shown(SHOWS_POWER) ? null : d.power],
     ['Effects', lines(d.effects.map((e) => readEffect(e, links, d.stat_modifiers, undefined, d)))],
-    ['Recharge', d.recharge],
+    [{ title: 'Recharge', href: url('/pages/recharge/') }, d.recharge],
     ['Target', lines(Object.entries(d.target ?? {}).filter(([, v]) => v).map(([k]) => readTarget(k)))],
     ['Usable only if', lines(d.conditions.map((c) => readCondition(c, links)))],
     ['Animation Target', d.animation_target ?? 'Unknown'],
-    ...gameRows('techniques', d),
+    ...gameRows('techniques', d).map(([label, v]) =>
+      [label === 'Kind' ? { title: label, href: url('/pages/technique_kind/') } : label, v] as [string | { title: string; href: string }, string]),
     ...Object.entries(d.other_fields).map(([k, v]) => [k, v] as [string, string]),
   ]} />
 

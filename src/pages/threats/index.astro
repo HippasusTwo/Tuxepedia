@@ -11,7 +11,7 @@ const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.lo
     cells: [
       { text: m.data.txmn_id?.toString() ?? '' },
       { text: m.data.title, href: monsterUrl(m.id) },
-      { img: sprite(m, 'art-main') },
+      { img: sprite(m, 'art-main'), art: true },
       { img: thumb(m) },
       { text: m.data.sub_elements.join(', ') },
       { text: m.data.body_shape.join(', ') },
