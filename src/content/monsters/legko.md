@@ -36,8 +36,9 @@ gender_weights:
 sources:
 - Chairry-Art
 - DevilDman
+- Piacarrot
 - Sanglorian
-source_explanation: Original design by Sanglorian. Front sprite by Chairry-Art. Other art by DevilDman. Other sprites by Sanglorian.
+source_explanation: Original design by Sanglorian. Front sprites by Sanglorian, Chairry-Art and Piacarrot. Other art by DevilDman. Other sprites by Sanglorian.
 evolves_from: lambert
 name_origin: '*leg go* + *gecko*'
 design_origin: Based on the mountain devil shrub and the legless lizard.

@@ -38,7 +38,7 @@ sources:
 - Levaine
 - Sanglorian
 - Smiley-Fakemon
-source_explanation: Original design by Sanglorian. Front sprite by Levaine and Chairry-Art. Other art by Smiley-Fakemon, DevilDman and Bonny John. Other sprites by Sanglorian and Levaine.
+source_explanation: Original design by Sanglorian. Front sprites by Sanglorian, Levaine and Chairry-Art. Other art by Smiley-Fakemon, DevilDman and Bonny John. Other sprites by Sanglorian and Levaine.
 name_origin: '*Lambertia* (mountain devil shrub)'
 design_origin: 'Inspired by the mountain devil shrub and the GIMP mascot Wilbur.
 

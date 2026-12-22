@@ -40,10 +40,11 @@ gender_weights:
   female: 0.5
 sources:
 - Extyrannomon
+- Farwater
 - Leo
 - Sanglorian
 - Tamashihoshi
-source_explanation: Original design by Leo. Sprites by tamashihoshi. Back sprite by Sanglorian. Other art by extyrannomon. Name by Sanglorian.
+source_explanation: Original design by Leo. Sprites by Farwater. Other sprites by tamashihoshi. Other back sprite by Sanglorian. Other art by extyrannomon. Name by Sanglorian.
 evolves_from: rockat
 name_origin: '*gem* + *jaguar*'
 design_origin: Jaguar feline

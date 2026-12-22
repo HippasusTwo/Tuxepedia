@@ -34,7 +34,7 @@ sources:
 - Catch Challenger
 - HippasusTwo
 - Jaskrendix
-source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Back and face sprites by Jaskrendix.
+source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Back sprite by HippasusTwo. Face sprites and earlier back sprite by Jaskrendix.
 techniques:
 - technique: Constrict
   level: 1

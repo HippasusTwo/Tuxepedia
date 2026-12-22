@@ -10,6 +10,7 @@ status: main
 game_files:
 - gfx/sprites/battle/cohldrabi-sheet.png#menu01
 credits:
+- Sanglorian
 - Serpexnessie
 license: CC-BY-SA
 license_stated: true

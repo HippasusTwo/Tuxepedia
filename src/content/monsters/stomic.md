@@ -35,7 +35,7 @@ sources:
 - HippasusTwo
 - Jaskrendix
 - WDFA-Final
-source_explanation: Art and design by WDFA-Final. Sprites by JaskRendix.
+source_explanation: Art and design by WDFA-Final. Face sprites by HippasusTwo. Front, back and earlier face sprites by JaskRendix.
 name_origin: '*stomach* (from *gastropod*: stomach-foot) + *atomic*'
 evolutions:
 - to: gastronium

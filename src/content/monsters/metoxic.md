@@ -42,7 +42,7 @@ sources:
 - Catch Challenger
 - HippasusTwo
 - Jaskrendix
-source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Back and face sprites by Jaskrendix.
+source_explanation: Catch Challenger is an open source project, with assets under Creative Commons Attribution. Original design and sprites by Catch Challenger. Face sprites by HippasusTwo. Back sprite and earlier face sprites by Jaskrendix.
 techniques:
 - technique: Spit Poison
   level: 1

@@ -39,7 +39,7 @@ sources:
 - HippasusTwo
 - Jaskrendix
 - Serpexnessie
-source_explanation: Design and front sprite by Serpexnessie. Back and face sprites adapted by Jaskrendix.
+source_explanation: Design and front sprite by Serpexnessie. Back sprite adapted by HippasusTwo. Face sprites and earlier back sprite adapted by Jaskrendix.
 first_url: https://serpexnessie.deviantart.com/art/007-009-Nebufin-Galasces-Novaquarius-665601928
 name_origin: '*nebula* + *fin*'
 design_origin: The sea angel (a type of sea slug).

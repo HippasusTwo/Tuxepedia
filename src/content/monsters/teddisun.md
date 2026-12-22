@@ -38,7 +38,7 @@ gender_weights:
   male: 0.5
   female: 0.5
 sources:
-- Leo
+- LeogamesFun
 source_explanation: Leokids made this with help from Ultidonki.
 first_url: N/A
 name_origin: Teddy and Sun
