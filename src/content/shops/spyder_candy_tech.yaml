@@ -25,9 +25,9 @@ items:
   wiki_page: technical_manual
 - cost: 400
   inventory: 1
-  slug: tm_vorpal
+  slug: tm_magnetic_body
   price: 2000
-  wiki_name: 'TM: Vorpal'
+  wiki_name: 'TM: Magnetic Body'
   wiki_page: technical_manual
 - cost: 400
   inventory: 1

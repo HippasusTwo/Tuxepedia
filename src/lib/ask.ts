@@ -420,7 +420,7 @@ function reservedTechniques(ctx: AskContext) {
   const users = learnedBy(ctx.monsters);
   const ts = ctx.techniques.filter((t) => t.data.family.includes('Reserved')).sort(byTitle);
   const items = (t: Technique) => ctx.variants.filter((v) => v.technique === t.id)
-    .map((v) => link(v.href, v.label) + (v.in_game === false ? ' (not yet in the game)' : '')).join(', ');
+    .map((v) => link(v.href, v.label) + (v.in_game === false ? ' (not yet in the game)' : v.obtain ? ` (${esc(v.obtain)})` : '')).join(', ');
   const anyItems = ts.some((t) => items(t));
   return table(['Technique', 'Element', 'Learned by', ...(anyItems ? ['Taught by'] : [])], ts.map((t) => [
     link(techniqueUrl(t.id), t.data.title), esc(t.data.sub_elements.join(', ')),

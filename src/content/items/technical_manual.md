@@ -102,11 +102,17 @@ variants:
     - tags
     - celestial:light
     operator: is
-- technique: vorpal
+- technique: magnetic_body
   sprite: Metal
   place: candy_town
   obtain: Sold by Scoop vendor
   cost: 2000
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - machine:steel:electricity
+    operator: is
 - technique: acid
   sprite: Generic
   place: candy_town
@@ -171,6 +177,9 @@ variants:
     - tags
     - plant:light
     operator: is
+- technique: vorpal
+  sprite: Metal
+  obtain: Not present in any game
 - technique: blood_bond
   sprite: Water
   place: leather_town
