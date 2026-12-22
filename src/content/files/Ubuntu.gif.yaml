@@ -9,6 +9,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/ubuntu.png
+credits:
+- Jaskrendix
 license: CC0-1.0
 license_stated: true
 description: '[CC0 1.0 - <https://creativecommons.org/publicdomain/zero/1.0/deed.en>, on Wikimedia](https://commons.wikimedia.org/wiki/File:Ubuntu-Logo_ohne_Schriftzug.svg)'

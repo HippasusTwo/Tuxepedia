@@ -7,7 +7,10 @@ kinds:
 status: main
 credits:
 - Extyrannomon
-license: CC-BY-SA-3.0
+- Leo
+- Sanglorian
+license: CC-BY-SA
+license_stated: true
 description: Art by milo moore, from designs by <a href="Leo" class="wikilink" title="Leo">Leo</a> and <a href="Sanglorian" class="wikilink" title="Sanglorian">Sanglorian</a>. Under CC BY-SA.
 mime: image/png
 bytes: 535062

@@ -7,6 +7,7 @@ sizes:
 status: main
 game_files:
 - animations/item/tuxeball.png
+- gfx/items/tuxeball.png
 credits:
 - Jaskrendix
 - Tamashihoshi

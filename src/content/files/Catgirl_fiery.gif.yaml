@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - Pboop
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: Recolored by Jaskrendix [CC BY-SA on OGA](https://opengameart.org/content/blue-grass)
 mime: image/gif
 bytes: 2583

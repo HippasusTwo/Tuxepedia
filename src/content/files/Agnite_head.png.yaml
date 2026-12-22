@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/agnite-sheet.png#back
 credits:
 - Sanglorian
+- Aviculor
 license: CC-BY-SA-3.0
 description: Based on a sprite by Aviculor.
 mime: image/png

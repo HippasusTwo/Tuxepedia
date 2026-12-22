@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - OPMon
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: Adapted by Jaskrendix, from [From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)
 mime: image/png
 bytes: 502

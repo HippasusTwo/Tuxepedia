@@ -6,7 +6,8 @@ sizes:
 - 48px
 credits:
 - BilouMaster
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY on OGA](https://opengameart.org/content/rpg-asset-pack)'
 mime: image/gif
 bytes: 5398

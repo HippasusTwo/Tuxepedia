@@ -11,7 +11,9 @@ game_files:
 - gfx/sprites/battle/coproblight-sheet.png#back
 credits:
 - Tricoelacanth
-license: CC-BY-SA-3.0
+- Ultidonki
+license: CC-BY-SA-4.0
+license_stated: true
 mime: image/png
 bytes: 1418
 width: 64

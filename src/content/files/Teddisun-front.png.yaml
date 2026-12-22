@@ -9,7 +9,11 @@ sizes:
 status: main
 game_files:
 - gfx/sprites/battle/teddisun-sheet.png#front
-license: CC-BY-SA-3.0
+credits:
+- LeogamesFun
+- Ultidonki
+license: CC-BY-SA-4.0
+license_stated: true
 mime: image/png
 bytes: 1310
 width: 64

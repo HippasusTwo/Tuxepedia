@@ -10,7 +10,8 @@ status: main
 credits:
 - Jaskrendix
 - Www.megupets.com
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY on OGA](https://opengameart.org/content/idoobz)'
 mime: image/png
 bytes: 585

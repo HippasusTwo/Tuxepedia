@@ -11,7 +11,8 @@ game_files:
 - gfx/ui/icons/element/heroic_type_small.png
 credits:
 - AngryMeteor.com
-license: CC-BY-SA-3.0
+license: CC-BY-3.0
+license_stated: true
 description: '## Summary
 
 

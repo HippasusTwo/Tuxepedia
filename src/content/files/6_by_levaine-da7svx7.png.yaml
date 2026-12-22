@@ -9,7 +9,9 @@ sizes:
 status: alternative
 credits:
 - Levaine
-license: CC-BY-SA-3.0
+- Smiley-Fakemon
+license: CC-BY-SA
+license_stated: true
 description: Commissioned by Sanglorian from Levaine, based on art by Smiley Fakemon. Under CC BY-SA.
 mime: image/png
 bytes: 16821

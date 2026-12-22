@@ -7,7 +7,9 @@ kinds:
 status: alternative
 credits:
 - Extyrannomon
-license: CC-BY-SA-3.0
+- Leo
+license: CC-BY-SA
+license_stated: true
 description: Commissioned by Sanglorian from Milo Moore, based on an illustration by Leo, under CC BY-SA. (https://www.patreon.com/exty)
 mime: image/png
 bytes: 424721

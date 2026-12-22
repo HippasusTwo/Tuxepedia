@@ -8,7 +8,7 @@ game_files:
 - music/Digital Native.ogg
 credits:
 - Eric Skiff
-license: CC-BY-SA-4.0
+license: CC-BY-4.0
 license_stated: true
 description: '[Eric Skiff](http://EricSkiff.com/music), CC BY-SA 4.0.'
 mime: application/ogg

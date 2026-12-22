@@ -27,7 +27,10 @@ game_files:
 - gfx/items/gem_yellow_emerald.png
 - gfx/items/gem_yellow_triangular.png
 - gfx/items/gem_yellow_triangular2.png
-license: CC-BY-SA-3.0
+credits:
+- Kelvin Shadewing
+license: XYG-1.1
+license_stated: true
 other_categories:
 - Gem
 mime: image/png

@@ -5,7 +5,8 @@ illustrates:
 kinds:
 - Art
 status: alternative
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA](https://grisebouille.net/libremon/)'
 other_categories:
 - Based on open source mascots

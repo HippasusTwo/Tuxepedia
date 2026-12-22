@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/velocitile-sheet.png#front
 credits:
 - Spalding004
-license: CC-BY-SA-3.0
+license: CC-BY-4.0
+license_stated: true
 mime: image/png
 bytes: 1432
 width: 64

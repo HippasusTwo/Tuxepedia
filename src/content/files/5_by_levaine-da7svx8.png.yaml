@@ -11,7 +11,9 @@ game_files:
 - gfx/sprites/battle/miaownolith-sheet.png#front
 credits:
 - Levaine
-license: CC-BY-SA-3.0
+- MTC-Studio
+license: CC-BY-SA
+license_stated: true
 description: Commissioned by Sanglorian from Levaine, based on art by MTC Studio. Under CC BY-SA.
 mime: image/png
 bytes: 17947

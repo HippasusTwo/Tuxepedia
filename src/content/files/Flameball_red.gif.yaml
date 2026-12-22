@@ -11,6 +11,8 @@ game_files:
 - animations/technique/flameball_red.png
 based_on:
 - /files/Flameball blue.gif
+credits:
+- Jaskrendix
 license: CC-BY-3.0
 license_stated: true
 description: adapted and resized by JaskRendix (Flameball Blue) [CC BY 3.0 on OGA](https://opengameart.org/content/bosses-and-monsters-spritesheets-ars-notoria)

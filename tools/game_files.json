@@ -788,6 +788,9 @@
  "Bewhich-back.png": {
   "gfx/sprites/battle/bewhich-sheet.png#back": "3253a2b99fcd9116 ed3114c6f1881892"
  },
+ "Bewhich-front.png": {
+  "gfx/sprites/battle/bewhich-sheet.png#front": "3253a2b99fcd9116 10ae6dfcd35625f8"
+ },
  "Bewhich-menu01.png": {
   "gfx/sprites/battle/bewhich-sheet.png#menu01": "3253a2b99fcd9116 4b6e19b549111518"
  },
@@ -1073,6 +1076,9 @@
  "Brumi-back.png": {
   "gfx/sprites/battle/brumi-sheet.png#back": "16732a42ac09dc8a 4c3105fc3caecdb6"
  },
+ "Brumi-front.png": {
+  "gfx/sprites/battle/brumi-sheet.png#front": "16732a42ac09dc8a c03fcefedf8eece7"
+ },
  "Brumi-menu01.png": {
   "gfx/sprites/battle/brumi-sheet.png#menu01": "16732a42ac09dc8a 5fa0e2911fc381aa"
  },
@@ -1207,6 +1213,9 @@
  },
  "Cackleen-back.png": {
   "gfx/sprites/battle/cackleen-sheet.png#back": "87c57e71533993ac 6a17271dc81d3909"
+ },
+ "Cackleen-front.png": {
+  "gfx/sprites/battle/cackleen-sheet.png#front": "87c57e71533993ac 818779c3dc78080d"
  },
  "Cackleen-menu01.png": {
   "gfx/sprites/battle/cackleen-sheet.png#menu01": "87c57e71533993ac fd9ab0a89559ae82"
@@ -1477,6 +1486,9 @@
  "Chromeye back fakemon by serpexnessie-davwttz.png": {
   "gfx/sprites/battle/chromeye-sheet.png#back": "e23addb757725227 68b4d84bc2291e96"
  },
+ "Chromeye face1.png": {
+  "gfx/sprites/battle/chromeye-sheet.png#menu01": "e23addb757725227 1079489bd96ca174"
+ },
  "Chromeye face2.png": {
   "gfx/sprites/battle/chromeye-sheet.png#menu02": "e23addb757725227 f9191554f8c8aae1"
  },
@@ -1504,6 +1516,9 @@
  },
  "Claymorior-back.png": {
   "gfx/sprites/battle/claymorior-sheet.png#back": "46ddc51dd3cf606b 75d61ee09a5f345c"
+ },
+ "Claymorior-front.png": {
+  "gfx/sprites/battle/claymorior-sheet.png#front": "46ddc51dd3cf606b 9f20e380de5055b2"
  },
  "Claymorior-menu01.png": {
   "gfx/sprites/battle/claymorior-sheet.png#menu01": "46ddc51dd3cf606b c9f9f8a55787c66a"
@@ -1718,6 +1733,9 @@
  },
  "Coppi-back.png": {
   "gfx/sprites/battle/coppi-sheet.png#back": "67699e9f88e0be23 fede614b79b1be22"
+ },
+ "Coppi-front.png": {
+  "gfx/sprites/battle/coppi-sheet.png#front": "67699e9f88e0be23 f2a50ade70939390"
  },
  "Coppi-menu01.png": {
   "gfx/sprites/battle/coppi-sheet.png#menu01": "67699e9f88e0be23 e12791e5587b625f"
@@ -2805,6 +2823,9 @@
  "Florist trainer.gif": {
   "sprites/florist.png": "983e718f6d7b7ed4 c156c42e7a1b856d"
  },
+ "Florist.png": {
+  "gfx/sprites/player/florist.png": "23118b2ec16c928d 7a3e78139abb9613"
+ },
  "Flounce-back.png": {
   "gfx/sprites/battle/flounce-sheet.png#back": "5dc023fd6ff5991f a3e5027addbf64f1"
  },
@@ -2834,6 +2855,9 @@
  },
  "Flummby-back.png": {
   "gfx/sprites/battle/flummby-sheet.png#back": "43074cb88226511c d2ff7e2a04595750"
+ },
+ "Flummby-front.png": {
+  "gfx/sprites/battle/flummby-sheet.png#front": "43074cb88226511c 1a39e675f782a49e"
  },
  "Flummby-menu01.png": {
   "gfx/sprites/battle/flummby-sheet.png#menu01": "43074cb88226511c 9e9d0d1ce1291b1a"
@@ -3147,6 +3171,12 @@
  "Gloop blue.gif": {
   "animations/technique/gloop_blue.png": "d25e146da016cd42 12c8b976ae3a2699"
  },
+ "Gloop orange.gif": {
+  "animations/technique/gloop_orange.png": "fa4b5cabdbd2479f 0ce18be63efd4d85"
+ },
+ "Gloop violet.gif": {
+  "animations/technique/gloop_violet.png": "b86a180144ddc066 0146a4a82065c4fc"
+ },
  "Gnaw.gif": {
   "animations/technique/gnaw.png": "c651b7ab6329f000 64980f03c0ce5293"
  },
@@ -3215,6 +3245,9 @@
  },
  "Gourda-back.png": {
   "gfx/sprites/battle/gourda-sheet.png#back": "6bc08be61e6a6827 b47d4d65cf779d56"
+ },
+ "Gourda-front.png": {
+  "gfx/sprites/battle/gourda-sheet.png#front": "6bc08be61e6a6827 c9aae3569edd4e2b"
  },
  "Gourda-menu01.png": {
   "gfx/sprites/battle/gourda-sheet.png#menu01": "6bc08be61e6a6827 a7b137629facc5d4"
@@ -3477,6 +3510,9 @@
  },
  "Helipi-back.png": {
   "gfx/sprites/battle/helipi-sheet.png#back": "37e0033d01165133 5fc642a84adb628a"
+ },
+ "Helipi-front.png": {
+  "gfx/sprites/battle/helipi-sheet.png#front": "37e0033d01165133 f15e1ef08ed09f61"
  },
  "Helipi-menu01.png": {
   "gfx/sprites/battle/helipi-sheet.png#menu01": "37e0033d01165133 27aeb5325cf64ff7"
@@ -3847,6 +3883,9 @@
  },
  "Jeluna-back.png": {
   "gfx/sprites/battle/jeluna-sheet.png#back": "6d211d498664be4d d545d2868775ed0e"
+ },
+ "Jeluna-front.png": {
+  "gfx/sprites/battle/jeluna-sheet.png#front": "6d211d498664be4d 771b3016329c8742"
  },
  "Jeluna-menu01.png": {
   "gfx/sprites/battle/jeluna-sheet.png#menu01": "6d211d498664be4d cc3ba20561732dbb"
@@ -5175,6 +5214,9 @@
  "Parappi-back.png": {
   "gfx/sprites/battle/parappi-sheet.png#back": "c799ffedad791d6b 31f25dff1a3601ed"
  },
+ "Parappi-front.png": {
+  "gfx/sprites/battle/parappi-sheet.png#front": "c799ffedad791d6b 95093e29820a5dfb"
+ },
  "Parappi-menu01.png": {
   "gfx/sprites/battle/parappi-sheet.png#menu01": "c799ffedad791d6b e9a888da3f611dbf"
  },
@@ -5698,6 +5740,9 @@
  "Regalance-back.png": {
   "gfx/sprites/battle/regalance-sheet.png#back": "8387b54e56cc2619 8fda61d483a71633"
  },
+ "Regalance-front.png": {
+  "gfx/sprites/battle/regalance-sheet.png#front": "8387b54e56cc2619 90824f538fc4a0d9"
+ },
  "Regalance-menu01.png": {
   "gfx/sprites/battle/regalance-sheet.png#menu01": "8387b54e56cc2619 7cc350ac850a2463"
  },
@@ -6039,6 +6084,9 @@
  "Rollingball.gif": {
   "animations/technique/rollingball.png": "aebae917e94699f7 ce9b2393fd9afe4c"
  },
+ "Rookie.png": {
+  "gfx/sprites/player/spyder_rookie.png": "63173695a83d3d09 7c35352b46677788"
+ },
  "Rooksand-back.png": {
   "gfx/sprites/battle/rooksand-sheet.png#back": "a503448156e375a1 f7bf17fbf88ec4a3"
  },
@@ -6329,7 +6377,8 @@
  "Set Pieces by Kelvin Shadewing.png": {
   "animations/tileset/sign01.png": "8a1252d3e92e4078 fba4c482c1b12529",
   "gfx/tilesets/Set_Pieces_by_Kelvin_Shadewing.png": "6c40f8dcc90320f7 fba4c482c1b12529",
-  "gfx/tilesets/setPiecesTSR.png": "246f0fa7d9414a24 fba4c482c1b12529"
+  "gfx/tilesets/setPiecesTSR.png": "246f0fa7d9414a24 fba4c482c1b12529",
+  "sprites_obj/box.png": "d583c49ab1b705cb fba4c482c1b12529"
  },
  "SetPieces glitch.png": {
   "gfx/tilesets/setPieces_glitch.png": "f09b633f0e639f15 f09b633f0e639f15"
@@ -6391,6 +6440,9 @@
  },
  "Sheye-back.png": {
   "gfx/sprites/battle/sheye-sheet.png#back": "44b2d339d5c2e9f1 de7994b409ea2adf"
+ },
+ "Sheye-front.png": {
+  "gfx/sprites/battle/sheye-sheet.png#front": "44b2d339d5c2e9f1 7bad882481191ea7"
  },
  "Sheye-menu01.png": {
   "gfx/sprites/battle/sheye-sheet.png#menu01": "44b2d339d5c2e9f1 aadd026ac086ea49"
@@ -6561,6 +6613,9 @@
  },
  "Slash power.gif": {
   "animations/technique/slash_power.png": "24454df337bda58c af0706f7a82b48ed"
+ },
+ "Sledgehammer.png": {
+  "gfx/items/sledgehammer.png": "4d5bcff44247d52b c6b029e8678adff9"
  },
  "Slichen-back.png": {
   "gfx/sprites/battle/slichen-sheet.png#back": "af647d858c7092b5 47c923ad31ad8417"
@@ -7073,6 +7128,9 @@
  },
  "Swim.png": {
   "sprites/swimmer.png": "e779c86cc414e0cb e7f3ebfaae84a690"
+ },
+ "Swimmer Alt 1 Red front.png": {
+  "gfx/sprites/player/swimmer_alt1_red.png": "76ba2204a67eb057 17c2cd88c76d9bca"
  },
  "Swimmer Alt overland.png": {
   "sprites/swimmer_alt.png": "702839f8189a9699 ade6add711feb6c7"
@@ -7665,7 +7723,8 @@
   "gfx/items/tuxeball_zesty.png": "81c27d25cc9ff448 f1ed901537b84ecb"
  },
  "Tuxeball.gif": {
-  "animations/item/tuxeball.png": "24b3d3b16ea841a7 41fd357a332a53da"
+  "animations/item/tuxeball.png": "24b3d3b16ea841a7 41fd357a332a53da",
+  "gfx/items/tuxeball.png": "081f2df061e39e6a 41fd357a332a53da"
  },
  "Tuxemon icons 1.png": {
   "gfx/sprites/battle/tetrchimp-sheet.png#menu01": "bd67083e0ab10139 99d07739dd9372fd"
@@ -7735,6 +7794,9 @@
  },
  "UF0-back.png": {
   "gfx/sprites/battle/uf0-sheet.png#back": "8ef6ca11af1cbbda 5c358395c90fccd8"
+ },
+ "UF0-front.png": {
+  "gfx/sprites/battle/uf0-sheet.png#front": "8ef6ca11af1cbbda 0b36f3eeff0cb2e2"
  },
  "UF0-menu01.png": {
   "gfx/sprites/battle/uf0-sheet.png#menu01": "8ef6ca11af1cbbda cb975c5e3c16862e"

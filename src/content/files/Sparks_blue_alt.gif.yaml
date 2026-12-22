@@ -11,6 +11,8 @@ game_files:
 - animations/technique/sparks_blue_alt.png
 based_on:
 - /files/Sparks gold alt.gif
+credits:
+- Jaskrendix
 license: CC-BY-3.0
 license_stated: true
 description: adapted by JaskRendix (Sparks Gold Alt) \[<http://opengameart.org/> content/sparks-fire-ice-blood CC BY 3.0, on OpenGameArt\]

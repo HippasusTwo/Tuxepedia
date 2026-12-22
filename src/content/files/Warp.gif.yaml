@@ -12,7 +12,8 @@ game_files:
 - animations/technique/warp.png
 credits:
 - Kelvin Shadewing
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY](https://opengameart.org/content/warp-effect-0)'
 mime: image/gif
 bytes: 1050

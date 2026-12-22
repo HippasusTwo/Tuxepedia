@@ -4,7 +4,10 @@ kinds:
 game_files:
 - gfx/tilesets/city tiles.png
 - sprites_obj/sign.png
-license: CC-BY-SA-3.0
+credits:
+- Mike Bramson
+license: CC-BY-SA-4.0
+license_stated: true
 mime: image/png
 bytes: 1316
 width: 64

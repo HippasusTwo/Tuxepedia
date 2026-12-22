@@ -11,6 +11,8 @@ game_files:
 - gfx/sprites/battle/tweesher-sheet.png#menu02
 credits:
 - Sanglorian
+- Levaine
+- DevilDman
 license: CC-BY-SA-3.0
 description: By Sanglorian from a sprite by Levaine from a design by DevilDman.
 mime: image/png

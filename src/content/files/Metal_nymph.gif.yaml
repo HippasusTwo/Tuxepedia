@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/player/metalnymph.png
 credits:
 - JosephSeraph
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[OGA CC BY](http://opengameart.org/content/js-monster-set-elementals)'
 mime: image/gif
 bytes: 1786

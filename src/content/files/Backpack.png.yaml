@@ -6,7 +6,8 @@ sizes:
 status: main
 credits:
 - DitzyDM
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA](http://opengameart.org/content/rpg-icons)'
 mime: image/png
 bytes: 976

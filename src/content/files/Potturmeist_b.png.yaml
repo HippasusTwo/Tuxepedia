@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/potturmeist-sheet.png#back
 credits:
 - Kohari nk
+- Fauxlens
 license: CC-BY-SA-3.0
 description: Commissioned by Sanglorian. Based on art by fauxlens.
 mime: image/png

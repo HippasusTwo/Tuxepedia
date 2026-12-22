@@ -11,6 +11,8 @@ game_files:
 - animations/technique/wall_fire.png
 based_on:
 - /files/Waterfall.gif
+credits:
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: adapted by JaskRendix (Waterfall)
 mime: image/gif

@@ -14,7 +14,8 @@ game_files:
 - animations/technique/skull.png
 credits:
 - Ansimuz
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY](https://ansimuz.itch.io/gothicvania-patreon-collection)'
 mime: image/gif
 bytes: 1981

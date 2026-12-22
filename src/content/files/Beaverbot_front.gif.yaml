@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/b_ver_1-sheet.png#front
 credits:
 - Sanglorian
+- Leo
 license: CC-BY-SA-3.0
 description: Traced from an illustration by Leo.
 mime: image/gif

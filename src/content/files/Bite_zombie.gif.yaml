@@ -10,6 +10,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/bite_zombie.png
+credits:
+- Carnageddon
 license: CC0-1.0
 license_stated: true
 description: Sprite by Carnageddon, [CC0 at OGA](https://opengameart.org/content/bite)

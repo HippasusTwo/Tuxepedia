@@ -6,7 +6,10 @@ sizes:
 status: main
 game_files:
 - animations/technique/debian_240.png
-license: CC-BY-SA-3.0
+credits:
+- Jaskrendix
+license: GPL
+license_stated: true
 description: by JaskRendix
 mime: image/gif
 bytes: 14822

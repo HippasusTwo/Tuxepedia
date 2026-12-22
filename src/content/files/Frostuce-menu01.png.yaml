@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/001-003-Coldrabi-Lettice-Frostuce-665601209) Adapted by Jaskrendix.'
 mime: image/png
 bytes: 521

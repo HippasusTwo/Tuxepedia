@@ -11,6 +11,8 @@ game_files:
 - gfx/sprites/battle/heronquak-sheet.png#menu01
 credits:
 - Sanglorian
+- Levaine
+- DevilDman
 license: CC-BY-SA-3.0
 description: Modified by Sanglorian from a sprite by Levaine from a design by DevilDman.
 mime: image/png

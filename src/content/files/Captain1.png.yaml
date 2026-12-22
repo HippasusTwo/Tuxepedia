@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/player/knightlord.png
 credits:
 - Antifarea
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY on OGA](https://opengameart.org/content/10-more-fantasy-rpg-enemies-plus-a-boss)'
 mime: image/png
 bytes: 1805

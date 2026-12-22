@@ -3,7 +3,11 @@ kinds:
 - Tilesheet
 game_files:
 - gfx/tilesets/PastTheFuture_Grass_Sand_Snow.png
-license: CC-BY-SA-3.0
+credits:
+- PastTheFuture
+- Midi
+license: CC-BY-4.0
+license_stated: true
 description: Compiled elsewhere.
 mime: image/png
 bytes: 14183

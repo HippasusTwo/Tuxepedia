@@ -9,6 +9,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/bubbleattack.png
+credits:
+- HippasusTwo
 license: CC-BY-SA-3.0
 mime: image/gif
 bytes: 1638

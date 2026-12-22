@@ -11,7 +11,8 @@ game_files:
 - gfx/items/revive.png
 credits:
 - BizmasterStudios
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '## Summary
 
 

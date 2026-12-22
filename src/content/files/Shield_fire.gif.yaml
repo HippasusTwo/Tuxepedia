@@ -11,6 +11,8 @@ game_files:
 - animations/technique/shield_fire.png
 based_on:
 - /files/Shield ice.gif
+credits:
+- Jaskrendix
 license: CC-BY-SA-3.0
 license_stated: true
 description: adapted by Jask Rendix (Shield Ice) [CC BY-SA 3.0, on OpenGameArt](http://opengameart.org/content/extended-lpc-magic-pack)

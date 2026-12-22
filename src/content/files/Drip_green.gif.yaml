@@ -11,8 +11,12 @@ sizes:
 status: main
 game_files:
 - animations/technique/drip_green.png
-license: CC-BY-SA-3.0
-description: Artist unknown - found in source code by Sanglorian.
+credits:
+- Josepharaoh99
+- Treetrnk
+license: CC-BY-SA-4.0
+license_stated: true
+description: By josepharaoh99, recoloured by treetrnk.
 mime: image/gif
 bytes: 890
 width: 64

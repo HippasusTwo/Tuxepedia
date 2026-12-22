@@ -11,7 +11,9 @@ game_files:
 - gfx/sprites/battle/eaglace-sheet.png#front
 credits:
 - Levaine
-license: CC-BY-SA-3.0
+- DevilDman
+license: CC-BY-SA
+license_stated: true
 description: Commissioned by Sanglorian from Levaine, based on art by DevilDman. Under CC BY-SA.
 mime: image/png
 bytes: 18456

@@ -505,7 +505,7 @@ const files = defineCollection({
     ai_assisted: z.boolean().nullish(), // made wholly or partly with an AI tool (Category:AI assisted or generated)
     credits: list,                     // contributor names
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
-    license_stated: z.boolean().nullish(), // the source or the description states this licence and version; unset: assumed
+    license_stated: z.boolean().nullish(), // the source or the description states this licence; unset: assumed
     description: z.string().nullish(),
     other_categories: list,            // wiki categories with no field of their own (e.g. projects)
     mime: z.string().nullish(),

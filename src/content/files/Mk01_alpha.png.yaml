@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/mk01_alpha-sheet.png#front
 credits:
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259)'
 mime: image/png
 bytes: 1974

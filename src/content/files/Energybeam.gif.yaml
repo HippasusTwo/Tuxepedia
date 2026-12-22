@@ -10,6 +10,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/energy_beam.png
+credits:
+- HippasusTwo
 license: CC-BY-SA-3.0
 description: '## Summary
 

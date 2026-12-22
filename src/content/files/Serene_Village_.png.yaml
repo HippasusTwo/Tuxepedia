@@ -3,7 +3,8 @@ kinds:
 - Tilesheet
 credits:
 - LimeZu
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: CC BY on Itch.io. Pay what you want, so [please purchase if it is useful to you.](https://limezu.itch.io/serenevillage)
 mime: image/png
 bytes: 18865

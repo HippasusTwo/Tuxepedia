@@ -9,6 +9,10 @@ sizes:
 status: main
 based_on:
 - /files/Gloop blue.gif
+game_files:
+- animations/technique/gloop_violet.png
+credits:
+- Jaskrendix
 license: CC-BY-SA-3.0
 description: adapted by JaskRendix (Gloop Blue) from [Catch Challenger (CC BY)](https://github.com/alphaonex86/CatchChallenger-datapack), art director Jordan Brule. Project developer Herman Brule.
 mime: image/gif

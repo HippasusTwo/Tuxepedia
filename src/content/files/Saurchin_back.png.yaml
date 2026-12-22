@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/saurchin-sheet.png#back
 credits:
 - Sanglorian
+- Serpexnessie
 license: CC-BY-SA-3.0
 description: Adapted by Sanglorian from the front sprite by Serpexnessie.
 mime: image/png

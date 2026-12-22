@@ -9,7 +9,8 @@ sizes:
 status: alternative
 credits:
 - Joe Williamson
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on OGA](https://opengameart.org/content/roguelikerpg-icons)'
 mime: image/png
 bytes: 262

@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/hissiorite-sheet.png#front
 credits:
 - Princess-phoenix
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '## Summary
 
 

@@ -3,7 +3,11 @@ kinds:
 - Tilesheet
 game_files:
 - gfx/tilesets/Sand_n_water.png
-license: CC-BY-SA-3.0
+credits:
+- Luke83
+- Midi
+license: CC-BY-3.0
+license_stated: true
 description: Compiled elsewhere.
 mime: image/png
 bytes: 13031

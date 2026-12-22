@@ -633,9 +633,14 @@ export const LICENCE_NAMES: Record<string, [string, string?]> = {
   'CC-BY-SA-2.0': ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'],
   'CC-BY-4.0': ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
   'CC-BY-3.0': ['CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/'],
+  // The source says CC BY or CC BY-SA, but not which version.
+  'CC-BY-SA': ['CC BY-SA (version not stated)'],
+  'CC-BY': ['CC BY (version not stated)'],
   'CC0-1.0': ['CC0 1.0 (public domain dedication)', 'https://creativecommons.org/publicdomain/zero/1.0/'],
   'Public-Domain': ['Public domain'],
   'OGA-BY-3.0': ['OGA-BY 3.0', 'https://static.opengameart.org/OGA-BY-3.0.txt'],
+  'FAL-1.3': ['Free Art License 1.3', 'https://artlibre.org/licence/lal/en/'],
+  'XYG-1.1': ['XYG Open Source License 1.1'],
   'GPL': ['GNU GPL', 'https://www.gnu.org/licenses/gpl-3.0.html'],
   'Fair-use': ['Fair use'],
 };

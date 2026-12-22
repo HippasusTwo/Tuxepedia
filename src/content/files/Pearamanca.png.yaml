@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/pearamanca-sheet.png#front
 credits:
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/70-Pearamanca-672358836)'
 mime: image/png
 bytes: 961

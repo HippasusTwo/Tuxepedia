@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/miaownolith-sheet.png#menu01
 credits:
 - Sanglorian
+- Levaine
 license: CC-BY-SA-3.0
 description: Based heavily on a sprite by Levaine.
 mime: image/png

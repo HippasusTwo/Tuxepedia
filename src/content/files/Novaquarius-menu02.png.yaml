@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/007-009-Nebufin-Galasces-Novaquarius-665601928) Adapted by Jaskrendix.'
 mime: image/png
 bytes: 436

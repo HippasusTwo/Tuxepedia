@@ -13,7 +13,9 @@ game_files:
 - gfx/items/tm_water.png
 credits:
 - Tamashihoshi
-license: CC-BY-SA-3.0
+- Sanglorian
+license: CC-BY-SA-4.0
+license_stated: true
 mime: image/png
 bytes: 523
 width: 24

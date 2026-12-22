@@ -14,6 +14,8 @@ sound_effect_slugs:
 - sound_yehehe
 game_files:
 - sounds/monster/yehehe.ogg
+credits:
+- HippasusTwo
 license: Public-Domain
 license_stated: true
 description: '## Summary

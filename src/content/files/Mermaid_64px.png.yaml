@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/player/mermaid.png
 credits:
 - Svetlana Kushnariova
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY on OGA](https://opengameart.org/content/24x32-characters-16x16-tiles)
 
 

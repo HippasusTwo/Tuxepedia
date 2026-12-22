@@ -8,6 +8,8 @@ kinds:
 sizes:
 - 64px
 status: main
+game_files:
+- animations/technique/gloop_orange.png
 credits:
 - Catch Challenger
 - Sanglorian

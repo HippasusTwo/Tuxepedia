@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/nudimind-sheet.png#back
 credits:
 - Sanglorian
+- Levaine
 license: CC-BY-SA-3.0
 description: Based on a sprite by Levaine.
 mime: image/png

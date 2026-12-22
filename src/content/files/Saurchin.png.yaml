@@ -11,7 +11,8 @@ game_files:
 - gfx/sprites/battle/saurchin-sheet.png#front
 credits:
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://serpexnessie.deviantart.com/art/50-51-Poinchin-Saurchin-666805809)'
 mime: image/png
 bytes: 2776

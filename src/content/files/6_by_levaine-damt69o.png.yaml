@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/fancair-sheet.png#front
 credits:
 - Levaine
+- DevilDman
 license: CC-BY-SA-3.0
 description: By Levaine, from an illustration by DevilDman.
 mime: image/png

@@ -11,7 +11,9 @@ game_files:
 - gfx/sprites/battle/runesquito-sheet.png#back
 credits:
 - Serpexnessie
-license: CC-BY-SA-3.0
+- Sanglorian
+license: CC-BY-SA
+license_stated: true
 description: '## Summary
 
 

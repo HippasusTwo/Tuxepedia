@@ -9,7 +9,8 @@ sizes:
 status: alternative
 credits:
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA](https://forum.tuxemon.org/thread.php?pid=1849)'
 mime: image/png
 bytes: 1583

@@ -3,7 +3,8 @@ kinds:
 - Tilesheet
 credits:
 - LimeZu
-license: CC-BY-SA-3.0
+license: CC-BY
+license_stated: true
 description: '[CC BY on Itch.io.](https://limezu.itch.io/moderninteriors) Sanglorian has purchased the full version under CC BY, but to respect LimeZu''s business model will not post the whole thing here.'
 mime: image/png
 bytes: 2562

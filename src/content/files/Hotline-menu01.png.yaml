@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: '[CC BY-SA on DeviantArt](https://www.deviantart.com/serpexnessie/art/35-Hotline-665604536)'
 mime: image/png
 bytes: 812

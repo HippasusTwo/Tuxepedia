@@ -11,6 +11,8 @@ game_files:
 - gfx/sprites/battle/agnidon-sheet.png#front
 credits:
 - Levaine
+- Extyrannomon
+- Leo
 license: CC-BY-SA-4.0
 license_stated: true
 description: Commissioned by Sanglorian (CC BY-SA 4.0), from Levaine, based on art by exty which was based on art by Leo.

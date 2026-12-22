@@ -10,7 +10,8 @@ sizes:
 status: main
 credits:
 - OPMon
-license: CC-BY-SA-3.0
+license: CC-BY-SA-4.0
+license_stated: true
 description: '[From the CC BY-SA licensed assets of OPMon](https://opmon-game.ga/)'
 mime: image/png
 bytes: 2809

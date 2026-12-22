@@ -11,6 +11,8 @@ game_files:
 - gfx/sprites/battle/nudimind-sheet.png#menu02
 credits:
 - Sanglorian
+- Levaine
+- DevilDman
 license: CC-BY-SA-3.0
 description: Modified by Sanglorian from a sprite by Levaine from a design by DevilDman.
 mime: image/png

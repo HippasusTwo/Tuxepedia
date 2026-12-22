@@ -9,6 +9,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/divinity_beam.png
+credits:
+- HippasusTwo
 license: CC-BY-SA-3.0
 description: '## Summary
 

@@ -12,7 +12,8 @@ game_files:
 credits:
 - Jaskrendix
 - Serpexnessie
-license: CC-BY-SA-3.0
+license: CC-BY-SA
+license_stated: true
 description: Adapted by Jaskrendix from [CC BY-SA on DeviantArt](https://www.deviantart.com/serpexnessie/art/Urcheedle-Fakemon-658261947)
 mime: image/png
 bytes: 794

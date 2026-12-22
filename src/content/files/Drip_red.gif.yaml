@@ -9,6 +9,8 @@ sizes:
 status: main
 game_files:
 - animations/technique/drip_red.png
+credits:
+- Jaskrendix
 license: CC-BY-SA-4.0
 license_stated: true
 description: adapted by JaskRendix (Drip Animations) is licensed under \[CC-BY-SA 4.0\](https://creativecommons.org/licenses/by-sa/4.0/)

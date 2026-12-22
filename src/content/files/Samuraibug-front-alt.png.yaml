@@ -11,6 +11,7 @@ game_files:
 - gfx/sprites/battle/bugnin-sheet.png#front
 credits:
 - Leo
+- Cavalcadeur
 license: CC-BY-SA-3.0
 description: By Leo from a sprite by Cavalcadeur from an illustration by Leo.
 mime: image/png
